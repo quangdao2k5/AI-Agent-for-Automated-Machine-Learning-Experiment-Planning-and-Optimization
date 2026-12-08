@@ -1,0 +1,28 @@
+{
+  "version": "week6-v1",
+  "datasets": ["adult", "credit_default", "spambase"],
+  "seeds": [42, 137, 2026],
+  "methods": ["random_search", "optuna_tpe", "rule_based", "llm_agent", "llm_no_feedback"],
+  "budget": 20,
+  "timeout_seconds": 120,
+  "final_timeout_seconds": 120,
+  "pilot": {"dataset": "breast_cancer", "seed": 42, "budget": 6},
+  "llm": {
+    "model": "gpt-4o-mini-2024-07-18",
+    "temperature": 0.3,
+    "max_tokens": 2000,
+    "request_timeout": 60,
+    "max_session_attempts": 60,
+    "max_session_tokens": 500000,
+    "require_model_match": true
+  },
+  "pricing": {
+    "model": "gpt-4o-mini-2024-07-18",
+    "checked_on": "2026-10-16",
+    "source": "https://developers.openai.com/api/docs/pricing",
+    "service": "standard",
+    "input_per_million_usd": 0.15,
+    "cached_input_per_million_usd": 0.075,
+    "output_per_million_usd": 0.60
+  }
+}

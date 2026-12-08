@@ -1,0 +1,104 @@
+{
+  "version": "request-calibration-v2",
+  "purpose": "Development calibration, not main benchmark",
+  "seeds": [
+    42,
+    137
+  ],
+  "total_cap_usd": 0.78,
+  "session_cap_usd": 0.25,
+  "max_api_attempts": 14,
+  "max_output_tokens": 4000,
+  "timeout_seconds": 60,
+  "pricing_date": "2026-10-25",
+  "pricing_source": "https://developers.openai.com/api/docs/pricing",
+  "models": [
+    {
+      "id": "gpt-4o-mini-2024-07-18",
+      "input": 0.15,
+      "cached": 0.075,
+      "output": 0.6,
+      "context": 128000
+    },
+    {
+      "id": "gpt-5-nano-2025-08-07",
+      "input": 0.05,
+      "cached": 0.005,
+      "output": 0.4,
+      "context": 400000,
+      "reasoning_effort": "low"
+    },
+    {
+      "id": "gpt-5.4-nano-2026-03-17",
+      "input": 0.2,
+      "cached": 0.02,
+      "output": 1.25,
+      "context": 400000,
+      "reasoning_effort": "low"
+    }
+  ],
+  "cases": [
+    {
+      "id": "bootstrap",
+      "profile": "linear",
+      "slots": 4,
+      "goal": "valid",
+      "request": "Establish a valid starting pipeline; then try alternatives and report the best CV macro-F1. No required improvement."
+    },
+    {
+      "id": "nonlinear_search",
+      "profile": "moons",
+      "slots": 10,
+      "goal": "search",
+      "request": "Search the full eight-model registry for the best CV macro-F1 on nonlinear tabular data."
+    },
+    {
+      "id": "mixed_search",
+      "profile": "mixed",
+      "slots": 10,
+      "goal": "search",
+      "request": "Optimize CV macro-F1 on mixed numeric/categorical data with missing cells; consider preprocessing as well as model selection."
+    },
+    {
+      "id": "imbalanced_target",
+      "profile": "imbalanced",
+      "slots": 10,
+      "goal": "target",
+      "target": 0.8,
+      "request": "Seek CV macro-F1 at least 0.80 on imbalanced data. Preserve the best configuration and report unmet target honestly."
+    },
+    {
+      "id": "weak_baseline",
+      "profile": "moons",
+      "slots": 10,
+      "goal": "improve",
+      "delta": 0.01,
+      "request": "Improve the supplied initial logistic regression CV macro-F1 by at least 0.01; model switching is allowed."
+    },
+    {
+      "id": "strong_baseline",
+      "profile": "breast_cancer",
+      "slots": 10,
+      "goal": "improve",
+      "delta": 0.005,
+      "request": "Improve the supplied initial logistic regression CV macro-F1 by at least 0.005; a feasible improvement is not guaranteed."
+    },
+    {
+      "id": "high_dim_target",
+      "profile": "high_dim",
+      "slots": 10,
+      "goal": "target",
+      "target": 0.85,
+      "request": "Seek CV macro-F1 at least 0.85 with many noisy numeric features, within the registry; no feature generation/selection."
+    },
+    {
+      "id": "ambitious_target",
+      "profile": "noisy",
+      "slots": 10,
+      "goal": "target",
+      "target": 0.99,
+      "request": "Seek CV macro-F1 at least 0.99 on noisy data; do not claim success unless measured, and retain the best configuration if the target is unmet."
+    }
+  ],
+  "prior_attempt_reserve_usd": 0.2127152
+}

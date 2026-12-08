@@ -1,0 +1,52 @@
+{
+  "version": "selected-llm-v2",
+  "decision_date": "2026-11-16",
+  "status": "selected_for_next_runs_not_main_benchmark_rerun",
+  "model": {
+    "id": "gpt-5-mini-2025-08-07",
+    "input": 0.25,
+    "cached": 0.025,
+    "output": 2.0,
+    "context": 58192,
+    "reasoning_effort": "low"
+  },
+  "runtime": "grounded-derived-v4",
+  "max_completion_tokens": 4000,
+  "max_ml_slots": 24,
+  "policy_path": "configs/grounded_cost_policy_v2.json",
+  "policy_sha256": "e4bf393a98657f68071fd560c386d6bbfed3e84e1df3f12b13773f155b96506b",
+  "caps_usd": {
+    "maximize__numeric": 0.089,
+    "maximize__structured": 0.104,
+    "target_higher_gap__numeric": 0.071,
+    "target_higher_gap__structured": 0.022,
+    "target_lower_gap__numeric": 0.021,
+    "target_lower_gap__structured": 0.041
+  },
+  "weights": {
+    "T": 50,
+    "G": 30,
+    "V": 20
+  },
+  "evidence": "artifacts/week7/model_selection_v2/analysis.json",
+  "evidence_sha256": "dc0b9c684349101264d317a398bdaa4a9096997962b49fcb0ee90cd0b842bc09",
+  "input_profile": {
+    "model": "gpt-5-mini-2025-08-07",
+    "encoding": "o200k_base",
+    "overhead_tokens": 0,
+    "responses": 69,
+    "sources": {
+      "artifacts/week7/grounded_stage3_v4/live/case_1120_42_target_2": "437fa8742eaa68fa7e75ac208c8f84903a8098fb6b887610e5fdd41470b8ef09",
+      "artifacts/week7/grounded_stage3_v4/live/case_1489_42_target_2": "762715f0ac2561660f38c2f3b385b62b0f2ef85dcc84f9bf904b825c3010454e",
+      "artifacts/week7/grounded_stage3_v4/live/case_15_42_target_1": "ef94f23a155a64488bc6749cb4deb06a415fa420913c5bd50a68c9521a9eb6df",
+      "artifacts/week7/grounded_stage3_v4/live/case_1485_42_target_1": "119910bc9ae4ffbc9ebd120e0dbca6eca79f4ba85cc28bbf3e3f1e28bcb3eed4",
+      "artifacts/week7/grounded_stage3_v4/live/case_37_42_maximize": "77933007206e743b8eac4faad6b5e75909869dd6512a7a635124d1aefb5ac443",
+      "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize": "c4a2b1def33354b293ec08fc8d0b8ebeb00ce6cfe1ab00af3a2c68d70f2ecb92"
+    },
+    "scope": "retrospective token-envelope calibration only; not independent generalization guarantee"
+  },
+  "score": 76.1927961748379,
+  "scope": "best observed T50/G30/V20 among three snapshots on same six cases; causal prefix replay plus one extension; no reasoning-superiority claim",
+  "shared_budget_authorization_usd": 5,
+  "shared_study_upper_usd": 4.24144285
+}

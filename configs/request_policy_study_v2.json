@@ -1,0 +1,66 @@
+{
+  "version": "request-policy-v2",
+  "date": "2026-10-27",
+  "total_cap_usd": 4.91532625,
+  "max_output_tokens": 4000,
+  "max_api_attempts": 32,
+  "timeout_seconds": 60,
+  "max_ml_slots": 24,
+  "candidate_caps_usd": [
+    0.12,
+    0.16,
+    0.24
+  ],
+  "model": {
+    "id": "gpt-5-mini-2025-08-07",
+    "input": 0.25,
+    "cached": 0.025,
+    "output": 2.0,
+    "context": 400000,
+    "reasoning_effort": "low"
+  },
+  "pricing_source": "https://developers.openai.com/api/docs/pricing",
+  "pricing_date": "2026-10-27",
+  "profiles": [
+    "linear",
+    "moons",
+    "noisy",
+    "mixed",
+    "imbalanced",
+    "high_dim"
+  ],
+  "train_seeds": [
+    301,
+    302
+  ],
+  "validation_seeds": [
+    901
+  ],
+  "target_headroom_fractions": [
+    0.1,
+    0.4
+  ],
+  "required_group_success_rate": 0.8,
+  "maximize_reference_tolerance": 0.01,
+  "quality_gate": {
+    "seed": 201,
+    "profiles": [
+      "moons",
+      "mixed",
+      "high_dim"
+    ],
+    "slots": 8,
+    "min_ml_success_fraction": 0.9,
+    "max_invalid_duplicate_fraction": 0.25,
+    "min_reference_matches": 2,
+    "reference_tolerance": 0.02,
+    "min_improved_cases": 2,
+    "min_gain": 0.02
+  },
+  "scope": "Development synthetic requests only; no main benchmark or held-out test scores. Training caps selected by exact guard replay; validation runs prospectively with frozen selected caps.",
+  "prior_study_conservative_usd": 0.08467375,
+  "prior_study_known_usd": 0.08006575,
+  "prior_study": "artifacts/week7/request_policy_v1",
+  "wire_adapter": "unique_numeric_enum_v1",
+  "prior_ledger_sha256": "96ddf7e326f94124fd8497db0dc91e23dde76ce278fc5b29e5cb14bb7673e5fb"
+}

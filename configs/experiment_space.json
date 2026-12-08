@@ -1,0 +1,94 @@
+{
+  "schema_version": "week1-v1",
+  "status": "initial_specification_not_runtime_validator",
+  "models": {
+    "logistic_regression": {
+      "class": "LogisticRegression", "class_weight": [null, "balanced"],
+      "fixed": {"solver": "lbfgs", "max_iter": 2000},
+      "parameters": {"C": {"type": "float", "low": 0.001, "high": 100, "log": true}},
+      "defaults": {"C": 1.0}
+    },
+    "decision_tree": {
+      "class": "DecisionTreeClassifier", "class_weight": [null, "balanced"],
+      "fixed": {},
+      "parameters": {
+        "max_depth": {"choices": [3, 5, 10, 20, null]},
+        "min_samples_leaf": {"choices": [1, 2, 5, 10, 20]}
+      },
+      "defaults": {"max_depth": null, "min_samples_leaf": 1}
+    },
+    "random_forest": {
+      "class": "RandomForestClassifier", "class_weight": [null, "balanced"],
+      "fixed": {"n_jobs": 1},
+      "parameters": {
+        "n_estimators": {"choices": [100, 200, 400]},
+        "max_depth": {"choices": [3, 5, 10, 20, null]},
+        "min_samples_leaf": {"choices": [1, 2, 5, 10, 20]},
+        "max_features": {"choices": ["sqrt", "log2", 1.0]}
+      },
+      "defaults": {"n_estimators": 100, "max_depth": null, "min_samples_leaf": 1, "max_features": "sqrt"}
+    },
+    "extra_trees": {
+      "class": "ExtraTreesClassifier", "class_weight": [null, "balanced"],
+      "fixed": {"n_jobs": 1},
+      "parameters": {
+        "n_estimators": {"choices": [100, 200, 400]},
+        "max_depth": {"choices": [3, 5, 10, 20, null]},
+        "min_samples_leaf": {"choices": [1, 2, 5, 10, 20]},
+        "max_features": {"choices": ["sqrt", "log2", 1.0]}
+      },
+      "defaults": {"n_estimators": 100, "max_depth": null, "min_samples_leaf": 1, "max_features": "sqrt"}
+    },
+    "hist_gradient_boosting": {
+      "class": "HistGradientBoostingClassifier", "class_weight": [null, "balanced"],
+      "fixed": {"early_stopping": false, "categorical_features": null},
+      "parameters": {
+        "learning_rate": {"type": "float", "low": 0.01, "high": 0.3, "log": true},
+        "max_iter": {"choices": [100, 200, 400]},
+        "max_leaf_nodes": {"choices": [7, 15, 31, 63]},
+        "l2_regularization": {"choices": [0, 0.1, 1, 10]}
+      },
+      "defaults": {"learning_rate": 0.1, "max_iter": 100, "max_leaf_nodes": 31, "l2_regularization": 0}
+    },
+    "svc": {
+      "class": "SVC", "class_weight": [null, "balanced"],
+      "fixed": {"kernel": "rbf"},
+      "parameters": {
+        "C": {"type": "float", "low": 0.01, "high": 100, "log": true},
+        "gamma": {"choices": ["scale", "auto", 0.001, 0.01, 0.1, 1]}
+      },
+      "defaults": {"C": 1.0, "gamma": "scale"}
+    },
+    "knn": {
+      "class": "KNeighborsClassifier", "class_weight": [null],
+      "fixed": {"n_jobs": 1},
+      "parameters": {
+        "n_neighbors": {"choices": [3, 5, 11, 21, 31]},
+        "weights": {"choices": ["uniform", "distance"]},
+        "p": {"choices": [1, 2]}
+      },
+      "defaults": {"n_neighbors": 5, "weights": "uniform", "p": 2}
+    },
+    "gaussian_nb": {
+      "class": "GaussianNB", "class_weight": [null], "fixed": {},
+      "parameters": {"var_smoothing": {"type": "float", "low": 1e-12, "high": 1e-6, "log": true}},
+      "defaults": {"var_smoothing": 1e-9}
+    }
+  },
+  "preprocessing": {
+    "numeric_imputation": ["mean", "median"],
+    "numeric_scaling": ["none", "standard", "robust"],
+    "categorical_imputation": "most_frequent",
+    "categorical_encoding": "one_hot_handle_unknown_ignore",
+    "output_format": "dense",
+    "feature_selection": "disabled_in_initial_scope"
+  },
+  "system_owned": ["seed", "folds", "metric", "n_jobs", "timeout", "test_data"],
+  "conditional_constraints": [
+    "n_neighbors <= smallest training-fold size",
+    "class_weight must be supported by selected model",
+    "model-specific parameters cannot carry over to another model",
+    "numeric scaling applies only to numeric columns",
+    "all learned transformations are fit inside training folds"
+  ]
+}

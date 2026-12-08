@@ -1,0 +1,42 @@
+{
+  "version": "grounded-extension-v1",
+  "created_before_local_measurements_utc": "2026-11-04T16:49:27.623147+00:00",
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "selection": "Additional published configurations on existing datasets; preserve dataset roles, include all results, no invented target. Other inspected references are not run when outside registry.",
+  "datasets": [
+    {
+      "data_id": 37,
+      "role": "calibration",
+      "run_ids": [
+        10588014,
+        10587990
+      ]
+    },
+    {
+      "data_id": 15,
+      "role": "calibration",
+      "run_ids": [
+        10592483,
+        10592523
+      ]
+    }
+  ],
+  "screened_out": [
+    {
+      "run_id": 10349279,
+      "reason": "QSAR SVC gamma 0.0479126272598444 and most_frequent numeric imputation outside registry"
+    },
+    {
+      "run_id": 10560178,
+      "reason": "QSAR RF has 10 trees and removed min_impurity_split; no silent conversion to RF100"
+    },
+    {
+      "run_id": 10443167,
+      "reason": "QSAR RF500, entropy, bootstrap=False and unsupported max_features/min_samples_split"
+    }
+  ]
+}

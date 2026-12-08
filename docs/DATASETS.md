@@ -1,0 +1,109 @@
+# Lựa chọn dataset
+
+**Ngày cập nhật:** 05/11/2026  
+**Trạng thái:** đã tải đủ bốn dataset, kiểm tra file và chia tập. Breast Cancer dùng phát triển; Adult đã được chạy pilot tuần 2–3 và xem performance CV. Adult là benchmark đã khảo sát, cần ghi rõ khi phân tích; không dùng tiếp để chỉnh prompt. Chi tiết [giao thức hiện hành](EVALUATION_PROTOCOL.md) và [review 007](../reports/007-week2-week3-code-review.md).
+
+## Quyết định
+
+Sử dụng một dataset phát triển và ba dataset đánh giá, ưu tiên nguồn UCI. Người dùng không yêu cầu dữ liệu phải có trên Kaggle. Việc lựa chọn dựa trên binary tabular classification, đa dạng kiểu feature và nhãn được công bố, nhằm tạo các tình huống khác nhau cho Agent lập kế hoạch. Thiết kế hành động và danh mục 8 model nằm trong [AGENT_DESIGN.md](AGENT_DESIGN.md).
+
+| Vai trò | Dataset và nguồn chính thức | UCI ID | Quy mô theo nguồn | Target |
+| --- | --- | --- | --- | --- |
+| Phát triển/debug | [Breast Cancer Wisconsin Diagnostic](https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic) | 17 | 569 mẫu, 30 feature | Chẩn đoán M/B |
+| Benchmark 1 | [Adult](https://archive.ics.uci.edu/dataset/2/adult) | 2 | 48.842 mẫu, 14 feature | Thu nhập >50K hoặc <=50K |
+| Benchmark 2 | [Default of Credit Card Clients](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients) | 350 | 30.000 mẫu, 23 feature | Default payment: 1/0 |
+| Benchmark 3 | [Spambase](https://archive.ics.uci.edu/dataset/94/spambase) | 94 | 4.601 mẫu, 57 feature | Spam: 1/0 |
+
+Số feature không tính target hoặc cột định danh. Các kích thước trên đã được xác nhận từ file thực tế bằng [prepare_data.py](../scripts/prepare_data.py). Hiện giữ nguyên toàn bộ mẫu; chưa downsample hoặc loại dòng theo nhãn.
+
+## Cập nhật vai trò dữ liệu 03/11/2026
+
+Đã xem kết quả CV tham chiếu trên ba split Spambase để chứng minh target khả thi; không chấm test trong đầu việc này. Spambase từ đây là dữ liệu đã quan sát ở bước thiết kế task, không được mô tả là dataset hoàn toàn chưa nhìn thấy. Không điều chỉnh prompt từ các điểm tham chiếu; bộ xác nhận ngân sách cần task/dataset tách riêng. [Cấu hình và kết quả đo](ATTAINABLE_TARGETS.md).
+
+## Bộ bổ sung xây dựng task — 04/11/2026
+
+**Cập nhật 05/11 — bộ hiện hành:** thêm 12 lượt trên Diabetes/Breast-w, tổng 90/90 ML thành công, 31 target trên 8 dataset + 33 maximize; [case và sáu nhóm đã khóa mức pilot](GROUNDED_CASE_GROUPS.md). Không thêm dataset vào danh sách 11 dưới đây hoặc thay vai trò đã phân.
+
+Đã tải và đo 11 dataset OpenML bằng adapter offline riêng: diabetes, breast-w, phoneme, madelon, MagicTelescope, mozilla4, kc2, qsar-biodeg, banknote-authentication, blood-transfusion-service-center và APSFailure. Có 78/78 ML thành công, 28 target có witness trên 7 dataset và 33 maximize. [Quy mô, nguồn, kết quả, vai trò dự kiến và giới hạn](GROUNDED_TASK_SUITE.md).
+
+Đây là bộ bổ sung cho thiết kế task/hiệu chỉnh ngân sách, chưa thay bốn dataset của benchmark đã đóng băng. Manifest phân 5 dataset hiệu chỉnh / 6 xác nhận trước đo local; chưa xác nhận Agent. Giữ `data/prepared` và pipeline cũ; tất cả dữ liệu mới có feature numeric, không đại diện cho categorical. Madelon và MAGIC có nguồn tổng hợp/mô phỏng; APS chia lại bản OpenML gộp train/test gốc. Không so trực tiếp điểm CV mới với kết quả test của nguồn.
+
+## Kết quả khảo sát thực tế tuần 1
+
+| Dataset | Nhãn 0 / 1 | % lớp 1 | Ô thiếu | Dòng X trùng vượt lần đầu | Nhóm X có nhãn khác nhau |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Breast Cancer | 357 / 212 | 37,2583 | 0 | 0 | 0 |
+| Adult | 37.155 / 11.687 | 23,9282 | 6.465 | 57 | 5 |
+| Credit Default | 23.364 / 6.636 | 22,1200 | 0 | 56 | 21 |
+| Spambase | 2.788 / 1.813 | 39,4045 | 0 | 394 | 3 |
+
+Nguồn bằng chứng: [data_audit.json](../artifacts/week1/data_audit.json), bao gồm URL, thời điểm tải, SHA-256 archive/file, mapping nhãn, cột số/phân loại và thống kê. Dữ liệu raw/prepared nằm local, được bỏ qua trong Git.
+
+Giữ các dòng có X giống hệt nhau trong cùng group khi chia tập, kể cả khi nhãn khác nhau; không tự coi đó là bản ghi lỗi và xóa bỏ. Đã kiểm tra không giao group và đủ hai lớp ở các fold cho 4 dataset × 3 seed. Xem [giao thức](EVALUATION_PROTOCOL.md) và [bằng chứng split](../artifacts/week1/smoke_results.json). Đây là chia theo nhóm feature trùng, không xác nhận được mọi quan hệ thực thể tiềm ẩn.
+
+## Lý do lựa chọn và điểm cần kiểm tra
+
+### Breast Cancer — phát triển
+
+Dữ liệu nhỏ, feature dạng số, phù hợp kiểm tra nhanh data loader, runner và vòng lặp Agent. Không dùng kết quả trên bộ này làm bằng chứng chính cho ưu thế của phương pháp.
+
+- Nếu đọc bản UCI, loại ID khỏi feature và lưu mapping nhãn rõ ràng.
+- Nếu dùng bản trong scikit-learn, kiểm tra mapping nhãn của loader; không mặc định giống mã hóa tự đặt từ M/B.
+- Bộ này không đủ để kiểm tra pipeline với biến phân loại/giá trị thiếu; bổ sung dữ liệu kiểm tra nhỏ có kiểm soát cho các nhánh đó, không điều chỉnh prompt trên benchmark chính.
+
+### Adult — dữ liệu hỗn hợp
+
+Nguồn mô tả cả feature dạng số, phân loại và giá trị thiếu. Chọn bộ này để đánh giá pipeline phải xử lý nhiều kiểu feature.
+
+- Đã chuẩn hóa `?`, khoảng trắng và dấu chấm cuối nhãn giữa hai file. Adult có 3.620 dòng thiếu ít nhất một ô; chưa fit imputation trên toàn bộ dữ liệu.
+- Kiểm tra trùng lặp và các feature có thông tin tương đương.
+- Nguồn cung cấp `adult.data` và `adult.test`. Để thống nhất roadmap, dự kiến gộp thành tập đầu vào rồi tạo split 80/20 riêng sau kiểm tra chất lượng. Đây là benchmark với split của project, không phải tái lập điểm số trên split gốc của Adult.
+- Lưu chỉ số mẫu và seed, áp dụng cùng split cho mọi phương pháp; không so trực tiếp với điểm công bố dùng giao thức khác.
+
+### Credit Default — biến số và mã phân loại
+
+Nguồn mô tả các nhóm thông tin nhân khẩu, hạn mức, lịch sử thanh toán và hóa đơn. Chọn bộ này để kiểm tra cách biểu diễn feature và lựa chọn model; khảo sát class weighting sau khi xác nhận phân bố nhãn thực tế.
+
+- Loại ID; xác định các biến phân loại theo ý nghĩa thay vì chỉ dựa vào kiểu số trong file.
+- Đã quan sát EDUCATION 0/5/6 và MARRIAGE 0 ngoài mô tả rút gọn; giữ như category, không tự gán lại hoặc coi là missing.
+- Một dòng thể hiện một khách hàng với các tháng lịch sử được trải thành cột. Kiểm tra tính duy nhất và mốc feature/target khi chuẩn bị dữ liệu; không chuyển các cột tháng thành các mẫu độc lập.
+- Đã đếm 6.636 mẫu lớp default (22,12%); đánh giá lợi ích của class weighting vẫn cần thực nghiệm sau này.
+
+### Spambase — feature số đã trích xuất
+
+Nguồn cung cấp thống kê từ email ở dạng bảng. Không cần xây pipeline xử lý văn bản thô. Chọn bộ này để khảo sát scaling, model và feature selection nếu phạm vi được mở rộng.
+
+- File thực tế không có missing values; có 394 dòng X trùng vượt lần đầu, trong đó 3 nhóm có nhãn khác nhau. Thống kê này lấy từ file, không suy ra chỉ từ metadata website.
+- Kiểm tra scale của các nhóm feature và giữ target ngoài preprocessing.
+- Nguồn lưu ý một số feature phản ánh đặc điểm email cá nhân của tập thu thập. Kết quả chỉ dùng để đánh giá cơ chế tìm kiếm trên benchmark này, không đại diện cho bộ lọc spam triển khai thực tế.
+
+## Quy trình chuẩn bị và tái lập
+
+1. Tải từ nguồn chính thức; lưu URL, ngày tải, tên file và SHA-256.
+2. Đọc dữ liệu, đối chiếu số dòng/cột, target, kiểu feature, missing values, mã bất thường và nhãn.
+3. Kiểm tra trùng lặp/nhóm liên quan; chốt cách xử lý trước khi chia dữ liệu để tránh rò rỉ giữa train, validation và test.
+4. Lưu mapping nhãn và các phép chuẩn hóa cố định. Các phép học từ dữ liệu như imputation/scaling phải fit bên trong fold.
+5. Tạo split/fold, lưu chỉ số mẫu và seed. Giữ test khỏi vòng lặp tìm kiếm và khỏi thông tin gửi cho Agent.
+6. Ưu tiên giữ toàn bộ dữ liệu sau kiểm tra chất lượng. Đo các cấu hình đại diện để lập lịch và báo cáo chi phí; chỉ cân nhắc lấy mẫu nếu có vấn đề thực tế, phải ghi lý do, chốt mẫu phân tầng trước benchmark và dùng giống nhau cho mọi phương pháp.
+7. Báo cáo chuẩn bị dữ liệu và kiểm tra tuần 1 đã lưu tại [báo cáo 004](../reports/004-week1-foundation-and-data.md). Tuần 2 sẽ chuyển các thao tác này thành module dữ liệu và lưu split cho runner tổng quát.
+
+Chạy `.venv/bin/python scripts/prepare_data.py` để tải/kiểm tra lại dữ liệu và `.venv/bin/python scripts/week1_smoke.py` để kiểm tra khả thi chia tập cùng một experiment phát triển. Hướng dẫn dựng môi trường ở [README](../README.md).
+
+Không chọn bỏ dataset hoặc thay mẫu dựa trên việc Agent thắng/thua. Nếu dữ liệu không đạt tiêu chí chất lượng hoặc tài nguyên, ghi lý do thay thế trước khi chạy đánh giá chính thức.
+
+## Những gì chưa được kiểm chứng
+
+- Chưa benchmark nhiều model hoặc các chiến lược tìm kiếm trên ba dataset đánh giá chính.
+- Chưa đo chi phí toàn bộ benchmark hoặc chốt timeout; dữ liệu hiện được giữ đầy đủ.
+- Chỉ xử lý trùng feature đã quan sát được; không có khóa nhóm đầy đủ cho mọi quan hệ người/hộ gia đình/nguồn email tiềm ẩn.
+- Các dataset phổ biến có thể đã xuất hiện trong dữ liệu huấn luyện LLM; ablation giúp đánh giá đóng góp của feedback nhưng không loại bỏ hoàn toàn ảnh hưởng của kiến thức có sẵn.
+
+Báo cáo lịch sử lựa chọn: [002](../reports/002-dataset-selection.md). Kết quả kiểm tra thực tế: [004](../reports/004-week1-foundation-and-data.md).
+
+## Dữ liệu kiểm chứng đầu cuối 04/12/2026
+
+Đối chứng hai nhánh qua 24 lượt dùng Polish Companies Bankruptcy (phân tập 1year), AI4I Predictive Maintenance và Maternal Health Risk. Mẫu cố định gồm 3.000, 3.000 và 1.013 hàng tương ứng. Nguồn UCI, cách gộp nhãn, xử lý các cột tiết lộ nhãn và cách chia theo nhóm được ghi cùng kết quả. [Báo cáo 070](../reports/070-feedback-full-session-validation.md) · [Tệp khóa nguồn và phép chia](../artifacts/feedback_full_session/contract.json)
+
+## Dữ liệu kiểm chứng quy tắc đổi ngưỡng
+
+Ba bài toán nhị phân mới dùng riêng để kiểm tra quyết định cuối của Agent. Steel Plates Faults nhận diện lỗi Pastry, dùng 27 đặc trưng và tách cả bảy cột nhãn khỏi đầu vào. Seeds nhận diện giống lúa mì mang mã 1 từ bảy số đo hạt. Digits nhận diện chữ số 9 từ 64 giá trị điểm ảnh của bản phân phối scikit-learn. Mỗi bộ dùng toàn bộ hàng và giữ các hàng trùng đặc trưng trong cùng phần chia. [Steel Plates Faults](https://archive.ics.uci.edu/dataset/198/steel+plates+faults) · [Seeds](https://archive.ics.uci.edu/dataset/236/seeds) · [Digits](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html) · [Giao thức](../artifacts/feedback_threshold_guard/contract.json)

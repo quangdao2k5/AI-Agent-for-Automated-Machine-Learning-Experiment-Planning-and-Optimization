@@ -1,0 +1,290 @@
+{
+  "version": "grounded-cost-policy-v1",
+  "status": "frozen_before_heldout_agent_runs",
+  "plan_sha256": "125ec539508e1e9333f524e0712aa3fc6110b89798ab9e1fe3f1120d63136945",
+  "runtime": "grounded-derived-v4",
+  "model": {
+    "id": "gpt-5-mini-2025-08-07",
+    "input": 0.25,
+    "cached": 0.025,
+    "output": 2.0,
+    "context": 58192,
+    "reasoning_effort": "low"
+  },
+  "partition_path": "configs/grounded_partition_v1.json",
+  "partition_sha256": "7498b4930dd384ad44ac92aafa509fb0d8ecbaeedc179c84aa18d35da79f8bd7",
+  "unit": "USD API only, conservative no-cache usage; excludes local CPU/baseline training",
+  "max_ml_slots": 24,
+  "rule": "ceil_cent(max required calibration cost + one reserved request); censored MAGIC uses full conservative cost",
+  "guarantee": "spending ceiling under pinned pricing/admission envelope; no target-success or optimum guarantee",
+  "groups": {
+    "maximize__numeric": {
+      "cap_usd": 0.14,
+      "calibration_cases": 3,
+      "calibration_datasets": [
+        "openml_1120",
+        "openml_1489",
+        "openml_37"
+      ],
+      "reserve_margin_usd": 0.022548,
+      "evidence": [
+        {
+          "case_id": "case_37_42_maximize",
+          "basis": "first_95pct_observed_gain",
+          "needed_upper_usd": 0.01109325,
+          "calls": 3,
+          "gain_cv": 0.009392213330273513,
+          "target_met": false
+        },
+        {
+          "case_id": "case_1120_42_maximize",
+          "basis": "interrupted_full_conservative_cost_not_95pct",
+          "needed_upper_usd": 0.10905275,
+          "calls": 21,
+          "gain_cv": 0.10876217397003052,
+          "target_met": false
+        },
+        {
+          "case_id": "case_1489_137_maximize",
+          "basis": "first_95pct_observed_gain",
+          "needed_upper_usd": 0.0348755,
+          "calls": 9,
+          "gain_cv": 0.1998588937490643,
+          "target_met": false
+        }
+      ]
+    },
+    "maximize__structured": {
+      "cap_usd": 0.1,
+      "calibration_cases": 3,
+      "calibration_datasets": [
+        "openml_1485",
+        "openml_15"
+      ],
+      "reserve_margin_usd": 0.022548,
+      "evidence": [
+        {
+          "case_id": "case_15_42_maximize",
+          "basis": "first_95pct_observed_gain",
+          "needed_upper_usd": 0.07347925,
+          "calls": 18,
+          "gain_cv": 0.014285720891226816,
+          "target_met": false
+        },
+        {
+          "case_id": "case_1485_42_maximize",
+          "basis": "first_95pct_observed_gain",
+          "needed_upper_usd": 0.057654,
+          "calls": 13,
+          "gain_cv": 0.3092487615429803,
+          "target_met": false
+        },
+        {
+          "case_id": "case_15_137_maximize",
+          "basis": "first_95pct_observed_gain",
+          "needed_upper_usd": 0.03915275,
+          "calls": 10,
+          "gain_cv": 0.016682327922735163,
+          "target_met": false
+        }
+      ]
+    },
+    "target_higher_gap__numeric": {
+      "cap_usd": 0.09,
+      "calibration_cases": 3,
+      "calibration_datasets": [
+        "openml_1120",
+        "openml_1489"
+      ],
+      "reserve_margin_usd": 0.022548,
+      "evidence": [
+        {
+          "case_id": "case_1489_42_target_2",
+          "basis": "first_target",
+          "needed_upper_usd": 0.03970475,
+          "calls": 10,
+          "gain_cv": 0.19577484051790284,
+          "target_met": true
+        },
+        {
+          "case_id": "case_1120_42_target_1",
+          "basis": "first_target",
+          "needed_upper_usd": 0.026727,
+          "calls": 7,
+          "gain_cv": 0.10285165222316583,
+          "target_met": true
+        },
+        {
+          "case_id": "case_1489_137_target_2",
+          "basis": "first_target",
+          "needed_upper_usd": 0.06424625,
+          "calls": 16,
+          "gain_cv": 0.20832712571489576,
+          "target_met": true
+        }
+      ]
+    },
+    "target_higher_gap__structured": {
+      "cap_usd": 0.04,
+      "calibration_cases": 3,
+      "calibration_datasets": [
+        "openml_1485"
+      ],
+      "reserve_margin_usd": 0.022548,
+      "evidence": [
+        {
+          "case_id": "case_1485_42_target_1",
+          "basis": "first_target",
+          "needed_upper_usd": 0.0082285,
+          "calls": 2,
+          "gain_cv": 0.24719162971952258,
+          "target_met": true
+        },
+        {
+          "case_id": "case_1485_137_target_1",
+          "basis": "first_target",
+          "needed_upper_usd": 0.003852,
+          "calls": 1,
+          "gain_cv": 0.23527219097788987,
+          "target_met": true
+        },
+        {
+          "case_id": "case_1485_2026_target_1",
+          "basis": "first_target",
+          "needed_upper_usd": 0.01514625,
+          "calls": 4,
+          "gain_cv": 0.1558085435323241,
+          "target_met": true
+        }
+      ]
+    },
+    "target_lower_gap__numeric": {
+      "cap_usd": 0.04,
+      "calibration_cases": 3,
+      "calibration_datasets": [
+        "openml_1120"
+      ],
+      "reserve_margin_usd": 0.022548,
+      "evidence": [
+        {
+          "case_id": "case_1120_42_target_2",
+          "basis": "first_target",
+          "needed_upper_usd": 0.004036,
+          "calls": 1,
+          "gain_cv": 0.0883536391946036,
+          "target_met": true
+        },
+        {
+          "case_id": "case_1120_137_target_2",
+          "basis": "first_target",
+          "needed_upper_usd": 0.01383725,
+          "calls": 4,
+          "gain_cv": 0.09698779718169748,
+          "target_met": true
+        },
+        {
+          "case_id": "case_1120_2026_target_2",
+          "basis": "first_target",
+          "needed_upper_usd": 0.01341275,
+          "calls": 4,
+          "gain_cv": 0.08894195013721384,
+          "target_met": true
+        }
+      ]
+    },
+    "target_lower_gap__structured": {
+      "cap_usd": 0.06,
+      "calibration_cases": 3,
+      "calibration_datasets": [
+        "openml_15"
+      ],
+      "reserve_margin_usd": 0.022548,
+      "evidence": [
+        {
+          "case_id": "case_15_42_target_1",
+          "basis": "first_target",
+          "needed_upper_usd": 0.0346565,
+          "calls": 9,
+          "gain_cv": 0.008278805330137251,
+          "target_met": true
+        },
+        {
+          "case_id": "case_15_137_target_1",
+          "basis": "first_target",
+          "needed_upper_usd": 0.003123,
+          "calls": 1,
+          "gain_cv": 0.002242009250137955,
+          "target_met": true
+        },
+        {
+          "case_id": "case_15_42_target_2",
+          "basis": "first_target",
+          "needed_upper_usd": 0.01816775,
+          "calls": 5,
+          "gain_cv": 0.006287950342069415,
+          "target_met": true
+        }
+      ]
+    }
+  },
+  "calibration_artifact_hashes": {
+    "artifacts/week7/grounded_stage3_v4/ledger.jsonl": "130a7369c3a980b3075f86ff9c903fabccf54d63e68d581b142b756e2af8fece",
+    "artifacts/week7/grounded_budget_final_v1/calibration/ledger.jsonl": "5f9ebc6cabfd3bdef36d81876390a739dde5281858a216405f936af4b6b0d848",
+    "artifacts/week7/grounded_budget_final_v2/calibration/ledger.jsonl": "b9cdb396378044f90fd943818b3ca0cf1fd888abf8c3c6f2408a2d740b852c9b",
+    "artifacts/week7/grounded_budget_final_v3/calibration/ledger.jsonl": "b5dbe8f754b7abc2852d2235cf0d935cc3113421ad3dab8e711c9849d6748d58",
+    "artifacts/week7/grounded_stage3_v4/live/case_1120_42_target_2/results.jsonl": "e7d1b1114ed1e917bc284b497d8bd57560a4957037c1e7347df55124b424df56",
+    "artifacts/week7/grounded_stage3_v4/live/case_1120_42_target_2/decisions.jsonl": "437fa8742eaa68fa7e75ac208c8f84903a8098fb6b887610e5fdd41470b8ef09",
+    "artifacts/week7/grounded_stage3_v4/live/case_1120_42_target_2/session.json": "1d9d4f99db711d80c15c0f7505ce43ad7f4a94802c38a87698d4579fbfc2ed08",
+    "artifacts/week7/grounded_stage3_v4/live/case_1485_42_target_1/results.jsonl": "7b4a60288768a1983672a925a420f4af5792705cfa6a39605112e5bb275f932f",
+    "artifacts/week7/grounded_stage3_v4/live/case_1485_42_target_1/decisions.jsonl": "119910bc9ae4ffbc9ebd120e0dbca6eca79f4ba85cc28bbf3e3f1e28bcb3eed4",
+    "artifacts/week7/grounded_stage3_v4/live/case_1485_42_target_1/session.json": "dfc490b51bcf96f779e2e56461ab118cdb8251bb32515730bf4b2d8b351bde45",
+    "artifacts/week7/grounded_stage3_v4/live/case_1489_42_target_2/results.jsonl": "5c8b9a4361c1c63aac8496027c5e44b86675d1dc9a223d4d501cd696d1e98658",
+    "artifacts/week7/grounded_stage3_v4/live/case_1489_42_target_2/decisions.jsonl": "762715f0ac2561660f38c2f3b385b62b0f2ef85dcc84f9bf904b825c3010454e",
+    "artifacts/week7/grounded_stage3_v4/live/case_1489_42_target_2/session.json": "10b12bc3843b0bcab9fa17d542f0bb886ea058443c80aabbfbdb06d815fa8e0a",
+    "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize/results.jsonl": "b4e1d1000fd7659e34fb00134612728569413ba2ab0e6396537017f4a7443f8f",
+    "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize/decisions.jsonl": "c4a2b1def33354b293ec08fc8d0b8ebeb00ce6cfe1ab00af3a2c68d70f2ecb92",
+    "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize/session.json": "fe399a41dedf79cd5a72c4819ed0e93b668c0a9ce81bfaa1c424594a6f748cb3",
+    "artifacts/week7/grounded_stage3_v4/live/case_15_42_target_1/results.jsonl": "3c0e43cbebfd744b5639f28b0e7433599f75e738b770a4fe4165aad1306c2b65",
+    "artifacts/week7/grounded_stage3_v4/live/case_15_42_target_1/decisions.jsonl": "ef94f23a155a64488bc6749cb4deb06a415fa420913c5bd50a68c9521a9eb6df",
+    "artifacts/week7/grounded_stage3_v4/live/case_15_42_target_1/session.json": "e6a1f4be8417152226e443dbd9ae776582c2c66c2bb9e9377e05cca3230dd554",
+    "artifacts/week7/grounded_stage3_v4/live/case_37_42_maximize/results.jsonl": "0dda921d466d6fabcb1ea748ebe0f302d6b5f1889bfa64f95f6285c291e9c768",
+    "artifacts/week7/grounded_stage3_v4/live/case_37_42_maximize/decisions.jsonl": "77933007206e743b8eac4faad6b5e75909869dd6512a7a635124d1aefb5ac443",
+    "artifacts/week7/grounded_stage3_v4/live/case_37_42_maximize/session.json": "6ccca7786fe7afb53e46148621cebffde1d7b9ca69090dfa70dfbbedba870685",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_137_target_2/results.jsonl": "68db15f66f631aafc1220eef323b53640a33e36f91516da9d06d25bd66fe4ff7",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_137_target_2/decisions.jsonl": "fd294bc3664d5754fd881528b10f9369116f5872733077d0d01a793d157d2ee6",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_137_target_2/session.json": "90e4b05ea226be39251b5a91b318a12971e5b93ee7012265ce5f1988d67b1ecd",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_2026_target_2/results.jsonl": "85d32fc980088f4c0d416316de2db1fa3b9013d806216bcf1418be1fca17c8cf",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_2026_target_2/decisions.jsonl": "104dbc1562a381fb77a69473f50517b5777158626c92a5f72903ce388966a38b",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_2026_target_2/session.json": "b2752161aac9c1122bd9c9db64d5de02677e0c1c7d7b2c36494ccc0641d4f394",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_maximize/results.jsonl": "47353d03d72104ca8bbf341790ac6f820fceb349201c93ab09f9e23e62d012e9",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_maximize/decisions.jsonl": "a49831809c84c719462afd639051321468f781eb8e491f051d9a246ec99f921b",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_maximize/session.json": "7826d9fca69adde98a18740dd6b1cb188bfeeed152d0384d167690a73e9d52b9",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_target_1/results.jsonl": "03b56096ac76c7bb1076d4f5d1201d5baf64f79e4689736cced722f1c3f5e205",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_target_1/decisions.jsonl": "d1d590a02a0cbf998aeb79fbb94ff1677302af348949d456162796e3a120a4ec",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_target_1/session.json": "a4b9e76dfdc487953a466be1da09821726568ec5dad483e01e53651ef39e5c9e",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_137_target_1/results.jsonl": "48b79e311aa155811ba1adc2642875c00ec27e4eb8a92307372c38ec18f60db7",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_137_target_1/decisions.jsonl": "2e4c272e5b71db387ac7470fa26c86f565ca4f5352601ea6f9dbe08d2c84f0d3",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_137_target_1/session.json": "96350c7eb49f278af15cac9257771ca1efade7a26ddbc13b1c9521bc474ab9bf",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_2026_target_1/results.jsonl": "0835a3f5662f86abc5e01cf0e7633f3ed575142e31b5904d9dfecd0a20c294a1",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_2026_target_1/decisions.jsonl": "e56d4a6988f7948ea12fe1d787c6417c52e0b87b402463378b5a7be1c19e2e7e",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_2026_target_1/session.json": "901c4c8d7dfcfd34bced0c4f9d71cff9b1c9b86618d9407d39e6fa710190a949",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1489_137_target_2/results.jsonl": "5d12da706ebfd6fed290ea33a053511f8f9bacd0f7d6137cfd3006482fa3d466",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1489_137_target_2/decisions.jsonl": "a3801542b64a8be1993349566f3d603ff66d07859a8ccc5e48d77424d62e096a",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1489_137_target_2/session.json": "6e69e2ba289f2a75b696336d55c856ae19d16735f1fdf1e2ae710b8a15219d48",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_137_target_1/results.jsonl": "800b9e9e11137284cc85f5db5cefb8379256fb2d2846fa97932b5969cbb1d547",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_137_target_1/decisions.jsonl": "cd770626de65cb5b0dd55df1a0046004f7881ad4ace5eb6d2dad121da07c6e2c",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_137_target_1/session.json": "923e26b2b231fa445fcef55834209f1192121c864f502ca8b9e88534fbe9147d",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_42_target_2/results.jsonl": "dc78bff79fd5d16a2bf1318ddb740fa45fc09862b2cd70f0f4c03ee687dee146",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_42_target_2/decisions.jsonl": "60925a1e0871f92e40b05fcba7da39bd68625831a66f73870a4e96114b716048",
+    "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_42_target_2/session.json": "e8b270d4ce51f8963e0cc493445497d30978fee6b957459bb4bdac4543e120e2",
+    "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1485_42_maximize/results.jsonl": "e9e42decd6c2eb4e9805d378d95a2d55b32ecec868a30733406641a19fd33348",
+    "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1485_42_maximize/decisions.jsonl": "4f79b1af20addcf50b54557b2d0da26434a71ed689774fccc227dc51829336f1",
+    "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1485_42_maximize/session.json": "783a345493ae10e69280c3d72581c5476460fc02204945767fae95281df87568",
+    "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1489_137_maximize/results.jsonl": "1c4f9589fbf05eed0c99d0ef79bc71112f6e41549c45b63dde2d9dd7fe6287fd",
+    "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1489_137_maximize/decisions.jsonl": "ee7659ea6fe2e227cc4cca5880d4116fef167e37f6c612cd530cb89c20f4e54f",
+    "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1489_137_maximize/session.json": "5136e6556fa7678e03d100b4a69b235c352fe197703d6ec6bc46da61b8dc6d67",
+    "artifacts/week7/grounded_budget_final_v3/calibration/live/case_15_137_maximize/results.jsonl": "d5d2d997b69f2ef00cb560ff488018392cd51370adf9554fa1adc0e44e0e625e",
+    "artifacts/week7/grounded_budget_final_v3/calibration/live/case_15_137_maximize/decisions.jsonl": "ff99dfa0a862de1446aa83e61f9ee12c1ee44472ae8551ddf305701c62c9fec0",
+    "artifacts/week7/grounded_budget_final_v3/calibration/live/case_15_137_maximize/session.json": "5cd9b7fd0b6a8cf713c91f9aea3d544476f4d870f7f0bdf134fb746d183b1846"
+  }
+}

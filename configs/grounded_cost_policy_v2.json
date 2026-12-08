@@ -1,0 +1,81 @@
+{
+  "version": "grounded-cost-policy-v2",
+  "status": "pilot_confirmed_for_next_runs_not_retroactive",
+  "unit": "USD API per optimization session; excludes CPU; no-cache usage plus holds for unresolved calls",
+  "model": {
+    "id": "gpt-5-mini-2025-08-07",
+    "input": 0.25,
+    "cached": 0.025,
+    "output": 2.0,
+    "context": 58192,
+    "reasoning_effort": "low"
+  },
+  "max_ml_slots": 24,
+  "max_output_tokens": 4000,
+  "partition_path": "configs/grounded_partition_v1.json",
+  "partition_sha256": "7498b4930dd384ad44ac92aafa509fb0d8ecbaeedc179c84aa18d35da79f8bd7",
+  "groups": {
+    "maximize__numeric": {
+      "cap_usd": 0.089,
+      "evidence_scope": "fresh 4-case confirmation for Maximize"
+    },
+    "maximize__structured": {
+      "cap_usd": 0.104,
+      "evidence_scope": "fresh 4-case confirmation for Maximize"
+    },
+    "target_higher_gap__numeric": {
+      "cap_usd": 0.071,
+      "evidence_scope": "retrospective target replay, preserves all 6 old successes"
+    },
+    "target_higher_gap__structured": {
+      "cap_usd": 0.022,
+      "evidence_scope": "retrospective target replay, preserves all 6 old successes"
+    },
+    "target_lower_gap__numeric": {
+      "cap_usd": 0.021,
+      "evidence_scope": "retrospective target replay, preserves all 6 old successes"
+    },
+    "target_lower_gap__structured": {
+      "cap_usd": 0.041,
+      "evidence_scope": "retrospective target replay, preserves all 6 old successes"
+    }
+  },
+  "guard": "scripts.budget_v2.transport_isolated.IsolatedConnectionClient; pass selected group cap as case_cap",
+  "input_profile": {
+    "version": "input-estimate-v2",
+    "model": "gpt-5-mini-2025-08-07",
+    "encoding": "o200k_base",
+    "overhead_tokens": 0,
+    "scope": "empirical calibration maximum residual, not guaranteed provider token count",
+    "calibration_responses": 203,
+    "source_sha256": {
+      "artifacts/week7/grounded_stage3_v4/live/case_1120_42_target_2/decisions.jsonl": "437fa8742eaa68fa7e75ac208c8f84903a8098fb6b887610e5fdd41470b8ef09",
+      "artifacts/week7/grounded_stage3_v4/live/case_1485_42_target_1/decisions.jsonl": "119910bc9ae4ffbc9ebd120e0dbca6eca79f4ba85cc28bbf3e3f1e28bcb3eed4",
+      "artifacts/week7/grounded_stage3_v4/live/case_1489_42_target_2/decisions.jsonl": "762715f0ac2561660f38c2f3b385b62b0f2ef85dcc84f9bf904b825c3010454e",
+      "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize/decisions.jsonl": "c4a2b1def33354b293ec08fc8d0b8ebeb00ce6cfe1ab00af3a2c68d70f2ecb92",
+      "artifacts/week7/grounded_stage3_v4/live/case_15_42_target_1/decisions.jsonl": "ef94f23a155a64488bc6749cb4deb06a415fa420913c5bd50a68c9521a9eb6df",
+      "artifacts/week7/grounded_stage3_v4/live/case_37_42_maximize/decisions.jsonl": "77933007206e743b8eac4faad6b5e75909869dd6512a7a635124d1aefb5ac443",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_137_target_2/decisions.jsonl": "fd294bc3664d5754fd881528b10f9369116f5872733077d0d01a793d157d2ee6",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_2026_target_2/decisions.jsonl": "104dbc1562a381fb77a69473f50517b5777158626c92a5f72903ce388966a38b",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_maximize/decisions.jsonl": "a49831809c84c719462afd639051321468f781eb8e491f051d9a246ec99f921b",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_target_1/decisions.jsonl": "d1d590a02a0cbf998aeb79fbb94ff1677302af348949d456162796e3a120a4ec",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_137_target_1/decisions.jsonl": "2e4c272e5b71db387ac7470fa26c86f565ca4f5352601ea6f9dbe08d2c84f0d3",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_2026_target_1/decisions.jsonl": "e56d4a6988f7948ea12fe1d787c6417c52e0b87b402463378b5a7be1c19e2e7e",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1489_137_target_2/decisions.jsonl": "a3801542b64a8be1993349566f3d603ff66d07859a8ccc5e48d77424d62e096a",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_137_target_1/decisions.jsonl": "cd770626de65cb5b0dd55df1a0046004f7881ad4ace5eb6d2dad121da07c6e2c",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_42_target_2/decisions.jsonl": "60925a1e0871f92e40b05fcba7da39bd68625831a66f73870a4e96114b716048",
+      "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1485_42_maximize/decisions.jsonl": "4f79b1af20addcf50b54557b2d0da26434a71ed689774fccc227dc51829336f1",
+      "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1489_137_maximize/decisions.jsonl": "ee7659ea6fe2e227cc4cca5880d4116fef167e37f6c612cd530cb89c20f4e54f",
+      "artifacts/week7/grounded_budget_final_v3/calibration/live/case_15_137_maximize/decisions.jsonl": "ff99dfa0a862de1446aa83e61f9ee12c1ee44472ae8551ddf305701c62c9fec0"
+    }
+  },
+  "confirmation_path": "artifacts/week7/budget_policy_v2_confirmation/confirmation.json",
+  "confirmation_sha256": "e08335bbae935b29936bf99746c7e000876fa573ca091e8227860becbbb87577",
+  "plan_sha256": "4311f66b808d5f8c9cd9bc80ee0cacdd15911ff89f44bf8f192438053aadddd0",
+  "limitations": [
+    "small pilot, not population success guarantee",
+    "EEG seeds correlated; random CV is not time-forward prediction",
+    "model-selection and main benchmarks previously published used v1, not v2",
+    "Maximize B calibration includes 0.019998 USD retained for two unresolved historical requests"
+  ]
+}

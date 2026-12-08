@@ -1,0 +1,84 @@
+{
+  "version": "grounded-budget-completion-v2",
+  "date": "2026-11-08",
+  "execution": {
+    "backend": "live",
+    "shared_cap_usd": 5.0,
+    "max_output_tokens": 4000,
+    "max_ml_slots": 24,
+    "max_proposal_attempts": 2,
+    "timeout_seconds": 120,
+    "model": {
+      "id": "gpt-5-mini-2025-08-07",
+      "input": 0.25,
+      "cached": 0.025,
+      "output": 2.0,
+      "context": 58192,
+      "reasoning_effort": "low"
+    },
+    "authorization_id": "grounded-study-20261105-5usd",
+    "max_stage_api_attempts": 600,
+    "api_timeout_seconds": 180
+  },
+  "prior_ledgers": [
+    {
+      "path": "artifacts/week7/grounded_runner_v1/ledger.jsonl",
+      "sha256": "490aaf274846157ce39507f2b47ac47be9d5f4cc48d3417c521316ba235f9da9"
+    },
+    {
+      "path": "artifacts/week7/grounded_stage1_v2/ledger.jsonl",
+      "sha256": "9f6efe023436b469428606cb200d6453cccd4364c4e7ffd95199c99f04fa7850"
+    },
+    {
+      "path": "artifacts/week7/grounded_stage2_v3/ledger.jsonl",
+      "sha256": "fbc35e7e2e2b68f6f0ea3f255461478c6f382cda63cc6a8eba2070a9140e9c09"
+    },
+    {
+      "path": "artifacts/week7/grounded_stage3_v4/ledger.jsonl",
+      "sha256": "130a7369c3a980b3075f86ff9c903fabccf54d63e68d581b142b756e2af8fece"
+    },
+    {
+      "path": "artifacts/week7/grounded_budget_final_v1/calibration/ledger.jsonl",
+      "sha256": "5f9ebc6cabfd3bdef36d81876390a739dde5281858a216405f936af4b6b0d848"
+    }
+  ],
+  "stage_caps_usd": {
+    "calibration": 2.0,
+    "validation": 2.25
+  },
+  "calibration_ids": [
+    "case_1489_137_maximize",
+    "case_1485_42_maximize",
+    "case_15_137_maximize"
+  ],
+  "validation_ids": [
+    "case_1462_2026_target_1",
+    "case_1464_42_target_2",
+    "case_1046_42_target_1",
+    "case_1046_137_target_1",
+    "case_41138_137_target_1",
+    "case_41138_42_target_1",
+    "case_41138_2026_target_1",
+    "case_1046_42_maximize",
+    "case_1063_137_maximize",
+    "case_1462_2026_maximize",
+    "case_1464_42_maximize",
+    "case_1494_42_maximize",
+    "case_41138_137_maximize"
+  ],
+  "reuse_calibration_stage": "artifacts/week7/grounded_stage3_v4",
+  "calibration_selection": "Three cases/group including previous six. Cover both target datasets for higher-gap A; maximize A uses three datasets, B two. Sparse target groups use all available distinct cases. Selected before new Agent outcomes.",
+  "validation_selection": "Thirteen cases, all six held-out datasets; two cases per target group when available, only one lower-gap B exists; maximize A covers all four datasets and B both. No Agent outcomes used for selection.",
+  "maximize_gain_retained": 0.95,
+  "cap_rule": "Round up cents of group maximum measured required conservative cost plus one reserved request. Failed targets retained as censored full-horizon observations.",
+  "admission": {
+    "max_payload_utf8_bytes": 50000,
+    "serialization_overhead_token_allowance": 8192,
+    "output_tokens": 4000,
+    "reservation_usd": 0.022548,
+    "note": "Byte upper envelope plus overhead allowance, checked on observed usage; exceeding it is fatal. Not a provider invoice guarantee."
+  },
+  "validation_rule": "Freeze first. Apply ceilings online without increasing them or changing Agent after seeing validation. Report all target successes/failures and maximize gains; no claim of global optimum or validation against unseen full-budget maximize trajectories.",
+  "reuse_interrupted_calibration": "artifacts/week7/grounded_budget_final_v1/calibration",
+  "interruption_rule": "Retain unknown request at full reservation; do not retry it. MAGIC maximize has 21 committed results: censored horizon; use full conservative session cost, not a 95% stopping claim, when deriving its group cap. Changed before any validation Agent run."
+}

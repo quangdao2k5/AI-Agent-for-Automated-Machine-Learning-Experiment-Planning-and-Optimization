@@ -1,0 +1,55 @@
+{
+  "version": "selected-llm-v4",
+  "date": "2026-11-29",
+  "status": "selected_on_development_matrix_not_independent_test",
+  "model": {
+    "id": "gpt-5.4-nano-2026-03-17",
+    "input": 0.2,
+    "cached": 0.02,
+    "output": 1.25,
+    "context": 58192,
+    "reasoning_effort": "low"
+  },
+  "runtime": "planning_v7_with_four_rejection_repair",
+  "max_ml_slots": 24,
+  "normal_output_tokens": 4000,
+  "repair_output_tokens": 2000,
+  "max_requests": 46,
+  "cv_protocol": "three repeated three-fold development partitions",
+  "policy_path": "configs/grounded_cost_policy_v4.json",
+  "policy_sha256": "88ff48e6ec1c152262c5223eded18f382f5aaaa9821a65faf23da22c46123332",
+  "input_profile": {
+    "model": "gpt-5.4-nano-2026-03-17",
+    "encoding": "o200k_base",
+    "overhead_tokens": 0,
+    "responses": 78,
+    "sources": {
+      "artifacts/week7/model_selection_v1/live/nano/case_1120_42_target_2": "bad76ef6556aba09bb9c53a3b82ac7c5017e0cea640d75e998e8869432dae03b",
+      "artifacts/week7/model_selection_v1/live/nano/case_1489_42_target_2": "74f6312fe6b0081ff48feaf7824b148ecad3757fb47997099eaa9408cc8ba698",
+      "artifacts/week7/model_selection_v1/live/nano/case_15_42_target_1": "dd3b1d5f32235258aa859e5c2d361b6eca35c2cb781f101395a6004a7ff3e859",
+      "artifacts/week7/model_selection_v1/live/nano/case_1485_42_target_1": "0a1a3d30da6e1f2e104b15b1b2eff3c04f4d6827bb1cf983b813536b14fd965b",
+      "artifacts/week7/model_selection_v1/live/nano/case_37_42_maximize": "f9f7c40b4d15dfb570d244fe91818c17f74fb62fbef24bf60fe4165989efbdca",
+      "artifacts/week7/model_selection_v1/live/nano/case_15_42_maximize": "fbc978586a927eb55d06f1881161639d474f9c39001cdc28745c0212a8a1d459"
+    },
+    "scope": "retrospective token-envelope calibration only; not independent generalization guarantee"
+  },
+  "scores": {
+    "T": 50,
+    "G": 30,
+    "V": 20,
+    "T_mean": "equal 4 target groups, then dataset, seed, eligible targets",
+    "G_mean": "equal 2 maximize profiles, then dataset, seed; (best-LR)/(1-LR)",
+    "V_ratio": "unique executed proposals / unique API attempts admitted by at least one objective; unknown counts as unsuccessful"
+  },
+  "points": {
+    "T": 43.05555555555555,
+    "G": 11.834164333979103,
+    "V": 19.43714821763602
+  },
+  "total": 74.32686810717067,
+  "active_by_default": false,
+  "evidence": "artifacts/model_selection_v4/analysis.json",
+  "evidence_sha256": "5b9c08b696fa624d32eae27e24f52df01cff9349f449edbbd899f8eda036d471",
+  "audit_sha256": "6c5f2e1a0a6108dac6ae333b9e93450a9f890a0503e68276c126b6761ed3f804",
+  "limitations": "development screening; caps fitted with reference on these data, not independent generalization test"
+}

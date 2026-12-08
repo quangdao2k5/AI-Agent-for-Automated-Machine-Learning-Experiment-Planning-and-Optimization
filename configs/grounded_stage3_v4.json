@@ -1,0 +1,48 @@
+{
+  "version": "grounded-stage3-v4",
+  "date": "2026-11-05",
+  "backend": "live",
+  "shared_cap_usd": 5.0,
+  "stage_cap_usd": 1.0,
+  "max_stage_api_attempts": 150,
+  "max_output_tokens": 4000,
+  "max_ml_slots": 24,
+  "max_proposal_attempts": 2,
+  "timeout_seconds": 120,
+  "model": {
+    "id": "gpt-5-mini-2025-08-07",
+    "input": 0.25,
+    "cached": 0.025,
+    "output": 2.0,
+    "context": 400000,
+    "reasoning_effort": "low"
+  },
+  "pricing_checked_on": "2026-11-05",
+  "pricing_source": "https://developers.openai.com/api/docs/pricing",
+  "allowed_case_ids": [
+    "case_1120_42_target_2",
+    "case_1489_42_target_2",
+    "case_15_42_target_1",
+    "case_1485_42_target_1",
+    "case_37_42_maximize",
+    "case_15_42_maximize"
+  ],
+  "stage_purpose": "Python derives change facts; round-robin diagnostic stage, halt whole stage on repeated invalid outputs. Not a group ceiling.",
+  "prior_ledgers": [
+    {
+      "path": "artifacts/week7/grounded_runner_v1/ledger.jsonl",
+      "sha256": "490aaf274846157ce39507f2b47ac47be9d5f4cc48d3417c521316ba235f9da9"
+    },
+    {
+      "path": "artifacts/week7/grounded_stage1_v2/ledger.jsonl",
+      "sha256": "9f6efe023436b469428606cb200d6453cccd4364c4e7ffd95199c99f04fa7850"
+    },
+    {
+      "path": "artifacts/week7/grounded_stage2_v3/ledger.jsonl",
+      "sha256": "fbc35e7e2e2b68f6f0ea3f255461478c6f382cda63cc6a8eba2070a9140e9c09"
+    }
+  ],
+  "authorization_id": "grounded-study-20261105-5usd",
+  "stage_pause_after_slots": 24,
+  "selection_rule": "Seed 42; one case per frozen group, five calibration datasets. Higher target for phoneme and breast-w; diabetes maximize adds a dataset with no verified improving target. Chosen before v2 outcomes."
+}

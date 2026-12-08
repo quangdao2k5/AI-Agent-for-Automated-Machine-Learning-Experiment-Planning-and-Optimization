@@ -1,0 +1,36 @@
+{
+  "version": "grounded-probe-v1",
+  "date": "2026-11-05",
+  "backend": "live",
+  "shared_cap_usd": 5.0,
+  "stage_cap_usd": 0.12,
+  "max_stage_api_attempts": 2,
+  "max_output_tokens": 4000,
+  "max_ml_slots": 24,
+  "max_proposal_attempts": 2,
+  "timeout_seconds": 120,
+  "model": {
+    "id": "gpt-5-mini-2025-08-07",
+    "input": 0.25,
+    "cached": 0.025,
+    "output": 2.0,
+    "context": 400000,
+    "reasoning_effort": "low"
+  },
+  "pricing_checked_on": "2026-11-05",
+  "pricing_source": "https://developers.openai.com/api/docs/pricing",
+  "allowed_case_ids": [
+    "case_1120_42_target_2"
+  ],
+  "stage_purpose": "One calibration plumbing/quality probe; not cap selection or all-case sweep. Stop immediately at target. At most two paid attempts across the entire stage.",
+  "prior_ledgers": [
+    {
+      "path": "artifacts/week7/request_policy_v1/ledger.jsonl",
+      "sha256": "96ddf7e326f94124fd8497db0dc91e23dde76ce278fc5b29e5cb14bb7673e5fb"
+    },
+    {
+      "path": "artifacts/week7/request_policy_v2/ledger.jsonl",
+      "sha256": "de80d1e6159db10c1f71dc2e551a75d68b5ec89eaaf34246c4cc95a7c3f9d755"
+    }
+  ]
+}

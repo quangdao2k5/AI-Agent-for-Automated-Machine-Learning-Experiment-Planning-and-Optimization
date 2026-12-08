@@ -1,0 +1,105 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "Choose a measured anchor for trying new variants of its ML family. The observations supplied are macro-F1 on two repeated development CV partitions. Copy the supplied observed_vs_lr for the selected anchor. Describe a reason and a testable expectation for the new variants. Unknown scores are not evidence of performance."
+    },
+    {
+      "role": "user",
+      "content": "{\"dataset\":{\"name\":\"maternal\",\"scope\":\"development_only\",\"n_samples\":811,\"n_features\":6,\"n_numeric\":6,\"n_categorical\":0,\"numeric_columns\":[\"Age\",\"SystolicBP\",\"DiastolicBP\",\"BS\",\"BodyTemp\",\"HeartRate\"],\"categorical_columns\":[],\"class_distribution\":{\"0\":593,\"1\":218},\"missing_values\":{}},\"metric\":\"macro_f1\",\"measured_anchor_options\":[{\"id\":\"initial_lr\",\"family\":\"logistic_regression\",\"config\":{\"model_id\":\"logistic_regression\",\"hyperparameters\":{\"C\":1.0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null,\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"initial_lr\"},\"screen_macro_f1\":[0.775682,0.761366],\"observed_vs_lr\":\"tied\"},{\"id\":\"decision_tree_0\",\"family\":\"decision_tree\",\"config\":{\"model_id\":\"decision_tree\",\"hyperparameters\":{\"max_depth\":null,\"min_samples_leaf\":1},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null,\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"decision_tree_0\"},\"screen_macro_f1\":[0.802846,0.827816],\"observed_vs_lr\":\"higher\"},{\"id\":\"random_forest_0\",\"family\":\"random_forest\",\"config\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":1,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null,\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"random_forest_0\"},\"screen_macro_f1\":[0.844542,0.855056],\"observed_vs_lr\":\"higher\"},{\"id\":\"extra_trees_0\",\"family\":\"extra_trees\",\"config\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":1,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null,\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"extra_trees_0\"},\"screen_macro_f1\":[0.819203,0.81699],\"observed_vs_lr\":\"higher\"},{\"id\":\"hist_gradient_boosting_0\",\"family\":\"hist_gradient_boosting\",\"config\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.1,\"max_iter\":100,\"max_leaf_nodes\":31,\"l2_regularization\":0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null,\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"hist_gradient_boosting_0\"},\"screen_macro_f1\":[0.827724,0.815402],\"observed_vs_lr\":\"higher\"},{\"id\":\"svc_0\",\"family\":\"svc\",\"config\":{\"model_id\":\"svc\",\"hyperparameters\":{\"C\":1.0,\"gamma\":\"scale\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null,\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"svc_0\"},\"screen_macro_f1\":[0.831936,0.830649],\"observed_vs_lr\":\"higher\"},{\"id\":\"knn_0\",\"family\":\"knn\",\"config\":{\"model_id\":\"knn\",\"hyperparameters\":{\"n_neighbors\":5,\"weights\":\"uniform\",\"p\":2},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null,\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"knn_0\"},\"screen_macro_f1\":[0.798873,0.815578],\"observed_vs_lr\":\"higher\"},{\"id\":\"gaussian_nb_0\",\"family\":\"gaussian_nb\",\"config\":{\"model_id\":\"gaussian_nb\",\"hyperparameters\":{\"var_smoothing\":1e-09},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null,\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"gaussian_nb_0\"},\"screen_macro_f1\":[0.830709,0.832753],\"observed_vs_lr\":\"higher\"},{\"id\":\"random_forest_1\",\"family\":\"random_forest\",\"config\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":5,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null,\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"random_forest_1\"},\"screen_macro_f1\":[0.858946,0.863662],\"observed_vs_lr\":\"higher\"},{\"id\":\"extra_trees_1\",\"family\":\"extra_trees\",\"config\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":5,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null,\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"extra_trees_1\"},\"screen_macro_f1\":[0.82585,0.826641],\"observed_vs_lr\":\"higher\"},{\"id\":\"svc_1\",\"family\":\"svc\",\"config\":{\"model_id\":\"svc\",\"hyperparameters\":{\"C\":10.0,\"gamma\":\"scale\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null,\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"svc_1\"},\"screen_macro_f1\":[0.795366,0.771903],\"observed_vs_lr\":\"higher\"},{\"id\":\"gaussian_nb_1\",\"family\":\"gaussian_nb\",\"config\":{\"model_id\":\"gaussian_nb\",\"hyperparameters\":{\"var_smoothing\":1e-07},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null,\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"gaussian_nb_1\"},\"screen_macro_f1\":[0.830709,0.832753],\"observed_vs_lr\":\"higher\"},{\"id\":\"random_forest_2\",\"family\":\"random_forest\",\"config\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":10,\"min_samples_leaf\":1,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\",\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"random_forest_2\"},\"screen_macro_f1\":[0.832831,0.830913],\"observed_vs_lr\":\"higher\"},{\"id\":\"extra_trees_2\",\"family\":\"extra_trees\",\"config\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":10,\"min_samples_leaf\":1,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\",\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"extra_trees_2\"},\"screen_macro_f1\":[0.823036,0.819656],\"observed_vs_lr\":\"higher\"},{\"id\":\"svc_2\",\"family\":\"svc\",\"config\":{\"model_id\":\"svc\",\"hyperparameters\":{\"C\":0.1,\"gamma\":\"scale\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null,\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"svc_2\"},\"screen_macro_f1\":[0.802452,0.800481],\"observed_vs_lr\":\"higher\"},{\"id\":\"gaussian_nb_2\",\"family\":\"gaussian_nb\",\"config\":{\"model_id\":\"gaussian_nb\",\"hyperparameters\":{\"var_smoothing\":1e-11},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null,\"dataset\":\"maternal\",\"seed\":42,\"experiment_id\":\"gaussian_nb_2\"},\"screen_macro_f1\":[0.830709,0.832753],\"observed_vs_lr\":\"higher\"}],\"previous_plan\":{\"action_id\":\"random_forest_0\",\"reason\":\"The random_forest_0 anchor has the highest and very consistent macro-F1 across the two repeats (0.8446 and 0.8551), outperforming the baseline logistic regression. This indicates the ensemble tree family is well-suited to the numeric features and class balance of this dataset and is a sensible measured anchor for further variants (tuning n_estimators, max_depth, max_features, and class_weight). Unknowns from other unmeasured variants are not evidence against this choice.\",\"expectation\":\"Tuning the random forest family (e.g., increasing n_estimators, searching for an optimal max_depth or min_samples_leaf, and trying max_features and class_weight adjustments) will produce a model whose mean macro-F1 on the same repeated CV partitions is at least as high as the anchor (>= the anchor mean ~0.849) and plausibly improves it by ~0.01\\u20130.03. A concrete testable expectation: a tuned random forest should exceed 0.86 mean macro-F1 on the same CV splits; failure to exceed the anchor mean would indicate the tuning or variant did not help.\",\"basis_ids\":[\"random_forest_0\",\"initial_lr\"],\"observed_vs_lr\":\"higher\"},\"initial_lr_macro_f1_mean\":0.768524}"
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "properties": {
+      "action_id": {
+        "type": "string",
+        "enum": [
+          "initial_lr",
+          "decision_tree_0",
+          "random_forest_0",
+          "extra_trees_0",
+          "hist_gradient_boosting_0",
+          "svc_0",
+          "knn_0",
+          "gaussian_nb_0",
+          "random_forest_1",
+          "extra_trees_1",
+          "svc_1",
+          "gaussian_nb_1",
+          "random_forest_2",
+          "extra_trees_2",
+          "svc_2",
+          "gaussian_nb_2"
+        ]
+      },
+      "reason": {
+        "type": "string"
+      },
+      "expectation": {
+        "type": "string"
+      },
+      "basis_ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "initial_lr",
+            "decision_tree_0",
+            "random_forest_0",
+            "extra_trees_0",
+            "hist_gradient_boosting_0",
+            "svc_0",
+            "knn_0",
+            "gaussian_nb_0",
+            "random_forest_1",
+            "gaussian_nb_1",
+            "svc_1",
+            "extra_trees_1",
+            "random_forest_2",
+            "gaussian_nb_2",
+            "svc_2",
+            "extra_trees_2"
+          ]
+        },
+        "minItems": 1,
+        "maxItems": 2
+      },
+      "observed_vs_lr": {
+        "type": "string",
+        "enum": [
+          "higher",
+          "lower",
+          "tied",
+          "unknown"
+        ]
+      }
+    },
+    "required": [
+      "action_id",
+      "reason",
+      "expectation",
+      "basis_ids",
+      "observed_vs_lr"
+    ],
+    "additionalProperties": false
+  },
+  "attempts": [
+    {
+      "raw": "{\"action_id\":\"random_forest_0\",\"reason\":\"random_forest_0 has the highest and very consistent macro-F1 across the two repeated CV partitions (0.844542 and 0.855056), clearly outperforming the logistic regression baseline. The ensemble tree family is well-matched to the all-numeric features and the class balance of this dataset, and the measured scores indicate scope for modest gains via tuned ensemble hyperparameters (n_estimators, max_depth, min_samples_leaf, max_features, class_weight). Unknown scores from unmeasured variants are not evidence against this choice.\",\"expectation\":\"Tuning the random forest family (e.g., increasing n_estimators, searching for an optimal max_depth or min_samples_leaf, and trying different max_features and class_weight settings) will produce a model whose mean macro-F1 on the same repeated CV partitions is at least as high as the anchor (~0.849 mean) and plausibly improves it by ~0.01–0.03. A concrete testable expectation: a tuned random forest should achieve mean macro-F1 >= 0.86 across these two repeats; if the tuned variant does not exceed the anchor mean (~0.849), then the tuning did not help for these CV splits.\",\"basis_ids\":[\"random_forest_0\",\"initial_lr\"],\"observed_vs_lr\":\"higher\"}",
+      "response_id": "chatcmpl-ErNnmhr2wBhFiAQc2A59VS0IYV0DM"
+    }
+  ],
+  "accepted": {
+    "action_id": "random_forest_0",
+    "reason": "random_forest_0 has the highest and very consistent macro-F1 across the two repeated CV partitions (0.844542 and 0.855056), clearly outperforming the logistic regression baseline. The ensemble tree family is well-matched to the all-numeric features and the class balance of this dataset, and the measured scores indicate scope for modest gains via tuned ensemble hyperparameters (n_estimators, max_depth, min_samples_leaf, max_features, class_weight). Unknown scores from unmeasured variants are not evidence against this choice.",
+    "expectation": "Tuning the random forest family (e.g., increasing n_estimators, searching for an optimal max_depth or min_samples_leaf, and trying different max_features and class_weight settings) will produce a model whose mean macro-F1 on the same repeated CV partitions is at least as high as the anchor (~0.849 mean) and plausibly improves it by ~0.01–0.03. A concrete testable expectation: a tuned random forest should achieve mean macro-F1 >= 0.86 across these two repeats; if the tuned variant does not exceed the anchor mean (~0.849), then the tuning did not help for these CV splits.",
+    "basis_ids": [
+      "random_forest_0",
+      "initial_lr"
+    ],
+    "observed_vs_lr": "higher"
+  },
+  "selected": "random_forest_0",
+  "ledger_sha256": "7cd1e0896971b7084e15c5c540a54207394a4e9068f1ce74a5cc70140f206fb3"
+}

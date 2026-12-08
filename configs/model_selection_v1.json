@@ -1,0 +1,96 @@
+{
+  "version": "model-selection-v1",
+  "date": "2026-11-13",
+  "policy_path": "configs/grounded_cost_policy_v1.json",
+  "policy_sha256": "ea7610cea3fc51c466efefbe771c8dc4911a07651d894fbd8081199ab962d198",
+  "prior_ledgers": [
+    {
+      "path": "artifacts/week7/grounded_runner_v1/ledger.jsonl",
+      "sha256": "490aaf274846157ce39507f2b47ac47be9d5f4cc48d3417c521316ba235f9da9"
+    },
+    {
+      "path": "artifacts/week7/grounded_stage1_v2/ledger.jsonl",
+      "sha256": "9f6efe023436b469428606cb200d6453cccd4364c4e7ffd95199c99f04fa7850"
+    },
+    {
+      "path": "artifacts/week7/grounded_stage2_v3/ledger.jsonl",
+      "sha256": "fbc35e7e2e2b68f6f0ea3f255461478c6f382cda63cc6a8eba2070a9140e9c09"
+    },
+    {
+      "path": "artifacts/week7/grounded_stage3_v4/ledger.jsonl",
+      "sha256": "130a7369c3a980b3075f86ff9c903fabccf54d63e68d581b142b756e2af8fece"
+    },
+    {
+      "path": "artifacts/week7/grounded_budget_final_v1/calibration/ledger.jsonl",
+      "sha256": "5f9ebc6cabfd3bdef36d81876390a739dde5281858a216405f936af4b6b0d848"
+    },
+    {
+      "path": "artifacts/week7/grounded_budget_final_v2/calibration/ledger.jsonl",
+      "sha256": "b9cdb396378044f90fd943818b3ca0cf1fd888abf8c3c6f2408a2d740b852c9b"
+    },
+    {
+      "path": "artifacts/week7/grounded_budget_final_v3/calibration/ledger.jsonl",
+      "sha256": "b5dbe8f754b7abc2852d2235cf0d935cc3113421ad3dab8e711c9849d6748d58"
+    },
+    {
+      "path": "artifacts/week7/grounded_budget_final_v3/validation/ledger.jsonl",
+      "sha256": "0fc9ebad950bf0b758193af75cc2af4a71c840c8516c238e2f5caa3b2ed658f3"
+    },
+    {
+      "path": "artifacts/week7/grounded_budget_final_tail/validation/ledger.jsonl",
+      "sha256": "27aae2f849aaa98b0b91da8794519e5edfd10ff20bf115ecfe95470910b32573"
+    }
+  ],
+  "execution": {
+    "backend": "live",
+    "shared_cap_usd": 5.0,
+    "stage_cap_usd": 1.0,
+    "max_output_tokens": 4000,
+    "max_ml_slots": 24,
+    "max_proposal_attempts": 2,
+    "timeout_seconds": 120,
+    "api_timeout_seconds": 180,
+    "max_stage_api_attempts": 320
+  },
+  "models": {
+    "nano": {
+      "id": "gpt-5.4-nano-2026-03-17",
+      "input": 0.2,
+      "cached": 0.02,
+      "output": 1.25,
+      "context": 58192,
+      "reasoning_effort": "low"
+    },
+    "mini41": {
+      "id": "gpt-4.1-mini-2025-04-14",
+      "input": 0.4,
+      "cached": 0.1,
+      "output": 1.6,
+      "context": 58192,
+      "reasoning_effort": null
+    }
+  },
+  "case_ids": [
+    "case_1120_42_target_2",
+    "case_1489_42_target_2",
+    "case_15_42_target_1",
+    "case_1485_42_target_1",
+    "case_37_42_maximize",
+    "case_15_42_maximize"
+  ],
+  "reference_dir": "artifacts/week7/grounded_stage3_v4",
+  "reference_reservation_usd": 0.022548,
+  "ranking": [
+    "target_hits (4 target cases)",
+    "mean relative remaining-error reduction on 2 maximize cases",
+    "accepted decisions / response count",
+    "lower conservative API cost (tie breaker)"
+  ],
+  "scope": "model/configuration screening, not final unbiased benchmark; no model-specific prompt changes",
+  "price_source": "https://developers.openai.com/api/docs/pricing",
+  "model_sources": [
+    "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+    "https://developers.openai.com/api/docs/models/gpt-4.1-mini"
+  ],
+  "selection_basis": "Two challengers: newer small reasoning model and instruction-following non-reasoning mini; both support strict structured outputs and fit lowest cap at fixed envelope. Does not claim exhaustive model coverage."
+}

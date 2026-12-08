@@ -1,0 +1,172 @@
+{
+  "version": "grounded-cost-policy-v4",
+  "date": "2026-11-28",
+  "status": "six_group_pilot_pass_not_population_guarantee",
+  "eligible_for_prospective_pilot": true,
+  "active_by_default": false,
+  "unit": "USD API per complete optimization request; excludes CPU; no-cache usage plus holds for unresolved requests",
+  "groups": {
+    "target_lower_gap__numeric": {
+      "cap_usd": 0.011,
+      "status": "pilot_pass",
+      "independent_of_cap_fit_rate": 1.0,
+      "by_dataset": {
+        "1462": 1.0
+      },
+      "requests": 1,
+      "hits": 1,
+      "datasets": 1,
+      "flat_baseline_requests": 0,
+      "evidence_path": "artifacts/budget_repair_v4/final_validation/confirmation.json",
+      "revision_after_first_confirmation": true,
+      "limitations": "Small pilot; independent of this cap fit, not necessarily unseen in all project history; no population coverage guarantee"
+    },
+    "target_higher_gap__numeric": {
+      "cap_usd": 0.051,
+      "status": "pilot_pass",
+      "independent_of_cap_fit_rate": 1.0,
+      "by_dataset": {
+        "1460": 1.0,
+        "1496": 1.0
+      },
+      "requests": 6,
+      "hits": 6,
+      "datasets": 2,
+      "flat_baseline_requests": 0,
+      "evidence_path": "artifacts/budget_repair_v4/study/cap_completion/confirmation.json",
+      "revision_after_first_confirmation": false,
+      "limitations": "Small pilot; independent of this cap fit, not necessarily unseen in all project history; no population coverage guarantee"
+    },
+    "maximize__numeric": {
+      "cap_usd": 0.036,
+      "status": "pilot_pass",
+      "independent_of_cap_fit_rate": 0.8333333333333333,
+      "by_dataset": {
+        "1462": 1.0,
+        "53": 0.6666666666666666
+      },
+      "requests": 6,
+      "hits": 5,
+      "datasets": 2,
+      "flat_baseline_requests": 0,
+      "evidence_path": "artifacts/budget_repair_v4/final_validation/confirmation.json",
+      "revision_after_first_confirmation": true,
+      "limitations": "Small pilot; independent of this cap fit, not necessarily unseen in all project history; no population coverage guarantee"
+    },
+    "target_lower_gap__structured": {
+      "cap_usd": 0.012,
+      "status": "pilot_pass",
+      "independent_of_cap_fit_rate": 1.0,
+      "by_dataset": {
+        "59": 1.0,
+        "1067": 1.0
+      },
+      "requests": 3,
+      "hits": 3,
+      "datasets": 2,
+      "flat_baseline_requests": 0,
+      "evidence_path": "artifacts/budget_repair_v4/study/cap_completion/confirmation.json",
+      "revision_after_first_confirmation": false,
+      "limitations": "Small pilot; independent of this cap fit, not necessarily unseen in all project history; no population coverage guarantee"
+    },
+    "target_higher_gap__structured": {
+      "cap_usd": 0.027,
+      "status": "pilot_pass",
+      "independent_of_cap_fit_rate": 1.0,
+      "by_dataset": {
+        "1570": 1.0
+      },
+      "requests": 3,
+      "hits": 3,
+      "datasets": 1,
+      "flat_baseline_requests": 0,
+      "evidence_path": "artifacts/budget_repair_v4/study/cap_completion/confirmation.json",
+      "revision_after_first_confirmation": false,
+      "limitations": "Small pilot; independent of this cap fit, not necessarily unseen in all project history; no population coverage guarantee"
+    },
+    "maximize__structured": {
+      "cap_usd": 0.066,
+      "status": "pilot_pass",
+      "independent_of_cap_fit_rate": 1.0,
+      "by_dataset": {
+        "1467": 1.0
+      },
+      "requests": 3,
+      "hits": 3,
+      "datasets": 1,
+      "flat_baseline_requests": 0,
+      "evidence_path": "artifacts/budget_repair_v4/final_validation/confirmation.json",
+      "revision_after_first_confirmation": true,
+      "limitations": "Small pilot; independent of this cap fit, not necessarily unseen in all project history; no population coverage guarantee"
+    }
+  },
+  "model": {
+    "id": "gpt-5-mini-2025-08-07",
+    "input": 0.25,
+    "cached": 0.025,
+    "output": 2.0,
+    "context": 58192,
+    "reasoning_effort": "low"
+  },
+  "input_profile": {
+    "version": "input-estimate-v2",
+    "model": "gpt-5-mini-2025-08-07",
+    "encoding": "o200k_base",
+    "overhead_tokens": 0,
+    "scope": "empirical calibration maximum residual, not guaranteed provider token count",
+    "calibration_responses": 203,
+    "source_sha256": {
+      "artifacts/week7/grounded_stage3_v4/live/case_1120_42_target_2/decisions.jsonl": "437fa8742eaa68fa7e75ac208c8f84903a8098fb6b887610e5fdd41470b8ef09",
+      "artifacts/week7/grounded_stage3_v4/live/case_1485_42_target_1/decisions.jsonl": "119910bc9ae4ffbc9ebd120e0dbca6eca79f4ba85cc28bbf3e3f1e28bcb3eed4",
+      "artifacts/week7/grounded_stage3_v4/live/case_1489_42_target_2/decisions.jsonl": "762715f0ac2561660f38c2f3b385b62b0f2ef85dcc84f9bf904b825c3010454e",
+      "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize/decisions.jsonl": "c4a2b1def33354b293ec08fc8d0b8ebeb00ce6cfe1ab00af3a2c68d70f2ecb92",
+      "artifacts/week7/grounded_stage3_v4/live/case_15_42_target_1/decisions.jsonl": "ef94f23a155a64488bc6749cb4deb06a415fa420913c5bd50a68c9521a9eb6df",
+      "artifacts/week7/grounded_stage3_v4/live/case_37_42_maximize/decisions.jsonl": "77933007206e743b8eac4faad6b5e75909869dd6512a7a635124d1aefb5ac443",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_137_target_2/decisions.jsonl": "fd294bc3664d5754fd881528b10f9369116f5872733077d0d01a793d157d2ee6",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_2026_target_2/decisions.jsonl": "104dbc1562a381fb77a69473f50517b5777158626c92a5f72903ce388966a38b",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_maximize/decisions.jsonl": "a49831809c84c719462afd639051321468f781eb8e491f051d9a246ec99f921b",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_target_1/decisions.jsonl": "d1d590a02a0cbf998aeb79fbb94ff1677302af348949d456162796e3a120a4ec",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_137_target_1/decisions.jsonl": "2e4c272e5b71db387ac7470fa26c86f565ca4f5352601ea6f9dbe08d2c84f0d3",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_2026_target_1/decisions.jsonl": "e56d4a6988f7948ea12fe1d787c6417c52e0b87b402463378b5a7be1c19e2e7e",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1489_137_target_2/decisions.jsonl": "a3801542b64a8be1993349566f3d603ff66d07859a8ccc5e48d77424d62e096a",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_137_target_1/decisions.jsonl": "cd770626de65cb5b0dd55df1a0046004f7881ad4ace5eb6d2dad121da07c6e2c",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_42_target_2/decisions.jsonl": "60925a1e0871f92e40b05fcba7da39bd68625831a66f73870a4e96114b716048",
+      "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1485_42_maximize/decisions.jsonl": "4f79b1af20addcf50b54557b2d0da26434a71ed689774fccc227dc51829336f1",
+      "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1489_137_maximize/decisions.jsonl": "ee7659ea6fe2e227cc4cca5880d4116fef167e37f6c612cd530cb89c20f4e54f",
+      "artifacts/week7/grounded_budget_final_v3/calibration/live/case_15_137_maximize/decisions.jsonl": "ff99dfa0a862de1446aa83e61f9ee12c1ee44472ae8551ddf305701c62c9fec0"
+    }
+  },
+  "optimizer": "unchanged v7 proposal policy and four-rejection repair, feedback enabled, 9-fold CV",
+  "max_ml_slots": 24,
+  "normal_output_tokens": 4000,
+  "repair_output_tokens": 2000,
+  "max_requests": 46,
+  "partition_path": "configs/grounded_partition_v1.json",
+  "partition_sha256": "7498b4930dd384ad44ac92aafa509fb0d8ecbaeedc179c84aa18d35da79f8bd7",
+  "target_execution": "External stopping at measured target; target/config witness/cap are not passed to LLM",
+  "maximize_reference": "95% of improvement of a complete 24-slot trace; not global optimum",
+  "historical_benchmarks_recomputed": false,
+  "totals": {
+    "budget_usd": 4.2895692500000004,
+    "usage_usd": 3.996586700000001,
+    "requests": 1461,
+    "sessions": 54,
+    "unknown_requests": 3,
+    "unknown_hold_usd": 0.02900175,
+    "known_responses": 1458
+  },
+  "authorized_total_usd": 4.68,
+  "source_sha256": {
+    "artifacts/budget_repair_v4/study/cap_completion/frozen_caps.json": "051dfcc000cb40ba192114cbcdeb877915b97a48f0662422129d76e9df2d90a4",
+    "artifacts/budget_repair_v4/study/cap_completion/confirmation.json": "27335ba992e21d4630efc16448e0e658ce118a873b6efe271809a9bbe1cb1097",
+    "artifacts/budget_repair_v4/study/cap_completion/audit_all.json": "471ea44e1d169f1b5f6a20dce54100ba27bccfb3ec839bed57e827fb4f4eeb92",
+    "artifacts/budget_repair_v4/final_validation/revised_caps.json": "101a68da20b660a73b928eab70e39289f90f915e7c205943265d126090855d6f",
+    "artifacts/budget_repair_v4/final_validation/contract.json": "72dc8d1098d75c4b9b4ea0c379fd01e88b8947ba7f71541607b7d30e00b1e66f",
+    "artifacts/budget_repair_v4/final_validation/confirmation.json": "4b698506d0c63ce7658fb83c4ce09b48c15d1aa1cc783682b202208e88df68ff",
+    "artifacts/budget_repair_v4/final_validation/audit_all.json": "be93595cad188ea55af0e4e03e4c67c83b14c77b140311d38f10230b02a17833",
+    "artifacts/budget_repair_v4/final_validation/reference_verification.json": "ddc270c06ce8bdd8fbf320fa962bbc755b51d99ec3189edc6525d8fec830c13c",
+    "artifacts/budget_repair_v4/final_validation/timeout_continuations/contract.json": "d21183341f8c73161e1adb17738315987e7e5f8ce82e7f2b916ad3443318ab94",
+    "scripts/budget_repair_v4/publish_caps.py": "327b5fe832af857fc3bb1735538c30a25a0f369a77b08a856ba89b6bffd2dc85",
+    "scripts/budget_repair_v4/final_recovered_results.py": "4dfeaa21b81baebe1e4eb930570bd7dc65bea88dc2e73d67c76b3e6ba0e85770"
+  }
+}

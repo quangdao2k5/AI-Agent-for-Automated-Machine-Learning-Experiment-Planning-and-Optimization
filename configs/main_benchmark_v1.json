@@ -1,0 +1,108 @@
+{
+  "version": "main-benchmark-v1",
+  "registered_date": "2026-11-14",
+  "datasets": [
+    1063,
+    1464,
+    1494
+  ],
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "methods": [
+    "random_search",
+    "optuna_tpe",
+    "rule_based",
+    "llm_agent",
+    "llm_no_feedback"
+  ],
+  "case_ids": [
+    "case_1063_42_maximize",
+    "case_1063_137_maximize",
+    "case_1063_2026_maximize",
+    "case_1464_42_maximize",
+    "case_1464_137_maximize",
+    "case_1464_2026_maximize",
+    "case_1494_42_maximize",
+    "case_1494_137_maximize",
+    "case_1494_2026_maximize"
+  ],
+  "dataset_selection_reason": "Software defects, blood donation and biodegradation; two numeric-profile datasets and one structured numeric profile. All from budget-validation partition, none from LLM-selection partition. No claim that CV outcomes were never seen.",
+  "policy_path": "configs/grounded_cost_policy_v1.json",
+  "policy_sha256": "ea7610cea3fc51c466efefbe771c8dc4911a07651d894fbd8081199ab962d198",
+  "selected_llm_sha256": "b99ade04fe9211f8c1f84d4896e0923bf16ac59bc10f41fab9e638df8ad428b8",
+  "execution": {
+    "backend": "live",
+    "shared_cap_usd": 5.0,
+    "stage_cap_usd": 2.28,
+    "max_output_tokens": 4000,
+    "max_ml_slots": 24,
+    "max_proposal_attempts": 2,
+    "timeout_seconds": 120,
+    "api_timeout_seconds": 180,
+    "max_stage_api_attempts": 900,
+    "model": {
+      "id": "gpt-5-mini-2025-08-07",
+      "input": 0.25,
+      "cached": 0.025,
+      "output": 2.0,
+      "context": 58192,
+      "reasoning_effort": "low"
+    }
+  },
+  "prior_ledgers": [
+    {
+      "path": "artifacts/week7/grounded_runner_v1/ledger.jsonl",
+      "sha256": "490aaf274846157ce39507f2b47ac47be9d5f4cc48d3417c521316ba235f9da9"
+    },
+    {
+      "path": "artifacts/week7/grounded_stage1_v2/ledger.jsonl",
+      "sha256": "9f6efe023436b469428606cb200d6453cccd4364c4e7ffd95199c99f04fa7850"
+    },
+    {
+      "path": "artifacts/week7/grounded_stage2_v3/ledger.jsonl",
+      "sha256": "fbc35e7e2e2b68f6f0ea3f255461478c6f382cda63cc6a8eba2070a9140e9c09"
+    },
+    {
+      "path": "artifacts/week7/grounded_stage3_v4/ledger.jsonl",
+      "sha256": "130a7369c3a980b3075f86ff9c903fabccf54d63e68d581b142b756e2af8fece"
+    },
+    {
+      "path": "artifacts/week7/grounded_budget_final_v1/calibration/ledger.jsonl",
+      "sha256": "5f9ebc6cabfd3bdef36d81876390a739dde5281858a216405f936af4b6b0d848"
+    },
+    {
+      "path": "artifacts/week7/grounded_budget_final_v2/calibration/ledger.jsonl",
+      "sha256": "b9cdb396378044f90fd943818b3ca0cf1fd888abf8c3c6f2408a2d740b852c9b"
+    },
+    {
+      "path": "artifacts/week7/grounded_budget_final_v3/calibration/ledger.jsonl",
+      "sha256": "b5dbe8f754b7abc2852d2235cf0d935cc3113421ad3dab8e711c9849d6748d58"
+    },
+    {
+      "path": "artifacts/week7/grounded_budget_final_v3/validation/ledger.jsonl",
+      "sha256": "0fc9ebad950bf0b758193af75cc2af4a71c840c8516c238e2f5caa3b2ed658f3"
+    },
+    {
+      "path": "artifacts/week7/grounded_budget_final_tail/validation/ledger.jsonl",
+      "sha256": "27aae2f849aaa98b0b91da8794519e5edfd10ff20bf115ecfe95470910b32573"
+    },
+    {
+      "path": "artifacts/week7/model_selection_v1/ledger.jsonl",
+      "sha256": "5b5e5a7cbe5a05a65bb1216426bcc8e8ce7bea655b17abcd53fa8eef3a7d2049"
+    }
+  ],
+  "primary": "Paired per-dataset CV and held-out test macro-F1, mean/sample std across three split seeds; all terminal/failure runs retained. No model selection with test.",
+  "milestones": [
+    5,
+    10,
+    20,
+    24
+  ],
+  "ablation": "Existing no-feedback policy: metadata/budget/tried configs only, outcome/evidence/reflection fields removed. This is a feedback-package ablation, not a one-field causal intervention.",
+  "reasoning_sample": "For each full-agent session, executed slots 2,10,20 if present; first decision after non-improvement and first after failed ML; missing samples recorded. No-feedback feedback criterion N/A.",
+  "refit_timeout_seconds": 120,
+  "scope": "Main comparison is maximize objective. Six-group budget calibration/validation is a separate completed study, not relabeled as this benchmark."
+}

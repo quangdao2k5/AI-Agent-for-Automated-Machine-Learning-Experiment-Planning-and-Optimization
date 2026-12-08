@@ -1,0 +1,46 @@
+{
+  "case": "maternal_42",
+  "arm": "feedback",
+  "winner": {
+    "id": "random_forest_0",
+    "family": "random_forest",
+    "config": {
+      "model_id": "random_forest",
+      "hyperparameters": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt"
+      },
+      "preprocessing": {
+        "numeric_imputation": "median",
+        "numeric_scaling": "standard"
+      },
+      "class_weight": null,
+      "dataset": "maternal",
+      "seed": 42,
+      "experiment_id": "random_forest_0"
+    }
+  },
+  "threshold": "0.55",
+  "cv_threshold": "0.55",
+  "threshold_valid": true,
+  "valid_search_plans": 2,
+  "search_changed": true,
+  "oof_sha256": "fafbe7a2c563b315d181563d8d8aabaeb9112d1b1c214bf87b9348a18f8fba9a",
+  "search_lock_sha256": "2c7e977cfc9757cc402b7dcad42df57a03fa935b8f7a2426a646519f3ec89774",
+  "decision_sha256": {
+    "search_after_8": "6f30b10708b9ffb7aa0ecec939b909a53dba3bddc3e170b45c882364dad57196",
+    "search_after_16": "796f2feb601f3099c4f2afdf40c23304d78540e1b305a913ea8cb5e99cdd4ec9",
+    "threshold": "b5b685de171c2cf52bc378d06723cadf71df3d9c24babd25f42ebd6ddd03ed8d"
+  },
+  "usage_usd": "0.00322925",
+  "budget_usd": "0.00322925",
+  "requests": 3,
+  "responses": [
+    "chatcmpl-ErNneH3wdnu5kSMAuUertEYthPyIe",
+    "chatcmpl-ErNnmhr2wBhFiAQc2A59VS0IYV0DM",
+    "chatcmpl-ErNntejt1xlpzXoSTGuyMmf1Q9lV8"
+  ],
+  "holds": 0
+}

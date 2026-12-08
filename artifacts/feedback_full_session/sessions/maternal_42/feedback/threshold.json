@@ -1,0 +1,54 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "Select a decision score cutoff for macro-F1. Use the eligible list. State a short reason using observations if supplied. Copy comparison_to_default or use unknown when observations are hidden. CV observations do not imply test outcomes."
+    },
+    {
+      "role": "user",
+      "content": "{\"dataset_summary\":{\"name\":\"maternal\",\"scope\":\"development_only\",\"n_samples\":811,\"n_features\":6,\"n_numeric\":6,\"n_categorical\":0,\"numeric_columns\":[\"Age\",\"SystolicBP\",\"DiastolicBP\",\"BS\",\"BodyTemp\",\"HeartRate\"],\"categorical_columns\":[],\"class_distribution\":{\"0\":593,\"1\":218},\"missing_values\":{}},\"estimator\":\"random_forest\",\"default_threshold\":\"0.50\",\"eligible_thresholds\":[\"0.55\"],\"validation_observations\":[{\"threshold\":\"0.03\",\"macro_f1_per_repeat\":[0.702524,0.666326],\"confusion_per_repeat\":[[[364,229],[4,214]],[[342,251],[12,206]]],\"comparison_to_default\":\"lower\"},{\"threshold\":\"0.05\",\"macro_f1_per_repeat\":[0.734964,0.727095],\"confusion_per_repeat\":[[[395,198],[6,212]],[[401,192],[16,202]]],\"comparison_to_default\":\"lower\"},{\"threshold\":\"0.08\",\"macro_f1_per_repeat\":[0.763927,0.763092],\"confusion_per_repeat\":[[[424,169],[9,209]],[[435,158],[18,200]]],\"comparison_to_default\":\"lower\"},{\"threshold\":\"0.10\",\"macro_f1_per_repeat\":[0.787268,0.772459],\"confusion_per_repeat\":[[[453,140],[16,202]],[[447,146],[21,197]]],\"comparison_to_default\":\"lower\"},{\"threshold\":\"0.13\",\"macro_f1_per_repeat\":[0.791742,0.775979],\"confusion_per_repeat\":[[[462,131],[20,198]],[[450,143],[21,197]]],\"comparison_to_default\":\"lower\"},{\"threshold\":\"0.16\",\"macro_f1_per_repeat\":[0.809795,0.776771],\"confusion_per_repeat\":[[[477,116],[20,198]],[[456,137],[25,193]]],\"comparison_to_default\":\"lower\"},{\"threshold\":\"0.20\",\"macro_f1_per_repeat\":[0.815329,0.800631],\"confusion_per_repeat\":[[[492,101],[28,190]],[[476,117],[25,193]]],\"comparison_to_default\":\"lower\"},{\"threshold\":\"0.24\",\"macro_f1_per_repeat\":[0.830001,0.807914],\"confusion_per_repeat\":[[[509,84],[32,186]],[[482,111],[25,193]]],\"comparison_to_default\":\"lower\"},{\"threshold\":\"0.28\",\"macro_f1_per_repeat\":[0.83047,0.806734],\"confusion_per_repeat\":[[[512,81],[34,184]],[[485,108],[28,190]]],\"comparison_to_default\":\"lower\"},{\"threshold\":\"0.32\",\"macro_f1_per_repeat\":[0.829652,0.80878],\"confusion_per_repeat\":[[[514,79],[36,182]],[[488,105],[29,189]]],\"comparison_to_default\":\"lower\"},{\"threshold\":\"0.36\",\"macro_f1_per_repeat\":[0.831794,0.819529],\"confusion_per_repeat\":[[[517,76],[37,181]],[[502,91],[33,185]]],\"comparison_to_default\":\"lower\"},{\"threshold\":\"0.40\",\"macro_f1_per_repeat\":[0.833947,0.839038],\"confusion_per_repeat\":[[[520,73],[38,180]],[[520,73],[35,183]]],\"comparison_to_default\":\"lower\"},{\"threshold\":\"0.45\",\"macro_f1_per_repeat\":[0.839628,0.841721],\"confusion_per_repeat\":[[[531,62],[43,175]],[[526,67],[38,180]]],\"comparison_to_default\":\"lower\"},{\"threshold\":\"0.50\",\"macro_f1_per_repeat\":[0.844476,0.85357],\"confusion_per_repeat\":[[[536,57],[44,174]],[[535,58],[38,180]]],\"comparison_to_default\":\"same\"},{\"threshold\":\"0.55\",\"macro_f1_per_repeat\":[0.84987,0.856236],\"confusion_per_repeat\":[[[544,49],[47,171]],[[537,56],[38,180]]],\"comparison_to_default\":\"higher\"},{\"threshold\":\"0.60\",\"macro_f1_per_repeat\":[0.8472,0.855594],\"confusion_per_repeat\":[[[546,47],[50,168]],[[543,50],[43,175]]],\"comparison_to_default\":\"higher\"},{\"threshold\":\"0.65\",\"macro_f1_per_repeat\":[0.832409,0.850351],\"confusion_per_repeat\":[[[550,43],[61,157]],[[547,46],[49,169]]],\"comparison_to_default\":\"lower\"},{\"threshold\":\"0.70\",\"macro_f1_per_repeat\":[0.82296,0.83656],\"confusion_per_repeat\":[[[550,43],[66,152]],[[567,26],[71,147]]],\"comparison_to_default\":\"lower\"}],\"score_type\":\"positive_class_probability\"}"
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "properties": {
+      "threshold": {
+        "type": "string",
+        "enum": [
+          "0.55"
+        ]
+      },
+      "reason": {
+        "type": "string"
+      },
+      "comparison_to_default": {
+        "type": "string",
+        "enum": [
+          "higher",
+          "lower",
+          "same",
+          "unknown"
+        ]
+      }
+    },
+    "required": [
+      "threshold",
+      "reason",
+      "comparison_to_default"
+    ],
+    "additionalProperties": false
+  },
+  "attempts": [
+    {
+      "raw": "{\"threshold\":\"0.55\",\"reason\":\"Validation CV shows improved macro-F1 at 0.55 (0.8499 and 0.8562) vs default 0.50 (0.8445 and 0.8536); confusion matrices also show slightly better balance. Note CV observations may not guarantee test performance.\",\"comparison_to_default\":\"higher\"}",
+      "response_id": "chatcmpl-ErNntejt1xlpzXoSTGuyMmf1Q9lV8"
+    }
+  ],
+  "accepted": {
+    "threshold": "0.55",
+    "reason": "Validation CV shows improved macro-F1 at 0.55 (0.8499 and 0.8562) vs default 0.50 (0.8445 and 0.8536); confusion matrices also show slightly better balance. Note CV observations may not guarantee test performance.",
+    "comparison_to_default": "higher"
+  },
+  "selected": "0.55",
+  "ledger_sha256": "7d703e404c2ae14d873db2f4312b232f503abb5fb00c47fd8c4ae1cd783914a8"
+}

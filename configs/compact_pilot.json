@@ -1,0 +1,30 @@
+{
+  "version": "week7-compact-v1",
+  "purpose": "Development-only cost and validity comparison; not main benchmark",
+  "dataset": "breast_cancer",
+  "seed": 42,
+  "budget": 20,
+  "methods": ["llm_agent", "llm_no_feedback"],
+  "timeout_seconds": 120,
+  "test_evaluation": false,
+  "llm": {
+    "payload_version": 2,
+    "model": "gpt-4o-mini-2024-07-18",
+    "temperature": 0.3,
+    "max_tokens": 2000,
+    "request_timeout": 60,
+    "max_session_attempts": 26,
+    "max_session_tokens": 500000,
+    "max_session_cost_usd": 0.05,
+    "require_model_match": true
+  },
+  "pricing": {
+    "model": "gpt-4o-mini-2024-07-18",
+    "checked_on": "2026-10-23",
+    "source": "https://developers.openai.com/api/docs/pricing",
+    "service": "standard",
+    "input_per_million_usd": 0.15,
+    "cached_input_per_million_usd": 0.075,
+    "output_per_million_usd": 0.60
+  }
+}

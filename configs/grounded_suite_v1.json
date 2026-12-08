@@ -1,0 +1,143 @@
+{
+  "version": "grounded-suite-v1",
+  "created_before_local_measurements_utc": "2026-11-03T09:04:16.657390+00:00",
+  "status": "offline_reference_measurement_only",
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "selection": "Availability of executable public configurations and varied metadata/domains; not a random representative sample. Public source scores were visible during research.",
+  "reference_selection": "First inspected compatible DT run per dataset; compatible RF run where found. No target based on source accuracy or arbitrary improvement fractions.",
+  "partition": "Dataset-disjoint proposed calibration/validation assigned before local measurements. Validation reference scores only for task construction, never to tune prompts or budgets.",
+  "scope": "Numeric binary tabular tasks; no nominal feature encoding or time-series forecasting claims.",
+  "datasets": [
+    {
+      "data_id": 37,
+      "name": "diabetes",
+      "role": "calibration",
+      "run_ids": [
+        10592111,
+        10588022
+      ]
+    },
+    {
+      "data_id": 15,
+      "name": "breast-w",
+      "role": "calibration",
+      "run_ids": [
+        10592083
+      ]
+    },
+    {
+      "data_id": 1489,
+      "name": "phoneme",
+      "role": "calibration",
+      "run_ids": [
+        10591999,
+        10593676
+      ]
+    },
+    {
+      "data_id": 1485,
+      "name": "madelon",
+      "role": "calibration",
+      "run_ids": [
+        10592144
+      ]
+    },
+    {
+      "data_id": 1120,
+      "name": "MagicTelescope",
+      "role": "calibration",
+      "run_ids": [
+        10592132,
+        10588922
+      ]
+    },
+    {
+      "data_id": 1046,
+      "name": "mozilla4",
+      "role": "validation",
+      "run_ids": [
+        10592128
+      ]
+    },
+    {
+      "data_id": 1063,
+      "name": "kc2",
+      "role": "validation",
+      "run_ids": [
+        10592131
+      ]
+    },
+    {
+      "data_id": 1494,
+      "name": "qsar-biodeg",
+      "role": "validation",
+      "run_ids": [
+        10592139
+      ]
+    },
+    {
+      "data_id": 1462,
+      "name": "banknote-authentication",
+      "role": "validation",
+      "run_ids": [
+        10592153
+      ]
+    },
+    {
+      "data_id": 1464,
+      "name": "blood-transfusion-service-center",
+      "role": "validation",
+      "run_ids": [
+        10592154,
+        10587952
+      ]
+    },
+    {
+      "data_id": 41138,
+      "name": "APSFailure",
+      "role": "validation",
+      "run_ids": [
+        10592341
+      ]
+    }
+  ],
+  "screened_out": [
+    {
+      "data_id": 1471,
+      "name": "eeg-eye-state",
+      "reason": "One continuous EEG measurement: random folds do not establish independent-person/time generalization"
+    },
+    {
+      "data_id": 1038,
+      "name": "gina_agnostic",
+      "reason": "Transformed image features; outside primary tabular-domain suite"
+    },
+    {
+      "data_id": 1487,
+      "name": "ozone-level-8hr",
+      "reason": "Time-indexed environmental series requires temporal protocol before forecasting claims"
+    },
+    {
+      "run_id": 10438546,
+      "reason": "RF500, bootstrap=False, min_samples_split=17 and unsupported max_features outside registry"
+    },
+    {
+      "data_id": 61,
+      "reason": "Iris is multiclass; task 59 is not ionosphere"
+    },
+    {
+      "data_id": 334,
+      "reason": "Nominal features require independently verified encoding; no silent conversion to numeric"
+    }
+  ],
+  "claims": [
+    "No LLM or API spending",
+    "Not a full six-group budget-calibration suite yet",
+    "No heldout-test score used",
+    "Madelon is published synthetic data, not a natural tabular dataset"
+  ]
+}

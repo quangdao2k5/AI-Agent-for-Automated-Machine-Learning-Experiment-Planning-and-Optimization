@@ -1,0 +1,34 @@
+{
+  "version": "selected-llm-v1",
+  "decision_date": "2026-11-14",
+  "status": "selected_for_next_benchmark_not_benchmark_completed",
+  "model": {
+    "id": "gpt-5-mini-2025-08-07",
+    "input": 0.25,
+    "cached": 0.025,
+    "output": 2.0,
+    "context": 58192,
+    "reasoning_effort": "low"
+  },
+  "runtime": "grounded-derived-v4",
+  "max_completion_tokens": 4000,
+  "max_ml_slots": 24,
+  "policy_path": "configs/grounded_cost_policy_v1.json",
+  "policy_sha256": "ea7610cea3fc51c466efefbe771c8dc4911a07651d894fbd8081199ab962d198",
+  "caps_usd": {
+    "maximize__numeric": 0.14,
+    "maximize__structured": 0.1,
+    "target_higher_gap__numeric": 0.09,
+    "target_higher_gap__structured": 0.04,
+    "target_lower_gap__numeric": 0.04,
+    "target_lower_gap__structured": 0.06
+  },
+  "ranking_rule": "configs/model_selection_v1.json",
+  "evidence": "artifacts/week7/model_selection_v1/analysis.json",
+  "evidence_sha256": "b1c10fea65ee8e68956237b59b51e324ca30129714c5495a4c8735e9b7543db3",
+  "reason": "4/4 targets; better scores than GPT-4.1 mini on both maximize cases; GPT-5.4 nano misses Madelon target. Select quality first under frozen caps.",
+  "scope": "Best observed of three fixed configurations, six calibration cases/five datasets/seed42. Historical reference prefix replay; not a claim of universal superiority.",
+  "shared_budget_authorization_usd": 5,
+  "shared_study_conservative_spend_usd": 2.34309155,
+  "remaining_usd_at_selection": 2.65690845
+}
