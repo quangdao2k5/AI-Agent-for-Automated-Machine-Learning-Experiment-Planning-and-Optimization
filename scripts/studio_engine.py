@@ -177,12 +177,15 @@ def optimize(prepared, folder, state):
         try:
             plan = advise(folder,state,choices,facts,purpose)
         except ProposerBudgetExhausted:
+            state['stop_code'] = 'budget_exhausted'
             state['stop'] = 'Dừng trước lần gọi vượt trần API.'
             return None
         except Exception as exc:
+            state['stop_code'] = 'proposal_error'
             state['stop'] = f'Dừng gọi GPT ({type(exc).__name__}). Giữ kết quả CV đã đo.'
             return None
-        state['decisions'].append(dict(after=len(measured),purpose=purpose,plan=plan,evidence=facts[plan['evidence']]))
+        state['decisions'].append(dict(after=len(measured), purpose=purpose, plan=plan,
+                                       choices=list(choices), measurements=facts, evidence=facts[plan['evidence']]))
         save()
         return plan
     batch = catalogue[:8]
@@ -196,6 +199,7 @@ def optimize(prepared, folder, state):
             except ValueError as exc:
                 if not measured:
                     raise
+                state['stop_code'] = 'evaluation_error'
                 state['stop'] = f'Dừng khi đánh giá {aid}: {exc}. Giữ cấu hình tốt nhất đã đo.'
                 break
             default = next(p for p in points if p['cutoff']==.5)
@@ -209,6 +213,7 @@ def optimize(prepared, folder, state):
             state['trials'].append(dict(id=aid,config=action['config'],**point))
             save()
             if hit(point):
+                state['stop_code'] = 'target_met'
                 state['stop'] = 'Đạt mục tiêu và các điều kiện trên CV.'
                 break
         if state.get('stop') or len(measured)>=24:
@@ -242,9 +247,14 @@ def optimize(prepared, folder, state):
         plan = decision('Chọn ngưỡng phân loại cho cấu hình đã chọn',list(options),{k:v['values'] for k,v in options.items()})
         if plan:
             chosen = options[plan['choice']]
-        state.setdefault('stop','Hoàn tất lượt tìm kiếm.' if g['mode']=='maximize' else 'Hết lượt tìm kiếm, chưa đạt mục tiêu CV.')
+        if 'stop_code' not in state:
+            state['stop_code'] = 'search_complete' if g['mode']=='maximize' else 'target_unmet'
+            state['stop'] = 'Hoàn tất lượt tìm kiếm.' if g['mode']=='maximize' else 'Hết lượt tìm kiếm, chưa đạt mục tiêu CV.'
     state.update(winner=best,selected=chosen,feasible=bool(ranking(chosen['values'],g)[0]),activity='Khóa lựa chọn và đánh giá test')
     save()
     prediction = fit(decode_config(candidates[best]['config'], get_registry()), X,y,dev,test,scores=True)
-    state.update(test=metrics(y.iloc[test],prediction,chosen['cutoff']),test_rows=len(test),status='done',activity='Đã hoàn tất')
+    status = {'proposal_error': 'error', 'evaluation_error': 'error',
+              'budget_exhausted': 'budget_exhausted'}.get(state['stop_code'], 'done')
+    state.update(test=metrics(y.iloc[test],prediction,chosen['cutoff']), test_rows=len(test), status=status,
+                 activity='Đã hoàn tất' if status=='done' else state['stop'])
     save()

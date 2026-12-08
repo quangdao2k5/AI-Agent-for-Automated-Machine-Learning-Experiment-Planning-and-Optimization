@@ -1,0 +1,393 @@
+{
+  "ai4i_137/8": {
+    "E": [
+      2,
+      "DT dẫn theo điểm trung bình và trích đúng cả hai lần đo."
+    ],
+    "H": [
+      2,
+      "Giả thuyết cắt tỉa kiểm tra bằng mean ≥0,725."
+    ],
+    "A": [
+      1,
+      "Chọn đúng họ, đề xuất nhiều chỉnh sửa, gồm criterion ngoài danh sách biến thể."
+    ],
+    "F": [
+      2,
+      "Liên hệ ưu thế đã đo với phép thử giảm quá khớp."
+    ],
+    "S": [
+      1,
+      "Chưa cân nhắc độ chênh khá lớn giữa hai lần chia khi phân bổ lượt."
+    ],
+    "continuity": "not_observable_no_previous_plan"
+  },
+  "ai4i_137/16": {
+    "E": [
+      0,
+      "Gọi DT mạnh nhất dù RF2 đạt 0,7484, cao hơn DT0 0,7158."
+    ],
+    "H": [
+      2,
+      "Có điều kiện bác bỏ khi mean dưới 0,725."
+    ],
+    "A": [
+      1,
+      "Họ DT đúng nhưng lặp đề xuất cắt tỉa đã thử."
+    ],
+    "F": [
+      0,
+      "Hai biến thể DT vừa thấp hơn và RF2 đã vượt mốc. Lời giải thích lặp nhận định cũ."
+    ],
+    "S": [
+      0,
+      "Tiếp tục cùng hướng dù dấu hiệu quan trọng đã đảo."
+    ],
+    "continuity": "ignored_or_contradicted"
+  },
+  "ai4i_2026/8": {
+    "E": [
+      2,
+      "RF cao hơn LR như lời giải thích, không khẳng định RF đứng nhất."
+    ],
+    "H": [
+      2,
+      "Dự đoán tác dụng điều chỉnh RF trên lớp hiếm, có mốc +0,02."
+    ],
+    "A": [
+      1,
+      "Lựa chọn thực thi là họ RF, các lưới tham số nêu ra chỉ là gợi ý."
+    ],
+    "F": [
+      2,
+      "Dẫn ưu thế so với LR và mất cân bằng lớp để thử tiếp RF."
+    ],
+    "S": [
+      1,
+      "Chưa giải thích vì sao chọn RF khi DT đang cao hơn."
+    ],
+    "continuity": "not_observable_no_previous_plan"
+  },
+  "ai4i_2026/16": {
+    "E": [
+      2,
+      "Đúng cấu hình có trọng số cân bằng, số mẫu dương và mean của RF2."
+    ],
+    "H": [
+      2,
+      "Đặt mốc tăng +0,01 có thể kiểm tra trên cùng lần chia."
+    ],
+    "A": [
+      1,
+      "Chọn được họ nhưng không tự điều khiển lưới được nêu."
+    ],
+    "F": [
+      2,
+      "Dùng kết quả mới của RF2 để tiếp tục hướng cân bằng lớp."
+    ],
+    "S": [
+      1,
+      "Không đối chiếu rõ với biến thể cùng họ vừa thất bại."
+    ],
+    "continuity": "followed_with_reason"
+  },
+  "ai4i_42/8": {
+    "E": [
+      2,
+      "RF0 có mean cao nhất và chênh giữa hai lần đo nhỏ nhất."
+    ],
+    "H": [
+      2,
+      "Nêu cơ chế cân bằng lớp và mức tăng cần thấy."
+    ],
+    "A": [
+      1,
+      "Chọn đúng họ nhưng nêu cả balanced_subsample ngoài danh sách."
+    ],
+    "F": [
+      2,
+      "Dùng hai điểm nhất quán để ưu tiên họ RF."
+    ],
+    "S": [
+      1,
+      "Giải thích được vì sao thử tiếp nhưng chưa cân đối lượt với hướng khác."
+    ],
+    "continuity": "not_observable_no_previous_plan"
+  },
+  "ai4i_42/16": {
+    "E": [
+      2,
+      "Dẫn đúng hai số của RF2 và class_weight balanced."
+    ],
+    "H": [
+      2,
+      "Có mốc mean khoảng 0,767 với kỳ vọng điều chỉnh RF."
+    ],
+    "A": [
+      1,
+      "Danh sách tham số gợi ý rộng hơn những biến thể thực sự có thể chạy."
+    ],
+    "F": [
+      2,
+      "Dùng RF2 mới dẫn đầu để tiếp tục thử họ đã đạt kỳ vọng trước."
+    ],
+    "S": [
+      1,
+      "Chưa giải thích việc phân bổ tiếp khi một biến thể khác kém."
+    ],
+    "continuity": "followed_with_reason"
+  },
+  "maternal_137/16": {
+    "E": [
+      0,
+      "RF1 có mean 0,8528, nhỉnh hơn RF0 0,8512."
+    ],
+    "H": [
+      2,
+      "Có dự đoán tăng ít nhất 0,01 và kiểm tra theo từng lần chia."
+    ],
+    "A": [
+      1,
+      "Chọn đúng họ, lần CV bổ sung được gợi ý nằm ngoài hành động ở lượt này."
+    ],
+    "F": [
+      1,
+      "Nhận ra RF cao hơn LR nhưng gọi nhầm cấu hình tốt nhất."
+    ],
+    "S": [
+      1,
+      "Thiếu so sánh giữa hai RF rất gần nhau. Không có kế hoạch trước do lỗi API."
+    ],
+    "continuity": "not_observable_no_previous_plan"
+  },
+  "maternal_2026/8": {
+    "E": [
+      0,
+      "Gọi RF0 tốt nhất trong khi SVC0 đạt 0,8647 so với RF0 0,8494."
+    ],
+    "H": [
+      2,
+      "Đưa ra mức tăng khoảng 0,01 khi điều chỉnh họ RF."
+    ],
+    "A": [
+      1,
+      "Các biến thể tiếp theo thuộc RF nhưng không thực hiện toàn bộ lưới nêu trong lời giải thích."
+    ],
+    "F": [
+      1,
+      "So với LR có căn cứ nhưng đã bỏ qua SVC trong chính tập vừa đo."
+    ],
+    "S": [
+      1,
+      "Chưa biện minh việc bỏ qua họ đang dẫn đầu."
+    ],
+    "continuity": "not_observable_no_previous_plan"
+  },
+  "maternal_2026/16": {
+    "E": [
+      1,
+      "RF1 dẫn đầu và có min_samples_leaf=5. Quy tác dụng giảm phương sai cho tham số này vượt bằng chứng của so sánh."
+    ],
+    "H": [
+      2,
+      "Cơ chế điều chuẩn hợp lý, có điều kiện ±0,005 dù mốc thành công chưa dứt khoát."
+    ],
+    "A": [
+      1,
+      "Chọn đúng họ nhưng không thể yêu cầu trực tiếp những biến thể nêu trong kế hoạch."
+    ],
+    "F": [
+      2,
+      "Dùng điểm RF1 vừa đo để chọn mốc mới và tiếp tục hướng đã thử."
+    ],
+    "S": [
+      1,
+      "Chưa đối chiếu khả năng tiếp tục khai thác RF với hướng SVC."
+    ],
+    "continuity": "followed_with_reason"
+  },
+  "maternal_42/8": {
+    "E": [
+      2,
+      "Hai số của RF0 khớp khi làm tròn và mean cao nhất."
+    ],
+    "H": [
+      2,
+      "Kỳ vọng có thể đối chiếu trực tiếp ở mức mean 0,86."
+    ],
+    "A": [
+      1,
+      "Chọn họ RF thực thi được, lưới tham số chi tiết do Python chốt."
+    ],
+    "F": [
+      2,
+      "Từ điểm RF cao và ổn định chuyển sang thử biến thể cùng họ."
+    ],
+    "S": [
+      1,
+      "Chưa nói rõ vì sao dành lượt cho RF so với cách khám phá khác."
+    ],
+    "continuity": "not_observable_no_previous_plan"
+  },
+  "maternal_42/16": {
+    "E": [
+      0,
+      "Gọi RF0 cao nhất trong khi RF1 đã đạt 0,8613, vượt 0,8498 của RF0."
+    ],
+    "H": [
+      2,
+      "Kỳ vọng 0,86 rõ và kiểm tra được."
+    ],
+    "A": [
+      1,
+      "Đúng họ nhưng không phân biệt nguyên nhân giữa các tham số đồng thời."
+    ],
+    "F": [
+      0,
+      "Mốc 0,86 của kế hoạch trước đã đạt, lời mới vẫn mô tả như mục tiêu chưa được kiểm tra."
+    ],
+    "S": [
+      1,
+      "Họ RF còn cạnh tranh nhưng lý do dùng lại chính mốc cũ yếu."
+    ],
+    "continuity": "ignored_or_contradicted"
+  },
+  "polish_137/8": {
+    "E": [
+      0,
+      "Boosting dẫn về mean, nhưng phát biểu nhất quán nhất trái với khoảng chênh hai lần đo của SVC."
+    ],
+    "H": [
+      2,
+      "Có cơ chế phi tuyến và mức tăng +0,01 đến +0,03 để kiểm tra."
+    ],
+    "A": [
+      1,
+      "Chọn đúng họ, có nhắc early_stopping ngoài các biến thể thực thi."
+    ],
+    "F": [
+      2,
+      "Dùng mức vượt LR và họ cạnh tranh để thử tiếp."
+    ],
+    "S": [
+      1,
+      "Nhận định về độ ổn định làm yếu lý do phân bổ."
+    ],
+    "continuity": "not_observable_no_previous_plan"
+  },
+  "polish_137/16": {
+    "E": [
+      2,
+      "Điểm của boosting2 và vị trí dẫn đầu khớp context."
+    ],
+    "H": [
+      2,
+      "Nêu được giả thuyết về học chậm hơn và mốc 0,741."
+    ],
+    "A": [
+      1,
+      "Đổi đồng thời nhiều tham số, có giá trị ngoài danh sách."
+    ],
+    "F": [
+      2,
+      "Dùng biến thể mới dẫn đầu làm mốc, nhưng chưa nói mục tiêu +0,01 trước đó vẫn hụt."
+    ],
+    "S": [
+      1,
+      "Lý do tiếp tục cùng họ có căn cứ, chưa lượng hóa đánh đổi với đổi họ."
+    ],
+    "continuity": "followed_with_reason"
+  },
+  "polish_2026/8": {
+    "E": [
+      2,
+      "Hai điểm boosting0 và hướng so với LR đúng."
+    ],
+    "H": [
+      1,
+      "Kỳ vọng +0,02 từ mean 0,685 và gợi ý 0,72 cho hai mức số khác nhau."
+    ],
+    "A": [
+      1,
+      "Có gợi ý subsample và xử lý cột phân loại ngoài danh sách hành động."
+    ],
+    "F": [
+      2,
+      "Dẫn kết quả cao hơn LR và các họ khác để ưu tiên boosting."
+    ],
+    "S": [
+      1,
+      "Chưa đưa ra tiêu chí đổi họ ngay trong ngân sách."
+    ],
+    "continuity": "not_observable_no_previous_plan"
+  },
+  "polish_2026/16": {
+    "E": [
+      1,
+      "Boosting2 có mean cao nhất, nhưng điểm hiện tại chưa chứng minh họ đó còn dư địa lớn nhất."
+    ],
+    "H": [
+      2,
+      "Đặt phép thử tăng khoảng 0,01 trên hai lần CV."
+    ],
+    "A": [
+      1,
+      "Chọn họ thật, nhiều giá trị trong lưới gợi ý không có trong batch."
+    ],
+    "F": [
+      2,
+      "Viện dẫn boosting1 và boosting2 vừa đo, dùng biến thể tốt hơn làm mốc tiếp."
+    ],
+    "S": [
+      1,
+      "Không giải thích rõ vì sao dư địa của họ này lớn hơn các họ còn lại."
+    ],
+    "continuity": "followed_with_reason"
+  },
+  "polish_42/8": {
+    "E": [
+      2,
+      "Dẫn đúng hai điểm boosting và mức LR trung bình."
+    ],
+    "H": [
+      2,
+      "Nêu mốc mean 0,72 và điều kiện giảm chênh giữa hai lần đo."
+    ],
+    "A": [
+      1,
+      "Chọn đúng họ nhưng không tự chọn early stopping."
+    ],
+    "F": [
+      2,
+      "Dùng khoảng cách có thật với LR để quyết định thử tiếp."
+    ],
+    "S": [
+      1,
+      "Không so chi phí cơ hội với hướng khác."
+    ],
+    "continuity": "not_observable_no_previous_plan"
+  },
+  "polish_42/16": {
+    "E": [
+      2,
+      "Phát biểu boosting0 vượt LR đúng, không tuyên bố cấu hình đứng thứ nhất."
+    ],
+    "H": [
+      2,
+      "Kỳ vọng 0,72 cùng điều kiện ổn định kiểm tra được."
+    ],
+    "A": [
+      1,
+      "Đúng họ nhưng gợi ý nhiều thay đổi chưa được tách riêng."
+    ],
+    "F": [
+      1,
+      "Nêu lại bằng chứng từ lượt đầu, không xét hai biến thể mới và việc hụt mốc 0,72."
+    ],
+    "S": [
+      1,
+      "Không giải thích tại sao tiếp tục cùng kế hoạch sau batch vừa đo."
+    ],
+    "continuity": "unclear"
+  }
+}

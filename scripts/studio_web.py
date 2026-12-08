@@ -20,14 +20,24 @@ RUN_LOCK = threading.Lock()
 
 
 def read(path):
-    return json.loads(path.read_text())
+    state = json.loads(path.read_text())
+    # Older sessions recorded a partial result as done. Project it accurately
+    # when reading history and detail, keeping the saved evidence byte-identical.
+    if state.get('status') == 'done' and 'stop_code' not in state:
+        reason = state.get('stop', '')
+        if reason.startswith('Dừng trước lần gọi vượt trần API'):
+            state.update(status='budget_exhausted', activity=reason)
+        elif reason.startswith(('Dừng gọi GPT (', 'Dừng khi đánh giá ')):
+            state.update(status='error', activity=reason)
+    return state
 
 
 def work(prepared, folder, state):
     try:
         optimize(prepared,folder,state)
     except Exception as exc:
-        state.update(status='error',activity=f'Phiên gián đoạn ({type(exc).__name__}): {str(exc)[:220]}')
+        state.update(status='error', stop_code='execution_error',
+                     activity=f'Phiên gián đoạn ({type(exc).__name__}): {str(exc)[:220]}')
         write_json_atomic(folder/'state.json',state)
     finally:
         RUN_LOCK.release()
@@ -136,7 +146,7 @@ def main():
         s=read(p)
         if s['status']=='running':
             rows=read_rows(p.parent/'ledger.jsonl')
-            s.update(status='error',activity='Phiên bị ngắt khi web đóng.',charged=float(spend(rows)),usage=float(spend(rows,False)),calls=len(rows))
+            s.update(status='error',stop_code='server_interrupted',activity='Phiên bị ngắt khi web đóng.',charged=float(spend(rows)),usage=float(spend(rows,False)),calls=len(rows))
             write_json_atomic(p,s)
     print(f'ML Studio · http://127.0.0.1:{port}',flush=True)
     server.serve_forever()

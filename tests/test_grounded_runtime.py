@@ -59,6 +59,11 @@ def cached_executor(config,*args,**kwargs):
 
 
 class GroundedRuntimeTests(unittest.TestCase):
+    def setUp(self):
+        from src.proposers import llm_agent
+        self.addCleanup(setattr, llm_agent, 'validate_decision_config', llm_agent.validate_decision_config)
+        self.addCleanup(setattr, llm_agent, 'parse_llm_response', llm_agent.parse_llm_response)
+
     @classmethod
     def setUpClass(cls):
         cls.bundle=runner.load_case('case_1120_42_target_2')

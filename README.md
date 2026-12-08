@@ -4,12 +4,11 @@ ML Studio giúp người dùng chọn mô hình phân loại cho dữ liệu b�
 
 ## Chạy ML Studio trên máy
 
-Dùng Python 3.11 và uv. Chạy ba lệnh sau tại thư mục gốc.
+Dùng Python 3.11 và uv. Chạy hai lệnh sau tại thư mục gốc.
 
 ```sh
-uv sync --frozen
-uv pip install --python .venv/bin/python -r scripts/budget_v2/requirements.txt
-.venv/bin/python -m scripts.studio_web
+uv sync --project web/studio --frozen
+web/studio/.venv/bin/python -m scripts.studio_web
 ```
 
 Mở [ML Studio](http://127.0.0.1:8765). Điền `OPENAI_API_KEY` vào `.env` trên máy để dùng GPT. Studio lấy model từ cấu hình của dự án. Thư viện tiktoken dùng để tính ngân sách trước mỗi request và cần tải bộ từ vựng ở lần dùng đầu. Phiên chạy và tệp tải lên được lưu trong `results/studio/`. [Cấu hình môi trường](.env.example) · [Hướng dẫn và hai phiên đã kiểm tra](reports/073-interactive-ml-studio.md)
@@ -24,7 +23,7 @@ CSV cần có một cột nhãn hai lớp và các đặc trưng số, tối đa
 | Vì sao dùng GPT-5 mini? | Ba LLM được chấm trên cùng bộ phát triển. Hai model đứng đầu được kiểm tra trên Raisin, mỗi model dẫn đầu ở một seed. [Tiêu chí và bảng điểm](docs/LLM_SELECTION_BENCHMARK.md) · [Quyết định chọn model](reports/061-llm-selection-holdout-raisin.md) |
 | Feedback giúp ở bước nào? | Hai nhánh chạy 24 cấu hình trên ba bộ dữ liệu. Chênh lệch macro-F1 test là +0,0784. Khi dùng cùng quy tắc chọn ngưỡng, chênh lệch còn +0,0026. [Đối chứng hai nhánh](reports/070-feedback-full-session-validation.md) |
 | So với Random Search, Optuna TPE và luật thì sao? | Bảng năm phương pháp thuộc các phiên bản trước. Bảng đối chứng hai nhánh ở trên dùng giao thức mới hơn. [Kết quả năm phương pháp trên dữ liệu mới ở thời điểm kiểm tra](reports/044-independent-feedback-benchmark-results.md) · [Các bảng đã công bố](docs/MAIN_BENCHMARK_RESULTS.md) |
-| Phần nào cần sửa trước khi làm tiếp? | [Rà soát mã, bằng chứng và hướng triển khai](reports/075-repository-and-evidence-review.md) |
+| GPT dùng feedback có đúng không? | Đã chấm 17 đề xuất tìm kiếm, có hai ca giữ nhận định cũ dù kết quả mới đã thay đổi. [Phiếu chấm và ví dụ](reports/077-feedback-decision-review.md) |
 
 ## Tìm mã và tài liệu
 
@@ -35,6 +34,6 @@ CSV cần có một cột nhãn hai lớp và các đặc trưng số, tối đa
 
 ## Kiểm tra
 
-Chạy `.venv/bin/python -m unittest discover -s tests -p 'test_studio_engine.py'` để kiểm tra phép tính và mục tiêu của web. Chạy `.venv/bin/python -m unittest discover -s tests` để kiểm tra toàn repo. Một số test tích hợp cần bốn bộ dữ liệu UCI đã chuẩn bị. Mục “Kiểm tra và bằng chứng” trong báo cáo 075 ghi rõ kết quả và lỗi phụ thuộc thứ tự chạy. [Hướng dẫn chuẩn bị dữ liệu](docs/DATASETS.md) · [Báo cáo 075](reports/075-repository-and-evidence-review.md)
+Chạy `web/studio/.venv/bin/python -m unittest discover -s tests -p 'test_studio_engine.py'` để kiểm tra riêng Studio, hoặc bỏ phần `-p 'test_studio_engine.py'` để chạy toàn repo. Bộ test lịch sử đọc cả artifact nghiên cứu, bốn bộ UCI đã chuẩn bị và từ vựng tiktoken. Cách phục hồi bằng chứng, kết quả 437 test và ba phiên kiểm tra qua HTTP có trong báo cáo 076. [Hướng dẫn chuẩn bị dữ liệu](docs/DATASETS.md) · [Báo cáo 076](reports/076-studio-reliability-and-recovery.md)
 
 Các lệnh pilot cũ, cách tiếp tục phiên và bản mã đóng băng dùng để tái lập theo đúng mốc của từng nghiên cứu. [Pilot tuần 2–3](reports/007-week2-week3-code-review.md) · [Memory và resume](docs/MEMORY_AND_RESUME.md) · [Bộ chạy tuần 6](docs/WEEK6_DESIGN.md)

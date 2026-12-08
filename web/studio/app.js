@@ -2,7 +2,7 @@
 const $ = id => document.getElementById(id);
 const names = {macro_f1:"Macro-F1", recall:"Recall", precision:"Precision", accuracy:"Accuracy"};
 const help = {macro_f1:"Cân bằng điểm F1 của cả hai lớp.", recall:"Ưu tiên tìm được nhiều mẫu thuộc lớp dương.", precision:"Ưu tiên độ chính xác của các dự đoán dương.", accuracy:"Tối đa tỷ lệ dự đoán đúng trên toàn bộ mẫu."};
-const statusNames = {running:"Đang chạy",done:"Hoàn tất",error:"Gián đoạn"};
+const statusNames = {running:"Đang chạy",done:"Hoàn tất",error:"Gián đoạn",budget_exhausted:"Dừng theo trần API"};
 const esc = value => String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const num = (x,n=4) => Number(x).toLocaleString("vi-VN",{minimumFractionDigits:n,maximumFractionDigits:n});
 const money = x => num(x,8)+" USD";
@@ -96,8 +96,12 @@ function draw(s){
     const anchor=s.trials.find(t=>t.id===d.plan.choice);
     const next=anchor?s.trials.slice(d.after,d.after+8).filter(t=>t.config.model_id===anchor.config.model_id):[];
     const outcome=next.map(t=>esc(t.id)+" → "+num(t.values[m])).join(" · ");
+    const options=d.choices?'<details id="choices'+i+'"><summary>'+
+      (d.choices.length===1?"Python chỉ cho phép một lựa chọn":"GPT được chọn trong "+d.choices.length+" phương án")+
+      '</summary><p>'+d.choices.map(esc).join(" · ")+'</p>'+
+      Object.entries(d.measurements||{}).map(([id,values])=>'<p>'+esc(id)+' · '+metricsLine(values)+'</p>').join("")+'</details>':"";
     return '<article class="trace"><span class="chip">GPT · Sau lượt '+d.after+'</span><h3>'+esc(d.purpose)+'</h3><p><b>Chọn '+esc(d.plan.choice)+'</b> · '+esc(d.plan.reason)+'</p><p><b>Kỳ vọng</b> · '+esc(d.plan.expectation)+'</p><p><b>Bằng chứng '+esc(d.plan.evidence)+'</b> · '+metricsLine(d.evidence)+'</p>'+
-      (outcome?'<p><b>Biến thể cùng họ được đo tiếp</b> · '+outcome+'</p>':'')+'</article>';
+      options+(outcome?'<p><b>Biến thể cùng họ được đo tiếp</b> · '+outcome+'</p>':'')+'</article>';
   }).join("");
   let final="";
   if(s.selected){

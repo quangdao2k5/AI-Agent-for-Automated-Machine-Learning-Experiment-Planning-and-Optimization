@@ -31,6 +31,10 @@ class MainBenchmarkTests(unittest.TestCase):
                 self.assertEqual(len([e for e in events if e['status']=='executed']),5)
 
     def test_blind_messages_and_schema_do_not_depend_on_outcomes(self):
+        # The frozen CLI installs its wire parser and resume validator for its process.
+        from src.proposers import llm_agent
+        self.addCleanup(setattr, llm_agent, 'validate_decision_config', llm_agent.validate_decision_config)
+        self.addCleanup(setattr, llm_agent, 'parse_llm_response', llm_agent.parse_llm_response)
         client=OfflineClient();client.method='llm_no_feedback'
         agent=b.make_agent(self.bundle,client)
         original=self.bundle.baseline

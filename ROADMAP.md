@@ -315,7 +315,7 @@ Bằng chứng ban đầu: [báo cáo 006](reports/006-baseline-and-pilot.md). P
 
 **Mục tiêu:** sản phẩm ổn định, có thể tái lập và trình bày trong thời gian cho phép.
 
-- [ ] Cài đặt và chạy thử từ môi trường sạch theo đúng README.
+- [x] Cài đặt và chạy Studio từ môi trường Python sạch, kiểm tra qua HTTP. [Báo cáo 076](reports/076-studio-reliability-and-recovery.md)
 - [ ] Chạy một phiên ngắn của Agent và baseline; tái tạo bảng/đồ thị từ kết quả đã lưu.
 - [ ] Kiểm tra dependency, đường dẫn, biến môi trường và thông báo lỗi cần thiết.
 - [ ] Đối chiếu số liệu giữa báo cáo, slide, dashboard và artifact.
@@ -700,5 +700,6 @@ Sao chép mẫu này mỗi cuối tuần. Liên kết đến file, kết quả h
 ### 08/12/2026 — rà soát trước khi phát triển tiếp
 
 - [x] Đối chiếu mã, kết quả nghiên cứu và luồng Studio, chạy toàn bộ kiểm thử, dọn cache Python và cập nhật hướng dẫn hiện hành. [Báo cáo 075](reports/075-repository-and-evidence-review.md)
-- [ ] Xử lý lỗi kiểm thử phụ thuộc thứ tự, kiểm tra bản cài mới và phân biệt phiên Studio dừng giữa chừng với phiên hoàn tất.
-- [ ] Kiểm tra hồ sơ quyết định hiện tại bằng rubric. Khóa danh sách hành động, cách chọn ngưỡng và dữ liệu đánh giá trước khi so lại năm phương pháp.
+- [x] Xử lý test phụ thuộc thứ tự, cài mới bộ phụ thuộc Studio và đối chiếu trạng thái qua HTTP trên CSV Iris. 437/437 test đạt. [Báo cáo 076](reports/076-studio-reliability-and-recovery.md)
+- [x] Chấm toàn bộ đề xuất tìm kiếm có phản hồi trong log 070. Có 17 phiếu, một lần gọi lỗi trước khi có đề xuất. [Báo cáo 077](reports/077-feedback-decision-review.md)
+- [ ] Kiểm tra khả năng đọc đúng cấu hình dẫn đầu và kết quả của kế hoạch trước. Sau đó khóa danh sách hành động, cách chọn ngưỡng và dữ liệu đánh giá trước khi so lại năm phương pháp.

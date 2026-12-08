@@ -1,8 +1,15 @@
 import unittest
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 import numpy as np
+from sklearn.datasets import load_iris
 from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_score
 
+from scripts import studio_engine, studio_web
+from src.proposer import ProposerBudgetExhausted
 from scripts.studio_engine import METRICS, POLICY, choose_point, goal, group_key, metrics, parse_csv, prepare
 
 
@@ -42,3 +49,56 @@ class WebObjectives(unittest.TestCase):
             goal(dict(metric='recall', mode='target', target=1.5))
         with self.assertRaises(ValueError):
             prepare(parse_csv(b'x,label\n2,a\n3,b\n'),dict(metric='accuracy',mode='maximize', label='label',positive='c'))
+
+
+class StudioSessionStatus(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        data = load_iris(as_frame=True).frame.query('target > 0')
+        cls.frame = parse_csv(data.to_csv(index=False).encode())
+
+    def run_session(self, mode, advisor, target=None):
+        options = dict(label='target', positive='2', metric='accuracy', mode=mode, target=target)
+        prepared = prepare(self.frame, options)
+        points = [dict(cutoff=.5, values=dict.fromkeys(METRICS, .8), repeats=[])]
+        temp = TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        folder = Path(temp.name)
+        state = dict(status='running', trials=[], decisions=[], goal=prepared[-1])
+        with patch.object(studio_engine, 'advise', side_effect=advisor), \
+                patch.object(studio_engine, 'curve', return_value=points):
+            studio_engine.optimize(prepared, folder, state)
+        return studio_web.read(folder/'state.json')
+
+    def test_partial_and_budget_stops_keep_result(self):
+        for exception, status in [(RuntimeError('offline fixture'), 'error'),
+                                  (ProposerBudgetExhausted('case_usd_limit'), 'budget_exhausted')]:
+            with self.subTest(status=status):
+                s = self.run_session('maximize', exception)
+                self.assertEqual((s['status'], len(s['trials'])), (status, 8))
+                self.assertIn('accuracy', s['test'])
+                self.assertEqual(s['activity'], s['stop'])
+
+    def test_normal_endings_and_decision_evidence(self):
+        def advisor(folder, state, choices, facts, purpose):
+            return dict(choice=choices[0], evidence=next(iter(facts)), reason='fixture', expectation='fixture')
+        for mode, target, code, length in [('target', .75, 'target_met', 1), ('target', .95, 'target_unmet', 24),
+                                           ('maximize', None, 'search_complete', 24)]:
+            with self.subTest(code=code):
+                s = self.run_session(mode, advisor, target)
+                self.assertEqual((s['status'], s['stop_code'], len(s['trials'])), ('done', code, length))
+                self.assertEqual(len(s['decisions']), 3 if length == 24 else 0)
+                for d in s['decisions']:
+                    self.assertIn(d['plan']['choice'], d['choices'])
+                    self.assertEqual(d['evidence'], d['measurements'][d['plan']['evidence']])
+
+    def test_historical_status_is_projected_without_rewriting_files(self):
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp)/'state.json'
+            for reason, status in [('Dừng trước lần gọi vượt trần API.', 'budget_exhausted'),
+                                   ('Dừng khi đánh giá abc: lỗi.', 'error'), ('Dừng gọi GPT (ValueError).', 'error'),
+                                   ('Hoàn tất lượt tìm kiếm.', 'done')]:
+                original = json.dumps(dict(status='done', stop=reason, activity='Đã hoàn tất'))
+                path.write_text(original)
+                self.assertEqual(studio_web.read(path)['status'], status)
+                self.assertEqual(path.read_text(), original)

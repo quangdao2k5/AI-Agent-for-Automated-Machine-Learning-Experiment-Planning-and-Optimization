@@ -141,3 +141,6 @@ Cập nhật báo cáo [016](016-focused-demo-and-positioning.md): demo có chu�
 - [074 — Trình bày tuần 10](074-week-10-presentation.md) gồm kết quả đối chứng, một quyết định Maternal và hai phiên web đã chạy.
 
 - [075 — Rà soát repo, kết quả thực nghiệm và hướng triển khai](075-repository-and-evidence-review.md) ghi phần đã dọn, hai lỗi tái hiện được, phép đối chiếu ngưỡng trên 18 phiên và thứ tự sửa trước lần đánh giá tiếp theo.
+
+- [076 — Khôi phục và sửa độ tin cậy của Studio](076-studio-reliability-and-recovery.md) ghi mốc Git, cách khôi phục, 437 test đạt và bốn ca HTTP trên Iris nhị phân.
+- [077 — Chấm cách Agent dùng feedback trong nghiên cứu 070](077-feedback-decision-review.md) ghi 17 phiếu trên 18 quyết định tìm kiếm, hai ca bỏ qua bằng chứng mới và số lựa chọn thật sự ở mỗi mốc.
