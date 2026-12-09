@@ -707,4 +707,5 @@ Sao chép mẫu này mỗi cuối tuần. Liên kết đến file, kết quả h
 
 - [x] Bổ sung xếp hạng CV, dự báo định lượng và đối chiếu theo họ mô hình trong Studio. Phát lại hai ca sai ở lượt 16 bằng GPT-5 mini. Cả hai quyết định nhận diện đúng cấu hình dẫn đầu và kết quả của kỳ vọng trước. [Báo cáo 078](reports/078-studio-verified-feedback.md)
 - [x] Khóa dữ liệu, ứng viên, quy tắc ngưỡng và tiêu chí. Hoàn tất 45/45 phiên trên ba bộ mới. Agent có feedback bằng luật ở 9/9 ca và thấp hơn nhánh ẩn trung bình 0,00535 macro-F1 test. [Báo cáo 079](reports/079-five-methods-studio-holdout.md)
+- [ ] Chứng minh Agent có feedback vượt Agent ẩn feedback trên dữ liệu xác nhận độc lập, cùng điều kiện tìm kiếm và chọn ngưỡng. Bản 079 chưa đạt. Việc hoàn tất benchmark và kiểm tra tính đúng của giải thích ở trên chỉ ghi nhận các đầu việc tương ứng.
 - [ ] Thử chiến lược thăm dò sau dự báo hụt trên dữ liệu phát triển, so với luật có cùng quyền thăm dò trước khi chọn dữ liệu xác nhận mới.
