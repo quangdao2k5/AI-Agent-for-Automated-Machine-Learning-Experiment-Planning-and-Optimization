@@ -1,0 +1,100 @@
+{
+  "method": "blind",
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_1",
+    "logistic_regression_1",
+    "decision_tree_1",
+    "random_forest_1",
+    "hist_gradient_boosting_2",
+    "logistic_regression_2",
+    "decision_tree_2",
+    "random_forest_2",
+    "hist_gradient_boosting_3",
+    "logistic_regression_3",
+    "decision_tree_3",
+    "random_forest_3",
+    "hist_gradient_boosting_4",
+    "logistic_regression_4",
+    "decision_tree_4",
+    "random_forest_4"
+  ],
+  "scores": {
+    "initial_lr": 0.9668486776448534,
+    "decision_tree_0": 0.9922924764427461,
+    "random_forest_0": 0.9858971866699296,
+    "extra_trees_0": 0.9866806145350316,
+    "hist_gradient_boosting_0": 0.9933379996845705,
+    "svc_0": 0.9716896516124306,
+    "knn_0": 0.9110183917974121,
+    "gaussian_nb_0": 0.5295482640291668,
+    "hist_gradient_boosting_1": 0.9924236974051661,
+    "logistic_regression_1": 0.9574417137628598,
+    "decision_tree_1": 0.9437839933718641,
+    "random_forest_1": 0.9717823143863514,
+    "hist_gradient_boosting_2": 0.9939910746356557,
+    "logistic_regression_2": 0.9643692070362918,
+    "decision_tree_2": 0.9746737047616642,
+    "random_forest_2": 0.975595349501635,
+    "hist_gradient_boosting_3": 0.9938603379047217,
+    "logistic_regression_3": 0.969051116195517,
+    "decision_tree_3": 0.9901993505709724,
+    "random_forest_3": 0.9920336469300256,
+    "hist_gradient_boosting_4": 0.9933389379020844,
+    "logistic_regression_4": 0.9487217603916928,
+    "decision_tree_4": 0.9045548693686766,
+    "random_forest_4": 0.9666939561894504
+  },
+  "winner": "hist_gradient_boosting_2",
+  "cutoff": 0.55,
+  "product_cutoff": 0.55,
+  "stop": "complete",
+  "decisions": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "hist_gradient_boosting_0",
+        "reason": "Gradient boosting (histogram-based) is a strong default for tabular tasks and often yields high macro‑F1 after modest tuning; it handles heterogeneous features and class imbalance well and invites a focused family of variants (learning rate, max_depth, max_iter, class_weight, early_stopping).",
+        "expectation": "Using hist_gradient_boosting_0 as the baseline, I expect to obtain better baseline macro‑F1 than single trees or simple linear models and to achieve further gains by tuning learning_rate (smaller), increasing max_iter, and adjusting max_depth and class weighting; overall a measurable improvement in development macro‑F1 is likely. "
+      },
+      "planned_ids": [
+        "hist_gradient_boosting_1",
+        "logistic_regression_1",
+        "decision_tree_1",
+        "random_forest_1",
+        "hist_gradient_boosting_2",
+        "logistic_regression_2",
+        "decision_tree_2",
+        "random_forest_2"
+      ]
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "hist_gradient_boosting_1",
+        "reason": "Đã thử hist_gradient_boosting_0 làm mốc; tiếp tục trong họ histogram GBM hợp lý để tinh chỉnh learning_rate nhỏ hơn, tăng max_iter/early_stopping và điều chỉnh max_depth cùng class_weight để cải thiện macro‑F1 trên tập phát triển.",
+        "expectation": "Kỳ vọng macro‑F1 trên phát triển tăng so với hist_gradient_boosting_0 nhờ giảm learning_rate với nhiều vòng huấn luyện hơn và điều chỉnh độ sâu/độ mất cân bằng lớp — cải thiện vừa phải đến rõ rệt tuỳ dữ liệu (tăng vài điểm % đến ~10% trong tình huống thuận lợi)."
+      },
+      "planned_ids": [
+        "hist_gradient_boosting_3",
+        "logistic_regression_3",
+        "decision_tree_3",
+        "random_forest_3",
+        "hist_gradient_boosting_4",
+        "logistic_regression_4",
+        "decision_tree_4",
+        "random_forest_4"
+      ]
+    }
+  ],
+  "requests": 2,
+  "usage_usd": 0.001319,
+  "budget_usd": 0.001319
+}

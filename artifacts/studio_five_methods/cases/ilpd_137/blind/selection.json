@@ -1,0 +1,100 @@
+{
+  "method": "blind",
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_1",
+    "logistic_regression_1",
+    "decision_tree_1",
+    "random_forest_1",
+    "hist_gradient_boosting_2",
+    "logistic_regression_2",
+    "decision_tree_2",
+    "random_forest_2",
+    "hist_gradient_boosting_3",
+    "logistic_regression_3",
+    "decision_tree_3",
+    "random_forest_3",
+    "hist_gradient_boosting_4",
+    "logistic_regression_4",
+    "decision_tree_4",
+    "random_forest_4"
+  ],
+  "scores": {
+    "initial_lr": 0.6512515367428972,
+    "decision_tree_0": 0.5751956586431918,
+    "random_forest_0": 0.6079542377050381,
+    "extra_trees_0": 0.6035078290724135,
+    "hist_gradient_boosting_0": 0.5985199202063566,
+    "svc_0": 0.6115541111200677,
+    "knn_0": 0.5873362414352775,
+    "gaussian_nb_0": 0.6129986876426075,
+    "hist_gradient_boosting_1": 0.6110987419033661,
+    "logistic_regression_1": 0.6390837637293273,
+    "decision_tree_1": 0.6087544490144358,
+    "random_forest_1": 0.6111976831432683,
+    "hist_gradient_boosting_2": 0.5985199202063566,
+    "logistic_regression_2": 0.6465293244620307,
+    "decision_tree_2": 0.5748018858431196,
+    "random_forest_2": 0.6093401639462165,
+    "hist_gradient_boosting_3": 0.6091207060115593,
+    "logistic_regression_3": 0.652418025025083,
+    "decision_tree_3": 0.5982227096802416,
+    "random_forest_3": 0.6068081868754599,
+    "hist_gradient_boosting_4": 0.6094768475623452,
+    "logistic_regression_4": 0.641611622963441,
+    "decision_tree_4": 0.5812775561637348,
+    "random_forest_4": 0.6309183803660202
+  },
+  "winner": "logistic_regression_3",
+  "cutoff": 0.6,
+  "product_cutoff": 0.6,
+  "stop": "complete",
+  "decisions": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "hist_gradient_boosting_0",
+        "reason": "For maximizing macro-F1, gradient-boosted trees are a strong starting family: they handle heterogeneous features, class imbalance (with appropriate loss/weights), and have many impactful hyperparameters to tune (learning rate, estimators/iterations, max_leaf_nodes, l2_regularization, early stopping). Using this as the baseline lets us explore variants in the same family that typically yield large gains over simple models.",
+        "expectation": "Tuning the hist_gradient_boosting family (reduce/increase learning_rate with corresponding iterations, adjust max_leaf_nodes/depth, apply class weights or sample balancing, and enable early stopping) should improve development macro-F1 vs untuned defaults and outperform simpler models like logistic regression or naive Bayes. Expect modest-to-substantial macro-F1 gains if class imbalance and overfitting are addressed (e.g., +2–8 percentage points depending on dataset)."
+      },
+      "planned_ids": [
+        "hist_gradient_boosting_1",
+        "logistic_regression_1",
+        "decision_tree_1",
+        "random_forest_1",
+        "hist_gradient_boosting_2",
+        "logistic_regression_2",
+        "decision_tree_2",
+        "random_forest_2"
+      ]
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "hist_gradient_boosting_1",
+        "reason": "HistGradientBoosting was already the tried family and is appropriate for maximizing macro‑F1. Pick hist_gradient_boosting_1 as the new baseline to explore further variants in the same family (different learning_rate/max_leaf_nodes/regularization/early stopping settings) so we can tune capacity and training dynamics without switching model family.",
+        "expectation": "By varying learning_rate and corresponding max_iter, adjusting max_leaf_nodes/early_stopping and L2 regularization, and trying class weight or balanced sampling, we expect improved development macro‑F1 over the untuned hist_gradient_boosting_0. Anticipate modest-to-substantial gains (roughly +2–8 percentage points) if overfitting/imbalance are addressed; at minimum expect to match or slightly beat simpler baselines."
+      },
+      "planned_ids": [
+        "hist_gradient_boosting_3",
+        "logistic_regression_3",
+        "decision_tree_3",
+        "random_forest_3",
+        "hist_gradient_boosting_4",
+        "logistic_regression_4",
+        "decision_tree_4",
+        "random_forest_4"
+      ]
+    }
+  ],
+  "requests": 2,
+  "usage_usd": 0.0014785,
+  "budget_usd": 0.0014785
+}

@@ -1,0 +1,100 @@
+{
+  "method": "blind",
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_1",
+    "logistic_regression_1",
+    "decision_tree_1",
+    "random_forest_1",
+    "hist_gradient_boosting_2",
+    "logistic_regression_2",
+    "decision_tree_2",
+    "random_forest_2",
+    "hist_gradient_boosting_3",
+    "logistic_regression_3",
+    "decision_tree_3",
+    "random_forest_3",
+    "hist_gradient_boosting_4",
+    "logistic_regression_4",
+    "decision_tree_4",
+    "random_forest_4"
+  ],
+  "scores": {
+    "initial_lr": 0.7934003722757351,
+    "decision_tree_0": 0.735726853953191,
+    "random_forest_0": 0.7642977869367895,
+    "extra_trees_0": 0.7568726426568381,
+    "hist_gradient_boosting_0": 0.767131426521768,
+    "svc_0": 0.7949521787095635,
+    "knn_0": 0.7728348626506896,
+    "gaussian_nb_0": 0.7906363023510506,
+    "hist_gradient_boosting_1": 0.7711220895885722,
+    "logistic_regression_1": 0.7934638374062049,
+    "decision_tree_1": 0.780196083652276,
+    "random_forest_1": 0.8003656678315685,
+    "hist_gradient_boosting_2": 0.7696290912548683,
+    "logistic_regression_2": 0.7928302517487525,
+    "decision_tree_2": 0.777598822052619,
+    "random_forest_2": 0.7741882689051688,
+    "hist_gradient_boosting_3": 0.7668218199742399,
+    "logistic_regression_3": 0.7933883848250308,
+    "decision_tree_3": 0.7438672943826931,
+    "random_forest_3": 0.7584586808550587,
+    "hist_gradient_boosting_4": 0.7664821057954407,
+    "logistic_regression_4": 0.7916947713629542,
+    "decision_tree_4": 0.7917814915351435,
+    "random_forest_4": 0.800651684153516
+  },
+  "winner": "random_forest_4",
+  "cutoff": 0.55,
+  "product_cutoff": 0.55,
+  "stop": "complete",
+  "decisions": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "hist_gradient_boosting_0",
+        "reason": "Gradient boosting thường cho hiệu năng cao trên nhiều bài toán phân lớp đa lớp và tối ưu macro-F1 tốt nhờ khả năng học các tương tác phức tạp và điều chỉnh trọng số lỗi; cấu hình hist_gradient_boosting_0 là điểm khởi đầu tốt để sinh các biến thể cùng họ (learning rate, max_iter, max_leaf_nodes, min_samples_leaf).",
+        "expectation": "Kỳ vọng các biến thể của hist_gradient_boosting_0 sẽ cải thiện macro-F1 so với cấu hình mặc định hoặc các mô hình đơn giản hơn (LR, DT), với mức tăng khi điều chỉnh learning rate và độ phức tạp cây; độ ổn định tốt trên tập phát triển và khả năng tránh overfitting nếu tăng regularization."
+      },
+      "planned_ids": [
+        "hist_gradient_boosting_1",
+        "logistic_regression_1",
+        "decision_tree_1",
+        "random_forest_1",
+        "hist_gradient_boosting_2",
+        "logistic_regression_2",
+        "decision_tree_2",
+        "random_forest_2"
+      ]
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "hist_gradient_boosting_0",
+        "reason": "Bạn đã thử hist_gradient_boosting_0 và gradient boosting thường phù hợp để tối ưu development macro‑F1; dùng chính cấu hình đã thử làm mốc để sinh các biến thể cùng họ (learning_rate, max_iter, max_leaf_nodes, min_samples_leaf, l2_regularization).",
+        "expectation": "Kỳ vọng cải thiện macro‑F1 theo từng bước tinh chỉnh: giảm learning_rate + tăng max_iter hoặc tăng max_leaf_nodes có thể tăng độ chính xác đa lớp; tăng regularization hoặc min_samples_leaf giúp giảm overfitting nếu thấy hiệu năng trên dev đi xuống. Các thay đổi nên mang lại tăng dần về macro‑F1 hoặc ổn định hơn so với mô hình đơn giản (LR/DT)."
+      },
+      "planned_ids": [
+        "hist_gradient_boosting_3",
+        "logistic_regression_3",
+        "decision_tree_3",
+        "random_forest_3",
+        "hist_gradient_boosting_4",
+        "logistic_regression_4",
+        "decision_tree_4",
+        "random_forest_4"
+      ]
+    }
+  ],
+  "requests": 2,
+  "usage_usd": 0.0015415,
+  "budget_usd": 0.0015415
+}

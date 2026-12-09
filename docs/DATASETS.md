@@ -107,3 +107,7 @@ Báo cáo lịch sử lựa chọn: [002](../reports/002-dataset-selection.md). 
 ## Dữ liệu kiểm chứng quy tắc đổi ngưỡng
 
 Ba bài toán nhị phân mới dùng riêng để kiểm tra quyết định cuối của Agent. Steel Plates Faults nhận diện lỗi Pastry, dùng 27 đặc trưng và tách cả bảy cột nhãn khỏi đầu vào. Seeds nhận diện giống lúa mì mang mã 1 từ bảy số đo hạt. Digits nhận diện chữ số 9 từ 64 giá trị điểm ảnh của bản phân phối scikit-learn. Mỗi bộ dùng toàn bộ hàng và giữ các hàng trùng đặc trưng trong cùng phần chia. [Steel Plates Faults](https://archive.ics.uci.edu/dataset/198/steel+plates+faults) · [Seeds](https://archive.ics.uci.edu/dataset/236/seeds) · [Digits](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html) · [Giao thức](../artifacts/feedback_threshold_guard/contract.json)
+
+## Bộ đối chứng năm phương pháp tháng 12
+
+Chọn ba bài toán phân loại nhị phân chưa dùng để phát triển Agent. Mammographic Mass dùng tuổi và mô tả hình ảnh để dự đoán nhãn khối u. Indian Liver Patient dùng chín thuộc tính số để phân biệt hai nhóm theo nhãn gốc. Chess dùng trạng thái bàn cờ để dự đoán bên trắng có thể thắng hay không. Mỗi bộ được giữ nguyên số hàng và dùng ba seed. Các hàng trùng toàn bộ đầu vào được xếp cùng nhóm trong cả lần chia ngoài lẫn CV bên trong. Các nguồn y tế thiếu mã người để kiểm tra một bệnh nhân có nhiều hàng với đặc trưng khác nhau hay không. [Nguồn UCI, cách mã hóa và giao thức](STUDIO_FIVE_METHODS.md)

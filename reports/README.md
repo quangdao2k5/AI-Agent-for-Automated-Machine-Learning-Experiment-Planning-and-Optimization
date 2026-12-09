@@ -145,3 +145,4 @@ Cập nhật báo cáo [016](016-focused-demo-and-positioning.md): demo có chu�
 - [076 — Khôi phục và sửa độ tin cậy của Studio](076-studio-reliability-and-recovery.md) ghi mốc Git, cách khôi phục, 437 test đạt và bốn ca HTTP trên Iris nhị phân.
 - [077 — Chấm cách Agent dùng feedback trong nghiên cứu 070](077-feedback-decision-review.md) ghi 17 phiếu trên 18 quyết định tìm kiếm, hai ca bỏ qua bằng chứng mới và số lựa chọn thật sự ở mỗi mốc.
 - [078 — Kiểm tra cách Agent dùng feedback trong Studio](078-studio-verified-feedback.md) đối chiếu hai quyết định cũ với số đo CV và đề xuất mới của GPT.
+- [079 — So sánh năm phương pháp trên ba bộ dữ liệu mới](079-five-methods-studio-holdout.md) trình bày 45 phiên, bảng test cùng quy tắc ngưỡng và lý do hai nhánh GPT có kết quả khác nhau.

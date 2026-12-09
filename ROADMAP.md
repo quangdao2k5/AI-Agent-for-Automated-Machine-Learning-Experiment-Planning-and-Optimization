@@ -684,7 +684,7 @@ Sao chép mẫu này mỗi cuối tuần. Liên kết đến file, kết quả h
 ### 04/12/2026 — đối chứng đầu cuối có và không feedback
 
 - [x] Tích hợp chọn ngưỡng sau 24 cấu hình ML và chạy 18 phiên trên ba nguồn UCI mới. Có feedback tăng 0,078373 macro-F1 test, thắng 8/9 cặp và đạt hai tiêu chí đã khóa. Trình bày cả phép đối chiếu chung ngưỡng và ca truy vết. [Báo cáo 070](reports/070-feedback-full-session-validation.md).
-- [ ] Xác nhận so sánh năm phương pháp theo cùng giao thức chọn ngưỡng.
+- [x] Xác nhận so sánh năm phương pháp theo cùng giao thức chọn ngưỡng. [Kết quả 079](reports/079-five-methods-studio-holdout.md)
 - [x] Kiểm chứng quy tắc giữ ngưỡng 0,50 trên ba bộ mới. Sửa được ca AI4I cũ, nhưng mức tăng độc lập 0,000810 thấp hơn tiêu chí 0,002. Giữ chính sách hiện hành, đã thử sinh phần giải thích định lượng từ số đếm CV. [Báo cáo 071](reports/071-threshold-guard-confirmation.md).
 
 ### 04/12/2026 — giao diện giải thích quá trình tối ưu
@@ -706,4 +706,5 @@ Sao chép mẫu này mỗi cuối tuần. Liên kết đến file, kết quả h
 ### 09/12/2026 — kiểm chứng quyết định sau feedback
 
 - [x] Bổ sung xếp hạng CV, dự báo định lượng và đối chiếu theo họ mô hình trong Studio. Phát lại hai ca sai ở lượt 16 bằng GPT-5 mini. Cả hai quyết định nhận diện đúng cấu hình dẫn đầu và kết quả của kỳ vọng trước. [Báo cáo 078](reports/078-studio-verified-feedback.md)
-- [ ] Khóa danh sách hành động, cách chọn ngưỡng, dữ liệu mới và tiêu chí đánh giá trước khi so lại năm phương pháp.
+- [x] Khóa dữ liệu, ứng viên, quy tắc ngưỡng và tiêu chí. Hoàn tất 45/45 phiên trên ba bộ mới. Agent có feedback bằng luật ở 9/9 ca và thấp hơn nhánh ẩn trung bình 0,00535 macro-F1 test. [Báo cáo 079](reports/079-five-methods-studio-holdout.md)
+- [ ] Thử chiến lược thăm dò sau dự báo hụt trên dữ liệu phát triển, so với luật có cùng quyền thăm dò trước khi chọn dữ liệu xác nhận mới.

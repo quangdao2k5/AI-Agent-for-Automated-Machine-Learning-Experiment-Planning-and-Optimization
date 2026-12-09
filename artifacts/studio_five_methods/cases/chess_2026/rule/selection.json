@@ -1,0 +1,96 @@
+{
+  "method": "rule",
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_1",
+    "decision_tree_1",
+    "extra_trees_1",
+    "random_forest_1",
+    "hist_gradient_boosting_2",
+    "decision_tree_2",
+    "extra_trees_2",
+    "random_forest_2",
+    "hist_gradient_boosting_3",
+    "decision_tree_3",
+    "extra_trees_3",
+    "random_forest_3",
+    "hist_gradient_boosting_4",
+    "decision_tree_4",
+    "extra_trees_4",
+    "random_forest_4"
+  ],
+  "scores": {
+    "initial_lr": 0.9668486776448534,
+    "decision_tree_0": 0.9922924764427461,
+    "random_forest_0": 0.9858971866699296,
+    "extra_trees_0": 0.9866806145350316,
+    "hist_gradient_boosting_0": 0.9933379996845705,
+    "svc_0": 0.9716896516124306,
+    "knn_0": 0.9110183917974121,
+    "gaussian_nb_0": 0.5295482640291668,
+    "hist_gradient_boosting_1": 0.9924236974051661,
+    "decision_tree_1": 0.9437839933718641,
+    "extra_trees_1": 0.9764694310305438,
+    "random_forest_1": 0.9717823143863514,
+    "hist_gradient_boosting_2": 0.9939910746356557,
+    "decision_tree_2": 0.9746737047616642,
+    "extra_trees_2": 0.9775599366103158,
+    "random_forest_2": 0.975595349501635,
+    "hist_gradient_boosting_3": 0.9938603379047217,
+    "decision_tree_3": 0.9901993505709724,
+    "extra_trees_3": 0.993338314438942,
+    "random_forest_3": 0.9920336469300256,
+    "hist_gradient_boosting_4": 0.9933389379020844,
+    "decision_tree_4": 0.9045548693686766,
+    "extra_trees_4": 0.9716617051223654,
+    "random_forest_4": 0.9666939561894504
+  },
+  "winner": "hist_gradient_boosting_2",
+  "cutoff": 0.55,
+  "product_cutoff": 0.55,
+  "stop": "complete",
+  "decisions": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "hist_gradient_boosting_0"
+      },
+      "planned_ids": [
+        "hist_gradient_boosting_1",
+        "decision_tree_1",
+        "extra_trees_1",
+        "random_forest_1",
+        "hist_gradient_boosting_2",
+        "decision_tree_2",
+        "extra_trees_2",
+        "random_forest_2"
+      ]
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "hist_gradient_boosting_2"
+      },
+      "planned_ids": [
+        "hist_gradient_boosting_3",
+        "decision_tree_3",
+        "extra_trees_3",
+        "random_forest_3",
+        "hist_gradient_boosting_4",
+        "decision_tree_4",
+        "extra_trees_4",
+        "random_forest_4"
+      ]
+    }
+  ],
+  "requests": 0,
+  "usage_usd": 0.0,
+  "budget_usd": 0.0
+}

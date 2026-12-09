@@ -1,4 +1,8 @@
-# So sánh 5 phương pháp theo trần chi phí v2
+# Kết quả so sánh năm phương pháp
+
+**09/12/2026.** Trên ba bộ dữ liệu mới, 45 phiên dùng cùng quy tắc chọn ngưỡng CV. GPT có feedback đạt macro-F1 test 0,7912, bằng phương pháp theo luật và thấp hơn nhánh ẩn feedback 0,00535. [Bảng mới và phân tích từng ca](../reports/079-five-methods-studio-holdout.md) · [Giao thức đã khóa](STUDIO_FIVE_METHODS.md)
+
+## Các đợt đánh giá trước
 
 > **04/12 — đối chứng hai nhánh sau 24 lượt:** Runner mới gắn bước chọn ngưỡng và chạy 18 phiên trên ba nguồn UCI mới. Macro-F1 test có feedback 0,834095, ẩn feedback 0,755722. Báo cáo trình bày thêm các phép đối chiếu dùng chung quy tắc ngưỡng. [Báo cáo 070](../reports/070-feedback-full-session-validation.md)
 

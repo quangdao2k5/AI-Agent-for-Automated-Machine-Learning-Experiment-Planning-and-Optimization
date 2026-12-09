@@ -1,0 +1,660 @@
+{
+  "lock_sha": "84179f52f65c56b3304e96601e93b65088d6cc9982a0ab73b0b55441d61e4b2f",
+  "cases": [
+    {
+      "case": "mammographic_42",
+      "dataset": "mammographic",
+      "seed": 42,
+      "lr": 0.7971432421506536,
+      "methods": {
+        "random": {
+          "winner": "svc_0",
+          "cv": 0.8022401840123554,
+          "cutoff": 0.55,
+          "test": 0.7965290730678778,
+          "at_half": 0.7965290730678778,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "tpe": {
+          "winner": "random_forest_4",
+          "cv": 0.8040892271878928,
+          "cutoff": 0.5,
+          "test": 0.8075461528095944,
+          "at_half": 0.8075461528095944,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "rule": {
+          "winner": "svc_0",
+          "cv": 0.8022401840123554,
+          "cutoff": 0.55,
+          "test": 0.7965290730678778,
+          "at_half": 0.7965290730678778,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "blind": {
+          "winner": "random_forest_4",
+          "cv": 0.8040892271878928,
+          "cutoff": 0.5,
+          "test": 0.8075461528095944,
+          "at_half": 0.8075461528095944,
+          "trials": 24,
+          "budget_usd": 0.00159825,
+          "usage_usd": 0.00159825,
+          "requests": 2,
+          "status": "complete"
+        },
+        "feedback": {
+          "winner": "svc_0",
+          "cv": 0.8022401840123554,
+          "cutoff": 0.55,
+          "test": 0.7965290730678778,
+          "at_half": 0.7965290730678778,
+          "trials": 24,
+          "budget_usd": 0.00374175,
+          "usage_usd": 0.00374175,
+          "requests": 3,
+          "status": "complete",
+          "product_cutoff": 0.55,
+          "product_test": 0.7965290730678778,
+          "valid_search": 2,
+          "same_anchor_changes": 2
+        }
+      }
+    },
+    {
+      "case": "mammographic_137",
+      "dataset": "mammographic",
+      "seed": 137,
+      "lr": 0.7861741138123048,
+      "methods": {
+        "random": {
+          "winner": "random_forest_4",
+          "cv": 0.8055019109794247,
+          "cutoff": 0.55,
+          "test": 0.8020618556701031,
+          "at_half": 0.8020833333333334,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "tpe": {
+          "winner": "random_forest_1",
+          "cv": 0.8048673221047364,
+          "cutoff": 0.5,
+          "test": 0.7967371535600858,
+          "at_half": 0.7967371535600858,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "rule": {
+          "winner": "initial_lr",
+          "cv": 0.8036609451536844,
+          "cutoff": 0.5,
+          "test": 0.7861741138123048,
+          "at_half": 0.7861741138123048,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "blind": {
+          "winner": "random_forest_4",
+          "cv": 0.8055019109794247,
+          "cutoff": 0.55,
+          "test": 0.8020618556701031,
+          "at_half": 0.8020833333333334,
+          "trials": 24,
+          "budget_usd": 0.001325,
+          "usage_usd": 0.001325,
+          "requests": 2,
+          "status": "complete"
+        },
+        "feedback": {
+          "winner": "initial_lr",
+          "cv": 0.8036609451536844,
+          "cutoff": 0.5,
+          "test": 0.7861741138123048,
+          "at_half": 0.7861741138123048,
+          "trials": 24,
+          "budget_usd": 0.0032505,
+          "usage_usd": 0.0032505,
+          "requests": 3,
+          "status": "complete",
+          "product_cutoff": 0.5,
+          "product_test": 0.7861741138123048,
+          "valid_search": 2,
+          "same_anchor_changes": 2
+        }
+      }
+    },
+    {
+      "case": "mammographic_2026",
+      "dataset": "mammographic",
+      "seed": 2026,
+      "lr": 0.807035175879397,
+      "methods": {
+        "random": {
+          "winner": "extra_trees_1",
+          "cv": 0.8116838725200095,
+          "cutoff": 0.5,
+          "test": 0.7905530707974255,
+          "at_half": 0.7905530707974255,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "tpe": {
+          "winner": "extra_trees_1",
+          "cv": 0.8116838725200095,
+          "cutoff": 0.5,
+          "test": 0.7905530707974255,
+          "at_half": 0.7905530707974255,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "rule": {
+          "winner": "svc_0",
+          "cv": 0.7949521787095635,
+          "cutoff": 0.55,
+          "test": 0.7851469745353312,
+          "at_half": 0.7905530707974255,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "blind": {
+          "winner": "random_forest_4",
+          "cv": 0.800651684153516,
+          "cutoff": 0.55,
+          "test": 0.806404142253713,
+          "at_half": 0.8278962379464891,
+          "trials": 24,
+          "budget_usd": 0.0015415,
+          "usage_usd": 0.0015415,
+          "requests": 2,
+          "status": "complete"
+        },
+        "feedback": {
+          "winner": "svc_0",
+          "cv": 0.7949521787095635,
+          "cutoff": 0.55,
+          "test": 0.7851469745353312,
+          "at_half": 0.7905530707974255,
+          "trials": 24,
+          "budget_usd": 0.003644,
+          "usage_usd": 0.003644,
+          "requests": 3,
+          "status": "complete",
+          "product_cutoff": 0.55,
+          "product_test": 0.7851469745353312,
+          "valid_search": 2,
+          "same_anchor_changes": 2
+        }
+      }
+    },
+    {
+      "case": "ilpd_42",
+      "dataset": "ilpd",
+      "seed": 42,
+      "lr": 0.5167391304347826,
+      "methods": {
+        "random": {
+          "winner": "logistic_regression_3",
+          "cv": 0.66527635104723,
+          "cutoff": 0.6,
+          "test": 0.5547201336675021,
+          "at_half": 0.5302197802197802,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "tpe": {
+          "winner": "logistic_regression_3",
+          "cv": 0.66527635104723,
+          "cutoff": 0.6,
+          "test": 0.5547201336675021,
+          "at_half": 0.5302197802197802,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "rule": {
+          "winner": "logistic_regression_3",
+          "cv": 0.66527635104723,
+          "cutoff": 0.6,
+          "test": 0.5547201336675021,
+          "at_half": 0.5302197802197802,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "blind": {
+          "winner": "logistic_regression_3",
+          "cv": 0.66527635104723,
+          "cutoff": 0.6,
+          "test": 0.5547201336675021,
+          "at_half": 0.5302197802197802,
+          "trials": 24,
+          "budget_usd": 0.0016155,
+          "usage_usd": 0.0016155,
+          "requests": 2,
+          "status": "complete"
+        },
+        "feedback": {
+          "winner": "logistic_regression_3",
+          "cv": 0.66527635104723,
+          "cutoff": 0.6,
+          "test": 0.5547201336675021,
+          "at_half": 0.5302197802197802,
+          "trials": 24,
+          "budget_usd": 0.00352775,
+          "usage_usd": 0.00352775,
+          "requests": 3,
+          "status": "complete",
+          "product_cutoff": 0.6,
+          "product_test": 0.5547201336675021,
+          "valid_search": 2,
+          "same_anchor_changes": 2
+        }
+      }
+    },
+    {
+      "case": "ilpd_137",
+      "dataset": "ilpd",
+      "seed": 137,
+      "lr": 0.5544354838709677,
+      "methods": {
+        "random": {
+          "winner": "initial_lr",
+          "cv": 0.6512515367428972,
+          "cutoff": 0.6,
+          "test": 0.5719512195121952,
+          "at_half": 0.5544354838709677,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "tpe": {
+          "winner": "logistic_regression_3",
+          "cv": 0.652418025025083,
+          "cutoff": 0.6,
+          "test": 0.5787037037037037,
+          "at_half": 0.5612343297974928,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "rule": {
+          "winner": "logistic_regression_3",
+          "cv": 0.652418025025083,
+          "cutoff": 0.6,
+          "test": 0.5787037037037037,
+          "at_half": 0.5612343297974928,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "blind": {
+          "winner": "logistic_regression_3",
+          "cv": 0.652418025025083,
+          "cutoff": 0.6,
+          "test": 0.5787037037037037,
+          "at_half": 0.5612343297974928,
+          "trials": 24,
+          "budget_usd": 0.0014785,
+          "usage_usd": 0.0014785,
+          "requests": 2,
+          "status": "complete"
+        },
+        "feedback": {
+          "winner": "logistic_regression_3",
+          "cv": 0.652418025025083,
+          "cutoff": 0.6,
+          "test": 0.5787037037037037,
+          "at_half": 0.5612343297974928,
+          "trials": 24,
+          "budget_usd": 0.00382825,
+          "usage_usd": 0.00382825,
+          "requests": 3,
+          "status": "complete",
+          "product_cutoff": 0.6,
+          "product_test": 0.5787037037037037,
+          "valid_search": 2,
+          "same_anchor_changes": 2
+        }
+      }
+    },
+    {
+      "case": "ilpd_2026",
+      "dataset": "ilpd",
+      "seed": 2026,
+      "lr": 0.5670675300647549,
+      "methods": {
+        "random": {
+          "winner": "extra_trees_1",
+          "cv": 0.6468300517574094,
+          "cutoff": 0.65,
+          "test": 0.5907728181212525,
+          "at_half": 0.4090909090909091,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "tpe": {
+          "winner": "logistic_regression_2",
+          "cv": 0.640297967393579,
+          "cutoff": 0.45,
+          "test": 0.6273581053491222,
+          "at_half": 0.6569444444444444,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "rule": {
+          "winner": "random_forest_4",
+          "cv": 0.6481245678372213,
+          "cutoff": 0.45,
+          "test": 0.6442567567567568,
+          "at_half": 0.6657142857142857,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "blind": {
+          "winner": "random_forest_4",
+          "cv": 0.6481245678372213,
+          "cutoff": 0.45,
+          "test": 0.6442567567567568,
+          "at_half": 0.6657142857142857,
+          "trials": 24,
+          "budget_usd": 0.00133425,
+          "usage_usd": 0.00133425,
+          "requests": 2,
+          "status": "complete"
+        },
+        "feedback": {
+          "winner": "random_forest_4",
+          "cv": 0.6481245678372213,
+          "cutoff": 0.45,
+          "test": 0.6442567567567568,
+          "at_half": 0.6657142857142857,
+          "trials": 24,
+          "budget_usd": 0.00344825,
+          "usage_usd": 0.00344825,
+          "requests": 3,
+          "status": "complete",
+          "product_cutoff": 0.45,
+          "product_test": 0.6442567567567568,
+          "valid_search": 2,
+          "same_anchor_changes": 2
+        }
+      }
+    },
+    {
+      "case": "chess_42",
+      "dataset": "chess",
+      "seed": 42,
+      "lr": 0.9717944442264683,
+      "methods": {
+        "random": {
+          "winner": "hist_gradient_boosting_2",
+          "cv": 0.9939899195410931,
+          "cutoff": 0.36,
+          "test": 0.9890178420170048,
+          "at_half": 0.9905881775333858,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "tpe": {
+          "winner": "hist_gradient_boosting_2",
+          "cv": 0.9939899195410931,
+          "cutoff": 0.36,
+          "test": 0.9890178420170048,
+          "at_half": 0.9905881775333858,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "rule": {
+          "winner": "hist_gradient_boosting_2",
+          "cv": 0.9939899195410931,
+          "cutoff": 0.36,
+          "test": 0.9890178420170048,
+          "at_half": 0.9905881775333858,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "blind": {
+          "winner": "hist_gradient_boosting_2",
+          "cv": 0.9939899195410931,
+          "cutoff": 0.36,
+          "test": 0.9890178420170048,
+          "at_half": 0.9905881775333858,
+          "trials": 24,
+          "budget_usd": 0.00153025,
+          "usage_usd": 0.00153025,
+          "requests": 2,
+          "status": "complete"
+        },
+        "feedback": {
+          "winner": "hist_gradient_boosting_2",
+          "cv": 0.9939899195410931,
+          "cutoff": 0.36,
+          "test": 0.9890178420170048,
+          "at_half": 0.9905881775333858,
+          "trials": 24,
+          "budget_usd": 0.00406925,
+          "usage_usd": 0.00406925,
+          "requests": 3,
+          "status": "complete",
+          "product_cutoff": 0.36,
+          "product_test": 0.9890178420170048,
+          "valid_search": 2,
+          "same_anchor_changes": 2
+        }
+      }
+    },
+    {
+      "case": "chess_137",
+      "dataset": "chess",
+      "seed": 137,
+      "lr": 0.9687059928023783,
+      "methods": {
+        "random": {
+          "winner": "hist_gradient_boosting_3",
+          "cv": 0.9929435191514749,
+          "cutoff": 0.5,
+          "test": 0.993734335839599,
+          "at_half": 0.993734335839599,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "tpe": {
+          "winner": "hist_gradient_boosting_3",
+          "cv": 0.9929435191514749,
+          "cutoff": 0.5,
+          "test": 0.993734335839599,
+          "at_half": 0.993734335839599,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "rule": {
+          "winner": "hist_gradient_boosting_3",
+          "cv": 0.9929435191514749,
+          "cutoff": 0.5,
+          "test": 0.993734335839599,
+          "at_half": 0.993734335839599,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "blind": {
+          "winner": "hist_gradient_boosting_3",
+          "cv": 0.9929435191514749,
+          "cutoff": 0.5,
+          "test": 0.993734335839599,
+          "at_half": 0.993734335839599,
+          "trials": 24,
+          "budget_usd": 0.0013325,
+          "usage_usd": 0.0013325,
+          "requests": 2,
+          "status": "complete"
+        },
+        "feedback": {
+          "winner": "hist_gradient_boosting_3",
+          "cv": 0.9929435191514749,
+          "cutoff": 0.5,
+          "test": 0.993734335839599,
+          "at_half": 0.993734335839599,
+          "trials": 24,
+          "budget_usd": 0.00401125,
+          "usage_usd": 0.00401125,
+          "requests": 3,
+          "status": "complete",
+          "product_cutoff": 0.5,
+          "product_test": 0.993734335839599,
+          "valid_search": 2,
+          "same_anchor_changes": 2
+        }
+      }
+    },
+    {
+      "case": "chess_2026",
+      "dataset": "chess",
+      "seed": 2026,
+      "lr": 0.960829939412069,
+      "methods": {
+        "random": {
+          "winner": "hist_gradient_boosting_0",
+          "cv": 0.9933379996845705,
+          "cutoff": 0.55,
+          "test": 0.9937290231407878,
+          "at_half": 0.9937290231407878,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "tpe": {
+          "winner": "hist_gradient_boosting_2",
+          "cv": 0.9939910746356557,
+          "cutoff": 0.55,
+          "test": 0.9921602210351452,
+          "at_half": 0.9905909492490429,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "rule": {
+          "winner": "hist_gradient_boosting_2",
+          "cv": 0.9939910746356557,
+          "cutoff": 0.55,
+          "test": 0.9921602210351452,
+          "at_half": 0.9905909492490429,
+          "trials": 24,
+          "budget_usd": 0.0,
+          "usage_usd": 0.0,
+          "requests": 0,
+          "status": "complete"
+        },
+        "blind": {
+          "winner": "hist_gradient_boosting_2",
+          "cv": 0.9939910746356557,
+          "cutoff": 0.55,
+          "test": 0.9921602210351452,
+          "at_half": 0.9905909492490429,
+          "trials": 24,
+          "budget_usd": 0.001319,
+          "usage_usd": 0.001319,
+          "requests": 2,
+          "status": "complete"
+        },
+        "feedback": {
+          "winner": "hist_gradient_boosting_2",
+          "cv": 0.9939910746356557,
+          "cutoff": 0.55,
+          "test": 0.9921602210351452,
+          "at_half": 0.9905909492490429,
+          "trials": 24,
+          "budget_usd": 0.00396925,
+          "usage_usd": 0.00396925,
+          "requests": 3,
+          "status": "complete",
+          "product_cutoff": 0.55,
+          "product_test": 0.9921602210351452,
+          "valid_search": 2,
+          "same_anchor_changes": 2
+        }
+      }
+    }
+  ],
+  "mean_test": {
+    "random": 0.7870077079815275,
+    "tpe": 0.7922811909754648,
+    "rule": 0.7911603504928029,
+    "blind": 0.7965116826392358,
+    "feedback": 0.7911603504928029
+  }
+}

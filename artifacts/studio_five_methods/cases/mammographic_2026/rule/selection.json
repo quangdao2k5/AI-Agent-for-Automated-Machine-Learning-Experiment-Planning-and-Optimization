@@ -1,0 +1,96 @@
+{
+  "method": "rule",
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "svc_1",
+    "logistic_regression_1",
+    "gaussian_nb_1",
+    "knn_1",
+    "svc_2",
+    "logistic_regression_2",
+    "gaussian_nb_2",
+    "knn_2",
+    "svc_3",
+    "logistic_regression_3",
+    "gaussian_nb_3",
+    "knn_3",
+    "svc_4",
+    "logistic_regression_4",
+    "gaussian_nb_4",
+    "knn_4"
+  ],
+  "scores": {
+    "initial_lr": 0.7934003722757351,
+    "decision_tree_0": 0.735726853953191,
+    "random_forest_0": 0.7642977869367895,
+    "extra_trees_0": 0.7568726426568381,
+    "hist_gradient_boosting_0": 0.767131426521768,
+    "svc_0": 0.7949521787095635,
+    "knn_0": 0.7728348626506896,
+    "gaussian_nb_0": 0.7906363023510506,
+    "svc_1": 0.7934287728110516,
+    "logistic_regression_1": 0.7934638374062049,
+    "gaussian_nb_1": 0.7906363023510506,
+    "knn_1": 0.7849272211402004,
+    "svc_2": 0.7786244674575733,
+    "logistic_regression_2": 0.7928302517487525,
+    "gaussian_nb_2": 0.7906363023510506,
+    "knn_2": 0.7801586010205789,
+    "svc_3": 0.7937848293401636,
+    "logistic_regression_3": 0.7933883848250308,
+    "gaussian_nb_3": 0.7906363023510506,
+    "knn_3": 0.7936537274480197,
+    "svc_4": 0.7905006691458253,
+    "logistic_regression_4": 0.7916947713629542,
+    "gaussian_nb_4": 0.7906363023510506,
+    "knn_4": 0.7930181571189484
+  },
+  "winner": "svc_0",
+  "cutoff": 0.55,
+  "product_cutoff": 0.55,
+  "stop": "complete",
+  "decisions": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "svc_0"
+      },
+      "planned_ids": [
+        "svc_1",
+        "logistic_regression_1",
+        "gaussian_nb_1",
+        "knn_1",
+        "svc_2",
+        "logistic_regression_2",
+        "gaussian_nb_2",
+        "knn_2"
+      ]
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "svc_0"
+      },
+      "planned_ids": [
+        "svc_3",
+        "logistic_regression_3",
+        "gaussian_nb_3",
+        "knn_3",
+        "svc_4",
+        "logistic_regression_4",
+        "gaussian_nb_4",
+        "knn_4"
+      ]
+    }
+  ],
+  "requests": 0,
+  "usage_usd": 0.0,
+  "budget_usd": 0.0
+}

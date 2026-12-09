@@ -21,9 +21,9 @@ CSV cần có một cột nhãn hai lớp và các đặc trưng số, tối đa
 | --- | --- |
 | Một phiên được dùng tối đa bao nhiêu tiền? | Sáu trần cho từng loại yêu cầu, từ 0,011 đến 0,066 USD/phiên. Web dùng chung các trần này cho bốn chỉ số. [Hiệu chỉnh và kiểm chứng trên macro-F1](reports/058-six-group-cap-validation-results.md) |
 | Vì sao dùng GPT-5 mini? | Ba LLM được chấm trên cùng bộ phát triển. Hai model đứng đầu được kiểm tra trên Raisin, mỗi model dẫn đầu ở một seed. [Tiêu chí và bảng điểm](docs/LLM_SELECTION_BENCHMARK.md) · [Quyết định chọn model](reports/061-llm-selection-holdout-raisin.md) |
-| Feedback giúp ở bước nào? | Hai nhánh chạy 24 cấu hình trên ba bộ dữ liệu. Chênh lệch macro-F1 test là +0,0784. Khi dùng cùng quy tắc chọn ngưỡng, chênh lệch còn +0,0026. [Đối chứng hai nhánh](reports/070-feedback-full-session-validation.md) |
-| So với Random Search, Optuna TPE và luật thì sao? | Bảng năm phương pháp thuộc các phiên bản trước. Bảng đối chứng hai nhánh ở trên dùng giao thức mới hơn. [Kết quả năm phương pháp trên dữ liệu mới ở thời điểm kiểm tra](reports/044-independent-feedback-benchmark-results.md) · [Các bảng đã công bố](docs/MAIN_BENCHMARK_RESULTS.md) |
-| GPT dùng feedback có đúng không? | Đã chấm 17 đề xuất tìm kiếm, có hai ca giữ nhận định cũ dù kết quả mới đã thay đổi. [Phiếu chấm và ví dụ](reports/077-feedback-decision-review.md) |
+| Feedback giúp ở bước nào? | Ở nghiên cứu 070, hai nhánh chạy 24 cấu hình trên ba bộ dữ liệu. Chênh lệch macro-F1 test là +0,0784. Khi dùng cùng quy tắc chọn ngưỡng, chênh lệch còn +0,0026. [Đối chứng hai nhánh](reports/070-feedback-full-session-validation.md) |
+| So với Random Search, Optuna TPE và luật thì sao? | Trên ba bộ mới, khi cùng chọn ngưỡng bằng CV, Agent có feedback đạt 0,7912, bằng luật, hơn Random (0,7870), thấp hơn TPE (0,7923) và nhánh ẩn (0,7965). [Bảng năm phương pháp và nguyên nhân](reports/079-five-methods-studio-holdout.md) |
+| GPT dùng feedback có đúng không? | Hai ca từng đọc sai thứ hạng đã được kiểm tra lại sau bản sửa. Trên ba bộ mới, cả 18 quyết định đều hợp lệ, nhưng GPT luôn chọn cấu hình dẫn đầu. [Hai ca sửa lỗi](reports/078-studio-verified-feedback.md) · [Kết quả độc lập](reports/079-five-methods-studio-holdout.md) |
 
 ## Tìm mã và tài liệu
 

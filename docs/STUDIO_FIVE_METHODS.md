@@ -28,3 +28,15 @@ Cả ba bộ đều mới đối với quá trình phát triển Agent trong rep
 - **Hai phép đối chiếu** gồm giữ nguyên cấu hình thắng của từng nhánh rồi áp ngưỡng 0,50 và cho riêng GPT có feedback chọn ngưỡng cuối từ danh sách sát điểm CV tốt nhất theo chính sách Studio. Cả hai lựa chọn đều được ấn định trước khi mở test.
 - **Tiêu chí điểm** kế thừa nghiên cứu 070. Có feedback cần hơn nhánh ẩn trung bình ít nhất 0,002 macro-F1 và có chênh lệch dương trên ít nhất hai bộ dữ liệu. **Tiêu chí truy vết** yêu cầu đủ hai đề xuất tìm kiếm hợp lệ cho từng phiên feedback. Ta cũng phát lại việc phân bổ khi giữ nguyên mốc của GPT nhưng bỏ xếp hạng theo CV.
 - Hai nhánh GPT dùng cùng snapshot và trần nhóm 0,066 USD/phiên trên chín ca này. Mỗi mốc chỉ gọi một lần. Lỗi đề xuất được ghi vào kết quả cùng số lượt thực hiện. Tất cả 45 lựa chọn phải được khóa trước khi tính điểm test. Ba seed của cùng một bộ có thể dùng chung một số hàng test.
+
+## Kiểm tra lại từ kết quả đã lưu
+
+Dùng Python 3.11 với các phiên bản thư viện ghi trong giao thức. Ba lệnh sau lần lượt phát lại các lựa chọn từ log, tính lại điểm từ các lựa chọn đã khóa và lập bảng tổng hợp.
+
+```sh
+.venv/bin/python -m scripts.studio_five_methods seal
+.venv/bin/python -m scripts.score_studio_comparison
+.venv/bin/python -m scripts.summarize_studio_comparison
+```
+
+Lệnh chấm riêng bổ sung bước nhập hàm kiểm tra mã băm. Lệnh chấm ban đầu dừng tại bước này, trước khi đọc dự đoán test. Giao thức và tệp khóa 45 lựa chọn được giữ nguyên mã băm; cả hai lệnh chấm dùng cùng hàm fit và chấm từng ca đã khóa từ đầu.

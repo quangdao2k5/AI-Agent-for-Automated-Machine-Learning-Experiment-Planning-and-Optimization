@@ -1,0 +1,100 @@
+{
+  "method": "blind",
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "random_forest_1",
+    "logistic_regression_1",
+    "decision_tree_1",
+    "extra_trees_1",
+    "random_forest_2",
+    "logistic_regression_2",
+    "decision_tree_2",
+    "extra_trees_2",
+    "random_forest_3",
+    "logistic_regression_3",
+    "decision_tree_3",
+    "extra_trees_3",
+    "random_forest_4",
+    "logistic_regression_4",
+    "decision_tree_4",
+    "extra_trees_4"
+  ],
+  "scores": {
+    "initial_lr": 0.8036609451536844,
+    "decision_tree_0": 0.7423276551095469,
+    "random_forest_0": 0.7679088752519639,
+    "extra_trees_0": 0.7643984176285029,
+    "hist_gradient_boosting_0": 0.7758325870445884,
+    "svc_0": 0.7967123054701707,
+    "knn_0": 0.7788405754469042,
+    "gaussian_nb_0": 0.7941570316289779,
+    "random_forest_1": 0.8048673221047364,
+    "logistic_regression_1": 0.801938728475552,
+    "decision_tree_1": 0.7915179250756612,
+    "extra_trees_1": 0.8047819395223734,
+    "random_forest_2": 0.7777962446572664,
+    "logistic_regression_2": 0.8013110980636243,
+    "decision_tree_2": 0.7793760687804993,
+    "extra_trees_2": 0.7824969431927619,
+    "random_forest_3": 0.7669051368447241,
+    "logistic_regression_3": 0.8036609451536844,
+    "decision_tree_3": 0.7637111830125383,
+    "extra_trees_3": 0.7643194297541659,
+    "random_forest_4": 0.8055019109794247,
+    "logistic_regression_4": 0.7979858214406029,
+    "decision_tree_4": 0.7767584442527705,
+    "extra_trees_4": 0.7995084012686671
+  },
+  "winner": "random_forest_4",
+  "cutoff": 0.55,
+  "product_cutoff": 0.55,
+  "stop": "complete",
+  "decisions": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "random_forest_0",
+        "reason": "Rừng ngẫu nhiên là điểm bắt đầu vững chắc cho tối ưu macro-F1: mạnh với dữ liệu đa lớp, ít nhạy cảm với chuẩn hoá và tương đối dễ tinh chỉnh (n_estimators, max_depth, class_weight, max_features). Thử các biến thể cùng họ (thay n_estimators, class_weight='balanced', độ sâu, bootstrap và max_features) sẽ nhanh chóng cho tín hiệu cải thiện hoặc hiện rõ hạn chế mô hình.",
+        "expectation": "Kỳ vọng cải thiện macro-F1 so với một LR ban đầu, đặc biệt khi điều chỉnh class_weight để xử lý không cân bằng lớp và tăng số cây; nếu còn kém, sẽ biết phải chuyển sang boosting (hist_gradient_boosting) hoặc tuning sâu hơn."
+      },
+      "planned_ids": [
+        "random_forest_1",
+        "logistic_regression_1",
+        "decision_tree_1",
+        "extra_trees_1",
+        "random_forest_2",
+        "logistic_regression_2",
+        "decision_tree_2",
+        "extra_trees_2"
+      ]
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "random_forest_1",
+        "reason": "Bạn đã bắt đầu với random_forest_0; làm mốc tiếp theo nên là một biến thể cùng họ (random_forest_1) để khám phá không gian tham số của rừng ngẫu nhiên trước khi chuyển sang phương pháp khác. Giữ trong cùng họ giúp đánh giá ảnh hưởng thay đổi n_estimators, max_depth, max_features, bootstrap hoặc class_weight mà không pha lẫn hiệu ứng của thuật toán khác.",
+        "expectation": "Kỳ vọng thấy cải thiện nhỏ tới vừa về development macro-F1 nếu random_forest_1 tăng số cây, điều chỉnh class_weight='balanced' hoặc giới hạn độ sâu để giảm overfit. Nếu không cải thiện thì kết luận rằng rừng ngẫu nhiên đã tới giới hạn trên với dữ liệu này và cần thử boosting (hist_gradient_boosting_0) hoặc tinh chỉnh tiền xử lý/features."
+      },
+      "planned_ids": [
+        "random_forest_3",
+        "logistic_regression_3",
+        "decision_tree_3",
+        "extra_trees_3",
+        "random_forest_4",
+        "logistic_regression_4",
+        "decision_tree_4",
+        "extra_trees_4"
+      ]
+    }
+  ],
+  "requests": 2,
+  "usage_usd": 0.001325,
+  "budget_usd": 0.001325
+}
