@@ -79,6 +79,24 @@ function groupLabel(key){
   const [kind,profile]=key.split("__");
   return ({maximize:"Maximize",target_lower_gap:"Target thấp",target_higher_gap:"Target cao"})[kind]+" · "+(profile==="numeric"?"A":"B");
 }
+function batchEvidence(d){
+  if(!d.feedback)return "";
+  const f=d.feedback, metric=names[f.metric], leader=f.leader;
+  const show=p=>esc(p.id)+" · "+metric+" "+num(p.values[f.metric],4)+(p.meets_secondary?"":" (chưa đạt điều kiện phụ)");
+  let html='<p><b>Dẫn đầu theo mục tiêu CV</b> · '+show(leader)+
+    (f.leader_ids.length>1?' · '+f.leader_ids.length+' cấu hình đồng hạng':'')+'</p>';
+  if(f.batch_best)html+='<p><b>Tốt nhất trong nhóm vừa chạy</b> · '+show(f.batch_best)+'</p>';
+  if(d.stage==="search"&&d.plan.expected_min_score!=null)
+    html+='<p><b>Kỳ vọng cho biến thể mới cùng họ</b> · '+metric+' ≥ '+num(d.plan.expected_min_score,4)+'</p>';
+  const check=d.outcome;
+  if(check){
+    const labels={met:"Đạt",missed:"Chưa đạt",incomplete:"Nhóm chạy dở",not_evaluable:"Chưa đủ dữ kiện"};
+    html+='<p><b>Đối chiếu kỳ vọng sau khi chạy</b> · '+labels[check.status]+
+      (check.expected_min_score==null?'':' · '+metric+' '+esc(check.operator)+' '+num(check.expected_min_score,4))+
+      (check.best_variant?' · Biến thể tốt nhất cùng họ: '+show(check.best_variant):'')+'</p>';
+  }
+  return html;
+}
 function draw(s){
   const m=s.goal.metric, stat=(k,v)=>'<div><small>'+k+'</small><strong>'+v+'</strong></div>';
   $("runTitle").textContent=s.name;$("runSubtitle").textContent=describe(s.goal)+" · "+s.label+" · Lớp dương "+s.positive;
@@ -94,14 +112,15 @@ function draw(s){
   }).join("");
   const decisions=s.decisions.map((d,i)=>{
     const anchor=s.trials.find(t=>t.id===d.plan.choice);
+    const role=d.plan.choice_role==="leader"?" (dẫn đầu CV)":d.plan.choice_role==="alternative"?" (thử phương án khác)":"";
     const next=anchor?s.trials.slice(d.after,d.after+8).filter(t=>t.config.model_id===anchor.config.model_id):[];
     const outcome=next.map(t=>esc(t.id)+" → "+num(t.values[m])).join(" · ");
     const options=d.choices?'<details id="choices'+i+'"><summary>'+
       (d.choices.length===1?"Python chỉ cho phép một lựa chọn":"GPT được chọn trong "+d.choices.length+" phương án")+
       '</summary><p>'+d.choices.map(esc).join(" · ")+'</p>'+
       Object.entries(d.measurements||{}).map(([id,values])=>'<p>'+esc(id)+' · '+metricsLine(values)+'</p>').join("")+'</details>':"";
-    return '<article class="trace"><span class="chip">GPT · Sau lượt '+d.after+'</span><h3>'+esc(d.purpose)+'</h3><p><b>Chọn '+esc(d.plan.choice)+'</b> · '+esc(d.plan.reason)+'</p><p><b>Kỳ vọng</b> · '+esc(d.plan.expectation)+'</p><p><b>Bằng chứng '+esc(d.plan.evidence)+'</b> · '+metricsLine(d.evidence)+'</p>'+
-      options+(outcome?'<p><b>Biến thể cùng họ được đo tiếp</b> · '+outcome+'</p>':'')+'</article>';
+    return '<article class="trace"><span class="chip">GPT · Sau lượt '+d.after+'</span><h3>'+esc(d.purpose)+'</h3><p><b>Chọn '+esc(d.plan.choice)+role+'</b> · '+esc(d.plan.reason)+'</p><p><b>Kỳ vọng</b> · '+esc(d.plan.expectation)+'</p><p><b>Bằng chứng '+esc(d.plan.evidence)+'</b> · '+metricsLine(d.evidence)+'</p>'+
+      batchEvidence(d)+options+(outcome?'<p><b>Biến thể cùng họ được đo tiếp</b> · '+outcome+'</p>':'')+'</article>';
   }).join("");
   let final="";
   if(s.selected){

@@ -23,8 +23,14 @@ class QuietHandler(studio_web.Handler):
 
 def fixture_response(client, messages, temperature=None, response_schema=None):
     fields = response_schema['properties']
+    feedback = json.loads(messages[-1]['content'])['feedback']
+    check = feedback['previous_check']
     plan = dict(choice=fields['choice']['enum'][0], evidence=fields['evidence']['enum'][0],
-                reason='Offline transport fixture', expectation='Offline fixture')
+                reason='Offline transport fixture', expectation='Offline fixture',
+                previous_result=check['status'] if check else 'no_prior_plan')
+    if 'choice_role' in fields:
+        plan.update(choice_role='leader' if plan['choice'] in feedback['leader_ids'] else 'alternative',
+                    expected_min_score=.90)
     return SimpleNamespace(text=json.dumps(plan))
 
 
@@ -66,6 +72,11 @@ def check(url):
         for event in decisions:
             assert event['plan']['choice'] in event['choices']
             assert event['measurements'][event['plan']['evidence']] == event['evidence']
+            if event['stage'] == 'search':
+                assert event['outcome']['status'] in ('met', 'missed')
+        if decisions:
+            assert decisions[1]['feedback']['previous_check'] == decisions[0]['outcome']
+            assert decisions[2]['feedback']['previous_check'] == decisions[1]['outcome']
         rows.append(dict(stop_code=code, status=status, history=history['status'], trials=count,
                          cv=state['selected']['values']['accuracy'], test=state['test']['accuracy'],
                          test_rows=state['test_rows'], api_usd=state['charged'],

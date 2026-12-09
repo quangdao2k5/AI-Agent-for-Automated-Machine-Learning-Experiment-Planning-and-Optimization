@@ -1,0 +1,78 @@
+{
+  "model": "gpt-5-mini-2025-08-07",
+  "request_sha256": "29d21572039d9b583315bae97ababe1e5b59a3484ba3eef0db0cda0ad6d5d405",
+  "evidence": {
+    "case": "ai4i_137",
+    "group": "maximize__structured",
+    "session_cap_usd": 0.066,
+    "archive_directory": "artifacts/feedback_full_session/sessions/ai4i_137/feedback",
+    "decision_sha256": {
+      "search_after_8": "ee9c1275cd37888a8911c941d5043f1fad2af5ff5421c370fa6de3d8bdb15e6b",
+      "search_after_16": "843227b424a3b35cf9f8191e152af3b70ffa64df6d4db3212eecbf2985457d75"
+    },
+    "forecast_excerpt": "expect a new variant to achieve mean macro-F1 ≥ 0.725",
+    "original_turn16_choice": "decision_tree_0",
+    "original_choice_cv": 0.7157629999999999,
+    "feedback": {
+      "through_trial": 16,
+      "metric": "macro_f1",
+      "leader": {
+        "id": "random_forest_2",
+        "family": "random_forest",
+        "values": {
+          "macro_f1": 0.7483664999999999
+        },
+        "meets_secondary": true
+      },
+      "leader_ids": [
+        "random_forest_2"
+      ],
+      "batch_best": {
+        "id": "random_forest_2",
+        "family": "random_forest",
+        "values": {
+          "macro_f1": 0.7483664999999999
+        },
+        "meets_secondary": true
+      },
+      "previous_check": {
+        "after_trial": 8,
+        "anchor": "decision_tree_0",
+        "family": "decision_tree",
+        "metric": "macro_f1",
+        "operator": ">=",
+        "expected_min_score": 0.725,
+        "tested_variants": [
+          "decision_tree_1",
+          "decision_tree_2"
+        ],
+        "best_variant": {
+          "id": "decision_tree_1",
+          "family": "decision_tree",
+          "values": {
+            "macro_f1": 0.6963585
+          },
+          "meets_secondary": true
+        },
+        "measured": 8,
+        "planned": 8,
+        "status": "missed"
+      }
+    }
+  },
+  "decision": {
+    "choice": "random_forest_2",
+    "evidence": "random_forest_2",
+    "reason": "random_forest_2 hiện dẫn đầu với macro_f1=0.74837 (batch_best và leader_ids). Family random_forest có biên độ cải thiện thực tế và đã vượt rõ decision_tree; vì previous_check của decision_tree bị missed (không đạt ngưỡng 0.725) nên hợp lý chuyển hướng sang family đang dẫn đầu để thử biến thể cùng họ.",
+    "expectation": "Kỳ vọng ít nhất một biến thể mới cùng họ random_forest trong nhóm tới đạt hoặc vượt macro_f1 >= 0.74 và vẫn thỏa điều kiện phụ (nếu có). Cơ sở: anchor random_forest_2 đã đạt 0.748; sự khác biệt so với các random_forest khác (random_forest_0 0.696, random_forest_1 0.569) cho thấy một thiết lập mạnh có thể tồn tại trong họ này, và tiếp tục khám phá biến thể gần anchor có khả năng giữ hiệu năng cao trên CV lặp lại.",
+    "previous_result": "missed",
+    "choice_role": "leader",
+    "expected_min_score": 0.74
+  },
+  "accounting": {
+    "cap": 0.005,
+    "usage": 0.001399,
+    "charged": 0.001399,
+    "calls": 1
+  }
+}

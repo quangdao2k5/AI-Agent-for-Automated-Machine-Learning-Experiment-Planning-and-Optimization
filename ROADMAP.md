@@ -702,4 +702,8 @@ Sao chép mẫu này mỗi cuối tuần. Liên kết đến file, kết quả h
 - [x] Đối chiếu mã, kết quả nghiên cứu và luồng Studio, chạy toàn bộ kiểm thử, dọn cache Python và cập nhật hướng dẫn hiện hành. [Báo cáo 075](reports/075-repository-and-evidence-review.md)
 - [x] Xử lý test phụ thuộc thứ tự, cài mới bộ phụ thuộc Studio và đối chiếu trạng thái qua HTTP trên CSV Iris. 437/437 test đạt. [Báo cáo 076](reports/076-studio-reliability-and-recovery.md)
 - [x] Chấm toàn bộ đề xuất tìm kiếm có phản hồi trong log 070. Có 17 phiếu, một lần gọi lỗi trước khi có đề xuất. [Báo cáo 077](reports/077-feedback-decision-review.md)
-- [ ] Kiểm tra khả năng đọc đúng cấu hình dẫn đầu và kết quả của kế hoạch trước. Sau đó khóa danh sách hành động, cách chọn ngưỡng và dữ liệu đánh giá trước khi so lại năm phương pháp.
+
+### 09/12/2026 — kiểm chứng quyết định sau feedback
+
+- [x] Bổ sung xếp hạng CV, dự báo định lượng và đối chiếu theo họ mô hình trong Studio. Phát lại hai ca sai ở lượt 16 bằng GPT-5 mini. Cả hai quyết định nhận diện đúng cấu hình dẫn đầu và kết quả của kỳ vọng trước. [Báo cáo 078](reports/078-studio-verified-feedback.md)
+- [ ] Khóa danh sách hành động, cách chọn ngưỡng, dữ liệu mới và tiêu chí đánh giá trước khi so lại năm phương pháp.

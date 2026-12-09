@@ -80,8 +80,9 @@ class StudioSessionStatus(unittest.TestCase):
                 self.assertEqual(s['activity'], s['stop'])
 
     def test_normal_endings_and_decision_evidence(self):
-        def advisor(folder, state, choices, facts, purpose):
-            return dict(choice=choices[0], evidence=next(iter(facts)), reason='fixture', expectation='fixture')
+        def advisor(folder, state, messages, schema, feedback):
+            from scripts.check_studio_http import fixture_response
+            return json.loads(fixture_response(None, messages, response_schema=schema).text)
         for mode, target, code, length in [('target', .75, 'target_met', 1), ('target', .95, 'target_unmet', 24),
                                            ('maximize', None, 'search_complete', 24)]:
             with self.subTest(code=code):

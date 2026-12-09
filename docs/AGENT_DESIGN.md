@@ -4,6 +4,8 @@
 
 Python đo các cấu hình ML và ghi kết quả trên tập phát triển. Trong một phiên đủ 24 cấu hình, GPT chọn cấu hình làm mốc sau lượt 8 và 16 dựa trên các số đo đã có. Python phân bổ lượt thử biến thể. Ở cuối phiên, GPT chọn ngưỡng phân loại trong danh sách do Python lọc. Hệ thống lưu đề xuất và số đo đi kèm, khóa cấu hình cùng ngưỡng rồi mới đánh giá trên tập test. Phiên đạt mục tiêu sớm có thể kết thúc ngay sau Logistic Regression. [Bộ chạy Studio](../scripts/studio_engine.py) · [Kết quả kiểm tra web](../reports/073-interactive-ml-studio.md)
 
+Sau mỗi nhóm cấu hình, Python xác định cấu hình dẫn đầu toàn phiên, cấu hình tốt nhất vừa đo và kết quả của kỳ vọng trước. Ví dụ, nếu GPT dự báo một biến thể Decision Tree đạt macro-F1 ≥ 0,725 thì chỉ các biến thể Decision Tree mới thử trong nhóm kế tiếp được dùng để kiểm tra dự báo. Điểm Random Forest vẫn được dùng để chọn hướng tiếp theo. Trước khi chạy tiếp, Studio kiểm tra xem GPT có nhận định đúng thứ hạng của phương án đã chọn và kết quả của kỳ vọng trước hay không. Người dùng có thể mở lại quyết định cùng số đo trong lịch sử phiên. [Mã đối chiếu](../scripts/studio_feedback.py) · [Hai quyết định đã kiểm tra](../reports/078-studio-verified-feedback.md)
+
 Thiết kế dưới đây mô tả phiên bản tuần 2–5 dùng để xây registry và vòng lặp ban đầu. Đối chứng hai nhánh ở tuần 10 có giao thức chấm điểm riêng. [Giao thức và kết quả đối chứng](../reports/070-feedback-full-session-validation.md)
 
 ## Thiết kế ban đầu

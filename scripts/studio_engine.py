@@ -14,6 +14,7 @@ from scripts.grounded_groups import data_profile
 from scripts.grounded_runtime.budget import spend
 from scripts.run_budget_calibration import read_rows
 from scripts.selection_v2.client import RequestBudgetClient
+from scripts.studio_feedback import decision_request, ranking, summarize_batch, validate_plan
 from src.data_manager import create_splits, validate_cv_folds
 from src.llm.integrity import decode_config
 from src.proposer import ProposerBudgetExhausted
@@ -95,13 +96,6 @@ def metrics(y, predictions, cutoff):
                 precision=ratio(tp, tp+fp), accuracy=(tp+tn)/len(actual), TP=tp, FP=fp, FN=fn, TN=tn)
 
 
-def ranking(m, g):
-    side = g['secondary']
-    if side and m[side] < g['minimum']:
-        return (0, m[side], m[g['metric']])
-    return (1, m[g['metric']], m[side] if side else 0.)
-
-
 def group_key(profile, g, baseline):
     kind = 'maximize'
     if g['mode'] == 'target':
@@ -132,24 +126,20 @@ def choose_point(points, g):
     return max(points, key=lambda p:(ranking(p['values'], g), -abs(p['cutoff']-.5)))
 
 
-def advise(folder, state, choices, facts, purpose):
-    """Only candidate IDs and measured aggregate scores go to the provider."""
+def advise(folder, state, prompt, schema, feedback):
+    """Submit aggregate CV evidence and the previous plan; verify the new decision."""
     cap = state['cap']
     config = dict(model=POLICY['model'], max_output_tokens=700, stage_cap_usd=cap, shared_cap_usd=cap,
                   max_stage_api_attempts=3, prior_ledgers=[], api_timeout_seconds=60)
     ledger = folder/'ledger.jsonl'
     client = RequestBudgetClient(ROOT, config, ledger, folder.name, profile=POLICY['input_profile'], case_cap=cap)
-    fields = {'choice': {'type':'string','enum':choices}, 'evidence': {'type':'string','enum':list(facts)},
-              'reason': {'type':'string'}, 'expectation': {'type':'string'}}
-    schema = dict(type='object', properties=fields, required=list(fields), additionalProperties=False)
-    prompt = [{'role':'system','content':'Bạn điều phối thực nghiệm ML. Trả lời bằng tiếng Việt. Chọn một lựa chọn hợp lệ, dẫn ID số đo CV liên quan, giải thích ngắn và nêu kỳ vọng có thể kiểm tra. Tuân thủ chỉ số và điều kiện phụ. Không suy ra kết quả test.'},
-              {'role':'user','content':json.dumps(dict(task=purpose, objective=state['goal'], measurements=facts,
-                    previous=state['decisions'][-1]['plan'] if state['decisions'] else None),ensure_ascii=False)}]
     try:
         raw = json.loads(client.chat(prompt,response_schema=schema).text)
-        if raw['choice'] not in choices or raw['evidence'] not in facts or not all(isinstance(raw.get(k),str) and raw[k].strip() for k in fields):
-            raise ValueError('Invalid decision')
-        return raw
+        try:
+            return validate_plan(raw, schema, feedback)
+        except ValueError as exc:
+            write_json_atomic(folder/'rejected_decision.json', dict(plan=raw, error=str(exc), feedback=feedback))
+            raise
     finally:
         rows = read_rows(ledger)
         state.update(usage=float(spend(rows, False)), charged=float(spend(rows)), calls=len(rows))
@@ -171,11 +161,14 @@ def optimize(prepared, folder, state):
         write_json_atomic(folder/'state.json', state)
     def hit(point):
         return g['mode']=='target' and ranking(point['values'],g)[0] and point['values'][g['metric']] >= g['target']
-    def decision(purpose, choices, facts):
+    previous_search = None
+    def decision(stage, purpose, choices, facts, feedback):
+        prompt, schema = decision_request(g, stage, choices, facts, feedback,
+            previous_search['plan'] if previous_search else None, purpose)
         state.update(activity=purpose)
         save()
         try:
-            plan = advise(folder,state,choices,facts,purpose)
+            plan = advise(folder,state,prompt,schema,feedback)
         except ProposerBudgetExhausted:
             state['stop_code'] = 'budget_exhausted'
             state['stop'] = 'Dừng trước lần gọi vượt trần API.'
@@ -184,7 +177,7 @@ def optimize(prepared, folder, state):
             state['stop_code'] = 'proposal_error'
             state['stop'] = f'Dừng gọi GPT ({type(exc).__name__}). Giữ kết quả CV đã đo.'
             return None
-        state['decisions'].append(dict(after=len(measured), purpose=purpose, plan=plan,
+        state['decisions'].append(dict(after=len(measured), stage=stage, purpose=purpose, plan=plan, feedback=feedback,
                                        choices=list(choices), measurements=facts, evidence=facts[plan['evidence']]))
         save()
         return plan
@@ -216,6 +209,10 @@ def optimize(prepared, folder, state):
                 state['stop_code'] = 'target_met'
                 state['stop'] = 'Đạt mục tiêu và các điều kiện trên CV.'
                 break
+        feedback = summarize_batch(state['trials'], g, previous_search)
+        if previous_search:
+            previous_search['outcome'] = feedback['previous_check']
+            save()
         if state.get('stop') or len(measured)>=24:
             break
         remaining = [a for a in catalogue if a['id'] not in measured]
@@ -224,7 +221,7 @@ def optimize(prepared, folder, state):
         if not eligible:
             break
         facts = {k:{'cutoff':p['cutoff'],**p['values']} for k,p in measured.items()}
-        plan = decision('Chọn cấu hình làm mốc để thử biến thể trong nhóm kế tiếp',eligible,facts)
+        plan = decision('search','Chọn cấu hình làm mốc để thử biến thể trong nhóm kế tiếp',eligible,facts,feedback)
         if plan is None:
             break
         ordered = sorted(eligible, key=lambda k:ranking(measured[k]['values'],g), reverse=True)
@@ -238,13 +235,17 @@ def optimize(prepared, folder, state):
             if len(batch)>=8:
                 break
         batch = batch[:8]
+        previous_search = state['decisions'][-1]
+        previous_search['planned_ids'] = [action['id'] for action in batch]
+        save()
     best = max(measured,key=lambda k:ranking(measured[k]['values'],g))
     chosen = measured[best]
     if not state.get('stop'):
         feasible = ranking(chosen['values'],g)[0]
         options = {str(p['cutoff']):p for p in curves[best] if ranking(p['values'],g)[0]==feasible
                    and (feasible and p['values'][g['metric']]>=chosen['values'][g['metric']]-.002 or p==chosen)}
-        plan = decision('Chọn ngưỡng phân loại cho cấu hình đã chọn',list(options),{k:v['values'] for k,v in options.items()})
+        plan = decision('threshold','Chọn ngưỡng phân loại cho cấu hình đã chọn',list(options),
+                        {k:v['values'] for k,v in options.items()},feedback)
         if plan:
             chosen = options[plan['choice']]
         if 'stop_code' not in state:
