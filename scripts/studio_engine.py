@@ -126,6 +126,25 @@ def choose_point(points, g):
     return max(points, key=lambda p:(ranking(p['values'], g), -abs(p['cutoff']-.5)))
 
 
+def next_family_batch(candidates, remaining, anchor, ordered):
+    """Try the nominated family first, then interleave up to three other families."""
+    order = list(dict.fromkeys(candidates[k]['family'] for k in [anchor, *ordered]))
+    by_family = [[a for a in remaining if a['family'] == family] for family in order[:4]]
+    batch = []
+    for level in range(max(map(len, by_family), default=0)):
+        batch.extend(options[level] for options in by_family if level < len(options))
+        if len(batch) >= 8:
+            break
+    return batch[:8]
+
+
+def threshold_options(points, chosen, objective):
+    feasible = ranking(chosen['values'], objective)[0]
+    return {str(p['cutoff']): p for p in points if ranking(p['values'], objective)[0] == feasible
+            and (feasible and p['values'][objective['metric']] >= chosen['values'][objective['metric']] - .002
+                 or p == chosen)}
+
+
 def advise(folder, state, prompt, schema, feedback):
     """Submit aggregate CV evidence and the previous plan; verify the new decision."""
     cap = state['cap']
@@ -225,25 +244,14 @@ def optimize(prepared, folder, state):
         if plan is None:
             break
         ordered = sorted(eligible, key=lambda k:ranking(measured[k]['values'],g), reverse=True)
-        order = list(dict.fromkeys(candidates[k]['family'] for k in [plan['choice'],*ordered]))
-        batch = []
-        for level in range(len(remaining)):
-            for family in order[:4]:
-                options = [a for a in remaining if a['family']==family]
-                if level<len(options):
-                    batch.append(options[level])
-            if len(batch)>=8:
-                break
-        batch = batch[:8]
+        batch = next_family_batch(candidates, remaining, plan['choice'], ordered)
         previous_search = state['decisions'][-1]
         previous_search['planned_ids'] = [action['id'] for action in batch]
         save()
     best = max(measured,key=lambda k:ranking(measured[k]['values'],g))
     chosen = measured[best]
     if not state.get('stop'):
-        feasible = ranking(chosen['values'],g)[0]
-        options = {str(p['cutoff']):p for p in curves[best] if ranking(p['values'],g)[0]==feasible
-                   and (feasible and p['values'][g['metric']]>=chosen['values'][g['metric']]-.002 or p==chosen)}
+        options = threshold_options(curves[best], chosen, g)
         plan = decision('threshold','Chọn ngưỡng phân loại cho cấu hình đã chọn',list(options),
                         {k:v['values'] for k,v in options.items()},feedback)
         if plan:
