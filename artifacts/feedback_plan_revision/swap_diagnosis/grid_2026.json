@@ -1,0 +1,67 @@
+{
+  "case": "grid_2026",
+  "swaps": {
+    "blind": [
+      {
+        "added": "extra_knn_1",
+        "removed": "knn_3",
+        "cv_gain": -0.1019160101481682,
+        "validation_gain": -0.08017981287331954,
+        "validation_vs_winner": -0.15289000122840002
+      },
+      {
+        "added": "extra_hist_gradient_boosting_1",
+        "removed": "gaussian_nb_1",
+        "cv_gain": 0.08327090020523942,
+        "validation_gain": 0.06491512632206309,
+        "validation_vs_winner": -0.010392202389878591
+      }
+    ],
+    "feedback": [
+      {
+        "added": "extra_svc_1",
+        "removed": "svc_2",
+        "cv_gain": -0.04445327283975953,
+        "validation_gain": -0.38286139752656556,
+        "validation_vs_winner": -0.43683207215547415
+      }
+    ]
+  },
+  "scores": {
+    "svc_3": {
+      "cv": 0.9109670854723415,
+      "cutoff": 0.5,
+      "validation": 0.914891353493444
+    },
+    "extra_knn_1": {
+      "cv": 0.7176796059037223,
+      "cutoff": 0.5,
+      "validation": 0.762001352265044
+    },
+    "knn_3": {
+      "cv": 0.8195956160518905,
+      "cutoff": 0.55,
+      "validation": 0.8421811651383635
+    },
+    "extra_hist_gradient_boosting_1": {
+      "cv": 0.8944876313536693,
+      "cutoff": 0.5,
+      "validation": 0.9044991511035654
+    },
+    "gaussian_nb_1": {
+      "cv": 0.8112167311484298,
+      "cutoff": 0.55,
+      "validation": 0.8395840247815023
+    },
+    "extra_svc_1": {
+      "cv": 0.7935747122111464,
+      "cutoff": 0.6,
+      "validation": 0.4780592813379698
+    },
+    "svc_2": {
+      "cv": 0.8380279850509059,
+      "cutoff": 0.6,
+      "validation": 0.8609206788645354
+    }
+  }
+}

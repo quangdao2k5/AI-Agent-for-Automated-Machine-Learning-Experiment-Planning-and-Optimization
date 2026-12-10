@@ -710,3 +710,9 @@ Sao chép mẫu này mỗi cuối tuần. Liên kết đến file, kết quả h
 - [ ] Chứng minh Agent có feedback vượt Agent ẩn feedback trên dữ liệu xác nhận độc lập, cùng điều kiện tìm kiếm và chọn ngưỡng. Bản 079 chưa đạt. Việc hoàn tất benchmark và kiểm tra tính đúng của giải thích ở trên chỉ ghi nhận các đầu việc tương ứng.
 - [x] Thử chọn tám cấu hình trực tiếp theo feedback và đối chứng luật có thăm dò. Trên phát triển, tăng 0,00043 so với nhánh ẩn và chỉ dương ở 1/3 bộ. Không đạt tiêu chí chuyển sang xác nhận. [Báo cáo 080](reports/080-direct-feedback-development.md)
 - [x] Đo thêm 16 cấu hình cho mỗi ca. Duyệt hết 56 ứng viên giúp CV tăng ở 4/9 ca nhưng validation giảm trung bình 0,00204 macro-F1. [Kết quả theo ca](artifacts/direct_feedback_development/registry_screen/results.json)
+
+### 10/12/2026 — đối chiếu việc sửa kế hoạch sau 16 lượt chung
+
+- [x] Khóa và chấm chín cặp trên validation phát triển. Có feedback thay bằng cấu hình tốt hơn ở 10/15 lần đổi, nhưng cấu hình cuối hòa 8 và thua 1. Đối chiếu từng lượt thay và đủ 27 điểm của ba phương án. [Báo cáo 081](reports/081-matched-feedback-plan-revision.md)
+- [x] Kiểm tra hai cấu hình có CV cao nhất trên hai nửa dữ liệu để riêng khi tìm kiếm. Có feedback hơn nhánh ẩn 0,00012 trên phát triển, 1 thắng, 7 hòa, 1 thua. [Kết quả](artifacts/feedback_plan_revision/selection_partition/results.json)
+- [ ] Trên dữ liệu phát triển khác, kiểm tra quy tắc dành một chỗ cho ứng viên Agent đề cử trước khi biết điểm, một chỗ cho cấu hình dẫn đầu CV. Chỉ xác nhận độc lập khi đạt tiêu chí phát triển.

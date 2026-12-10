@@ -1,0 +1,74 @@
+{
+  "case": "rice_2026",
+  "swaps": {
+    "blind": [
+      {
+        "added": "extra_random_forest_2",
+        "removed": "knn_1",
+        "cv_gain": -0.0012675762510493405,
+        "validation_gain": -0.010292936437440225,
+        "validation_vs_winner": -0.012552043224745901
+      },
+      {
+        "added": "extra_hist_gradient_boosting_1",
+        "removed": "gaussian_nb_2",
+        "cv_gain": 0.007941247553652886,
+        "validation_gain": -0.012461270613444597,
+        "validation_vs_winner": -0.005139499918894952
+      }
+    ],
+    "feedback": [
+      {
+        "added": "extra_hist_gradient_boosting_2",
+        "removed": "decision_tree_1",
+        "cv_gain": 0.013379125195072561,
+        "validation_gain": 0.022795662716763587,
+        "validation_vs_winner": -0.004931750881865593
+      },
+      {
+        "added": "extra_random_forest_2",
+        "removed": "gaussian_nb_2",
+        "cv_gain": 0.008539253115646628,
+        "validation_gain": -0.019873813919295547,
+        "validation_vs_winner": -0.012552043224745901
+      }
+    ]
+  },
+  "scores": {
+    "logistic_regression_1": {
+      "cv": 0.9328821868440377,
+      "cutoff": 0.5,
+      "validation": 0.9442628765422716
+    },
+    "extra_random_forest_2": {
+      "cv": 0.9228284853806336,
+      "cutoff": 0.5,
+      "validation": 0.9317108333175257
+    },
+    "knn_1": {
+      "cv": 0.9240960616316829,
+      "cutoff": 0.55,
+      "validation": 0.9420037697549659
+    },
+    "extra_hist_gradient_boosting_1": {
+      "cv": 0.9222304798186398,
+      "cutoff": 0.5,
+      "validation": 0.9391233766233766
+    },
+    "gaussian_nb_2": {
+      "cv": 0.9142892322649869,
+      "cutoff": 0.32,
+      "validation": 0.9515846472368212
+    },
+    "extra_hist_gradient_boosting_2": {
+      "cv": 0.9258218629548626,
+      "cutoff": 0.5,
+      "validation": 0.939331125660406
+    },
+    "decision_tree_1": {
+      "cv": 0.91244273775979,
+      "cutoff": 0.6,
+      "validation": 0.9165354629436424
+    }
+  }
+}

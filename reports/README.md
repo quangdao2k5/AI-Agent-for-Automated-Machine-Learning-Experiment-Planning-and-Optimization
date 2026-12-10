@@ -147,3 +147,4 @@ Cập nhật báo cáo [016](016-focused-demo-and-positioning.md): demo có chu�
 - [078 — Kiểm tra cách Agent dùng feedback trong Studio](078-studio-verified-feedback.md) đối chiếu hai quyết định cũ với số đo CV và đề xuất mới của GPT.
 - [079 — So sánh năm phương pháp trên ba bộ dữ liệu mới](079-five-methods-studio-holdout.md) trình bày 45 phiên, bảng test cùng quy tắc ngưỡng và lý do hai nhánh GPT có kết quả khác nhau.
 - [080 — Quyền chọn cấu hình và tác dụng của feedback](080-direct-feedback-development.md) kiểm tra 36 phiên phát triển, đo đủ 40 ứng viên và đối chứng bước chọn cuối.
+- [081 — Feedback khi sửa tám lượt cuối](081-matched-feedback-plan-revision.md) đối chiếu 18 quyết định GPT, 30 vị trí thay và kết quả cuối của chín cặp có cùng 16 lượt đầu.

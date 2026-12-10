@@ -1,0 +1,79 @@
+{
+  "case": "rice_137",
+  "swaps": {
+    "blind": [
+      {
+        "added": "extra_hist_gradient_boosting_1",
+        "removed": "svc_2",
+        "cv_gain": -0.007878908248976857,
+        "validation_gain": -0.010360502701415752,
+        "validation_vs_winner": -0.007863895126857257
+      },
+      {
+        "added": "extra_random_forest_1",
+        "removed": "knn_2",
+        "cv_gain": 0.004063323048782097,
+        "validation_gain": 0.00747364690025587,
+        "validation_vs_winner": 8.338526210249775e-05
+      }
+    ],
+    "feedback": [
+      {
+        "added": "extra_random_forest_1",
+        "removed": "extra_trees_2",
+        "cv_gain": 0.0006242587731959404,
+        "validation_gain": 0.00017046123285990866,
+        "validation_vs_winner": 8.338526210249775e-05
+      },
+      {
+        "added": "extra_hist_gradient_boosting_2",
+        "removed": "hist_gradient_boosting_2",
+        "cv_gain": 0.01164575372059784,
+        "validation_gain": 0.010382004218912888,
+        "validation_vs_winner": 0.002410969820321518
+      }
+    ]
+  },
+  "scores": {
+    "svc_0": {
+      "cv": 0.9334440572831125,
+      "cutoff": 0.5,
+      "validation": 0.9314716463936954
+    },
+    "extra_hist_gradient_boosting_1": {
+      "cv": 0.9208250852883069,
+      "cutoff": 0.5,
+      "validation": 0.9236077512668381
+    },
+    "svc_2": {
+      "cv": 0.9287039935372837,
+      "cutoff": 0.5,
+      "validation": 0.9339682539682539
+    },
+    "extra_random_forest_1": {
+      "cv": 0.9272189523986384,
+      "cutoff": 0.5,
+      "validation": 0.9315550316557979
+    },
+    "knn_2": {
+      "cv": 0.9231556293498563,
+      "cutoff": 0.55,
+      "validation": 0.924081384755542
+    },
+    "extra_trees_2": {
+      "cv": 0.9265946936254424,
+      "cutoff": 0.45,
+      "validation": 0.931384570422938
+    },
+    "extra_hist_gradient_boosting_2": {
+      "cv": 0.9247211972480734,
+      "cutoff": 0.45,
+      "validation": 0.9338826162140169
+    },
+    "hist_gradient_boosting_2": {
+      "cv": 0.9130754435274756,
+      "cutoff": 0.45,
+      "validation": 0.923500611995104
+    }
+  }
+}

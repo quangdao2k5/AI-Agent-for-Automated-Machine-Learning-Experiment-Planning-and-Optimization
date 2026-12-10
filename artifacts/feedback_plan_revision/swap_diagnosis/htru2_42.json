@@ -1,0 +1,57 @@
+{
+  "case": "htru2_42",
+  "swaps": {
+    "blind": [
+      {
+        "added": "extra_trees_1",
+        "removed": "logistic_regression_3",
+        "cv_gain": -0.0027429287660809543,
+        "validation_gain": -0.005006794647240964,
+        "validation_vs_winner": 0.00923295002240443
+      },
+      {
+        "added": "extra_hist_gradient_boosting_1",
+        "removed": "random_forest_3",
+        "cv_gain": -0.0031407992418603925,
+        "validation_gain": -0.01651391297167859,
+        "validation_vs_winner": -0.009490514950065254
+      }
+    ],
+    "feedback": [
+      {
+        "added": "extra_trees_1",
+        "removed": "random_forest_3",
+        "cv_gain": -0.00458428155700541,
+        "validation_gain": 0.002209552000791093,
+        "validation_vs_winner": 0.00923295002240443
+      }
+    ]
+  },
+  "scores": {
+    "svc_0": {
+      "cv": 0.9496654956120846,
+      "cutoff": 0.4,
+      "validation": 0.9104070371199935
+    },
+    "extra_trees_1": {
+      "cv": 0.9418339098483278,
+      "cutoff": 0.28,
+      "validation": 0.9196399871423979
+    },
+    "logistic_regression_3": {
+      "cv": 0.9445768386144088,
+      "cutoff": 0.45,
+      "validation": 0.9246467817896389
+    },
+    "extra_hist_gradient_boosting_1": {
+      "cv": 0.9432773921634728,
+      "cutoff": 0.65,
+      "validation": 0.9009165221699282
+    },
+    "random_forest_3": {
+      "cv": 0.9464181914053332,
+      "cutoff": 0.55,
+      "validation": 0.9174304351416068
+    }
+  }
+}

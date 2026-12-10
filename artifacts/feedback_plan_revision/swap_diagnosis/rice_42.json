@@ -1,0 +1,49 @@
+{
+  "case": "rice_42",
+  "swaps": {
+    "blind": [],
+    "feedback": [
+      {
+        "added": "extra_random_forest_1",
+        "removed": "decision_tree_2",
+        "cv_gain": 0.012744435402645915,
+        "validation_gain": 0.02212958818414612,
+        "validation_vs_winner": -0.015568950123723724
+      },
+      {
+        "added": "extra_hist_gradient_boosting_2",
+        "removed": "extra_trees_2",
+        "cv_gain": -0.011118584982370061,
+        "validation_gain": -0.03315727712180705,
+        "validation_vs_winner": -0.04565746753246758
+      }
+    ]
+  },
+  "scores": {
+    "logistic_regression_1": {
+      "cv": 0.926926684620288,
+      "cutoff": 0.5,
+      "validation": 0.9492694805194806
+    },
+    "extra_random_forest_1": {
+      "cv": 0.92261384661714,
+      "cutoff": 0.4,
+      "validation": 0.9337005303957568
+    },
+    "decision_tree_2": {
+      "cv": 0.909869411214494,
+      "cutoff": 0.6,
+      "validation": 0.9115709422116107
+    },
+    "extra_hist_gradient_boosting_2": {
+      "cv": 0.9097363759409661,
+      "cutoff": 0.28,
+      "validation": 0.903612012987013
+    },
+    "extra_trees_2": {
+      "cv": 0.9208549609233362,
+      "cutoff": 0.5,
+      "validation": 0.93676929010882
+    }
+  }
+}

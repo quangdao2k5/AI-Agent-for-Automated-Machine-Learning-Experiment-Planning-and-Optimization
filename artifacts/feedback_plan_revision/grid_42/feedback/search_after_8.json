@@ -1,0 +1,150 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are revising the final 8 trials of a 24-trial tabular ML search for maximum macro-F1. Keep the proposed batch or replace at most two entries. Each replacement uses one unique new ID. Preserve broad exploration if evidence is weak. When scores are provided, examine repeat variability, class errors and consistency within families. Change a slot only if another configuration has a credible advantage over that slot. Earlier scores are development CV. Unknown configurations have no measured score. When scores are hidden, base your changes or decision to keep on data shape and hyperparameters. Cite one completed ID, copy its displayed macro_f1 if available, otherwise return null. Explain the decision in one or two sentences. An empty changes list keeps the plan."
+    },
+    {
+      "role": "user",
+      "content": "{\"data\":{\"train_rows\":1600,\"n_features\":11,\"minority_fraction\":0.373125,\"missing_fraction\":0.0,\"has_categorical\":false},\"completed\":[\"initial_lr\",\"decision_tree_0\",\"random_forest_0\",\"extra_trees_0\",\"hist_gradient_boosting_0\",\"svc_0\",\"knn_0\",\"gaussian_nb_0\",\"logistic_regression_2\",\"logistic_regression_3\",\"logistic_regression_4\",\"decision_tree_4\",\"random_forest_4\",\"hist_gradient_boosting_4\",\"svc_2\",\"knn_2\"],\"proposed_final_eight\":[\"logistic_regression_1\",\"decision_tree_1\",\"random_forest_2\",\"extra_trees_3\",\"hist_gradient_boosting_1\",\"svc_3\",\"knn_3\",\"gaussian_nb_1\"],\"configs\":{\"initial_lr\":{\"model_id\":\"logistic_regression\",\"hyperparameters\":{\"C\":1.0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"decision_tree_0\":{\"model_id\":\"decision_tree\",\"hyperparameters\":{\"max_depth\":null,\"min_samples_leaf\":1},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"random_forest_0\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":1,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"extra_trees_0\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":1,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"hist_gradient_boosting_0\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.1,\"max_iter\":100,\"max_leaf_nodes\":31,\"l2_regularization\":0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"svc_0\":{\"model_id\":\"svc\",\"hyperparameters\":{\"C\":1.0,\"gamma\":\"scale\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"knn_0\":{\"model_id\":\"knn\",\"hyperparameters\":{\"n_neighbors\":5,\"weights\":\"uniform\",\"p\":2},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"gaussian_nb_0\":{\"model_id\":\"gaussian_nb\",\"hyperparameters\":{\"var_smoothing\":1e-09},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"logistic_regression_1\":{\"model_id\":\"logistic_regression\",\"hyperparameters\":{\"C\":0.05},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"decision_tree_1\":{\"model_id\":\"decision_tree\",\"hyperparameters\":{\"max_depth\":5,\"min_samples_leaf\":1},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"random_forest_1\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":5,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"extra_trees_1\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":5,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"hist_gradient_boosting_1\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.1,\"max_iter\":100,\"max_leaf_nodes\":31,\"l2_regularization\":1},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"svc_1\":{\"model_id\":\"svc\",\"hyperparameters\":{\"C\":10.0,\"gamma\":\"scale\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"knn_1\":{\"model_id\":\"knn\",\"hyperparameters\":{\"n_neighbors\":11,\"weights\":\"uniform\",\"p\":2},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"gaussian_nb_1\":{\"model_id\":\"gaussian_nb\",\"hyperparameters\":{\"var_smoothing\":1e-07},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"logistic_regression_2\":{\"model_id\":\"logistic_regression\",\"hyperparameters\":{\"C\":0.2},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"},\"decision_tree_2\":{\"model_id\":\"decision_tree\",\"hyperparameters\":{\"max_depth\":null,\"min_samples_leaf\":10},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"random_forest_2\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":10,\"min_samples_leaf\":1,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"},\"extra_trees_2\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":10,\"min_samples_leaf\":1,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"},\"hist_gradient_boosting_2\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.1,\"max_iter\":100,\"max_leaf_nodes\":15,\"l2_regularization\":0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"svc_2\":{\"model_id\":\"svc\",\"hyperparameters\":{\"C\":0.1,\"gamma\":\"scale\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"knn_2\":{\"model_id\":\"knn\",\"hyperparameters\":{\"n_neighbors\":21,\"weights\":\"distance\",\"p\":2},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"gaussian_nb_2\":{\"model_id\":\"gaussian_nb\",\"hyperparameters\":{\"var_smoothing\":1e-11},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"logistic_regression_3\":{\"model_id\":\"logistic_regression\",\"hyperparameters\":{\"C\":5.0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"decision_tree_3\":{\"model_id\":\"decision_tree\",\"hyperparameters\":{\"max_depth\":10,\"min_samples_leaf\":1},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"},\"random_forest_3\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":1,\"max_features\":1.0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"extra_trees_3\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":1,\"max_features\":1.0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"hist_gradient_boosting_3\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.1,\"max_iter\":100,\"max_leaf_nodes\":15,\"l2_regularization\":0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"},\"svc_3\":{\"model_id\":\"svc\",\"hyperparameters\":{\"C\":10.0,\"gamma\":\"scale\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"},\"knn_3\":{\"model_id\":\"knn\",\"hyperparameters\":{\"n_neighbors\":11,\"weights\":\"uniform\",\"p\":1},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"gaussian_nb_3\":{\"model_id\":\"gaussian_nb\",\"hyperparameters\":{\"var_smoothing\":1e-08},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"logistic_regression_4\":{\"model_id\":\"logistic_regression\",\"hyperparameters\":{\"C\":0.02},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"},\"decision_tree_4\":{\"model_id\":\"decision_tree\",\"hyperparameters\":{\"max_depth\":3,\"min_samples_leaf\":1},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"},\"random_forest_4\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":10,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"},\"extra_trees_4\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":10,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"},\"hist_gradient_boosting_4\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.05,\"max_iter\":200,\"max_leaf_nodes\":31,\"l2_regularization\":0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"svc_4\":{\"model_id\":\"svc\",\"hyperparameters\":{\"C\":1.0,\"gamma\":0.01},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"},\"knn_4\":{\"model_id\":\"knn\",\"hyperparameters\":{\"n_neighbors\":31,\"weights\":\"uniform\",\"p\":2},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"gaussian_nb_4\":{\"model_id\":\"gaussian_nb\",\"hyperparameters\":{\"var_smoothing\":1e-06},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"extra_hist_gradient_boosting_1\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.232911443682922,\"max_iter\":100,\"max_leaf_nodes\":15,\"l2_regularization\":0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"robust\"},\"class_weight\":null},\"extra_hist_gradient_boosting_2\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.19870374742487684,\"max_iter\":100,\"max_leaf_nodes\":31,\"l2_regularization\":0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"none\"},\"class_weight\":\"balanced\"},\"extra_random_forest_1\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":400,\"max_depth\":5,\"min_samples_leaf\":10,\"max_features\":\"log2\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"robust\"},\"class_weight\":\"balanced\"},\"extra_decision_tree_1\":{\"model_id\":\"decision_tree\",\"hyperparameters\":{\"max_depth\":10,\"min_samples_leaf\":2},\"preprocessing\":{\"numeric_imputation\":\"mean\",\"numeric_scaling\":\"none\"},\"class_weight\":null},\"extra_knn_1\":{\"model_id\":\"knn\",\"hyperparameters\":{\"n_neighbors\":11,\"weights\":\"distance\",\"p\":2},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"extra_svc_1\":{\"model_id\":\"svc\",\"hyperparameters\":{\"C\":6.875026574136562,\"gamma\":\"auto\"},\"preprocessing\":{\"numeric_imputation\":\"mean\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"extra_gaussian_nb_1\":{\"model_id\":\"gaussian_nb\",\"hyperparameters\":{\"var_smoothing\":4.6032279975377036e-07},\"preprocessing\":{\"numeric_imputation\":\"mean\",\"numeric_scaling\":\"robust\"},\"class_weight\":null},\"extra_logistic_regression_1\":{\"model_id\":\"logistic_regression\",\"hyperparameters\":{\"C\":1.308966450533456},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"extra_decision_tree_2\":{\"model_id\":\"decision_tree\",\"hyperparameters\":{\"max_depth\":3,\"min_samples_leaf\":20},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"},\"extra_extra_trees_1\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":200,\"max_depth\":5,\"min_samples_leaf\":2,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"extra_logistic_regression_2\":{\"model_id\":\"logistic_regression\",\"hyperparameters\":{\"C\":0.0044782909628222015},\"preprocessing\":{\"numeric_imputation\":\"mean\",\"numeric_scaling\":\"none\"},\"class_weight\":null},\"extra_extra_trees_2\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":5,\"min_samples_leaf\":20,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null},\"extra_random_forest_2\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":200,\"max_depth\":10,\"min_samples_leaf\":5,\"max_features\":1.0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"none\"},\"class_weight\":null},\"extra_knn_2\":{\"model_id\":\"knn\",\"hyperparameters\":{\"n_neighbors\":3,\"weights\":\"distance\",\"p\":2},\"preprocessing\":{\"numeric_imputation\":\"mean\",\"numeric_scaling\":\"robust\"},\"class_weight\":null},\"extra_gaussian_nb_2\":{\"model_id\":\"gaussian_nb\",\"hyperparameters\":{\"var_smoothing\":3.721018398955668e-12},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"robust\"},\"class_weight\":null},\"extra_svc_2\":{\"model_id\":\"svc\",\"hyperparameters\":{\"C\":2.280100138094425,\"gamma\":\"scale\"},\"preprocessing\":{\"numeric_imputation\":\"mean\",\"numeric_scaling\":\"robust\"},\"class_weight\":\"balanced\"}},\"results\":{\"initial_lr\":{\"macro_f1\":0.787381,\"cutoff\":0.55,\"recall_positive\":0.8342,\"recall_negative\":0.7432,\"repeat_macro_f1\":[0.7831,0.79214,0.78691]},\"decision_tree_0\":{\"macro_f1\":0.768228,\"cutoff\":0.5,\"recall_positive\":0.8315,\"recall_negative\":0.7035,\"repeat_macro_f1\":[0.77377,0.77382,0.7571]},\"random_forest_0\":{\"macro_f1\":0.864765,\"cutoff\":0.55,\"recall_positive\":0.9,\"recall_negative\":0.8291,\"repeat_macro_f1\":[0.87094,0.86425,0.8591]},\"extra_trees_0\":{\"macro_f1\":0.874447,\"cutoff\":0.55,\"recall_positive\":0.9246,\"recall_negative\":0.8157,\"repeat_macro_f1\":[0.86811,0.88307,0.87216]},\"hist_gradient_boosting_0\":{\"macro_f1\":0.875708,\"cutoff\":0.65,\"recall_positive\":0.902,\"recall_negative\":0.852,\"repeat_macro_f1\":[0.87695,0.87914,0.87103]},\"svc_0\":{\"macro_f1\":0.881934,\"cutoff\":0.55,\"recall_positive\":0.8877,\"recall_negative\":0.8883,\"repeat_macro_f1\":[0.87726,0.88683,0.88171]},\"knn_0\":{\"macro_f1\":0.793429,\"cutoff\":0.65,\"recall_positive\":0.7677,\"recall_negative\":0.8515,\"repeat_macro_f1\":[0.79037,0.79809,0.79183]},\"gaussian_nb_0\":{\"macro_f1\":0.809225,\"cutoff\":0.55,\"recall_positive\":0.8754,\"recall_negative\":0.7365,\"repeat_macro_f1\":[0.81325,0.80961,0.80481]},\"logistic_regression_2\":{\"macro_f1\":0.788076,\"cutoff\":0.45,\"recall_positive\":0.8199,\"recall_negative\":0.7644,\"repeat_macro_f1\":[0.78487,0.791,0.78836]},\"logistic_regression_3\":{\"macro_f1\":0.787183,\"cutoff\":0.55,\"recall_positive\":0.8338,\"recall_negative\":0.7432,\"repeat_macro_f1\":[0.7825,0.79214,0.78691]},\"logistic_regression_4\":{\"macro_f1\":0.787014,\"cutoff\":0.45,\"recall_positive\":0.8315,\"recall_negative\":0.746,\"repeat_macro_f1\":[0.78205,0.78943,0.78956]},\"decision_tree_4\":{\"macro_f1\":0.680113,\"cutoff\":0.45,\"recall_positive\":0.792,\"recall_negative\":0.5628,\"repeat_macro_f1\":[0.67585,0.69253,0.67196]},\"random_forest_4\":{\"macro_f1\":0.85864,\"cutoff\":0.45,\"recall_positive\":0.9222,\"recall_negative\":0.7828,\"repeat_macro_f1\":[0.85652,0.87065,0.84875]},\"hist_gradient_boosting_4\":{\"macro_f1\":0.876814,\"cutoff\":0.6,\"recall_positive\":0.9143,\"recall_negative\":0.8364,\"repeat_macro_f1\":[0.88249,0.87621,0.87175]},\"svc_2\":{\"macro_f1\":0.835065,\"cutoff\":0.6,\"recall_positive\":0.8438,\"recall_negative\":0.8409,\"repeat_macro_f1\":[0.83378,0.83968,0.83173]},\"knn_2\":{\"macro_f1\":0.831822,\"cutoff\":0.65,\"recall_positive\":0.8435,\"recall_negative\":0.8336,\"repeat_macro_f1\":[0.83247,0.83529,0.82771]}}}"
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "properties": {
+      "changes": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "remove": {
+              "type": "string",
+              "enum": [
+                "logistic_regression_1",
+                "decision_tree_1",
+                "random_forest_2",
+                "extra_trees_3",
+                "hist_gradient_boosting_1",
+                "svc_3",
+                "knn_3",
+                "gaussian_nb_1"
+              ]
+            },
+            "add": {
+              "type": "string",
+              "enum": [
+                "random_forest_1",
+                "extra_trees_1",
+                "svc_1",
+                "knn_1",
+                "decision_tree_2",
+                "extra_trees_2",
+                "hist_gradient_boosting_2",
+                "gaussian_nb_2",
+                "decision_tree_3",
+                "random_forest_3",
+                "hist_gradient_boosting_3",
+                "gaussian_nb_3",
+                "extra_trees_4",
+                "svc_4",
+                "knn_4",
+                "gaussian_nb_4",
+                "extra_hist_gradient_boosting_1",
+                "extra_hist_gradient_boosting_2",
+                "extra_random_forest_1",
+                "extra_decision_tree_1",
+                "extra_knn_1",
+                "extra_svc_1",
+                "extra_gaussian_nb_1",
+                "extra_logistic_regression_1",
+                "extra_decision_tree_2",
+                "extra_extra_trees_1",
+                "extra_logistic_regression_2",
+                "extra_extra_trees_2",
+                "extra_random_forest_2",
+                "extra_knn_2",
+                "extra_gaussian_nb_2",
+                "extra_svc_2"
+              ]
+            }
+          },
+          "required": [
+            "remove",
+            "add"
+          ],
+          "additionalProperties": false
+        },
+        "maxItems": 2
+      },
+      "evidence_id": {
+        "type": "string",
+        "enum": [
+          "initial_lr",
+          "decision_tree_0",
+          "random_forest_0",
+          "extra_trees_0",
+          "hist_gradient_boosting_0",
+          "svc_0",
+          "knn_0",
+          "gaussian_nb_0",
+          "logistic_regression_2",
+          "logistic_regression_3",
+          "logistic_regression_4",
+          "decision_tree_4",
+          "random_forest_4",
+          "hist_gradient_boosting_4",
+          "svc_2",
+          "knn_2"
+        ]
+      },
+      "observed_macro_f1": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "explanation": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "changes",
+      "evidence_id",
+      "observed_macro_f1",
+      "explanation"
+    ],
+    "additionalProperties": false
+  },
+  "attempts": [
+    {
+      "raw": "{\n  \"changes\": [\n    {\n      \"remove\": \"logistic_regression_1\",\n      \"add\": \"extra_hist_gradient_boosting_1\"\n    },\n    {\n      \"remove\": \"decision_tree_1\",\n      \"add\": \"extra_random_forest_1\"\n    }\n  ],\n  \"evidence_id\": \"extra_trees_0\",\n  \"observed_macro_f1\": 0.874447,\n  \"explanation\": \"Extra-trees and gradient-boosting families have the strongest macro-F1 so far (extra_trees_0 = 0.874447), so I replace two weaker/less-promising single models (a small-C logistic and a shallow decision tree) with additional boosted/random-forest variants to better explore high-performing ensemble regions while preserving diversity.\"\n}",
+      "response_id": "chatcmpl-EtT1yEkBEtYrUNg3TPSyGTVbafCj3"
+    }
+  ],
+  "accepted": {
+    "changes": [
+      {
+        "remove": "logistic_regression_1",
+        "add": "extra_hist_gradient_boosting_1"
+      },
+      {
+        "remove": "decision_tree_1",
+        "add": "extra_random_forest_1"
+      }
+    ],
+    "evidence_id": "extra_trees_0",
+    "observed_macro_f1": 0.874447,
+    "explanation": "Extra-trees and gradient-boosting families have the strongest macro-F1 so far (extra_trees_0 = 0.874447), so I replace two weaker/less-promising single models (a small-C logistic and a shallow decision tree) with additional boosted/random-forest variants to better explore high-performing ensemble regions while preserving diversity."
+  },
+  "selected": [
+    "extra_hist_gradient_boosting_1",
+    "extra_random_forest_1",
+    "random_forest_2",
+    "extra_trees_3",
+    "hist_gradient_boosting_1",
+    "svc_3",
+    "knn_3",
+    "gaussian_nb_1"
+  ],
+  "ledger_sha256": "8996a9ff4f094dfe116fe6b54d3d6b9cc8a69d15e778b65d69df8198b5070978"
+}

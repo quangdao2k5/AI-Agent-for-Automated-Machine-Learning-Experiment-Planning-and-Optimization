@@ -4,6 +4,8 @@
 
 **Thử sửa sau benchmark.** Trên ba bộ phát triển khác, cho hai nhánh cùng quyền chọn trực tiếp tám cấu hình mỗi nhóm. GPT có feedback tăng 0,00043 macro-F1 so với GPT ẩn feedback và vượt ở 1/3 bộ. Bản thử dừng trước bước xác nhận độc lập theo tiêu chí đã khóa. [Đối chứng và chẩn đoán 080](../reports/080-direct-feedback-development.md)
 
+**10/12/2026.** Khi chia sẻ 16 lượt đầu và cho mỗi nhánh sửa tối đa hai lượt cuối, GPT có feedback đưa vào cấu hình tốt hơn cấu hình bị thay ở 10/15 lần. Chênh lệch điểm cuối trên validation là −0,00106 so với nhánh ẩn. [Kết quả và nguyên nhân 081](../reports/081-matched-feedback-plan-revision.md)
+
 ## Các đợt đánh giá trước
 
 > **04/12 — đối chứng hai nhánh sau 24 lượt:** Runner mới gắn bước chọn ngưỡng và chạy 18 phiên trên ba nguồn UCI mới. Macro-F1 test có feedback 0,834095, ẩn feedback 0,755722. Báo cáo trình bày thêm các phép đối chiếu dùng chung quy tắc ngưỡng. [Báo cáo 070](../reports/070-feedback-full-session-validation.md)
