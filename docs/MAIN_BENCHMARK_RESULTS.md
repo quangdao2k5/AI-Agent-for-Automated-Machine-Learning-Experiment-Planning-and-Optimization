@@ -6,6 +6,8 @@
 
 **10/12/2026.** Khi chia sẻ 16 lượt đầu và cho mỗi nhánh sửa tối đa hai lượt cuối, GPT có feedback đưa vào cấu hình tốt hơn cấu hình bị thay ở 10/15 lần. Chênh lệch điểm cuối trên validation là −0,00106 so với nhánh ẩn. [Kết quả và nguyên nhân 081](../reports/081-matched-feedback-plan-revision.md)
 
+**Đối chứng hai nhánh mới, 10/12/2026.** Phiên bản 082 đạt 0,79565 có feedback và 0,79043 ẩn feedback trên ba bộ UCI khác. Cả hai nhánh được đề cử một cấu hình vào vòng cuối. Đây là phép so sánh hai nhánh, bảng năm phương pháp thuộc phiên bản 079. [Bảng điểm và lý do](../reports/082-feedback-nominated-finalist.md)
+
 ## Các đợt đánh giá trước
 
 > **04/12 — đối chứng hai nhánh sau 24 lượt:** Runner mới gắn bước chọn ngưỡng và chạy 18 phiên trên ba nguồn UCI mới. Macro-F1 test có feedback 0,834095, ẩn feedback 0,755722. Báo cáo trình bày thêm các phép đối chiếu dùng chung quy tắc ngưỡng. [Báo cáo 070](../reports/070-feedback-full-session-validation.md)

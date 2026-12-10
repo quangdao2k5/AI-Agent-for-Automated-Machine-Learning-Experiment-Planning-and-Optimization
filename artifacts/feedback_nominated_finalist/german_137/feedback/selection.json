@@ -1,0 +1,130 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "random_forest_2",
+    "random_forest_contrast1",
+    "hist_gradient_boosting_4",
+    "logistic_regression_2",
+    "random_forest_4",
+    "extra_trees_3",
+    "hist_gradient_boosting_contrast2",
+    "logistic_regression_3",
+    "random_forest_3",
+    "random_forest_contrast2",
+    "svc_3",
+    "logistic_regression_contrast2",
+    "random_forest_1",
+    "extra_trees_1",
+    "hist_gradient_boosting_1",
+    "logistic_regression_1"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_2",
+          "random_forest_contrast1",
+          "hist_gradient_boosting_4",
+          "logistic_regression_2"
+        ],
+        "probe": "random_forest_2",
+        "cutoff": 0.4,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.715,
+        "previous_result": "none",
+        "reason": "Basis: random_forest_0 (cv macro_f1 0.719) — RF is the current leader so variants of RF and complementary strong linear/GB families are credible. I nominate random_forest_2 (max_depth=10, class_weight='balanced') as the probe because adding a modest depth cap plus balanced weights should raise positive-class recall without blowing up variance; I predict a minimum CV macro-F1 ≈ 0.715 and a plausible classification cutoff around 0.4. Evidence: repeated CV shows RF already best (0.695–0.75 repeats) and positives are under-recalled vs negatives, so class_weight + depth control is likely to improve macro-F1."
+      },
+      "measured_cv": 0.7188985304256953
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_4",
+          "extra_trees_3",
+          "hist_gradient_boosting_contrast2",
+          "logistic_regression_3"
+        ],
+        "probe": "random_forest_4",
+        "cutoff": 0.4,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.71,
+        "previous_result": "met",
+        "reason": "Basis: random_forest_0 (cv macro_f1 0.719) \u00021 repeats show RF as the leader but with lower positive recall (~0.63). I propose random_forest_4 (min_samples_leaf=10, class_weight='balanced') as the probe to trade some variance for higher positive-class recall and improved macro-F1; additional complementary trials explore a high-feature extra-trees variant (extra_trees_3, max_features=1.0) to reduce bias, a balanced small-leaf HGB variant (hist_gradient_boosting_contrast2) to boost minority recall, and a stronger unregularized logistic (logistic_regression_3, C=5.0) as a linear rival. I predict the probe will reach at least ~0.71 macro-F1 on CV with a plausible classification cutoff around 0.4. Evidence: RF repeats are best (0.696\u00030.750) with under-recall of positives, so balanced weights + larger leaf sizes should raise positive recall and overall macro-F1."
+      },
+      "measured_cv": 0.7133494059006203
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_3",
+          "random_forest_contrast2",
+          "svc_3",
+          "logistic_regression_contrast2"
+        ],
+        "probe": "random_forest_3",
+        "cutoff": 0.4,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.72,
+        "previous_result": "met",
+        "reason": "Basis: random_forest_0 (cv macro-F1 ~0.719, repeats 0.695–0.750) shows RF family is the current leader but with under-recall of positives; increasing per-tree feature access (random_forest_3: max_features=1.0) should reduce bias and capture more signal, improving positive recall and overall macro-F1. Complementary trials: random_forest_contrast2 (balanced, shallow) tests whether class_weight + constrained depth trades variance for recall; svc_3 (C=10, class_weight='balanced') is a strong-margin balanced linear/nonlinear rival; logistic_regression_contrast2 (class_weight='balanced') checks whether a balanced linear baseline can match recall gains. I predict the probe (random_forest_3) will achieve at least 0.72 macro-F1 on CV with a plausible classification cutoff around 0.4, based on prior RF performance and the observed benefit of higher positive recall when reweighting or increasing tree strength."
+      },
+      "measured_cv": 0.7164117024347839
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_1",
+          "extra_trees_1",
+          "hist_gradient_boosting_1",
+          "logistic_regression_1"
+        ],
+        "probe": "random_forest_1",
+        "cutoff": 0.4,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.72,
+        "previous_result": "missed",
+        "reason": "Evidence and plan: The random_forest family has been the CV leader (random_forest_0 macro-F1 ~0.719 with repeats 0.696-0.750) so we continue exploring RF variants but also probe nearby strong families. random_forest_1 (min_samples_leaf=5) is the probe: increasing leaf size should reduce variance and may improve generalization and positive-class recall stability compared with deep/fully grown trees (cite basis random_forest_0). Complementary trials: extra_trees_1 (min_samples_leaf=5) tests whether more randomness + same regularization reduces overfitting while keeping RF-style ensemble strength; hist_gradient_boosting_1 (l2_regularization=1) tests stronger regularization for boosting which previously matched RF but with lower positive recall; logistic_regression_1 (C=0.05) is a compact linear baseline to check whether a simpler model yields more stable macro-F1. I predict the probe (random_forest_1) will achieve at least 0.72 CV macro-F1 with a plausible classification cutoff ~0.4, because prior RF results near 0.72 show gains from modest regularization and larger leaf sizes often trade variance for improved averaged recall."
+      },
+      "measured_cv": 0.7133360554478029
+    }
+  ],
+  "choices": [
+    {
+      "id": "random_forest_0",
+      "cutoff": 0.4,
+      "judge": 0.6320407206483156
+    },
+    {
+      "id": "random_forest_1",
+      "cutoff": 0.4,
+      "judge": 0.6646886394509187
+    }
+  ],
+  "cv_leader": {
+    "id": "random_forest_0",
+    "cutoff": 0.4,
+    "judge": 0.6320407206483156
+  },
+  "winner": {
+    "id": "random_forest_1",
+    "cutoff": 0.4,
+    "judge": 0.6646886394509187
+  },
+  "usage": 0.00951845,
+  "charged": 0.00997925
+}

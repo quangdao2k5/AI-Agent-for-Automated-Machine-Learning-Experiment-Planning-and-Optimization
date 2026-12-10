@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_contrast1",
+    "random_forest_3",
+    "logistic_regression_3",
+    "extra_trees_contrast2",
+    "random_forest_2",
+    "hist_gradient_boosting_2",
+    "logistic_regression_2",
+    "svc_3",
+    "random_forest_4",
+    "hist_gradient_boosting_3",
+    "logistic_regression_4",
+    "svc_4",
+    "hist_gradient_boosting_4",
+    "random_forest_1",
+    "logistic_regression_1",
+    "svc_1"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_contrast1",
+          "random_forest_3",
+          "logistic_regression_3",
+          "extra_trees_contrast2"
+        ],
+        "probe": "hist_gradient_boosting_contrast1",
+        "cutoff": 0.5,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.65,
+        "previous_result": "none",
+        "reason": "Basis tried: hist_gradient_boosting_0. I nominate hist_gradient_boosting_contrast1 as the probe because reducing max_leaf_nodes to 7 and lowering learning_rate (0.05) trades depth for better regularization on a modest (532-row, 24-feature) tabular set and should reduce overfitting; I predict a minimum CV macro-F1 of ~0.65 and a reasonable classification probability cutoff around 0.5 for the nominee. Random forest with full-feature splits (random_forest_3) and a stronger L2-regularized logistic (logistic_regression_3) are credible early alternatives; extra_trees_contrast2 tests class_weight balancing on a shallow, low-variance ensemble. These variants explore regularization, full-feature splitting, and class-weighting which are the most likely to improve the current HGB baseline."
+      },
+      "measured_cv": 0.7073596127101721
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_2",
+          "hist_gradient_boosting_2",
+          "logistic_regression_2",
+          "svc_3"
+        ],
+        "probe": "random_forest_2",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.66,
+        "previous_result": "hidden",
+        "reason": "Choices target regularization and class-balance for this modest (532x24) dataset. I nominate random_forest_2 (max_depth=10, class_weight='balanced') as the probe because balanced class weights should improve minority-class recall without much variance increase and a capped depth reduces overfitting; I expect at least ~0.66 CV macro-F1 with a sensible classification cutoff near 0.5. The other trials test a smaller HGB (hist_gradient_boosting_2: max_leaf_nodes=15), a balanced logistic (logistic_regression_2) to probe strong linear signal with class weighting, and a strong-margin SVC with balanced classes (svc_3) as a non-tree contrast. Copy prior_forecast to previous_result per instructions; prior_forecast was 'hidden'."
+      },
+      "measured_cv": 0.7188985304256953
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_4",
+          "hist_gradient_boosting_3",
+          "logistic_regression_4",
+          "svc_4"
+        ],
+        "probe": "hist_gradient_boosting_3",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.67,
+        "previous_result": "hidden",
+        "reason": "Trees with class_balance and moderate regularization have been the most reliable so far (random_forest_0 family). I nominate hist_gradient_boosting_3 (max_leaf_nodes=15, class_weight='balanced') as the probe because HGB often improves calibrated minority-class recall vs RF when regularized; I expect at least ~0.67 CV macro-F1 and would start with a 0.5 classification cutoff as a plausible default. This batch also tests a stronger-balanced RF (random_forest_4), a heavily-regularized balanced logistic (logistic_regression_4) to detect linear signal, and a balanced SVC (svc_4) as a non-tree contrast; together they explore class-weighting and stronger regularization informed by prior tree gains."
+      },
+      "measured_cv": 0.7022110998014458
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_4",
+          "random_forest_1",
+          "logistic_regression_1",
+          "svc_1"
+        ],
+        "probe": "hist_gradient_boosting_4",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.68,
+        "previous_result": "hidden",
+        "reason": "Basis: random_forest_0 family has been a reliable starting point in earlier trials, so I propose four credible alternatives that explore (1) stronger HGB regularization and longer training (hist_gradient_boosting_4), (2) a tuned RF with larger min_samples_leaf (random_forest_1) to reduce overfit, (3) a low-C logistic (logistic_regression_1) to detect any strong linear signal, and (4) a higher-C SVC (svc_1) as a non-tree contrast. I nominate hist_gradient_boosting_4 as the probe (based on random_forest_0 results) and predict a minimum CV macro-F1 of ~0.68 and a plausible classification cutoff of 0.5 for that nominee because HGB with more iterations and modest regularization often improves minority-class recall vs RF on ~500-row, 24-feature tabular data; this balances bias/variance while keeping calibration suitable for a 0.5 threshold."
+      },
+      "measured_cv": 0.7065479332673595
+    }
+  ],
+  "choices": [
+    {
+      "id": "logistic_regression_4",
+      "cutoff": 0.55,
+      "judge": 0.6485706792551796
+    },
+    {
+      "id": "hist_gradient_boosting_4",
+      "cutoff": 0.4,
+      "judge": 0.639172335600907
+    },
+    {
+      "id": "hist_gradient_boosting_4",
+      "cutoff": 0.5,
+      "judge": 0.6381638163816381
+    }
+  ],
+  "cv_leader": {
+    "id": "logistic_regression_4",
+    "cutoff": 0.55,
+    "judge": 0.6485706792551796
+  },
+  "winner": {
+    "id": "logistic_regression_4",
+    "cutoff": 0.55,
+    "judge": 0.6485706792551796
+  },
+  "usage": 0.00816825,
+  "charged": 0.00816825
+}

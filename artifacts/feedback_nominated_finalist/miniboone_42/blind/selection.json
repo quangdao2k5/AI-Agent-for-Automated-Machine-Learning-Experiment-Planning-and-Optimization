@@ -1,0 +1,130 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "random_forest_1",
+    "hist_gradient_boosting_1",
+    "logistic_regression_3",
+    "svc_3",
+    "hist_gradient_boosting_2",
+    "random_forest_3",
+    "logistic_regression_4",
+    "extra_trees_2",
+    "hist_gradient_boosting_3",
+    "random_forest_4",
+    "logistic_regression_2",
+    "extra_trees_contrast2",
+    "hist_gradient_boosting_4",
+    "random_forest_2",
+    "extra_trees_3",
+    "logistic_regression_contrast2"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_1",
+          "hist_gradient_boosting_1",
+          "logistic_regression_3",
+          "svc_3"
+        ],
+        "probe": "random_forest_1",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.66,
+        "previous_result": "none",
+        "reason": "Based on the baseline random_forest_0 performance, increasing regularization (min_samples_leaf=5) should reduce overfitting and improve macro-F1 on this moderate-size (1.3k rows, 50 features) tabular problem; I nominate random_forest_1 as the probe. I predict a minimum CV macro-F1 of ~0.66 and recommend a classification probability cutoff ~0.5 for the nominee; variants (HGB with stronger l2, larger LR C for linear signal, and a balanced high-C SVC) explore complementary model families and class-weighting hypotheses."
+      },
+      "measured_cv": 0.8792667108189116
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_2",
+          "random_forest_3",
+          "logistic_regression_4",
+          "extra_trees_2"
+        ],
+        "probe": "hist_gradient_boosting_2",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.68,
+        "previous_result": "hidden",
+        "reason": "Selected four credible, diverse alternatives: (1) hist_gradient_boosting_2 — stronger tree-ensemble with smaller max_leaf_nodes (15) to reduce variance and better l2 tuning (probe and our strongest new challenger); expected to improve calibrated probabilities and macro-F1, nominate this with a suggested classification cutoff ~0.5. (2) random_forest_3 — increase max_features to 1.0 to let trees use all features (may help if many features are informative). (3) logistic_regression_4 — stronger regularization setting with class_weight='balanced' to address the class imbalance and favor better recall for minority class. (4) extra_trees_2 — deep balanced extra-trees (max_depth=10, class_weight='balanced') as a fast high-variance-averaging counterpart to RF. Basis: random_forest_0 (baseline). I predict a minimum CV macro-F1 of ~0.68 for the probe (hist_gradient_boosting_2) and recommend starting with a probability cutoff of 0.5; evidence: prior random_forest variants showed room for regularization and class-weighting gains, and HGB often improves macro-F1 on moderate-sized (1.3k x 50) tabular data by better handling feature interactions and calibration."
+      },
+      "measured_cv": 0.8960410654708729
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_3",
+          "random_forest_4",
+          "logistic_regression_2",
+          "extra_trees_contrast2"
+        ],
+        "probe": "hist_gradient_boosting_3",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.69,
+        "previous_result": "hidden",
+        "reason": "Choose four credible, diverse alternatives: (1) hist_gradient_boosting_3 (probe) — HGB with class_weight='balanced' and moderate max_leaf_nodes should improve minority recall and overall macro-F1 on this 1.3k×50 tabular set; (2) random_forest_4 — increased min_samples_leaf and class_weight='balanced' to reduce overfitting and boost minority-class recall; (3) logistic_regression_2 — L2-regularized, class_weight='balanced' logistic to provide a strong low-variance baseline that often yields stable macro-F1; (4) extra_trees_contrast2 — balanced extra-trees with depth control as a high-variance-averaging alternative. Basis: random_forest_0 baseline and prior trials showing room for class-weighting and regularization gains. I predict a conservative minimum CV macro-F1 of ~0.69 for the probe and recommend a start classification cutoff of 0.50. Evidence: prior ensemble trials (RF/ET/HGB variants) suggest tree ensembles can leverage many informative features here and that adding class_weight or reducing leaf complexity improves minority recall and macro-F1."
+      },
+      "measured_cv": 0.8987686699619365
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_4",
+          "random_forest_2",
+          "extra_trees_3",
+          "logistic_regression_contrast2"
+        ],
+        "probe": "hist_gradient_boosting_4",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.7,
+        "previous_result": "hidden",
+        "reason": "Choose four credible, diverse alternatives that address the class-imbalance and model variance observed in earlier trials. 1) hist_gradient_boosting_4 (probe): increase iterations (200) and lower lr (0.05) to reduce bias and improve calibrated probabilities for better macro-F1 / minority recall; 2) random_forest_2: balanced class_weight with max_depth=10 to explicitly boost minority-class recall while retaining ensemble variance reduction; 3) extra_trees_3: max_features=1.0 high-variance averaging to exploit many informative features quickly and possibly improve macro-F1 versus RF; 4) logistic_regression_contrast2: balanced logistic baseline to stabilize decision boundary and provide a low-variance comparator. Basis: random_forest_0 baseline and prior trials (RF/ET/HGB variants) indicate tree ensembles benefit from class_weight and depth tuning on this 1.3k x 50 tabular dataset; HGB with more iterations and modest regularization is the strongest new challenger expected to improve minority recall and overall macro-F1. I predict the probe will achieve at least 0.70 CV macro-F1 and recommend the standard classification cutoff 0.50 for selection."
+      },
+      "measured_cv": 0.8965785369135039
+    }
+  ],
+  "choices": [
+    {
+      "id": "svc_3",
+      "cutoff": 0.5,
+      "judge": 0.9133517813905223
+    },
+    {
+      "id": "hist_gradient_boosting_4",
+      "cutoff": 0.5,
+      "judge": 0.918038638290278
+    }
+  ],
+  "cv_leader": {
+    "id": "svc_3",
+    "cutoff": 0.5,
+    "judge": 0.9133517813905223
+  },
+  "winner": {
+    "id": "hist_gradient_boosting_4",
+    "cutoff": 0.5,
+    "judge": 0.918038638290278
+  },
+  "usage": 0.00765975,
+  "charged": 0.00765975
+}

@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_1",
+    "random_forest_3",
+    "logistic_regression_4",
+    "svc_3",
+    "logistic_regression_contrast2",
+    "random_forest_4",
+    "hist_gradient_boosting_4",
+    "random_forest_contrast2",
+    "random_forest_2",
+    "logistic_regression_3",
+    "hist_gradient_boosting_contrast2",
+    "random_forest_contrast1",
+    "hist_gradient_boosting_3",
+    "extra_trees_3",
+    "logistic_regression_2",
+    "decision_tree_contrast2"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_1",
+          "random_forest_3",
+          "logistic_regression_4",
+          "svc_3"
+        ],
+        "probe": "hist_gradient_boosting_1",
+        "cutoff": 0.5,
+        "basis": "initial_lr",
+        "expected_min_score": 0.69,
+        "previous_result": "none",
+        "reason": "CV so far shows strong gradient-boosting and regularized-logistic performance (hist_gradient_boosting_0 macro_f1 0.6828, initial_lr 0.6993). hist_gradient_boosting_1 increases regularization (l2=1) which should reduce variance and improve macro-F1; random_forest_3 (max_features=1.0) tests using all features per tree to increase recall balance; logistic_regression_4 (low C with balanced class weight) continues the successful regularized, class-weighted logistic family; svc_3 applies class_weight='balanced' with high C to test margin emphasis. I nominate hist_gradient_boosting_1 as the protected finalist because boosting has been a top family and added L2 regularization is likely to raise CV macro-F1 above 0.69 with a plausible classification cutoff near 0.5."
+      },
+      "measured_cv": 0.6811560128841071
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "logistic_regression_contrast2",
+          "random_forest_4",
+          "hist_gradient_boosting_4",
+          "random_forest_contrast2"
+        ],
+        "probe": "logistic_regression_contrast2",
+        "cutoff": 0.6,
+        "basis": "logistic_regression_4",
+        "expected_min_score": 0.715,
+        "previous_result": "missed",
+        "reason": "Logistic-regression family is currently the CV leader (logistic_regression_4 macro_f1 0.71196). Trying logistic_regression_contrast2 (same model but with class_weight='balanced') probes whether balancing improves positive recall without hurting negative recall; I expect a small gain to ~0.715 with a similar cutoff (~0.6). The other three test stronger regularization/robustness and class-balanced tree ensembles: random_forest_4 (larger min_samples_leaf + balanced) and random_forest_contrast2 (max_depth 5, min_samples_leaf 2, class_weight balanced) explore bias-variance tradeoffs seen in prior random-forest runs, while hist_gradient_boosting_4 (slower lr, more iterations) reduces variance of boosting that was strong earlier. I nominate logistic_regression_contrast2 as the protected finalist because past repeats show stable, high logistic performance and class-weighting is a credible tweak to push macro-F1 slightly higher."
+      },
+      "measured_cv": 0.6956862169167923
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_2",
+          "logistic_regression_3",
+          "hist_gradient_boosting_contrast2",
+          "random_forest_contrast1"
+        ],
+        "probe": "random_forest_contrast1",
+        "cutoff": 0.5,
+        "basis": "random_forest_3",
+        "expected_min_score": 0.7,
+        "previous_result": "missed",
+        "reason": "Evidence: logistic_regression_4 is the current CV leader but tree ensembles (random_forest_3) showed strong, stable macro-F1 and higher positive recall; prior balanced tweaks helped recall but sometimes reduced overall score. Plan: (1) random_forest_2 tests a balanced, shallower RF family variant to reduce variance (min_samples_leaf tuning); (2) logistic_regression_3 increases LR capacity (C=5) to probe whether under-regularized linear model beats current LR; (3) hist_gradient_boosting_contrast2 introduces class_weight='balanced' with smaller leaf nodes to improve positive recall without overfitting; (4) random_forest_contrast1 (probe) tightens depth and leaf size (max_depth=5,min_samples_leaf=2) as a strong competitor to random_forest_3. I nominate random_forest_contrast1 (based on random_forest_3 behavior) as the protected finalist — I predict minimum CV macro-F1 ~0.700 with a plausible classification cutoff ~0.50 because smaller trees should boost positive recall while retaining negative recall."
+      },
+      "measured_cv": 0.6914037947156831
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_3",
+          "extra_trees_3",
+          "logistic_regression_2",
+          "decision_tree_contrast2"
+        ],
+        "probe": "hist_gradient_boosting_3",
+        "cutoff": 0.5,
+        "basis": "logistic_regression_4",
+        "expected_min_score": 0.7,
+        "previous_result": "missed",
+        "reason": "Evidence: logistic_regression_4 is the current CV leader (macro-F1 ~0.712) with strong negative recall but only moderate positive recall; tree ensembles (random_forest variants and HGB variants) have shown competitive and sometimes higher positive recall, while balanced-class tweaks improved recall for the minority. Plan: (1) hist_gradient_boosting_3 (probe) enables class_weight='balanced' with moderate leaf sizing to boost positive recall without heavy overfitting; (2) extra_trees_3 tests an extremely randomized trees family with full-feature splits (max_features=1.0) to reduce variance vs RF; (3) logistic_regression_2 applies class_weight='balanced' (C=0.2) to directly raise positive-class sensitivity from the strong LR family; (4) decision_tree_contrast2 is a compact balanced tree (max_depth=5,min_samples_leaf=5,class_weight='balanced') to probe whether a simple balanced tree retains recall while lowering variance. I nominate hist_gradient_boosting_3 as the protected finalist because boosting with balanced weighting and modest leaf complexity is the strongest plausible challenger to the current LR leader, and I predict a minimum CV macro-F1 of ~0.70 with a plausible classification cutoff around 0.50."
+      },
+      "measured_cv": 0.6818892470206235
+    }
+  ],
+  "choices": [
+    {
+      "id": "logistic_regression_4",
+      "cutoff": 0.6,
+      "judge": 0.7493193717277487
+    },
+    {
+      "id": "hist_gradient_boosting_3",
+      "cutoff": 0.65,
+      "judge": 0.6568144499178982
+    },
+    {
+      "id": "hist_gradient_boosting_3",
+      "cutoff": 0.5,
+      "judge": 0.6618566618566618
+    }
+  ],
+  "cv_leader": {
+    "id": "logistic_regression_4",
+    "cutoff": 0.6,
+    "judge": 0.7493193717277487
+  },
+  "winner": {
+    "id": "logistic_regression_4",
+    "cutoff": 0.6,
+    "judge": 0.7493193717277487
+  },
+  "usage": 0.00848795,
+  "charged": 0.00894875
+}

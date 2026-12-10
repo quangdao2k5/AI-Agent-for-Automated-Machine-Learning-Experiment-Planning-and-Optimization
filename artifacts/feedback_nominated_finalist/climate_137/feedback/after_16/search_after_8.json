@@ -1,0 +1,197 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "Plan the next 4 of 24 binary ML experiments. All four must be distinct available IDs. Try credible alternatives early. As trials run out, spend more slots on variants likely to beat your best option. Initial eight describe full base settings, others list actual differences from the family base. Use data shape, parameter roles and prior plan. If CV is visible, compare repeated results and positive/negative recalls: which family works, does a specific change help, what hypothesis failed? Compare meaningful parameter changes and rival families. Choose one of your four as probe, your strongest new challenger; on the last turn this gets a protected finalist slot even if CV ranks it lower. Cite a tried basis ID and predict the minimum CV macro-F1 and a plausible classification cutoff for your nominee before training. Shared selector will consider the CV leader and the final nominee at its own CV cutoff and your suggested cutoff; it compares these only on a separate selection set. Both arms retain this same strong default. When measurements are hidden, use domain knowledge of tabular classifiers and the input profile. Copy prior_forecast to previous_result. In up to two sentences explain the evidence or prior and why your nominee should improve."
+    },
+    {
+      "role": "user",
+      "content": "{\"goal\":\"maximize macro-F1\",\"inputs\":{\"n_features\":18,\"has_categorical\":false,\"missing_fraction\":0.0,\"minority_fraction\":0.09375,\"train_rows\":288,\"positive_fraction\":0.09375},\"parameters\":{\"initial_lr\":{\"C\":1.0,\"class_weight\":null},\"decision_tree_0\":{\"max_depth\":null,\"min_samples_leaf\":1,\"class_weight\":null},\"random_forest_0\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":1,\"max_features\":\"sqrt\",\"class_weight\":null},\"extra_trees_0\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":1,\"max_features\":\"sqrt\",\"class_weight\":null},\"hist_gradient_boosting_0\":{\"learning_rate\":0.1,\"max_iter\":100,\"max_leaf_nodes\":31,\"l2_regularization\":0,\"class_weight\":null},\"svc_0\":{\"C\":1.0,\"gamma\":\"scale\",\"class_weight\":null},\"knn_0\":{\"n_neighbors\":5,\"weights\":\"uniform\",\"p\":2,\"class_weight\":null},\"gaussian_nb_0\":{\"var_smoothing\":1e-09,\"class_weight\":null},\"logistic_regression_1\":{\"C\":0.05},\"decision_tree_1\":{\"max_depth\":5},\"random_forest_1\":{\"min_samples_leaf\":5},\"extra_trees_1\":{\"min_samples_leaf\":5},\"hist_gradient_boosting_1\":{\"l2_regularization\":1},\"svc_1\":{\"C\":10.0},\"knn_1\":{\"n_neighbors\":11},\"gaussian_nb_1\":{\"var_smoothing\":1e-07},\"logistic_regression_2\":{\"C\":0.2,\"class_weight\":\"balanced\"},\"decision_tree_2\":{\"min_samples_leaf\":10},\"random_forest_2\":{\"max_depth\":10,\"class_weight\":\"balanced\"},\"extra_trees_2\":{\"max_depth\":10,\"class_weight\":\"balanced\"},\"hist_gradient_boosting_2\":{\"max_leaf_nodes\":15},\"svc_2\":{\"C\":0.1},\"knn_2\":{\"n_neighbors\":21,\"weights\":\"distance\"},\"gaussian_nb_2\":{\"var_smoothing\":1e-11},\"logistic_regression_3\":{\"C\":5.0},\"decision_tree_3\":{\"max_depth\":10,\"class_weight\":\"balanced\"},\"random_forest_3\":{\"max_features\":1.0},\"extra_trees_3\":{\"max_features\":1.0},\"hist_gradient_boosting_3\":{\"max_leaf_nodes\":15,\"class_weight\":\"balanced\"},\"svc_3\":{\"C\":10.0,\"class_weight\":\"balanced\"},\"knn_3\":{\"n_neighbors\":11,\"p\":1},\"gaussian_nb_3\":{\"var_smoothing\":1e-08},\"logistic_regression_4\":{\"C\":0.02,\"class_weight\":\"balanced\"},\"decision_tree_4\":{\"max_depth\":3,\"class_weight\":\"balanced\"},\"random_forest_4\":{\"min_samples_leaf\":10,\"class_weight\":\"balanced\"},\"extra_trees_4\":{\"min_samples_leaf\":10,\"class_weight\":\"balanced\"},\"hist_gradient_boosting_4\":{\"learning_rate\":0.05,\"max_iter\":200},\"svc_4\":{\"gamma\":0.01,\"class_weight\":\"balanced\"},\"knn_4\":{\"n_neighbors\":31},\"gaussian_nb_4\":{\"var_smoothing\":1e-06},\"logistic_regression_contrast1\":{\"C\":0.001},\"logistic_regression_contrast2\":{\"class_weight\":\"balanced\"},\"decision_tree_contrast1\":{\"max_depth\":5,\"min_samples_leaf\":5},\"decision_tree_contrast2\":{\"max_depth\":5,\"min_samples_leaf\":5,\"class_weight\":\"balanced\"},\"random_forest_contrast1\":{\"max_depth\":5,\"min_samples_leaf\":2},\"random_forest_contrast2\":{\"max_depth\":5,\"min_samples_leaf\":2,\"class_weight\":\"balanced\"},\"extra_trees_contrast1\":{\"max_depth\":5,\"min_samples_leaf\":2},\"extra_trees_contrast2\":{\"max_depth\":5,\"min_samples_leaf\":2,\"class_weight\":\"balanced\"},\"hist_gradient_boosting_contrast1\":{\"learning_rate\":0.05,\"max_leaf_nodes\":7},\"hist_gradient_boosting_contrast2\":{\"learning_rate\":0.05,\"max_leaf_nodes\":7,\"class_weight\":\"balanced\"},\"svc_contrast1\":{\"C\":10.0,\"gamma\":0.1},\"svc_contrast2\":{\"C\":10.0,\"gamma\":0.001},\"knn_contrast1\":{\"n_neighbors\":3,\"weights\":\"distance\"},\"knn_contrast2\":{\"n_neighbors\":31,\"weights\":\"distance\"},\"gaussian_nb_contrast1\":{\"var_smoothing\":5e-07},\"gaussian_nb_contrast2\":{\"var_smoothing\":2e-07}},\"tried\":[\"initial_lr\",\"decision_tree_0\",\"random_forest_0\",\"extra_trees_0\",\"hist_gradient_boosting_0\",\"svc_0\",\"knn_0\",\"gaussian_nb_0\",\"extra_trees_2\",\"extra_trees_contrast2\",\"hist_gradient_boosting_4\",\"logistic_regression_2\",\"extra_trees_3\",\"extra_trees_contrast1\",\"random_forest_3\",\"hist_gradient_boosting_contrast2\"],\"available\":[\"logistic_regression_1\",\"decision_tree_1\",\"random_forest_1\",\"extra_trees_1\",\"hist_gradient_boosting_1\",\"svc_1\",\"knn_1\",\"gaussian_nb_1\",\"decision_tree_2\",\"random_forest_2\",\"hist_gradient_boosting_2\",\"svc_2\",\"knn_2\",\"gaussian_nb_2\",\"logistic_regression_3\",\"decision_tree_3\",\"hist_gradient_boosting_3\",\"svc_3\",\"knn_3\",\"gaussian_nb_3\",\"logistic_regression_4\",\"decision_tree_4\",\"random_forest_4\",\"extra_trees_4\",\"svc_4\",\"knn_4\",\"gaussian_nb_4\",\"logistic_regression_contrast1\",\"logistic_regression_contrast2\",\"decision_tree_contrast1\",\"decision_tree_contrast2\",\"random_forest_contrast1\",\"random_forest_contrast2\",\"hist_gradient_boosting_contrast1\",\"svc_contrast1\",\"svc_contrast2\",\"knn_contrast1\",\"knn_contrast2\",\"gaussian_nb_contrast1\",\"gaussian_nb_contrast2\"],\"prior_plan\":{\"batch\":[\"extra_trees_3\",\"extra_trees_contrast1\",\"random_forest_3\",\"hist_gradient_boosting_contrast2\"],\"probe\":\"extra_trees_3\",\"cutoff\":0.3,\"basis\":\"extra_trees_0\",\"expected_min_score\":0.8,\"previous_result\":\"missed\",\"reason\":\"Basis tried: extra_trees_0 (CV leader, macro-F1 0.824). Plan: (1) extra_trees_3 (max_features=1.0) probes whether using all features per split preserves the high positive recall of ET while reducing variance and improving macro-F1; I predict a conservative minimum CV macro-F1 of 0.80 with a plausible classification cutoff near 0.30. (2) extra_trees_contrast1 (shallower, small-leaf ET) tests biasing toward simpler trees to reduce overfitting on the small positive class. (3) random_forest_3 (max_features=1.0) is a credible rival family using full-feature splits but with bagging differences; it may match or improve recall/precision tradeoffs seen in ET. (4) hist_gradient_boosting_contrast2 (class_weight=balanced, smaller leaves) targets improved positive-class recall via class balancing in boosting. Evidence: repeated ET runs show strong macro-F1 and high positive recall, while class-balanced and max-features variants have already shown promise in prior contrasts; the probe (extra_trees_3) is the strongest challenger because it directly tests the highest-variance, low-bias ET configuration that should preserve recall and tighten overall scores.\"},\"prior_forecast\":\"met\",\"cv\":{\"initial_lr\":{\"macro_f1\":0.797984,\"cutoff\":0.45,\"recall_positive\":0.5679,\"recall_negative\":0.9757,\"repeat_macro_f1\":[0.7881,0.8104,0.79545]},\"decision_tree_0\":{\"macro_f1\":0.674366,\"cutoff\":0.5,\"recall_positive\":0.4444,\"recall_negative\":0.9298,\"repeat_macro_f1\":[0.70731,0.68811,0.62768]},\"random_forest_0\":{\"macro_f1\":0.741415,\"cutoff\":0.24,\"recall_positive\":0.5802,\"recall_negative\":0.9387,\"repeat_macro_f1\":[0.76264,0.71875,0.74286]},\"extra_trees_0\":{\"macro_f1\":0.824188,\"cutoff\":0.24,\"recall_positive\":0.7037,\"recall_negative\":0.963,\"repeat_macro_f1\":[0.82479,0.80828,0.83949]},\"hist_gradient_boosting_0\":{\"macro_f1\":0.765914,\"cutoff\":0.16,\"recall_positive\":0.5679,\"recall_negative\":0.9579,\"repeat_macro_f1\":[0.75479,0.77412,0.76884]},\"svc_0\":{\"macro_f1\":0.781657,\"cutoff\":0.36,\"recall_positive\":0.5309,\"recall_negative\":0.9757,\"repeat_macro_f1\":[0.76125,0.7881,0.79563]},\"knn_0\":{\"macro_f1\":0.671134,\"cutoff\":0.4,\"recall_positive\":0.358,\"recall_negative\":0.9553,\"repeat_macro_f1\":[0.6455,0.71529,0.65262]},\"gaussian_nb_0\":{\"macro_f1\":0.812632,\"cutoff\":0.13,\"recall_positive\":0.8025,\"recall_negative\":0.9374,\"repeat_macro_f1\":[0.81287,0.8418,0.78323]},\"extra_trees_2\":{\"macro_f1\":0.793462,\"cutoff\":0.24,\"recall_positive\":0.6296,\"recall_negative\":0.9604,\"repeat_macro_f1\":[0.78861,0.82914,0.76264]},\"extra_trees_contrast2\":{\"macro_f1\":0.81337,\"cutoff\":0.45,\"recall_positive\":0.716,\"recall_negative\":0.954,\"repeat_macro_f1\":[0.84924,0.80172,0.78915]},\"hist_gradient_boosting_4\":{\"macro_f1\":0.758314,\"cutoff\":0.08,\"recall_positive\":0.642,\"recall_negative\":0.9361,\"repeat_macro_f1\":[0.75077,0.74696,0.77722]},\"logistic_regression_2\":{\"macro_f1\":0.796021,\"cutoff\":0.7,\"recall_positive\":0.6296,\"recall_negative\":0.9617,\"repeat_macro_f1\":[0.78181,0.81714,0.78911]},\"extra_trees_3\":{\"macro_f1\":0.826253,\"cutoff\":0.36,\"recall_positive\":0.6543,\"recall_negative\":0.9732,\"repeat_macro_f1\":[0.82625,0.82337,0.82914]},\"extra_trees_contrast1\":{\"macro_f1\":0.812649,\"cutoff\":0.2,\"recall_positive\":0.642,\"recall_negative\":0.9681,\"repeat_macro_f1\":[0.85203,0.80308,0.78284]},\"random_forest_3\":{\"macro_f1\":0.737306,\"cutoff\":0.28,\"recall_positive\":0.5802,\"recall_negative\":0.9361,\"repeat_macro_f1\":[0.76264,0.70233,0.74696]},\"hist_gradient_boosting_contrast2\":{\"macro_f1\":0.778732,\"cutoff\":0.45,\"recall_positive\":0.6543,\"recall_negative\":0.9464,\"repeat_macro_f1\":[0.76396,0.76396,0.80828]}},\"previous_trial_gain\":0.002065}"
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "properties": {
+      "batch": {
+        "type": "array",
+        "minItems": 4,
+        "maxItems": 4,
+        "items": {
+          "type": "string",
+          "enum": [
+            "logistic_regression_1",
+            "decision_tree_1",
+            "random_forest_1",
+            "extra_trees_1",
+            "hist_gradient_boosting_1",
+            "svc_1",
+            "knn_1",
+            "gaussian_nb_1",
+            "decision_tree_2",
+            "random_forest_2",
+            "hist_gradient_boosting_2",
+            "svc_2",
+            "knn_2",
+            "gaussian_nb_2",
+            "logistic_regression_3",
+            "decision_tree_3",
+            "hist_gradient_boosting_3",
+            "svc_3",
+            "knn_3",
+            "gaussian_nb_3",
+            "logistic_regression_4",
+            "decision_tree_4",
+            "random_forest_4",
+            "extra_trees_4",
+            "svc_4",
+            "knn_4",
+            "gaussian_nb_4",
+            "logistic_regression_contrast1",
+            "logistic_regression_contrast2",
+            "decision_tree_contrast1",
+            "decision_tree_contrast2",
+            "random_forest_contrast1",
+            "random_forest_contrast2",
+            "hist_gradient_boosting_contrast1",
+            "svc_contrast1",
+            "svc_contrast2",
+            "knn_contrast1",
+            "knn_contrast2",
+            "gaussian_nb_contrast1",
+            "gaussian_nb_contrast2"
+          ]
+        }
+      },
+      "probe": {
+        "type": "string",
+        "enum": [
+          "logistic_regression_1",
+          "decision_tree_1",
+          "random_forest_1",
+          "extra_trees_1",
+          "hist_gradient_boosting_1",
+          "svc_1",
+          "knn_1",
+          "gaussian_nb_1",
+          "decision_tree_2",
+          "random_forest_2",
+          "hist_gradient_boosting_2",
+          "svc_2",
+          "knn_2",
+          "gaussian_nb_2",
+          "logistic_regression_3",
+          "decision_tree_3",
+          "hist_gradient_boosting_3",
+          "svc_3",
+          "knn_3",
+          "gaussian_nb_3",
+          "logistic_regression_4",
+          "decision_tree_4",
+          "random_forest_4",
+          "extra_trees_4",
+          "svc_4",
+          "knn_4",
+          "gaussian_nb_4",
+          "logistic_regression_contrast1",
+          "logistic_regression_contrast2",
+          "decision_tree_contrast1",
+          "decision_tree_contrast2",
+          "random_forest_contrast1",
+          "random_forest_contrast2",
+          "hist_gradient_boosting_contrast1",
+          "svc_contrast1",
+          "svc_contrast2",
+          "knn_contrast1",
+          "knn_contrast2",
+          "gaussian_nb_contrast1",
+          "gaussian_nb_contrast2"
+        ]
+      },
+      "cutoff": {
+        "type": "number",
+        "enum": [
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8
+        ]
+      },
+      "basis": {
+        "type": "string",
+        "enum": [
+          "initial_lr",
+          "decision_tree_0",
+          "random_forest_0",
+          "extra_trees_0",
+          "hist_gradient_boosting_0",
+          "svc_0",
+          "knn_0",
+          "gaussian_nb_0",
+          "extra_trees_2",
+          "extra_trees_contrast2",
+          "hist_gradient_boosting_4",
+          "logistic_regression_2",
+          "extra_trees_3",
+          "extra_trees_contrast1",
+          "random_forest_3",
+          "hist_gradient_boosting_contrast2"
+        ]
+      },
+      "expected_min_score": {
+        "type": "number"
+      },
+      "previous_result": {
+        "type": "string",
+        "enum": [
+          "none",
+          "hidden",
+          "met",
+          "missed"
+        ]
+      },
+      "reason": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "batch",
+      "probe",
+      "cutoff",
+      "basis",
+      "expected_min_score",
+      "previous_result",
+      "reason"
+    ],
+    "additionalProperties": false
+  },
+  "attempts": [
+    {
+      "raw": "{\"batch\":[\"extra_trees_1\",\"gaussian_nb_1\",\"hist_gradient_boosting_contrast1\",\"random_forest_2\"],\"probe\":\"extra_trees_1\",\"cutoff\":0.3,\"basis\":\"extra_trees_0\",\"expected_min_score\":0.805,\"previous_result\":\"met\",\"reason\":\"Basis tried: extra_trees_0 (CV leader, macro-F1 0.824). Plan: (1) extra_trees_1 (min_samples_leaf=5) probes whether slightly larger leaf sizes reduce overfitting while retaining ET's strong positive-class recall — nominated as the probe/nominee because it directly tests a bias-variance shift within the winning family; I predict a conservative minimum CV macro-F1 of 0.805 and a plausible classification cutoff near 0.30. (2) gaussian_nb_1 (var_smoothing=1e-07) tests a slightly stronger smoothing than the baseline NB that already showed very high positive recall, aiming for stable recall with fewer false positives. (3) hist_gradient_boosting_contrast1 (learning_rate=0.05,max_leaf_nodes=7) tightens boosting (smaller leaves, lower lr) to favor generalization on the small positive class. (4) random_forest_2 (max_depth=10,class_weight='balanced') brings class-balanced bagged trees with limited depth to target improved positive-class recall. Evidence/prior: repeated ET runs show consistently top macro-F1 and high positive recall, so a modest increase in leaf size (extra_trees_1) is likely to lower variance and slightly improve macro-F1 on the held-out selection set; other experiments explore high-recall NB and class-balanced/regularized tree boosting as credible alternatives.\"}",
+      "response_id": "chatcmpl-EtYjLiVw9VUQx2EJuIvTpwuIY514P"
+    }
+  ],
+  "accepted": {
+    "batch": [
+      "extra_trees_1",
+      "gaussian_nb_1",
+      "hist_gradient_boosting_contrast1",
+      "random_forest_2"
+    ],
+    "probe": "extra_trees_1",
+    "cutoff": 0.3,
+    "basis": "extra_trees_0",
+    "expected_min_score": 0.805,
+    "previous_result": "met",
+    "reason": "Basis tried: extra_trees_0 (CV leader, macro-F1 0.824). Plan: (1) extra_trees_1 (min_samples_leaf=5) probes whether slightly larger leaf sizes reduce overfitting while retaining ET's strong positive-class recall — nominated as the probe/nominee because it directly tests a bias-variance shift within the winning family; I predict a conservative minimum CV macro-F1 of 0.805 and a plausible classification cutoff near 0.30. (2) gaussian_nb_1 (var_smoothing=1e-07) tests a slightly stronger smoothing than the baseline NB that already showed very high positive recall, aiming for stable recall with fewer false positives. (3) hist_gradient_boosting_contrast1 (learning_rate=0.05,max_leaf_nodes=7) tightens boosting (smaller leaves, lower lr) to favor generalization on the small positive class. (4) random_forest_2 (max_depth=10,class_weight='balanced') brings class-balanced bagged trees with limited depth to target improved positive-class recall. Evidence/prior: repeated ET runs show consistently top macro-F1 and high positive recall, so a modest increase in leaf size (extra_trees_1) is likely to lower variance and slightly improve macro-F1 on the held-out selection set; other experiments explore high-recall NB and class-balanced/regularized tree boosting as credible alternatives."
+  },
+  "selected": [
+    "extra_trees_1",
+    "gaussian_nb_1",
+    "hist_gradient_boosting_contrast1",
+    "random_forest_2"
+  ],
+  "ledger_sha256": "fe890c7cc39ceaccc95c31d244cca19391aa8d91f01e9074a9e60be3568c81a0"
+}

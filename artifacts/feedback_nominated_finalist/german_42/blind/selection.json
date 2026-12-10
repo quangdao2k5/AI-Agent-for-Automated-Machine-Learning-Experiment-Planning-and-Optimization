@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_4",
+    "random_forest_3",
+    "logistic_regression_3",
+    "svc_3",
+    "hist_gradient_boosting_2",
+    "random_forest_4",
+    "logistic_regression_2",
+    "svc_2",
+    "random_forest_1",
+    "hist_gradient_boosting_contrast2",
+    "logistic_regression_4",
+    "extra_trees_contrast2",
+    "random_forest_2",
+    "hist_gradient_boosting_contrast1",
+    "logistic_regression_contrast2",
+    "extra_trees_3"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_4",
+          "random_forest_3",
+          "logistic_regression_3",
+          "svc_3"
+        ],
+        "probe": "hist_gradient_boosting_4",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.7,
+        "previous_result": "none",
+        "reason": "Random forests (basis random_forest_0) gave a solid baseline on tabular data; to beat it I propose a stronger HGB variant (hist_gradient_boosting_4) as the probe because slower learning_rate with more iterations often improves calibrated probabilities and macro-F1 on moderately-sized, numeric-only datasets. Complimentary challengers: a full-feature random forest (random_forest_3) to test dense ensembles, a stronger logistic (logistic_regression_3) to test linear signal with higher C, and a balanced high-C SVM (svc_3) to capture margins. I predict the HGB probe will reach at least 0.70 macro-F1 and I suggest an initial classification probability cutoff ~0.40 (shifted from 0.5 to favor the minority class) based on class imbalance and prior random_forest baseline performance."
+      },
+      "measured_cv": 0.6804693957411398
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_2",
+          "random_forest_4",
+          "logistic_regression_2",
+          "svc_2"
+        ],
+        "probe": "random_forest_4",
+        "cutoff": 0.4,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.68,
+        "previous_result": "hidden",
+        "reason": "Basis random_forest_0 provided a strong ensemble baseline on numeric tabular data; next I explore (1) a smaller-leaf HGB variant (hist_gradient_boosting_2) to test deeper tree regularization, (2) a balanced random forest (random_forest_4) as the probe to address class imbalance and reduce variance, (3) a balanced logistic (logistic_regression_2) to capture any strong linear signal, and (4) a lighter SVM (svc_2) to probe margin-based separation. I nominate random_forest_4 as the protected finalist (expected minimum CV macro-F1 0.68) with a suggested classification probability cutoff ~0.40 to favor the minority class; this is based on the tried baseline random_forest_0 and the moderate class imbalance, so increasing class_weight and larger min_samples_leaf should improve macro-F1 by reducing high-variance false positives."
+      },
+      "measured_cv": 0.6843471129836578
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_1",
+          "hist_gradient_boosting_contrast2",
+          "logistic_regression_4",
+          "extra_trees_contrast2"
+        ],
+        "probe": "random_forest_1",
+        "cutoff": 0.4,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.69,
+        "previous_result": "hidden",
+        "reason": "Plan four distinct, credible alternatives: (1) random_forest_1 increases min_samples_leaf to 5 to reduce variance and overfitting on 534 rows (probe / strongest challenger), (2) hist_gradient_boosting_contrast2 adds class_weight='balanced' to a low-learn-rate, low-complexity HGB to address class imbalance and reduce bias, (3) logistic_regression_4 uses a small C with balanced weighting to capture any stable linear signal while favoring the minority class, and (4) extra_trees_contrast2 applies class_weight='balanced' with modest max_depth/min_leaf to stabilize a very randomized tree ensemble. Basis random_forest_0 demonstrated a strong ensemble baseline on numeric tabular data; random_forest_1 is my nominated challenger because increasing min_samples_leaf (and keeping other RF defaults) should reduce false positive variance and improve macro-F1 in this moderately imbalanced setting. I predict a minimum CV macro-F1 of ~0.69 for the nominee and suggest a plausible classification probability cutoff ≈0.40 to better balance recall for the minority class."
+      },
+      "measured_cv": 0.6946894105581252
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_2",
+          "hist_gradient_boosting_contrast1",
+          "logistic_regression_contrast2",
+          "extra_trees_3"
+        ],
+        "probe": "random_forest_2",
+        "cutoff": 0.4,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.69,
+        "previous_result": "hidden",
+        "reason": "Evidence: random_forest_0 provided a strong ensemble baseline on numeric data; adding class_weight='balanced' and limiting depth (random_forest_2) is a credible way to improve macro-F1 by raising minority recall without inflating variance on 534 rows. The other variants explore complementary hypotheses: a lower-complexity HGB (hist_gradient_boosting_contrast1) to reduce overfitting, a balanced logistic baseline (logistic_regression_contrast2) to capture stable linear signal, and a more randomized tree ensemble with modest regularization (extra_trees_3). I nominate random_forest_2 as the probe because class_weight plus moderate max_depth aligns with the observed class imbalance and should raise macro-F1 versus the tried random_forest_0; I predict minimum CV macro-F1 ~0.69 and suggest a tentative probability cutoff of 0.40 to improve minority-class recall."
+      },
+      "measured_cv": 0.6911021232541809
+    }
+  ],
+  "choices": [
+    {
+      "id": "logistic_regression_4",
+      "cutoff": 0.6,
+      "judge": 0.7493193717277487
+    },
+    {
+      "id": "random_forest_2",
+      "cutoff": 0.5,
+      "judge": 0.7532467532467533
+    },
+    {
+      "id": "random_forest_2",
+      "cutoff": 0.4,
+      "judge": 0.7184419040706467
+    }
+  ],
+  "cv_leader": {
+    "id": "logistic_regression_4",
+    "cutoff": 0.6,
+    "judge": 0.7493193717277487
+  },
+  "winner": {
+    "id": "random_forest_2",
+    "cutoff": 0.5,
+    "judge": 0.7532467532467533
+  },
+  "usage": 0.0077605,
+  "charged": 0.0077605
+}

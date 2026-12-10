@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_1",
+    "hist_gradient_boosting_contrast1",
+    "extra_trees_1",
+    "random_forest_3",
+    "random_forest_2",
+    "extra_trees_2",
+    "logistic_regression_2",
+    "hist_gradient_boosting_2",
+    "random_forest_contrast2",
+    "hist_gradient_boosting_3",
+    "svc_3",
+    "extra_trees_4",
+    "hist_gradient_boosting_4",
+    "random_forest_1",
+    "svc_1",
+    "extra_trees_3"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_1",
+          "hist_gradient_boosting_contrast1",
+          "extra_trees_1",
+          "random_forest_3"
+        ],
+        "probe": "hist_gradient_boosting_1",
+        "cutoff": 0.3,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.915,
+        "previous_result": "none",
+        "reason": "HistGradientBoosting_0 already leads (macro-F1 0.914) with a low cutoff and high positive recall; adding L2 regularization (hist_gradient_boosting_1) is a credible way to reduce variance seen across repeats and improve generalization. The other trials (smaller max_leaf_nodes and lower learning rate, stronger tree regularization in extra trees, and a full-feature random forest) are sensible rivals that explore bias–variance tradeoffs and feature-use patterns, so the nominated hist_gradient_boosting_1 should slightly improve or at least match the current best score."
+      },
+      "measured_cv": 0.9092755806576004
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_2",
+          "extra_trees_2",
+          "logistic_regression_2",
+          "hist_gradient_boosting_2"
+        ],
+        "probe": "random_forest_2",
+        "cutoff": 0.3,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.907,
+        "previous_result": "missed",
+        "reason": "Basis: hist_gradient_boosting_0 (tried) is currently the CV leader (macro-F1 0.914) but shows variance across repeats. My probe is random_forest_2 (max_depth=10, class_weight='balanced') because balanced trees with medium depth can raise positive recall without sacrificing negative recall on this moderately imbalanced (28%) tabular problem; I expect a plausible CV cutoff ~0.45 and a minimum macro-F1 around 0.907. The other batch members explore related hypotheses: extra_trees_2 mirrors RF with more randomness (tests feature-subset/use stability), logistic_regression_2 (class_weight='balanced') tests whether a simpler linear, calibrated model improves macro-F1 by correcting class priors, and hist_gradient_boosting_2 (smaller max_leaf_nodes=15) probes reduced complexity to lower variance. Prior evidence: tree ensembles (random_forest_0, extra_trees_0) already performed very well (0.899–0.901) and the GBDT leader suggests stronger ensembles can win; balanced weighting plus controlled depth is a credible challenger that should at least match the leader on CV and potentially improve positive-class recall without large negative recall loss."
+      },
+      "measured_cv": 0.8985596974300242
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_contrast2",
+          "hist_gradient_boosting_3",
+          "svc_3",
+          "extra_trees_4"
+        ],
+        "probe": "random_forest_contrast2",
+        "cutoff": 0.4,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.908,
+        "previous_result": "missed",
+        "reason": "Evidence: GBDT (hist_gradient_boosting_0/2) is the current CV leader with macro-F1 ~0.915 and shows positive-class recall improvements when complexity is moderated; tree ensembles with class balancing and controlled depth also performed well (random_forest_2 ~0.899). Proposal: probe random_forest_contrast2 (max_depth=5,min_samples_leaf=2,class_weight='balanced') as the strongest challenger—reducing depth and adding balanced weights should raise positive recall while limiting overfitting, likely matching or slightly improving the GBDT leader. The other experiments explore complementary hypotheses: hist_gradient_boosting_3 (smaller max_leaf_nodes=15 with class_weight='balanced') tests if balancing helps the GBDT; svc_3 (C=10,class_weight='balanced') examines whether a high-capacity, balanced linear-ish kernel model captures different decision boundaries; extra_trees_4 (min_samples_leaf=10,class_weight='balanced') tests a high-regularization, randomized tree ensemble variant to reduce variance. I expect the probe to achieve at least 0.908 macro-F1 and that an operating cutoff around 0.40 will give a reasonable tradeoff for the selection set."
+      },
+      "measured_cv": 0.8845571307348626
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_4",
+          "random_forest_1",
+          "svc_1",
+          "extra_trees_3"
+        ],
+        "probe": "hist_gradient_boosting_4",
+        "cutoff": 0.4,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.912,
+        "previous_result": "missed",
+        "reason": "Evidence: GBDT-family models (hist_gradient_boosting_0/2/3) consistently lead CV with macro-F1 ≈0.914–0.916; gains came from modest regularization and class balancing or increased iterations. Plan: probe hist_gradient_boosting_4 (longer training with lower learning rate) as the strongest challenger to further reduce variance and improve calibration; complementary experiments test sensible alternatives — random_forest_1 (mildly larger min_samples_leaf to reduce overfitting), svc_1 (high-C SVM to capture different decision boundaries observed as competitive), and extra_trees_3 (full-feature randomized trees) to explore ensemble randomness. I expect the probe to at least match current leader (min CV macro-F1 ≈0.912) and that a classification cutoff near 0.36 will remain appropriate for the nominee based on prior HGB operating points."
+      },
+      "measured_cv": 0.914919457067255
+    }
+  ],
+  "choices": [
+    {
+      "id": "hist_gradient_boosting_2",
+      "cutoff": 0.36,
+      "judge": 0.8889627659574468
+    },
+    {
+      "id": "hist_gradient_boosting_4",
+      "cutoff": 0.45,
+      "judge": 0.8942703387147832
+    },
+    {
+      "id": "hist_gradient_boosting_4",
+      "cutoff": 0.4,
+      "judge": 0.8916009176878743
+    }
+  ],
+  "cv_leader": {
+    "id": "hist_gradient_boosting_2",
+    "cutoff": 0.36,
+    "judge": 0.8889627659574468
+  },
+  "winner": {
+    "id": "hist_gradient_boosting_4",
+    "cutoff": 0.45,
+    "judge": 0.8942703387147832
+  },
+  "usage": 0.0098577,
+  "charged": 0.0103185
+}

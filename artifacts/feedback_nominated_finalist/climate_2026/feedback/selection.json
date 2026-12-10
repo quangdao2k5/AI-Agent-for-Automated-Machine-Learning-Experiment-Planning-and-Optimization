@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "logistic_regression_2",
+    "extra_trees_contrast2",
+    "hist_gradient_boosting_contrast2",
+    "random_forest_contrast2",
+    "extra_trees_3",
+    "hist_gradient_boosting_1",
+    "logistic_regression_3",
+    "random_forest_3",
+    "extra_trees_4",
+    "hist_gradient_boosting_4",
+    "random_forest_2",
+    "logistic_regression_4",
+    "extra_trees_1",
+    "extra_trees_2",
+    "hist_gradient_boosting_2",
+    "logistic_regression_contrast2"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "logistic_regression_2",
+          "extra_trees_contrast2",
+          "hist_gradient_boosting_contrast2",
+          "random_forest_contrast2"
+        ],
+        "probe": "logistic_regression_2",
+        "cutoff": 0.5,
+        "basis": "initial_lr",
+        "expected_min_score": 0.8,
+        "previous_result": "none",
+        "reason": "Focus on class_weight='balanced' and a few strong tree/ensemble balanced variants. Logistic regression with class_weight balanced is the most credible challenger to the current best (initial_lr) given the class imbalance and already strong LR baseline; ensembles with balanced weighting test whether improving positive-class recall (at moderate tradeoff to negative recall) lifts macro-F1. I picked one probe (logistic_regression_2) as the protected finalist candidate because it is a simple, low-variance change likely to generalize; the other three explore balanced versions of strong families (extra-trees, HGB, RF) to capture any non-linear gains."
+      },
+      "measured_cv": 0.7716762086792799
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "extra_trees_3",
+          "hist_gradient_boosting_1",
+          "logistic_regression_3",
+          "random_forest_3"
+        ],
+        "probe": "extra_trees_3",
+        "cutoff": 0.4,
+        "basis": "initial_lr",
+        "expected_min_score": 0.82,
+        "previous_result": "missed",
+        "reason": "Evidence: extra_trees_contrast2 (tried) produced the current best CV macro-F1 (0.81646) with strong repeats and good positive recall, so exploring other ExtraTrees variants that use all features (extra_trees_3) is a credible next step. I also include complementary strong baselines (HGB with l2 reg from hist_gradient_boosting_1, a higher-capacity but regularized logistic (logistic_regression_3), and a fuller-feature RF (random_forest_3)) to test whether increased model capacity or mild regularization improves minority-class recall without collapsing negative recall. I predict the probe extra_trees_3 will achieve at least macro-F1=0.82 on CV with a plausible classification cutoff around 0.40 because using max_features=1.0 should boost minority-class signal aggregation; this is why extra_trees_3 is my protected finalist nominee."
+      },
+      "measured_cv": 0.8001101814501625
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "extra_trees_4",
+          "hist_gradient_boosting_4",
+          "random_forest_2",
+          "logistic_regression_4"
+        ],
+        "probe": "extra_trees_4",
+        "cutoff": 0.4,
+        "basis": "initial_lr",
+        "expected_min_score": 0.81,
+        "previous_result": "missed",
+        "reason": "Evidence and plan: extra_trees_contrast2 (tried) is the current CV leader with macro-F1=0.816 and consistently strong repeats, so focusing more capacity and class_weight balancing in the ExtraTrees family is a credible next step. I select extra_trees_4 (min_samples_leaf=10, class_weight=balanced) as the probe to test whether stronger regularization plus explicit balancing preserves positive-class recall while stabilizing negative recall; I predict it will reach at least macro-F1=0.81 on CV with a plausible decision cutoff near 0.40. Complementary trials test a slower, longer HGB (hist_gradient_boosting_4) to improve minority calibration, a balanced RandomForest (random_forest_2) to compare tree-ensemble balancing effects, and a stronger-regularized balanced logistic (logistic_regression_4) as a robust linear baseline. Basis tried to justify expectations: extra_trees_contrast2 (tried) guided the ExtraTrees focus. Previous result copied from prior_forecast: missed."
+      },
+      "measured_cv": 0.8079301190728497
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "extra_trees_1",
+          "extra_trees_2",
+          "hist_gradient_boosting_2",
+          "logistic_regression_contrast2"
+        ],
+        "probe": "extra_trees_2",
+        "cutoff": 0.5,
+        "basis": "extra_trees_contrast2",
+        "expected_min_score": 0.815,
+        "previous_result": "missed",
+        "reason": "Evidence and plan: extra_trees_contrast2 (tried) is the current CV leader with macro-F1 ≈0.816 and strong repeats, so prioritizing the ExtraTrees family with a balanced variant (extra_trees_2: max_depth=10,class_weight=balanced) is the most credible challenger to stabilize recall and boost F1. Complementary trials: extra_trees_1 (lighter regularization min_samples_leaf=5) to test reduced leaf pruning, hist_gradient_boosting_2 (smaller max_leaf_nodes=15) to improve minority calibration with a different ensemble mechanism, and logistic_regression_contrast2 (class_weight=balanced) as a robust, high-bias baseline; I predict the probe will at minimum match ~0.815 CV macro-F1 and use a decision cutoff near 0.50. Previous_result copied from prior_forecast: missed."
+      },
+      "measured_cv": 0.7727858588796446
+    }
+  ],
+  "choices": [
+    {
+      "id": "extra_trees_contrast2",
+      "cutoff": 0.45,
+      "judge": 0.7886083382266589
+    },
+    {
+      "id": "extra_trees_2",
+      "cutoff": 0.24,
+      "judge": 0.7040516735173223
+    },
+    {
+      "id": "extra_trees_2",
+      "cutoff": 0.5,
+      "judge": 0.4782608695652174
+    }
+  ],
+  "cv_leader": {
+    "id": "extra_trees_contrast2",
+    "cutoff": 0.45,
+    "judge": 0.7886083382266589
+  },
+  "winner": {
+    "id": "extra_trees_contrast2",
+    "cutoff": 0.45,
+    "judge": 0.7886083382266589
+  },
+  "usage": 0.0085802,
+  "charged": 0.009041
+}

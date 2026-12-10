@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_4",
+    "svc_3",
+    "random_forest_3",
+    "extra_trees_3",
+    "svc_contrast1",
+    "svc_contrast2",
+    "random_forest_contrast1",
+    "random_forest_contrast2",
+    "hist_gradient_boosting_contrast2",
+    "hist_gradient_boosting_1",
+    "random_forest_4",
+    "logistic_regression_3",
+    "hist_gradient_boosting_2",
+    "extra_trees_1",
+    "logistic_regression_2",
+    "knn_1"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_4",
+          "svc_3",
+          "random_forest_3",
+          "extra_trees_3"
+        ],
+        "probe": "hist_gradient_boosting_4",
+        "cutoff": 0.4,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.899,
+        "previous_result": "none",
+        "reason": "HistGradientBoosting_0 is already among the top performers (macro-F1 0.8985). Lowering the learning rate and increasing iterations (hist_gradient_boosting_4) is a credible way to slightly improve calibration/generalization. SVC with class_weight=balanced (svc_3) explores correcting class trade-offs seen in repeats; RF/ET with max_features=1.0 (random_forest_3/extra_trees_3) probe whether using all features reduces variance and boosts macro-F1."
+      },
+      "measured_cv": 0.8965785369135039
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "svc_contrast1",
+          "svc_contrast2",
+          "random_forest_contrast1",
+          "random_forest_contrast2"
+        ],
+        "probe": "svc_contrast2",
+        "cutoff": 0.5,
+        "basis": "svc_3",
+        "expected_min_score": 0.899,
+        "previous_result": "missed",
+        "reason": "Basis: svc_3 (tried) is the current CV leader (macro-F1 0.9008). SVC kernel-like hyperparameters (C and gamma) are sensitive on this dense numeric dataset (50 features, no cat, ~28% positive). I propose two SVC contrasts: svc_contrast1 (C=10, gamma=0.1) to test stronger local decision boundaries, and probe svc_contrast2 (C=10, gamma=0.001) to test much smoother decision boundaries / better regularization — svc_contrast2 is my chosen probe and protected finalist. I pair these with two Random Forest contrasts that shrink trees (contrast1: max_depth=5, min_samples_leaf=2) and same with class_weight=balanced (contrast2) to see if simpler trees or class reweighting beat the current RF variants. Cited tried basis: svc_3. I predict the nominee (svc_contrast2) will reach at least macro-F1 = 0.899 on CV with a plausible classification probability cutoff ≈ 0.50 (I suggest 0.50 as the CV cutoff to balance positive/negative recalls). Evidence/prior: svc_3 already shows best repeat performance and moderate variance; lowering gamma should reduce overfitting observed in repeats and may slightly improve macro-F1 by improving negative recall without losing positive recall."
+      },
+      "measured_cv": 0.8847982341958058
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_contrast2",
+          "hist_gradient_boosting_1",
+          "random_forest_4",
+          "logistic_regression_3"
+        ],
+        "probe": "hist_gradient_boosting_contrast2",
+        "cutoff": 0.5,
+        "basis": "svc_3",
+        "expected_min_score": 0.9,
+        "previous_result": "missed",
+        "reason": "Basis: svc_3 is the current CV leader (macro-F1 0.9008). Gradient boosting variants have been very competitive (hist_gradient_boosting_0 = 0.8985, hist_gradient_boosting_4 = 0.8966) and adding class_weight='balanced' with smaller leaves (contrast2) should improve minority-class recall and macro-F1; hist_gradient_boosting_contrast2 is my probe and protected finalist. I also test a stronger L2-regularized HGB (hist_gradient_boosting_1) to reduce variance, a conservative balanced Random Forest (random_forest_4) to favor recall on the minority, and a higher-capacity logistic (logistic_regression_3) as a simple linear baseline; these give credible, diverse alternatives to the current SVC leader (svc_3)."
+      },
+      "measured_cv": 0.8987668718843057
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_2",
+          "extra_trees_1",
+          "logistic_regression_2",
+          "knn_1"
+        ],
+        "probe": "hist_gradient_boosting_2",
+        "cutoff": 0.5,
+        "basis": "svc_3",
+        "expected_min_score": 0.898,
+        "previous_result": "missed",
+        "reason": "Evidence: SVC (svc_3) is the current CV leader (macro-F1 0.9008) and HGB variants have been competitive (hist_gradient_boosting_0 = 0.8985, hist_gradient_boosting_contrast2 = 0.8988). I nominate hist_gradient_boosting_2 (smaller max_leaf_nodes=15) as the probe because reducing leaf complexity can improve generalization and minority-class recall on this moderately sized, numeric-only dataset; extra_trees_1 and random-forest-like extra-trees variants test ensemble randomness vs depth, logistic_regression_2 (balanced) probes a calibrated linear baseline for class-imbalance, and knn_1 explores a larger-k smoother neighbor model. Previous result copied from prior_forecast: missed."
+      },
+      "measured_cv": 0.8960410654708729
+    }
+  ],
+  "choices": [
+    {
+      "id": "svc_3",
+      "cutoff": 0.5,
+      "judge": 0.9133517813905223
+    },
+    {
+      "id": "hist_gradient_boosting_2",
+      "cutoff": 0.6,
+      "judge": 0.9174901185770752
+    },
+    {
+      "id": "hist_gradient_boosting_2",
+      "cutoff": 0.5,
+      "judge": 0.9230135993941191
+    }
+  ],
+  "cv_leader": {
+    "id": "svc_3",
+    "cutoff": 0.5,
+    "judge": 0.9133517813905223
+  },
+  "winner": {
+    "id": "hist_gradient_boosting_2",
+    "cutoff": 0.5,
+    "judge": 0.9230135993941191
+  },
+  "usage": 0.0088732,
+  "charged": 0.009334
+}

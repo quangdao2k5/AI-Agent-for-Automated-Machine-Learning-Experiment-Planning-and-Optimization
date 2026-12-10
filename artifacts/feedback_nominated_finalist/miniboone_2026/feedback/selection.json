@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_1",
+    "hist_gradient_boosting_2",
+    "hist_gradient_boosting_4",
+    "hist_gradient_boosting_contrast1",
+    "random_forest_3",
+    "extra_trees_3",
+    "svc_3",
+    "hist_gradient_boosting_3",
+    "svc_contrast2",
+    "random_forest_contrast2",
+    "extra_trees_contrast2",
+    "hist_gradient_boosting_contrast2",
+    "svc_4",
+    "random_forest_4",
+    "extra_trees_1",
+    "logistic_regression_3"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_1",
+          "hist_gradient_boosting_2",
+          "hist_gradient_boosting_4",
+          "hist_gradient_boosting_contrast1"
+        ],
+        "probe": "hist_gradient_boosting_4",
+        "cutoff": 0.4,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.91,
+        "previous_result": "none",
+        "reason": "HGB (hist_gradient_boosting_0) is the current CV leader (macro-F1 0.909). Variants: (1) add L2 regularization to reduce overfitting, (2) smaller max_leaf_nodes to regularize tree complexity, (3) lower learning rate with more iterations (probe) to improve generalization, and (4) an aggressive regularized small-leaf low-rate variant as a contrast. I nominate hist_gradient_boosting_4 (lower lr, more iterations) as the strongest challenger because decreasing learning rate while increasing iterations commonly improves ensemble performance on medium-dimensional tabular data; I expect it to at least match the current leader (predicted min macro-F1 0.91) and use a classifier cutoff around 0.40."
+      },
+      "measured_cv": 0.9045188363328527
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_3",
+          "extra_trees_3",
+          "svc_3",
+          "hist_gradient_boosting_3"
+        ],
+        "probe": "random_forest_3",
+        "cutoff": 0.4,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.895,
+        "previous_result": "missed",
+        "reason": "HGB (hist_gradient_boosting_0) is the current CV leader (macro-F1 0.909). Random forest and extra-trees models were already strong (random_forest_0 0.889, extra_trees_0 0.893); increasing max_features to 1.0 (random_forest_3, extra_trees_3) can let trees use more signal per split and may raise recall balance similar to HGB. SVC with class_weight='balanced' (svc_3) previously performed well when balanced (svc_0 0.905); repeating with higher C and balancing may close the gap. A balanced HGB variant (hist_gradient_boosting_3) tests whether class_weight helps the current leader. I pick random_forest_3 as the probe (strongest challenger) and predict a minimum CV macro-F1 of 0.895 with a plausible classification cutoff ~0.40, based on RF gains seen versus baseline (random_forest_0) and the dataset's moderate dimensionality and class balance."
+      },
+      "measured_cv": 0.8846813202552767
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "svc_contrast2",
+          "random_forest_contrast2",
+          "extra_trees_contrast2",
+          "hist_gradient_boosting_contrast2"
+        ],
+        "probe": "svc_contrast2",
+        "cutoff": 0.4,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.899,
+        "previous_result": "missed",
+        "reason": "HGB (hist_gradient_boosting_0) is the current CV leader and SVC variants have been competitive (svc_0 0.905, svc_3 0.909771). I propose svc_contrast2 (C=10, gamma=0.001) as the probe because SVC with stronger regularization of kernel scale can retain high recall balance while reducing variance seen with larger gamma; I predict a minimum CV macro-F1 of ~0.905 for this probe and a plausible classification cutoff near 0.40. The other three experiments test whether balanced tree variants (random_forest_contrast2, extra_trees_contrast2) or a smaller-leaf balanced HGB (hist_gradient_boosting_contrast2) can close or surpass the leader given the dataset's moderate dimensionality and reasonable class balance."
+      },
+      "measured_cv": 0.8860941552284839
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "svc_4",
+          "random_forest_4",
+          "extra_trees_1",
+          "logistic_regression_3"
+        ],
+        "probe": "svc_4",
+        "cutoff": 0.5,
+        "basis": "svc_3",
+        "expected_min_score": 0.905,
+        "previous_result": "missed",
+        "reason": "SVC variants have been the strongest family (svc_3 = 0.9098, svc_0 = 0.9050) so probe svc_4 (gamma=0.01, class_weight='balanced') tests a lower kernel scale plus balancing to improve recall symmetry seen in svc_3; I expect it to at least match SVC performance (~0.905). Other experiments: random_forest_4 (min_samples_leaf=10, class_weight='balanced') probes whether stronger regularization and balance reduce false positives seen in some RF runs; extra_trees_1 (min_samples_leaf=5) is a moderate-regularization ET variant to reduce variance vs extra_trees_0; logistic_regression_3 (C=5.0) checks a stronger L2-regularized linear baseline since the problem has 50 numeric features and moderate class imbalance—if signal is mostly linear this can be competitive. previous_forecast: missed. Evidence: repeated CV shows SVC family consistently near the top and balanced class_weight often helps; lowering gamma should reduce overfitting while class_weight balances recalls, so svc_4 is a credible finalist."
+      },
+      "measured_cv": 0.8987651191199776
+    }
+  ],
+  "choices": [
+    {
+      "id": "svc_3",
+      "cutoff": 0.45,
+      "judge": 0.9143589743589744
+    },
+    {
+      "id": "svc_4",
+      "cutoff": 0.55,
+      "judge": 0.92440751398364
+    },
+    {
+      "id": "svc_4",
+      "cutoff": 0.5,
+      "judge": 0.9092391304347827
+    }
+  ],
+  "cv_leader": {
+    "id": "svc_3",
+    "cutoff": 0.45,
+    "judge": 0.9143589743589744
+  },
+  "winner": {
+    "id": "svc_4",
+    "cutoff": 0.55,
+    "judge": 0.92440751398364
+  },
+  "usage": 0.009385049999999999,
+  "charged": 0.00978825
+}

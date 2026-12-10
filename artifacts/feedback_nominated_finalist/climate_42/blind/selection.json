@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "logistic_regression_2",
+    "hist_gradient_boosting_4",
+    "random_forest_3",
+    "svc_3",
+    "random_forest_2",
+    "hist_gradient_boosting_3",
+    "extra_trees_3",
+    "logistic_regression_4",
+    "random_forest_4",
+    "hist_gradient_boosting_contrast2",
+    "extra_trees_2",
+    "logistic_regression_contrast2",
+    "random_forest_contrast2",
+    "hist_gradient_boosting_contrast1",
+    "extra_trees_contrast2",
+    "logistic_regression_1"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "logistic_regression_2",
+          "hist_gradient_boosting_4",
+          "random_forest_3",
+          "svc_3"
+        ],
+        "probe": "hist_gradient_boosting_4",
+        "cutoff": 0.5,
+        "basis": "initial_lr",
+        "expected_min_score": 0.4,
+        "previous_result": "none",
+        "reason": "Tree ensembles have been promising in the tried set (random_forest_0, extra_trees_0, hist_gradient_boosting_0). Given the strong class imbalance (positive ~7%) and modest train size (288 rows), a stronger HGB with more iterations (hist_gradient_boosting_4) and default regularization should improve macro-F1 by better calibrating rare-class predictions versus the baseline initial_lr. I nominate hist_gradient_boosting_4 (based on basis initial_lr) with a predicted minimum CV macro-F1 of 0.40 and a plausible decision threshold around 0.5 for the nominee before training. Previous result copied from prior_forecast: none."
+      },
+      "measured_cv": 0.8090865775908277
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_2",
+          "hist_gradient_boosting_3",
+          "extra_trees_3",
+          "logistic_regression_4"
+        ],
+        "probe": "random_forest_2",
+        "cutoff": 0.5,
+        "basis": "initial_lr",
+        "expected_min_score": 0.43,
+        "previous_result": "hidden",
+        "reason": "Evidence and plan: tree ensembles showed promise in the tried set (random_forest_0, extra_trees_0, hist_gradient_boosting_0) and class imbalance (~7% positive) suggests class-weighting or stronger regularization will help recall for the minority class. I nominate random_forest_2 (based on tried initial_lr as the basis) as the probe because enabling class_weight='balanced' and a moderate max_depth (10) should raise minority recall without overfitting on only 288 rows; I predict a minimum CV macro-F1 of 0.43 and expect a plausible classification cutoff around 0.45 for the nominee before training. The batch includes a balanced RF (random_forest_2), a HGB variant with smaller leaf nodes and balanced handling (hist_gradient_boosting_3 family), an ExtraTrees variant matching the strong randomized-ensemble family (extra_trees_3) and a conservative logistic baseline with balanced weighting (logistic_regression_4) to measure whether a simple calibrated linear model can match the ensembles. prior_forecast copied to previous_result: hidden."
+      },
+      "measured_cv": 0.7852318081398142
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_4",
+          "hist_gradient_boosting_contrast2",
+          "extra_trees_2",
+          "logistic_regression_contrast2"
+        ],
+        "probe": "random_forest_4",
+        "cutoff": 0.5,
+        "basis": "random_forest_2",
+        "expected_min_score": 0.44,
+        "previous_result": "hidden",
+        "reason": "Evidence and prior: earlier trials showed tree ensembles (random_forest_0, extra_trees_0, hist_gradient_boosting_0) were the strongest families; class imbalance (~7% positive) suggests class_weight='balanced' or stronger regularization will improve minority recall and macro-F1. I pick random_forest_4 as the probe (it uses larger min_samples_leaf and class_weight='balanced') because increasing leaf size and balancing will reduce variance on only 288 rows while boosting recall for the minority class. Batch rationale: extra_trees_2 tests a balanced, shallow extreme-randomized forest (alternate ensemble regularization), hist_gradient_boosting_contrast2 tests HGB with small leaves plus class_weight to improve minority sensitivity, and logistic_regression_contrast2 provides a strong calibrated linear baseline with class-weighting. I cite tried basis random_forest_2 as the reference. I predict a minimum CV macro-F1 of 0.44 for the probe and expect a plausible classification cutoff around 0.40 for the nominee before training (balanced ensembles often need a lower threshold to recover minority positives). previous_result copied from prior_forecast: hidden."
+      },
+      "measured_cv": 0.769333570026905
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_contrast2",
+          "hist_gradient_boosting_contrast1",
+          "extra_trees_contrast2",
+          "logistic_regression_1"
+        ],
+        "probe": "random_forest_contrast2",
+        "cutoff": 0.4,
+        "basis": "random_forest_2",
+        "expected_min_score": 0.46,
+        "previous_result": "hidden",
+        "reason": "Ensemble trees have been the strongest family so far; random_forest_contrast2 applies balanced class weights with shallow, regularized trees which should boost minority recall and macro‑F1 versus earlier random_forest_2. The other trials probe complementary regularizations (small HGB leaves, extra-trees randomness) and a calibrated linear baseline (logistic_regression_1) to validate whether improvements come from class-weighting, shrinkage, or randomness."
+      },
+      "measured_cv": 0.7743958659502234
+    }
+  ],
+  "choices": [
+    {
+      "id": "hist_gradient_boosting_4",
+      "cutoff": 0.13,
+      "judge": 0.8222222222222222
+    },
+    {
+      "id": "random_forest_contrast2",
+      "cutoff": 0.45,
+      "judge": 0.6835164835164835
+    },
+    {
+      "id": "random_forest_contrast2",
+      "cutoff": 0.4,
+      "judge": 0.6484375
+    }
+  ],
+  "cv_leader": {
+    "id": "hist_gradient_boosting_4",
+    "cutoff": 0.13,
+    "judge": 0.8222222222222222
+  },
+  "winner": {
+    "id": "hist_gradient_boosting_4",
+    "cutoff": 0.13,
+    "judge": 0.8222222222222222
+  },
+  "usage": 0.00778675,
+  "charged": 0.00778675
+}

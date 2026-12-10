@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "logistic_regression_2",
+    "random_forest_3",
+    "hist_gradient_boosting_4",
+    "extra_trees_contrast2",
+    "logistic_regression_3",
+    "random_forest_2",
+    "hist_gradient_boosting_contrast2",
+    "svc_contrast1",
+    "random_forest_contrast2",
+    "hist_gradient_boosting_contrast1",
+    "logistic_regression_contrast2",
+    "svc_3",
+    "random_forest_4",
+    "hist_gradient_boosting_1",
+    "logistic_regression_4",
+    "svc_4"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "logistic_regression_2",
+          "random_forest_3",
+          "hist_gradient_boosting_4",
+          "extra_trees_contrast2"
+        ],
+        "probe": "logistic_regression_2",
+        "cutoff": 0.5,
+        "basis": "initial_lr",
+        "expected_min_score": 0.42,
+        "previous_result": "none",
+        "reason": "Basis tried: initial_lr (regularized logistic) performed as a baseline; given a small, imbalanced tabular problem (288 rows, 18 features, ~9% positive) class-weighting often helps. I nominate logistic_regression_2 (C=0.2, class_weight='balanced') as the probe because balancing will raise recall on the minority class with modest regularization to avoid overfitting; I predict a conservative minimum CV macro-F1 of 0.42 and suggest using a 0.5 classification cutoff for the nominee. The other three variants explore complementary hypotheses: random_forest_3 (full-feature trees to capture interactions), hist_gradient_boosting_4 (lower LR and more iterations to improve calibration), and extra_trees_contrast2 (balanced ensemble to test class-weight effects)."
+      },
+      "measured_cv": 0.796020824703603
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "logistic_regression_3",
+          "random_forest_2",
+          "hist_gradient_boosting_contrast2",
+          "svc_contrast1"
+        ],
+        "probe": "random_forest_2",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.48,
+        "previous_result": "hidden",
+        "reason": "Basis tried: random_forest_0 showed reasonable baseline variance reduction but may have missed minority-class signal; I nominate random_forest_2 (max_depth=10, class_weight='balanced') as the probe because limited depth with class balancing should boost minority recall without severe overfitting on 288 rows. I predict a conservative minimum CV macro-F1 of 0.48 for this nominee and suggest a 0.5 classification cutoff; the chosen complementary experiments test stronger regularization in logistic_regression_3, a calibrated balanced gradient booster (hist_gradient_boosting_contrast2), and an SVM with an aggressive kernel scale (svc_contrast1) to explore trade-offs between recall and precision."
+      },
+      "measured_cv": 0.8064717164451874
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_contrast2",
+          "hist_gradient_boosting_contrast1",
+          "logistic_regression_contrast2",
+          "svc_3"
+        ],
+        "probe": "random_forest_contrast2",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.5,
+        "previous_result": "hidden",
+        "reason": "Evidence and prior: the tried baseline family random_forest_0 gave solid variance reduction but struggled to capture the scarce positive class (positive_fraction=0.09375) without explicit balancing. Trials that included class_weight='balanced' or smaller max_depth (e.g. random_forest_2, random_forest_3) suggested that limited tree complexity plus balancing helps minority recall. I nominate random_forest_contrast2 (max_depth=5, min_samples_leaf=2, class_weight='balanced') as the probe because it is a credible stronger-challenger variant that should increase minority recall while controlling overfitting on only 288 rows; I conservatively predict a minimum CV macro-F1 of 0.50 and recommend using a 0.5 classification cutoff. The complementary experiments test (1) a stronger regularized gradient booster with fewer leaves (hist_gradient_boosting_contrast1) to improve calibrated probabilities, (2) a class-balanced logistic regression (logistic_regression_contrast2) as a robust linear baseline for minority separation, and (3) an SVM with class_weight balancing and higher capacity (svc_3) to probe a different decision boundary — together these explore whether balancing, stronger regularization, or a different model family best lifts macro-F1."
+      },
+      "measured_cv": 0.7906562077242136
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_4",
+          "hist_gradient_boosting_1",
+          "logistic_regression_4",
+          "svc_4"
+        ],
+        "probe": "random_forest_4",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.52,
+        "previous_result": "hidden",
+        "reason": "Basis and evidence: random_forest_0 was the strongest tried family so far but struggled with the scarce positive class unless explicit balancing or stronger regularization was applied. I propose these four distinct experiments: (1) random_forest_4 (min_samples_leaf=10, class_weight='balanced') as the probe — it applies class balancing and stronger leaf regularization to improve minority recall while avoiding overfitting on only 288 rows; I expect it to raise macro-F1 slightly above our prior baseline, so I predict a minimum CV macro-F1 of 0.52 and suggest a 0.5 classification cutoff. (2) hist_gradient_boosting_1 (l2_regularization=1) to test stronger regularization in boosting for better-calibrated probabilities and lower variance. (3) logistic_regression_4 (C=0.02, class_weight='balanced') as a strongly regularized linear baseline with balancing to check if a simple model improves minority-class F1. (4) svc_4 (gamma=0.01, class_weight='balanced') to probe a different high-capacity boundary with balancing. Prior trials that included class_weight='balanced' and shallower/regularized trees improved minority recall, so random_forest_4 is the strongest new challenger and likely to improve macro-F1."
+      },
+      "measured_cv": 0.7946548371689618
+    }
+  ],
+  "choices": [
+    {
+      "id": "extra_trees_0",
+      "cutoff": 0.24,
+      "judge": 0.7890625
+    },
+    {
+      "id": "random_forest_4",
+      "cutoff": 0.6,
+      "judge": 0.8523581681476418
+    },
+    {
+      "id": "random_forest_4",
+      "cutoff": 0.5,
+      "judge": 0.7886083382266589
+    }
+  ],
+  "cv_leader": {
+    "id": "extra_trees_0",
+    "cutoff": 0.24,
+    "judge": 0.7890625
+  },
+  "winner": {
+    "id": "random_forest_4",
+    "cutoff": 0.6,
+    "judge": 0.8523581681476418
+  },
+  "usage": 0.008242,
+  "charged": 0.008242
+}

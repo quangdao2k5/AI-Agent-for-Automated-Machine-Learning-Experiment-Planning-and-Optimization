@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "extra_trees_2",
+    "extra_trees_contrast2",
+    "hist_gradient_boosting_4",
+    "logistic_regression_2",
+    "extra_trees_3",
+    "extra_trees_contrast1",
+    "random_forest_3",
+    "hist_gradient_boosting_contrast2",
+    "extra_trees_1",
+    "gaussian_nb_1",
+    "hist_gradient_boosting_contrast1",
+    "random_forest_2",
+    "extra_trees_4",
+    "hist_gradient_boosting_1",
+    "svc_3",
+    "random_forest_4"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "extra_trees_2",
+          "extra_trees_contrast2",
+          "hist_gradient_boosting_4",
+          "logistic_regression_2"
+        ],
+        "probe": "extra_trees_2",
+        "cutoff": 0.3,
+        "basis": "extra_trees_0",
+        "expected_min_score": 0.8,
+        "previous_result": "none",
+        "reason": "ExtraTrees_0 is the current CV leader (macro-F1 0.824). The class-balanced, shallower-depth variant extra_trees_2 (max_depth=10, class_weight=balanced) probes whether explicitly balancing the rare positive class reduces false negatives without losing overall calibration; contrasts include a smaller-depth, small-leaf balanced variant (extra_trees_contrast2), a longer HGB run (hist_gradient_boosting_4) to test smoother boosting, and a class-balanced logistic regression (logistic_regression_2) as a low-variance baseline. Based on repeated ET results and high positive recall already, I expect the probe to maintain strong performance with a conservative minimum macro-F1 of 0.80 and recommend using a cutoff of 0.30 for selection purposes."
+      },
+      "measured_cv": 0.7934618223493112
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "extra_trees_3",
+          "extra_trees_contrast1",
+          "random_forest_3",
+          "hist_gradient_boosting_contrast2"
+        ],
+        "probe": "extra_trees_3",
+        "cutoff": 0.3,
+        "basis": "extra_trees_0",
+        "expected_min_score": 0.8,
+        "previous_result": "missed",
+        "reason": "Basis tried: extra_trees_0 (CV leader, macro-F1 0.824). Plan: (1) extra_trees_3 (max_features=1.0) probes whether using all features per split preserves the high positive recall of ET while reducing variance and improving macro-F1; I predict a conservative minimum CV macro-F1 of 0.80 with a plausible classification cutoff near 0.30. (2) extra_trees_contrast1 (shallower, small-leaf ET) tests biasing toward simpler trees to reduce overfitting on the small positive class. (3) random_forest_3 (max_features=1.0) is a credible rival family using full-feature splits but with bagging differences; it may match or improve recall/precision tradeoffs seen in ET. (4) hist_gradient_boosting_contrast2 (class_weight=balanced, smaller leaves) targets improved positive-class recall via class balancing in boosting. Evidence: repeated ET runs show strong macro-F1 and high positive recall, while class-balanced and max-features variants have already shown promise in prior contrasts; the probe (extra_trees_3) is the strongest challenger because it directly tests the highest-variance, low-bias ET configuration that should preserve recall and tighten overall scores."
+      },
+      "measured_cv": 0.8262526185963545
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "extra_trees_1",
+          "gaussian_nb_1",
+          "hist_gradient_boosting_contrast1",
+          "random_forest_2"
+        ],
+        "probe": "extra_trees_1",
+        "cutoff": 0.3,
+        "basis": "extra_trees_0",
+        "expected_min_score": 0.805,
+        "previous_result": "met",
+        "reason": "Basis tried: extra_trees_0 (CV leader, macro-F1 0.824). Plan: (1) extra_trees_1 (min_samples_leaf=5) probes whether slightly larger leaf sizes reduce overfitting while retaining ET's strong positive-class recall — nominated as the probe/nominee because it directly tests a bias-variance shift within the winning family; I predict a conservative minimum CV macro-F1 of 0.805 and a plausible classification cutoff near 0.30. (2) gaussian_nb_1 (var_smoothing=1e-07) tests a slightly stronger smoothing than the baseline NB that already showed very high positive recall, aiming for stable recall with fewer false positives. (3) hist_gradient_boosting_contrast1 (learning_rate=0.05,max_leaf_nodes=7) tightens boosting (smaller leaves, lower lr) to favor generalization on the small positive class. (4) random_forest_2 (max_depth=10,class_weight='balanced') brings class-balanced bagged trees with limited depth to target improved positive-class recall. Evidence/prior: repeated ET runs show consistently top macro-F1 and high positive recall, so a modest increase in leaf size (extra_trees_1) is likely to lower variance and slightly improve macro-F1 on the held-out selection set; other experiments explore high-recall NB and class-balanced/regularized tree boosting as credible alternatives."
+      },
+      "measured_cv": 0.8052455359854535
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "extra_trees_4",
+          "hist_gradient_boosting_1",
+          "svc_3",
+          "random_forest_4"
+        ],
+        "probe": "random_forest_4",
+        "cutoff": 0.3,
+        "basis": "extra_trees_0",
+        "expected_min_score": 0.8,
+        "previous_result": "met",
+        "reason": "Evidence/prior: extra_trees_0 has been the CV leader (macro-F1 0.824) and ExtraTrees variants consistently score high; experiments that raised bias slightly (extra_trees_1) reduced variance but lost a bit of top score. I nominate random_forest_4 (min_samples_leaf=10,class_weight='balanced') as the probe because balanced bagged trees with larger leaves have previously shown very high positive recall (random_forest_2) and should reduce false positives relative to high-recall variants, plausibly improving macro-F1 on the small positive class. Predicted minimum CV macro-F1 for the nominee (random_forest_4): 0.80 with a plausible classification cutoff near 0.28-0.30."
+      },
+      "measured_cv": 0.7946548371689618
+    }
+  ],
+  "choices": [
+    {
+      "id": "extra_trees_3",
+      "cutoff": 0.36,
+      "judge": 0.9208791208791209
+    },
+    {
+      "id": "random_forest_4",
+      "cutoff": 0.6,
+      "judge": 0.8523581681476418
+    },
+    {
+      "id": "random_forest_4",
+      "cutoff": 0.3,
+      "judge": 0.7037037037037037
+    }
+  ],
+  "cv_leader": {
+    "id": "extra_trees_3",
+    "cutoff": 0.36,
+    "judge": 0.9208791208791209
+  },
+  "winner": {
+    "id": "extra_trees_3",
+    "cutoff": 0.36,
+    "judge": 0.9208791208791209
+  },
+  "usage": 0.0092607,
+  "charged": 0.0097215
+}

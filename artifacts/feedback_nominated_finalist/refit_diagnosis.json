@@ -1,0 +1,78 @@
+{
+  "scope": "Post-test sensitivity only; identical test rows, winners, cutoffs and seeds. Only all -999 training rows omitted in the alternate fit.",
+  "results_sha": "27b30e67688ebb1a8b0cd82307b664c98bf2650b0056d9bd12231c9b1326fff4",
+  "cases": [
+    {
+      "case": "miniboone_42",
+      "marked": {
+        "search": 0,
+        "judge": 0,
+        "test": 15
+      },
+      "column0_sd_search": 1.17018227027405,
+      "column0_sd_refit": 1.166264647208433,
+      "scores": {
+        "blind": {
+          "standard": 0.933771562182909,
+          "without_marked_training_rows": 0.933771562182909,
+          "id": "hist_gradient_boosting_4",
+          "cutoff": 0.5
+        },
+        "feedback": {
+          "standard": 0.933771562182909,
+          "without_marked_training_rows": 0.933771562182909,
+          "id": "hist_gradient_boosting_2",
+          "cutoff": 0.5
+        }
+      }
+    },
+    {
+      "case": "miniboone_137",
+      "marked": {
+        "search": 0,
+        "judge": 15,
+        "test": 0
+      },
+      "column0_sd_search": 1.1119468816232057,
+      "column0_sd_refit": 94.82870072508081,
+      "scores": {
+        "blind": {
+          "standard": 0.8758345969006194,
+          "without_marked_training_rows": 0.8848986472482072,
+          "id": "random_forest_contrast2",
+          "cutoff": 0.55
+        },
+        "feedback": {
+          "standard": 0.9160705289672544,
+          "without_marked_training_rows": 0.9250942867268621,
+          "id": "hist_gradient_boosting_4",
+          "cutoff": 0.45
+        }
+      }
+    },
+    {
+      "case": "miniboone_2026",
+      "marked": {
+        "search": 0,
+        "judge": 15,
+        "test": 0
+      },
+      "column0_sd_search": 1.171792442188852,
+      "column0_sd_refit": 94.82935188113515,
+      "scores": {
+        "blind": {
+          "standard": 0.8748712446351932,
+          "without_marked_training_rows": 0.8787972347613775,
+          "id": "random_forest_1",
+          "cutoff": 0.45
+        },
+        "feedback": {
+          "standard": 0.8026533996683249,
+          "without_marked_training_rows": 0.9023239859360261,
+          "id": "svc_4",
+          "cutoff": 0.55
+        }
+      }
+    }
+  ]
+}

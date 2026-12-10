@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_3",
+    "random_forest_3",
+    "logistic_regression_4",
+    "svc_3",
+    "hist_gradient_boosting_contrast2",
+    "random_forest_contrast2",
+    "logistic_regression_2",
+    "extra_trees_contrast2",
+    "hist_gradient_boosting_contrast1",
+    "random_forest_1",
+    "logistic_regression_3",
+    "svc_contrast1",
+    "hist_gradient_boosting_1",
+    "random_forest_2",
+    "logistic_regression_1",
+    "svc_1"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_3",
+          "random_forest_3",
+          "logistic_regression_4",
+          "svc_3"
+        ],
+        "probe": "hist_gradient_boosting_3",
+        "cutoff": 0.3,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.42,
+        "previous_result": "none",
+        "reason": "Based on the tried basis hist_gradient_boosting_0, boosting with class_weight='balanced' and modest leaf size (hist_gradient_boosting_3) is my strongest new challenger for this imbalanced (~9% positive) tabular problem; I expect it to improve recall on the minority class versus the unweighted baseline. I included complementary strong variants: a max-features-full random forest (random_forest_3) to capture many-feature interactions, a conservative L2-regularized logistic with balanced weights (logistic_regression_4) as a robust linear baseline, and a high-C SVC with balanced weights (svc_3) as a margin-focused rival. Predicted minimum CV macro-F1 for the probe is 0.42 with a plausible classification probability threshold around 0.30 to boost minority recall."
+      },
+      "measured_cv": 0.7960635965675502
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_contrast2",
+          "random_forest_contrast2",
+          "logistic_regression_2",
+          "extra_trees_contrast2"
+        ],
+        "probe": "hist_gradient_boosting_contrast2",
+        "cutoff": 0.3,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.45,
+        "previous_result": "hidden",
+        "reason": "Previous boosting variants (hist_gradient_boosting_3) and other ensembles indicated class-weighting and smaller leaf capacity help minority recall on this ~9% positive tabular task; hist_gradient_boosting_contrast2 applies class_weight='balanced' together with modest max_leaf_nodes (7) and lower learning rate to increase sensitivity to the rare class. I include balanced random_forest_contrast2 and extra_trees_contrast2 as ensemble variants that combine depth/leaf constraints with balancing, plus logistic_regression_2 as a simple calibrated linear baseline; the probe is my strongest new challenger and should improve minority recall while keeping precision reasonable."
+      },
+      "measured_cv": 0.7844353901124342
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_contrast1",
+          "random_forest_1",
+          "logistic_regression_3",
+          "svc_contrast1"
+        ],
+        "probe": "hist_gradient_boosting_contrast1",
+        "cutoff": 0.3,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.46,
+        "previous_result": "hidden",
+        "reason": "Basis: hist_gradient_boosting_0 (and prior tried hist_gradient_boosting_3) showed boosting-based ensembles are promising for this ~9% positive rate. I select hist_gradient_boosting_contrast1 as the probe (lower learning_rate=0.05 and tighter max_leaf_nodes=7) to improve minority recall while controlling overfitting; I predict a minimum CV macro-F1 of 0.46 and propose a classification probability cutoff near 0.30 for the nominee. Complementary trials: random_forest_1 (increase min_samples_leaf -> better generalization/variance reduction), logistic_regression_3 (stronger regularized linear baseline to check separability), and svc_contrast1 (higher C,gamma variant to probe nonlinearity). Evidence: earlier boosting variants benefitted from smaller leaf capacity and class balancing—here we try reduced capacity + modest learning rate as the strongest challenger and expect improved minority recall without catastrophic precision loss."
+      },
+      "measured_cv": 0.7899624379488905
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_1",
+          "random_forest_2",
+          "logistic_regression_1",
+          "svc_1"
+        ],
+        "probe": "hist_gradient_boosting_1",
+        "cutoff": 0.3,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.46,
+        "previous_result": "hidden",
+        "reason": "Basis: hist_gradient_boosting_0 (and tried hist_gradient_boosting_3) indicated boosting ensembles are strongest so far for this low (~9%) positive rate. I nominate hist_gradient_boosting_1 (l2_regularization=1) as the probe to test heavier regularization that should improve minority-class generalization and control overfitting; I predict a minimum CV macro-F1 of 0.46 and suggest a classification probability cutoff near 0.30 for the nominee. Complementary credible alternatives: random_forest_2 (balanced class_weight + max_depth=10 to boost minority recall while limiting tree depth), logistic_regression_1 (C=0.05 — a stronger-regularized linear baseline to check separability), and svc_1 (C=10 to probe nonlinearity). Evidence/prior: boosting variants improved results earlier; adding L2 regularization in the boosting family is a plausible next step to raise minority recall without large precision loss, so hist_gradient_boosting_1 is the strongest challenger likely to improve overall macro-F1."
+      },
+      "measured_cv": 0.7876236239976042
+    }
+  ],
+  "choices": [
+    {
+      "id": "extra_trees_contrast2",
+      "cutoff": 0.45,
+      "judge": 0.7886083382266589
+    },
+    {
+      "id": "hist_gradient_boosting_1",
+      "cutoff": 0.1,
+      "judge": 0.7626373626373626
+    },
+    {
+      "id": "hist_gradient_boosting_1",
+      "cutoff": 0.3,
+      "judge": 0.8523581681476418
+    }
+  ],
+  "cv_leader": {
+    "id": "extra_trees_contrast2",
+    "cutoff": 0.45,
+    "judge": 0.7886083382266589
+  },
+  "winner": {
+    "id": "hist_gradient_boosting_1",
+    "cutoff": 0.3,
+    "judge": 0.8523581681476418
+  },
+  "usage": 0.007892,
+  "charged": 0.007892
+}

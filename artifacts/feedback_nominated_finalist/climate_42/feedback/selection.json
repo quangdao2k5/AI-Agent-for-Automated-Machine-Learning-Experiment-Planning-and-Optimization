@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_4",
+    "extra_trees_2",
+    "random_forest_3",
+    "logistic_regression_2",
+    "hist_gradient_boosting_3",
+    "extra_trees_3",
+    "random_forest_contrast2",
+    "logistic_regression_4",
+    "hist_gradient_boosting_2",
+    "random_forest_2",
+    "extra_trees_1",
+    "svc_3",
+    "hist_gradient_boosting_1",
+    "random_forest_1",
+    "extra_trees_4",
+    "svc_1"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_4",
+          "extra_trees_2",
+          "random_forest_3",
+          "logistic_regression_2"
+        ],
+        "probe": "hist_gradient_boosting_4",
+        "cutoff": 0.2,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.78,
+        "previous_result": "none",
+        "reason": "hist_gradient_boosting_0 is the current CV leader (macro-F1 0.802) so we use it as the basis. I propose: (1) hist_gradient_boosting_4 (probe) reduces learning rate and increases iterations to trade faster convergence for better calibration and potentially higher recall on the rare positive class; (2) extra_trees_2 adds depth with class_weight='balanced' to increase signal capture while addressing class imbalance; (3) random_forest_3 uses max_features=1.0 to let trees use all features and possibly improve minority detection; (4) logistic_regression_2 applies class_weight='balanced' to improve positive recall. Based on repeated CV stability of hist_gradient_boosting_0, I expect the probe to achieve at least macro-F1 0.78 and that a sensible probability cutoff near 0.20 (vs 0.13 seen before) will maintain improved positive recall without excessive false positives."
+      },
+      "measured_cv": 0.8090865775908277
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_3",
+          "extra_trees_3",
+          "random_forest_contrast2",
+          "logistic_regression_4"
+        ],
+        "probe": "hist_gradient_boosting_3",
+        "cutoff": 0.2,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.8,
+        "previous_result": "met",
+        "reason": "Basis: hist_gradient_boosting_0 is the CV leader (macro-F1 0.802) and hist_gradient_boosting_4 (lower lr, more iterations) improved to ~0.809, so boosting variants are the best family to probe further. I propose: (1) hist_gradient_boosting_3 (probe) -- enable class_weight='balanced' to raise positive-class recall on this ~7% minority while keeping boosting's high overall F1; predicted minimum CV macro-F1 = 0.80 with a plausible classification cutoff ~0.13–0.20 (I recommend using 0.20 for the shared selector). (2) extra_trees_3 -- allow max_features=1.0 (more feature use per tree) to increase signal capture for rare positives. (3) random_forest_contrast2 -- add class_weight='balanced' with modest depth to focus on minority examples while limiting overfit. (4) logistic_regression_4 -- strong regularization with class_weight='balanced' (C=0.02) to boost calibrated positive probabilities and baseline recall. Evidence/prior: boosting already produced the best and most stable repeats, and previous lr/iteration adjustments helped; adding class-weight in the same family is the most credible next improvement and should improve positive recall without dropping negative recall too much, yielding at least the expected_min_score."
+      },
+      "measured_cv": 0.7978601762038048
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_2",
+          "random_forest_2",
+          "extra_trees_1",
+          "svc_3"
+        ],
+        "probe": "hist_gradient_boosting_2",
+        "cutoff": 0.2,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.805,
+        "previous_result": "missed",
+        "reason": "Plan four distinct, credible next tries exploring the strong boosting family plus plausible balanced-tree and margin-based rivals. 1) hist_gradient_boosting_2 (probe): reduce max_leaf_nodes to 15 (family base change) to lower variance and concentrate splits on informative features for the ~7% positive class; boosting family is already top (hist_gradient_boosting_0/4) so a slightly smaller tree should raise robust minority recall without losing negative-class performance. 2) random_forest_2: add max_depth=10 and class_weight='balanced' to focus ensembling on minority examples while controlling tree size to avoid overfit; this is a credible non-boosting rival that previously showed competitive repeats. 3) extra_trees_1: increase min_samples_leaf to 5 (more regularization) to reduce variance and increase stability of rare positive detection versus earlier extra_trees variants. 4) svc_3: use high C with class_weight='balanced' (margin-based, calibrated decision) to try improving positive recall via balanced penalties and strong margin fitting. Basis: hist_gradient_boosting_0 is the observed CV leader; I expect the probe to at least match the best boosting repeats. I recommend a shared selector cutoff of 0.20 (favoring higher recall for the minority). Expected_min_score 0.805 is conservative given hist_gradient_boosting_4 reached ~0.809; I predict the probe's cutoff region near 0.13-0.20 but request using 0.20 as the operational cutoff. Evidence/prior: boosting variants produced the top and most stable macro-F1 (0.802-0.809) and reducing leaf size is a low-risk variant likely to improve rare-class recall; svc and balanced forest/extra-trees are credible alternatives if boosting gains saturate."
+      },
+      "measured_cv": 0.802437070789303
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_1",
+          "random_forest_1",
+          "extra_trees_4",
+          "svc_1"
+        ],
+        "probe": "hist_gradient_boosting_1",
+        "cutoff": 0.2,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.805,
+        "previous_result": "missed",
+        "reason": "Basis/tried: hist_gradient_boosting_0/4 are the current CV leaders (0.802–0.809). I select hist_gradient_boosting_1 (probe) to add L2 regularization (family base) to reduce variance and improve rare-class recall without losing strong negative-class performance; I predict a safe minimum CV macro-F1 ≈ 0.805 and expect a plausible classification cutoff ~0.13–0.20 for the nominee. Other distinct, credible alternatives: random_forest_1 (shallower trees, min_samples_leaf=5 to stabilize minority detection), extra_trees_4 (more regularization min_samples_leaf=10 with class_balance to reduce variance), and svc_1 (high-C margin fit to boost minority recall with balanced penalties). Evidence: repeated boosting runs gave the top and most stable macro-F1, so a lightly-regularized boosting probe is a low-risk, high-reward challenger likely to improve recall on the ~7% positive class; if gains saturate, balanced-tree or margin-based variants are plausible winners."
+      },
+      "measured_cv": 0.7981292342684245
+    }
+  ],
+  "choices": [
+    {
+      "id": "hist_gradient_boosting_4",
+      "cutoff": 0.13,
+      "judge": 0.8222222222222222
+    },
+    {
+      "id": "hist_gradient_boosting_1",
+      "cutoff": 0.16,
+      "judge": 0.8222222222222222
+    },
+    {
+      "id": "hist_gradient_boosting_1",
+      "cutoff": 0.2,
+      "judge": 0.8222222222222222
+    }
+  ],
+  "cv_leader": {
+    "id": "hist_gradient_boosting_4",
+    "cutoff": 0.13,
+    "judge": 0.8222222222222222
+  },
+  "winner": {
+    "id": "hist_gradient_boosting_4",
+    "cutoff": 0.13,
+    "judge": 0.8222222222222222
+  },
+  "usage": 0.00998345,
+  "charged": 0.01044425
+}

@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_3",
+    "random_forest_3",
+    "logistic_regression_3",
+    "extra_trees_3",
+    "hist_gradient_boosting_contrast2",
+    "random_forest_4",
+    "logistic_regression_4",
+    "extra_trees_contrast2",
+    "random_forest_2",
+    "decision_tree_3",
+    "extra_trees_4",
+    "hist_gradient_boosting_contrast1",
+    "random_forest_1",
+    "extra_trees_1",
+    "logistic_regression_2",
+    "svc_3"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_3",
+          "random_forest_3",
+          "logistic_regression_3",
+          "extra_trees_3"
+        ],
+        "probe": "hist_gradient_boosting_3",
+        "cutoff": 0.5,
+        "basis": "hist_gradient_boosting_0",
+        "expected_min_score": 0.6,
+        "previous_result": "none",
+        "reason": "Basis tried: hist_gradient_boosting_0 produced a strong baseline for tabular data. I nominate hist_gradient_boosting_3 (adds class_weight='balanced' and adjusts max_leaf_nodes) as the probe because balancing should raise minority-class recall and modest tree complexity helps generalization; random_forest_3 and extra_trees_3 explore full-feature splits for strong ensemble variance reduction, while logistic_regression_3 is a high-capacity linear comparator. I predict a safe minimum CV macro-F1 of 0.60 for the nominee and suggest using a classification cutoff of 0.5 — balancing should boost macro-F1 primarily via improved recall on the minority class."
+      },
+      "measured_cv": 0.9050764559041399
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_contrast2",
+          "random_forest_4",
+          "logistic_regression_4",
+          "extra_trees_contrast2"
+        ],
+        "probe": "hist_gradient_boosting_contrast2",
+        "cutoff": 0.5,
+        "basis": "hist_gradient_boosting_3",
+        "expected_min_score": 0.61,
+        "previous_result": "hidden",
+        "reason": "The tried basis hist_gradient_boosting_3 already used balanced class weights and modest tree size; the probe (hist_gradient_boosting_contrast2) tightens regularization (smaller max_leaf_nodes) while keeping class_weight='balanced' to improve minority recall without overfitting. Random_forest_4 and extra_trees_contrast2 test stronger regularization in ensemble trees (larger min_samples_leaf / balanced) and logistic_regression_4 is a low-variance linear baseline to check whether the signal is mostly linear. I expect at least ~0.61 CV macro-F1 for the probe and recommend a 0.5 classification cutoff as a plausible default."
+      },
+      "measured_cv": 0.893120893643392
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_2",
+          "decision_tree_3",
+          "extra_trees_4",
+          "hist_gradient_boosting_contrast1"
+        ],
+        "probe": "random_forest_2",
+        "cutoff": 0.5,
+        "basis": "hist_gradient_boosting_3",
+        "expected_min_score": 0.62,
+        "previous_result": "hidden",
+        "reason": "We try a mix of balanced, regularized tree families and a tighter HGB variant. Basis hist_gradient_boosting_3 was already tried and uses class_weight='balanced' with moderate max_leaf_nodes, suggesting class reweighting and modest tree complexity help recall; random_forest_2 applies balanced weights plus deeper-ish but regularized trees (max_depth=10) as a strong low-variance ensemble challenger. Decision_tree_3 (balanced, max_depth=10) isolates single-tree behavior; extra_trees_4 (larger min_samples_leaf, balanced) tests aggressive regularization in extremely randomized trees; hist_gradient_boosting_contrast1 reduces leaf complexity (max_leaf_nodes=7, lower lr) to test if stronger regularization improves macro-F1. I expect the probe (random_forest_2) to reach at least 0.62 CV macro-F1 and a plausible classification cutoff around 0.5 based on prior HGB performance and the dataset's modest class imbalance."
+      },
+      "measured_cv": 0.8890142496137363
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_1",
+          "extra_trees_1",
+          "logistic_regression_2",
+          "svc_3"
+        ],
+        "probe": "random_forest_1",
+        "cutoff": 0.5,
+        "basis": "hist_gradient_boosting_3",
+        "expected_min_score": 0.62,
+        "previous_result": "hidden",
+        "reason": "Recent trials show tree ensembles with class reweighting and modest regularization improve recall/macro-F1; random_forest_1 (min_samples_leaf=5) is a credible low-variance ensemble variant likely to raise macro-F1. extra_trees_1 tests a related high-randomness ensemble regularized similarly; logistic_regression_2 (class_weight='balanced') checks whether a calibrated linear baseline improves macro-F1 under modest imbalance; svc_3 (class_weight='balanced') probes a margin-based nonlinear classifier with reweighting. I copy prior_forecast as hidden; I expect the RF probe to at least match the prior HGB-based estimate (~0.62 CV macro-F1) with a plausible classification cutoff around 0.5 because balanced weighting and larger leaf sizes reduced overfitting in earlier tree trials."
+      },
+      "measured_cv": 0.8855923207740345
+    }
+  ],
+  "choices": [
+    {
+      "id": "svc_3",
+      "cutoff": 0.45,
+      "judge": 0.9143589743589744
+    },
+    {
+      "id": "random_forest_1",
+      "cutoff": 0.45,
+      "judge": 0.9299024643492284
+    },
+    {
+      "id": "random_forest_1",
+      "cutoff": 0.5,
+      "judge": 0.9284998028280097
+    }
+  ],
+  "cv_leader": {
+    "id": "svc_3",
+    "cutoff": 0.45,
+    "judge": 0.9143589743589744
+  },
+  "winner": {
+    "id": "random_forest_1",
+    "cutoff": 0.45,
+    "judge": 0.9299024643492284
+  },
+  "usage": 0.00670595,
+  "charged": 0.00716675
+}

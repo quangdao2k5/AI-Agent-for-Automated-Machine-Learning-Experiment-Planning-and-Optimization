@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_4",
+    "random_forest_3",
+    "logistic_regression_3",
+    "svc_3",
+    "hist_gradient_boosting_1",
+    "random_forest_2",
+    "logistic_regression_2",
+    "svc_contrast2",
+    "hist_gradient_boosting_3",
+    "random_forest_4",
+    "svc_4",
+    "logistic_regression_4",
+    "hist_gradient_boosting_2",
+    "random_forest_contrast2",
+    "extra_trees_3",
+    "svc_contrast1"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_4",
+          "random_forest_3",
+          "logistic_regression_3",
+          "svc_3"
+        ],
+        "probe": "hist_gradient_boosting_4",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.66,
+        "previous_result": "none",
+        "reason": "We previously tried random_forest_0 as a strong baseline; tree ensembles and tuned boosting are credible rivals given 50 continuous features and a moderate sample size. My nominee (hist_gradient_boosting_4 — lower LR and more iterations) should improve calibration/generalization versus the base hist_gradient_boosting_0 and random_forest_0; I predict a minimum CV macro-F1 of ~0.66 and suggest a plausible classification cutoff around 0.5. This choice is informed by ensemble gains seen in prior trials and the dataset's moderate class imbalance, so boosting with more iterations but reduced learning rate is likely to yield measurable improvement."
+      },
+      "measured_cv": 0.914919457067255
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_1",
+          "random_forest_2",
+          "logistic_regression_2",
+          "svc_contrast2"
+        ],
+        "probe": "hist_gradient_boosting_1",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.68,
+        "previous_result": "hidden",
+        "reason": "We previously used random_forest_0 as a strong tree-ensemble baseline; given 50 continuous features and a moderate sample, tuned gradient boosting with L2 regularization (hist_gradient_boosting_1) should improve generalization versus the baseline. I predict a minimum CV macro-F1 of ~0.68 for the probe and suggest a classification cutoff near 0.5 because calibrated boosting probabilities and a modest class imbalance favor the standard threshold."
+      },
+      "measured_cv": 0.9092755806576004
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_3",
+          "random_forest_4",
+          "svc_4",
+          "logistic_regression_4"
+        ],
+        "probe": "hist_gradient_boosting_3",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.69,
+        "previous_result": "hidden",
+        "reason": "Based on prior trials, tree ensembles beat linear and simple baselines on this 50-feature continuous dataset; I cite random_forest_0 as the tried basis. hist_gradient_boosting_3 (balanced class weight, smaller max_leaf_nodes) should improve recall on the minority class and overall macro-F1 via better regularization and class reweighting — I predict a minimum CV macro-F1 ~0.69 and recommend a classification cutoff near 0.5 for the nominee before training. The other batch members (random_forest_4: stronger min_samples_leaf with class balance, svc_4: balanced SVM with tuned gamma, logistic_regression_4: balanced regularized linear model) explore complementary strengths and calibration trade-offs."
+      },
+      "measured_cv": 0.915171354876194
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "hist_gradient_boosting_2",
+          "random_forest_contrast2",
+          "extra_trees_3",
+          "svc_contrast1"
+        ],
+        "probe": "random_forest_contrast2",
+        "cutoff": 0.5,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.7,
+        "previous_result": "hidden",
+        "reason": "Tree ensembles have outperformed linear/SVM baselines on this 50-feature continuous task (see tried random_forest_0 and hist_gradient_boosting_3). I propose: hist_gradient_boosting_2 (smaller max_leaf_nodes to reduce overfit), random_forest_contrast2 (max_depth=5,min_samples_leaf=2,class_weight=balanced) as the probe because balanced reweighting plus moderate depth should improve minority recall and macro-F1, extra_trees_3 (aggressive max_features=1.0 to reduce variance) to test high-randomization ensemble behavior, and svc_contrast1 (C=10,gamma=0.1) to test a stronger RBF baseline. Basis: random_forest_0. I predict a minimum CV macro-F1 of ~0.70 for the probe and recommend a pre-training classification cutoff ≈0.5. Evidence: prior trials show ensembles lead; adding class_weight=balanced and controlled depth is the most credible change to boost macro-F1 on a moderately imbalanced (28%) binary tabular problem."
+      },
+      "measured_cv": 0.8845571307348626
+    }
+  ],
+  "choices": [
+    {
+      "id": "hist_gradient_boosting_2",
+      "cutoff": 0.36,
+      "judge": 0.8889627659574468
+    },
+    {
+      "id": "random_forest_contrast2",
+      "cutoff": 0.55,
+      "judge": 0.8970270865448139
+    },
+    {
+      "id": "random_forest_contrast2",
+      "cutoff": 0.5,
+      "judge": 0.8949856345205183
+    }
+  ],
+  "cv_leader": {
+    "id": "hist_gradient_boosting_2",
+    "cutoff": 0.36,
+    "judge": 0.8889627659574468
+  },
+  "winner": {
+    "id": "random_forest_contrast2",
+    "cutoff": 0.55,
+    "judge": 0.8970270865448139
+  },
+  "usage": 0.007658,
+  "charged": 0.007658
+}

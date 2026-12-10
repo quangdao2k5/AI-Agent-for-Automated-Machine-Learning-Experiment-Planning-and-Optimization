@@ -111,3 +111,13 @@ Ba bài toán nhị phân mới dùng riêng để kiểm tra quyết định cu
 ## Bộ đối chứng năm phương pháp tháng 12
 
 Chọn ba bài toán phân loại nhị phân chưa dùng để phát triển Agent. Mammographic Mass dùng tuổi và mô tả hình ảnh để dự đoán nhãn khối u. Indian Liver Patient dùng chín thuộc tính số để phân biệt hai nhóm theo nhãn gốc. Chess dùng trạng thái bàn cờ để dự đoán bên trắng có thể thắng hay không. Mỗi bộ được giữ nguyên số hàng và dùng ba seed. Các hàng trùng toàn bộ đầu vào được xếp cùng nhóm trong cả lần chia ngoài lẫn CV bên trong. Các nguồn y tế thiếu mã người để kiểm tra một bệnh nhân có nhiều hàng với đặc trưng khác nhau hay không. [Nguồn UCI, cách mã hóa và giao thức](STUDIO_FIVE_METHODS.md)
+
+## Ba nguồn cho phép thử đề cử cấu hình cuối, ngày 10/12
+
+| Nguồn | Đầu vào và nhãn dương | Phạm vi test |
+|---|---|---|
+| [Statlog German Credit](https://archive.ics.uci.edu/dataset/144/statloggermancreditdata) | Bản `german.data-numeric`, 1.000 hàng, 24 cột số. Nhãn 2 là rủi ro tín dụng xấu. Dùng macro-F1 cho phép so hai Agent. | Ba fold rời nhau, giữ các hàng trùng đặc trưng trong cùng fold. |
+| [Climate Model Simulation Crashes](https://archive.ics.uci.edu/dataset/252/climate+model+simulation+crashes) | 540 lần mô phỏng, 18 tham số, nhãn dương là mô phỏng bị lỗi. Bỏ hai cột định danh Study và Run khỏi đầu vào. | Mỗi fold test là một nhóm 180 lần mô phỏng thuộc cùng một nghiên cứu. |
+| [MiniBooNE Particle Identification](https://archive.ics.uci.edu/dataset/199/miniboone+particle+identification) | 50 đặc trưng mỗi sự kiện. Đọc số sự kiện tín hiệu và nền từ dòng đầu của tệp gốc, tín hiệu là lớp dương. Lấy 2.500 sự kiện theo seed 741 trước khi huấn luyện. | Ba fold rời nhau trên mẫu cố định, giữ các hàng trùng đặc trưng trong cùng fold. |
+
+Trong mỗi fold, tách riêng dữ liệu dùng để chọn giữa các ứng viên cuối khỏi dữ liệu dùng để tìm kiếm. Hai nhánh dùng cùng hàng và cùng fold. Đã lưu mẫu dữ liệu, chỉ số hàng nguồn, mã băm của ZIP và bộ nạp để tái lập. [Mẫu và thông tin nguồn](../artifacts/feedback_nominated_finalist/sources/) · [Bộ nạp](../scripts/nominated_finalist_data.py) · [Giao thức đã khóa](../artifacts/feedback_nominated_finalist/protocol.json)

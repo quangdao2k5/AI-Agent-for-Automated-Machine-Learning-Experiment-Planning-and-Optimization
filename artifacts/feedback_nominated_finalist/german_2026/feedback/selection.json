@@ -1,0 +1,135 @@
+{
+  "trials": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "random_forest_3",
+    "logistic_regression_2",
+    "hist_gradient_boosting_3",
+    "extra_trees_contrast2",
+    "extra_trees_1",
+    "random_forest_2",
+    "hist_gradient_boosting_4",
+    "logistic_regression_3",
+    "extra_trees_3",
+    "random_forest_4",
+    "hist_gradient_boosting_contrast1",
+    "logistic_regression_contrast2",
+    "random_forest_contrast2",
+    "extra_trees_4",
+    "logistic_regression_1",
+    "hist_gradient_boosting_2"
+  ],
+  "trace": [
+    {
+      "turn": 8,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_3",
+          "logistic_regression_2",
+          "hist_gradient_boosting_3",
+          "extra_trees_contrast2"
+        ],
+        "probe": "random_forest_3",
+        "cutoff": 0.4,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.69,
+        "previous_result": "none",
+        "reason": "Evidence from CV: ensemble tree methods (extra_trees_0 and random_forest_0) are top performers ~0.695 macro-F1; increasing per-split feature use (random_forest_3: max_features=1.0) is a credible alternative to raise signal capture and reduce bias. Logistic_regression_2 (balanced) probes whether class-weighting helps recall and macro-F1 given positive class ~30%; hist_gradient_boosting_3 adds class_weight balancing to a competitive HGB model to improve minority recall; extra_trees_contrast2 is a conservative tree regularization + balancing variant to test whether depth/leaf constraints plus balancing reduce variance while improving positive recall. I nominate random_forest_3 as the probe/strong challenger because it directly builds on random_forest_0 (close to current leader) with a plausible change (use all features per split) expected to maintain or modestly improve macro-F1; predicted minimum CV macro-F1 for this probe is 0.690 with a plausible classification cutoff ~0.42."
+      },
+      "measured_cv": 0.6869086456387409
+    },
+    {
+      "turn": 12,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "extra_trees_1",
+          "random_forest_2",
+          "hist_gradient_boosting_4",
+          "logistic_regression_3"
+        ],
+        "probe": "random_forest_2",
+        "cutoff": 0.4,
+        "basis": "random_forest_0",
+        "expected_min_score": 0.69,
+        "previous_result": "missed",
+        "reason": "CV shows tree ensembles (extra_trees_0, random_forest_0) are top performers (~0.695 macro-F1). random_forest_2 (adds max_depth=10 and class_weight='balanced') is a strong challenger to reduce bias vs the positive class (~30%) while controlling variance; extra_trees_1 (min_samples_leaf=5) probes regularization of ET, hist_gradient_boosting_4 (lr=0.05, max_iter=200) deepens HGB tuning already competitive, and logistic_regression_3 (C=5.0) checks whether a higher-capacity linear baseline can capture remaining signal. Based on random_forest_0 as basis, I predict the probe will achieve at least 0.69 macro-F1 on CV with a reasonable classification cutoff around 0.40; the ensemble class-weight + depth constraint should improve positive recall without harming negative recall, so it is my protected finalist nominee."
+      },
+      "measured_cv": 0.6940188397150392
+    },
+    {
+      "turn": 16,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "extra_trees_3",
+          "random_forest_4",
+          "hist_gradient_boosting_contrast1",
+          "logistic_regression_contrast2"
+        ],
+        "probe": "extra_trees_3",
+        "cutoff": 0.4,
+        "basis": "extra_trees_0",
+        "expected_min_score": 0.697,
+        "previous_result": "met",
+        "reason": "CV shows extra trees and random forests at the top (~0.695-0.697 macro-F1). I propose: 1) extra_trees_3 (max_features=1.0) to let each split consider all features — a credible high-variance/high-signal probe based on extra_trees_0 being best; 2) random_forest_4 (min_samples_leaf=10, class_weight='balanced') to probe stronger regularization and bias correction for the 30% positive class; 3) hist_gradient_boosting_contrast1 (learning_rate=0.05, max_leaf_nodes=7) to test stronger regularization on HGB which was already competitive; 4) logistic_regression_contrast2 (class_weight='balanced') to check whether re-weighted linear decision boundary improves positive recall. I select extra_trees_3 as the probe (based on extra_trees_0 performance) and predict it will achieve at least 0.697 macro-F1 on CV with a plausible classification cutoff around 0.40 — allowing more positive predictions to lift positive recall while keeping negative recall near current levels. Evidence: ensemble trees outperform linear and naive models in repeated CV; increasing max_features in ET can capture interactions missed by limited-feature splits and thus recover small but consistent gains."
+      },
+      "measured_cv": 0.6828910817128321
+    },
+    {
+      "turn": 20,
+      "valid": true,
+      "plan": {
+        "batch": [
+          "random_forest_contrast2",
+          "extra_trees_4",
+          "logistic_regression_1",
+          "hist_gradient_boosting_2"
+        ],
+        "probe": "random_forest_contrast2",
+        "cutoff": 0.4,
+        "basis": "extra_trees_0",
+        "expected_min_score": 0.695,
+        "previous_result": "missed",
+        "reason": "Evidence & selection: CV shows tree ensembles (extra_trees_0 ~0.697, random_forest_0 ~0.695) leading the board with some variance across repeated folds, suggesting more focused ensemble regularization and re-weighting may lift macro-F1. Batch choices: 1) random_forest_contrast2 (max_depth=5,min_samples_leaf=2,class_weight='balanced') as the probe — combines strong regularization to reduce variance while balancing the 30% positive class to raise positive recall; I expect it to at least match ensemble baseline given extra_trees_0 as tried basis and may improve positive recall. Predicted minimum CV macro-F1 for this probe: 0.695 with a plausible classification cutoff ~0.45 (I set the shared cutoff to 0.40 to allow slightly more positive predictions during selection). 2) extra_trees_4 (min_samples_leaf=10,class_weight='balanced') to test heavier regularization plus class reweighting on ET family. 3) logistic_regression_1 (C=0.05) to test a stronger-regularized linear baseline — if interactions are weak a simpler model may stabilize macro-F1. 4) hist_gradient_boosting_2 (max_leaf_nodes=15) to probe a mid-complexity HGB variant between earlier settings. Prior and why nominee should improve: repeated CV shows ensemble trees win but with fold variance; a balanced, shallow RF (random_forest_contrast2) should reduce overfitting while improving positive recall, producing a small but credible gain over the current extra_trees_0 baseline."
+      },
+      "measured_cv": 0.6817606337814505
+    }
+  ],
+  "choices": [
+    {
+      "id": "extra_trees_0",
+      "cutoff": 0.45,
+      "judge": 0.6021592442645074
+    },
+    {
+      "id": "random_forest_contrast2",
+      "cutoff": 0.55,
+      "judge": 0.7012850773669027
+    },
+    {
+      "id": "random_forest_contrast2",
+      "cutoff": 0.4,
+      "judge": 0.5667781493868451
+    }
+  ],
+  "cv_leader": {
+    "id": "extra_trees_0",
+    "cutoff": 0.45,
+    "judge": 0.6021592442645074
+  },
+  "winner": {
+    "id": "random_forest_contrast2",
+    "cutoff": 0.55,
+    "judge": 0.7012850773669027
+  },
+  "usage": 0.0093517,
+  "charged": 0.0098125
+}
