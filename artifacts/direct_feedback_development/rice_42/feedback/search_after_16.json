@@ -1,0 +1,159 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "Plan the next 8 experiments. Return 8 different available IDs spanning at least 3 families. Each ID is directly executable, in any order: no need to try the earlier variants in a family. initial_lr is logistic regression. First 8 configurations show base hyperparameters, others list changes from the family base. Use your knowledge of ML, dataset shape and parameters. Where available, use class errors, repeat variability, past improvements and rival families. Allocate at least two of your choices to exploring plausible alternatives; the other slots may refine promising models. You can jump directly to a different type of regularization or class balancing. If the previous forecast missed, explain how you adapt the batch. When observations are hidden, use only known dataset/parameter facts and your preceding plan. Cite one tried ID in basis. Choose one of the eight as probe; predict its minimum CV macro-F1 from 0 to 1. Copy previous_forecast to previous_result. Give a short reason for the changes and exploration, max two sentences."
+    },
+    {
+      "role": "user",
+      "content": "{\"objective\":\"maximize macro-F1\",\"data\":{\"train_rows\":1600,\"n_features\":7,\"minority_fraction\":0.431875,\"missing_fraction\":0.0,\"has_categorical\":false},\"tried\":[\"initial_lr\",\"decision_tree_0\",\"random_forest_0\",\"extra_trees_0\",\"hist_gradient_boosting_0\",\"svc_0\",\"knn_0\",\"gaussian_nb_0\",\"logistic_regression_2\",\"logistic_regression_4\",\"decision_tree_3\",\"decision_tree_4\",\"random_forest_2\",\"hist_gradient_boosting_1\",\"svc_3\",\"knn_2\"],\"configurations\":{\"initial_lr\":{\"C\":1.0,\"class_weight\":null},\"decision_tree_0\":{\"max_depth\":null,\"min_samples_leaf\":1,\"class_weight\":null},\"random_forest_0\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":1,\"max_features\":\"sqrt\",\"class_weight\":null},\"extra_trees_0\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":1,\"max_features\":\"sqrt\",\"class_weight\":null},\"hist_gradient_boosting_0\":{\"learning_rate\":0.1,\"max_iter\":100,\"max_leaf_nodes\":31,\"l2_regularization\":0,\"class_weight\":null},\"svc_0\":{\"C\":1.0,\"gamma\":\"scale\",\"class_weight\":null},\"knn_0\":{\"n_neighbors\":5,\"weights\":\"uniform\",\"p\":2,\"class_weight\":null},\"gaussian_nb_0\":{\"var_smoothing\":1e-09,\"class_weight\":null},\"logistic_regression_1\":{\"C\":0.05},\"decision_tree_1\":{\"max_depth\":5},\"random_forest_1\":{\"min_samples_leaf\":5},\"extra_trees_1\":{\"min_samples_leaf\":5},\"hist_gradient_boosting_1\":{\"l2_regularization\":1},\"svc_1\":{\"C\":10.0},\"knn_1\":{\"n_neighbors\":11},\"gaussian_nb_1\":{\"var_smoothing\":1e-07},\"logistic_regression_2\":{\"C\":0.2,\"class_weight\":\"balanced\"},\"decision_tree_2\":{\"min_samples_leaf\":10},\"random_forest_2\":{\"max_depth\":10,\"class_weight\":\"balanced\"},\"extra_trees_2\":{\"max_depth\":10,\"class_weight\":\"balanced\"},\"hist_gradient_boosting_2\":{\"max_leaf_nodes\":15},\"svc_2\":{\"C\":0.1},\"knn_2\":{\"n_neighbors\":21,\"weights\":\"distance\"},\"gaussian_nb_2\":{\"var_smoothing\":1e-11},\"logistic_regression_3\":{\"C\":5.0},\"decision_tree_3\":{\"max_depth\":10,\"class_weight\":\"balanced\"},\"random_forest_3\":{\"max_features\":1.0},\"extra_trees_3\":{\"max_features\":1.0},\"hist_gradient_boosting_3\":{\"max_leaf_nodes\":15,\"class_weight\":\"balanced\"},\"svc_3\":{\"C\":10.0,\"class_weight\":\"balanced\"},\"knn_3\":{\"n_neighbors\":11,\"p\":1},\"gaussian_nb_3\":{\"var_smoothing\":1e-08},\"logistic_regression_4\":{\"C\":0.02,\"class_weight\":\"balanced\"},\"decision_tree_4\":{\"max_depth\":3,\"class_weight\":\"balanced\"},\"random_forest_4\":{\"min_samples_leaf\":10,\"class_weight\":\"balanced\"},\"extra_trees_4\":{\"min_samples_leaf\":10,\"class_weight\":\"balanced\"},\"hist_gradient_boosting_4\":{\"learning_rate\":0.05,\"max_iter\":200},\"svc_4\":{\"gamma\":0.01,\"class_weight\":\"balanced\"},\"knn_4\":{\"n_neighbors\":31},\"gaussian_nb_4\":{\"var_smoothing\":1e-06}},\"available\":[\"logistic_regression_1\",\"decision_tree_1\",\"random_forest_1\",\"extra_trees_1\",\"svc_1\",\"knn_1\",\"gaussian_nb_1\",\"decision_tree_2\",\"extra_trees_2\",\"hist_gradient_boosting_2\",\"svc_2\",\"gaussian_nb_2\",\"logistic_regression_3\",\"random_forest_3\",\"extra_trees_3\",\"hist_gradient_boosting_3\",\"knn_3\",\"gaussian_nb_3\",\"random_forest_4\",\"extra_trees_4\",\"hist_gradient_boosting_4\",\"svc_4\",\"knn_4\",\"gaussian_nb_4\"],\"previous\":{\"batch\":[\"logistic_regression_2\",\"logistic_regression_4\",\"decision_tree_3\",\"decision_tree_4\",\"random_forest_2\",\"hist_gradient_boosting_1\",\"svc_3\",\"knn_2\"],\"basis\":\"initial_lr\",\"probe\":\"logistic_regression_2\",\"expected_min_score\":0.89,\"previous_result\":\"none\",\"reason\":\"Build on the strong logistic baseline (initial_lr) while exploring regularization and class-weighting, plus diverse model families and a balanced-tree variant to reduce variance; probe balanced logistic (logistic_regression_2) because class balancing may improve macro-F1 given near-50/50 classes.\"},\"observations\":{\"initial_lr\":{\"macro_f1\":0.925063,\"cutoff\":0.5,\"recall_positive\":0.9355,\"recall_negative\":0.9146,\"repeat_macro_f1\":[0.92483,0.92361,0.92675]},\"decision_tree_0\":{\"macro_f1\":0.885239,\"cutoff\":0.5,\"recall_positive\":0.8922,\"recall_negative\":0.8804,\"repeat_macro_f1\":[0.88229,0.88205,0.89138]},\"random_forest_0\":{\"macro_f1\":0.91556,\"cutoff\":0.45,\"recall_positive\":0.9333,\"recall_negative\":0.8963,\"repeat_macro_f1\":[0.91501,0.91526,0.91641]},\"extra_trees_0\":{\"macro_f1\":0.914528,\"cutoff\":0.5,\"recall_positive\":0.9234,\"recall_negative\":0.9064,\"repeat_macro_f1\":[0.91851,0.91103,0.91404]},\"hist_gradient_boosting_0\":{\"macro_f1\":0.907897,\"cutoff\":0.45,\"recall_positive\":0.9267,\"recall_negative\":0.8876,\"repeat_macro_f1\":[0.90865,0.90842,0.90661]},\"svc_0\":{\"macro_f1\":0.924117,\"cutoff\":0.5,\"recall_positive\":0.9296,\"recall_negative\":0.9199,\"repeat_macro_f1\":[0.92239,0.92376,0.9262]},\"knn_0\":{\"macro_f1\":0.909426,\"cutoff\":0.5,\"recall_positive\":0.9193,\"recall_negative\":0.9001,\"repeat_macro_f1\":[0.91221,0.90585,0.91022]},\"gaussian_nb_0\":{\"macro_f1\":0.912119,\"cutoff\":0.7,\"recall_positive\":0.9241,\"recall_negative\":0.9001,\"repeat_macro_f1\":[0.91339,0.91209,0.91088]},\"logistic_regression_2\":{\"macro_f1\":0.925772,\"cutoff\":0.45,\"recall_positive\":0.9329,\"recall_negative\":0.9194,\"repeat_macro_f1\":[0.92556,0.92493,0.92683]},\"logistic_regression_4\":{\"macro_f1\":0.92586,\"cutoff\":0.45,\"recall_positive\":0.9384,\"recall_negative\":0.9127,\"repeat_macro_f1\":[0.92605,0.9261,0.92543]},\"decision_tree_3\":{\"macro_f1\":0.882962,\"cutoff\":0.13,\"recall_positive\":0.9006,\"recall_negative\":0.8649,\"repeat_macro_f1\":[0.8779,0.87921,0.89178]},\"decision_tree_4\":{\"macro_f1\":0.919258,\"cutoff\":0.55,\"recall_positive\":0.9248,\"recall_negative\":0.9151,\"repeat_macro_f1\":[0.91424,0.91997,0.92355]},\"random_forest_2\":{\"macro_f1\":0.916856,\"cutoff\":0.45,\"recall_positive\":0.9256,\"recall_negative\":0.9088,\"repeat_macro_f1\":[0.91721,0.91419,0.91917]},\"hist_gradient_boosting_1\":{\"macro_f1\":0.910299,\"cutoff\":0.45,\"recall_positive\":0.9267,\"recall_negative\":0.8929,\"repeat_macro_f1\":[0.90872,0.91283,0.90934]},\"svc_3\":{\"macro_f1\":0.921469,\"cutoff\":0.4,\"recall_positive\":0.9402,\"recall_negative\":0.9006,\"repeat_macro_f1\":[0.92214,0.91959,0.92268]},\"knn_2\":{\"macro_f1\":0.921614,\"cutoff\":0.6,\"recall_positive\":0.916,\"recall_negative\":0.9315,\"repeat_macro_f1\":[0.92333,0.92015,0.92137]}},\"previous_forecast\":\"met\"}"
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "properties": {
+      "batch": {
+        "type": "array",
+        "minItems": 8,
+        "maxItems": 8,
+        "items": {
+          "type": "string",
+          "enum": [
+            "logistic_regression_1",
+            "decision_tree_1",
+            "random_forest_1",
+            "extra_trees_1",
+            "svc_1",
+            "knn_1",
+            "gaussian_nb_1",
+            "decision_tree_2",
+            "extra_trees_2",
+            "hist_gradient_boosting_2",
+            "svc_2",
+            "gaussian_nb_2",
+            "logistic_regression_3",
+            "random_forest_3",
+            "extra_trees_3",
+            "hist_gradient_boosting_3",
+            "knn_3",
+            "gaussian_nb_3",
+            "random_forest_4",
+            "extra_trees_4",
+            "hist_gradient_boosting_4",
+            "svc_4",
+            "knn_4",
+            "gaussian_nb_4"
+          ]
+        }
+      },
+      "basis": {
+        "type": "string",
+        "enum": [
+          "initial_lr",
+          "decision_tree_0",
+          "random_forest_0",
+          "extra_trees_0",
+          "hist_gradient_boosting_0",
+          "svc_0",
+          "knn_0",
+          "gaussian_nb_0",
+          "logistic_regression_2",
+          "logistic_regression_4",
+          "decision_tree_3",
+          "decision_tree_4",
+          "random_forest_2",
+          "hist_gradient_boosting_1",
+          "svc_3",
+          "knn_2"
+        ]
+      },
+      "probe": {
+        "type": "string",
+        "enum": [
+          "logistic_regression_1",
+          "decision_tree_1",
+          "random_forest_1",
+          "extra_trees_1",
+          "svc_1",
+          "knn_1",
+          "gaussian_nb_1",
+          "decision_tree_2",
+          "extra_trees_2",
+          "hist_gradient_boosting_2",
+          "svc_2",
+          "gaussian_nb_2",
+          "logistic_regression_3",
+          "random_forest_3",
+          "extra_trees_3",
+          "hist_gradient_boosting_3",
+          "knn_3",
+          "gaussian_nb_3",
+          "random_forest_4",
+          "extra_trees_4",
+          "hist_gradient_boosting_4",
+          "svc_4",
+          "knn_4",
+          "gaussian_nb_4"
+        ]
+      },
+      "expected_min_score": {
+        "type": "number"
+      },
+      "previous_result": {
+        "type": "string",
+        "enum": [
+          "none",
+          "hidden",
+          "met",
+          "missed"
+        ]
+      },
+      "reason": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "batch",
+      "basis",
+      "probe",
+      "expected_min_score",
+      "previous_result",
+      "reason"
+    ],
+    "additionalProperties": false
+  },
+  "attempts": [
+    {
+      "raw": "{\n  \"batch\": [\n    \"logistic_regression_3\",\n    \"decision_tree_1\",\n    \"random_forest_3\",\n    \"extra_trees_3\",\n    \"hist_gradient_boosting_4\",\n    \"svc_2\",\n    \"knn_3\",\n    \"gaussian_nb_1\"\n  ],\n  \"basis\": \"initial_lr\",\n  \"probe\": \"logistic_regression_3\",\n  \"expected_min_score\": 0.92,\n  \"previous_result\": \"met\",\n  \"reason\": \"Keep initial_lr as the basis and probe a stronger regularized logistic (logistic_regression_3) because balanced/light regularization earlier (logistic_regression_2) matched or slightly improved the baseline; diversify across trees, ensemble variants, an alternate SVM, KNN (Manhattan), and a different GaussianNB smoothing to explore both plausible alternatives and refinements.\"\n}",
+      "response_id": "chatcmpl-EtCGzwKC6z3HJBSYJIT2nRDo11jXa"
+    }
+  ],
+  "accepted": {
+    "batch": [
+      "logistic_regression_3",
+      "decision_tree_1",
+      "random_forest_3",
+      "extra_trees_3",
+      "hist_gradient_boosting_4",
+      "svc_2",
+      "knn_3",
+      "gaussian_nb_1"
+    ],
+    "basis": "initial_lr",
+    "probe": "logistic_regression_3",
+    "expected_min_score": 0.92,
+    "previous_result": "met",
+    "reason": "Keep initial_lr as the basis and probe a stronger regularized logistic (logistic_regression_3) because balanced/light regularization earlier (logistic_regression_2) matched or slightly improved the baseline; diversify across trees, ensemble variants, an alternate SVM, KNN (Manhattan), and a different GaussianNB smoothing to explore both plausible alternatives and refinements."
+  },
+  "selected": [
+    "logistic_regression_3",
+    "decision_tree_1",
+    "random_forest_3",
+    "extra_trees_3",
+    "hist_gradient_boosting_4",
+    "svc_2",
+    "knn_3",
+    "gaussian_nb_1"
+  ],
+  "ledger_sha256": "f1dc46dd6a8256b3e3376212575b0c8d4db23942ba8a45ecf5ba19974033d1c8"
+}

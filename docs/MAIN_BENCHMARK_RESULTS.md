@@ -2,6 +2,8 @@
 
 **09/12/2026.** Trên ba bộ dữ liệu mới, 45 phiên dùng cùng quy tắc chọn ngưỡng CV. GPT có feedback đạt macro-F1 test 0,7912, bằng phương pháp theo luật và thấp hơn nhánh ẩn feedback 0,00535. [Bảng mới và phân tích từng ca](../reports/079-five-methods-studio-holdout.md) · [Giao thức đã khóa](STUDIO_FIVE_METHODS.md)
 
+**Thử sửa sau benchmark.** Trên ba bộ phát triển khác, cho hai nhánh cùng quyền chọn trực tiếp tám cấu hình mỗi nhóm. GPT có feedback tăng 0,00043 macro-F1 so với GPT ẩn feedback và vượt ở 1/3 bộ. Bản thử dừng trước bước xác nhận độc lập theo tiêu chí đã khóa. [Đối chứng và chẩn đoán 080](../reports/080-direct-feedback-development.md)
+
 ## Các đợt đánh giá trước
 
 > **04/12 — đối chứng hai nhánh sau 24 lượt:** Runner mới gắn bước chọn ngưỡng và chạy 18 phiên trên ba nguồn UCI mới. Macro-F1 test có feedback 0,834095, ẩn feedback 0,755722. Báo cáo trình bày thêm các phép đối chiếu dùng chung quy tắc ngưỡng. [Báo cáo 070](../reports/070-feedback-full-session-validation.md)

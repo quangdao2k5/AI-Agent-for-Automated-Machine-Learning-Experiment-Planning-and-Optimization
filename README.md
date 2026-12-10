@@ -15,7 +15,7 @@ Mở [ML Studio](http://127.0.0.1:8765). Điền `OPENAI_API_KEY` vào `.env` tr
 
 CSV cần có một cột nhãn hai lớp và các đặc trưng số, tối đa 12 MiB. Người dùng chọn lớp dương, một trong bốn chỉ số Macro-F1, Recall, Precision, Accuracy và có thể thêm điều kiện cho chỉ số thứ hai. Mỗi phiên thử tối đa 24 cấu hình, tính cả Logistic Regression ban đầu. Ở phiên đủ lượt, GPT đề xuất hướng sau lượt 8, sau lượt 16 và chọn ngưỡng phân loại ở cuối phiên. Để xem một phiên đã chạy, mở [bản xem lại Maternal](artifacts/session_replay/maternal_42.html).
 
-**Trạng thái mục tiêu chính.** Studio chạy được và lưu được bằng chứng cho từng quyết định. Phiên bản đang dùng **chưa đạt yêu cầu cải thiện điểm test bằng feedback**. Trong phép so sánh chung quy tắc chọn ngưỡng, chênh lệch có feedback trừ ẩn feedback là −0,00535 macro-F1. Chỉ cập nhật kết luận này khi một phiên bản đã khóa vượt tiêu chí trên dữ liệu xác nhận độc lập. [Bảng kết quả 079](reports/079-five-methods-studio-holdout.md)
+**Trạng thái mục tiêu chính.** Studio chạy được và lưu được bằng chứng cho từng quyết định. Phiên bản đang dùng **chưa đạt yêu cầu cải thiện điểm test bằng feedback**. Trong phép so sánh chung quy tắc chọn ngưỡng, chênh lệch có feedback trừ ẩn feedback là −0,00535 macro-F1. Chỉ cập nhật kết luận này khi một phiên bản đã khóa vượt tiêu chí trên dữ liệu xác nhận độc lập. [Bảng test 079](reports/079-five-methods-studio-holdout.md) · [Bản sửa đã thử trên dữ liệu phát triển](reports/080-direct-feedback-development.md)
 
 ## Kết quả nào trả lời câu hỏi nào?
 
