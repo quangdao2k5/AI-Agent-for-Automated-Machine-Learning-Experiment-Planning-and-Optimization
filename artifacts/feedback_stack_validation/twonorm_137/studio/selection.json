@@ -1,0 +1,330 @@
+{
+  "method": "feedback",
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "gaussian_nb_1",
+    "svc_1",
+    "logistic_regression_1",
+    "extra_trees_1",
+    "gaussian_nb_2",
+    "svc_2",
+    "logistic_regression_2",
+    "extra_trees_2",
+    "gaussian_nb_3",
+    "logistic_regression_3",
+    "svc_3",
+    "extra_trees_3",
+    "gaussian_nb_4",
+    "logistic_regression_4",
+    "svc_4",
+    "extra_trees_4"
+  ],
+  "scores": {
+    "initial_lr": 0.9726375379965946,
+    "decision_tree_0": 0.8155079443992665,
+    "random_forest_0": 0.9619546168085309,
+    "extra_trees_0": 0.9679578117460195,
+    "hist_gradient_boosting_0": 0.9489291310392561,
+    "svc_0": 0.9729682782489969,
+    "knn_0": 0.9659621497786183,
+    "gaussian_nb_0": 0.975982087291841,
+    "gaussian_nb_1": 0.975982087291841,
+    "svc_1": 0.9712959777391307,
+    "logistic_regression_1": 0.9739722801462901,
+    "extra_trees_1": 0.9652832288821204,
+    "gaussian_nb_2": 0.975982087291841,
+    "svc_2": 0.9733036358640562,
+    "logistic_regression_2": 0.9736402904427669,
+    "extra_trees_2": 0.9662966073474601,
+    "gaussian_nb_3": 0.975982087291841,
+    "logistic_regression_3": 0.9716372073246001,
+    "svc_3": 0.9712959777391307,
+    "extra_trees_3": 0.9589580512893683,
+    "gaussian_nb_4": 0.975982087291841,
+    "logistic_regression_4": 0.9743180283708058,
+    "svc_4": 0.9739896051514091,
+    "extra_trees_4": 0.9646256764759986
+  },
+  "winner": "gaussian_nb_0",
+  "cutoff": 0.32,
+  "product_cutoff": 0.32,
+  "stop": "complete",
+  "decisions": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "gaussian_nb_0",
+        "evidence": "gaussian_nb_0",
+        "reason": "Cấu hình mốc là gaussian_nb_0 vì đang là leader và batch_best với macro_f1=0.975982 (recall=0.982057, precision=0.968688, accuracy=0.976), cao hơn rõ rệt so với các họ/classifier khác đã đo (ví dụ initial_lr 0.972638, random_forest_0 0.961955, extra_trees_0 0.967958, hist_gradient_boosting_0 0.948929, knn_0 0.965962, svc_0 0.972968).",
+        "expectation": "Kỳ vọng trong nhóm kế tiếp có một biến thể cùng họ gaussian_nb_0 đạt macro_f1 ≥ 0.976 (hoặc không giảm) và thỏa điều kiện phụ, do leader_id/ batch_best hiện tại đã đạt mức rất cao và các cấu hình khác đều thấp hơn; do đó việc tinh chỉnh trong cùng họ có xác suất cải thiện/giữ hiệu năng tốt hơn chuyển sang họ khác.",
+        "previous_result": "no_prior_plan",
+        "choice_role": "leader",
+        "expected_min_score": 0.976
+      },
+      "planned_ids": [
+        "gaussian_nb_1",
+        "svc_1",
+        "logistic_regression_1",
+        "extra_trees_1",
+        "gaussian_nb_2",
+        "svc_2",
+        "logistic_regression_2",
+        "extra_trees_2"
+      ],
+      "feedback": {
+        "through_trial": 8,
+        "metric": "macro_f1",
+        "leader": {
+          "id": "gaussian_nb_0",
+          "family": "gaussian_nb",
+          "values": {
+            "macro_f1": 0.975982087291841,
+            "recall": 0.982056590752243,
+            "precision": 0.9686880069001016,
+            "accuracy": 0.976
+          },
+          "meets_secondary": true
+        },
+        "leader_ids": [
+          "gaussian_nb_0"
+        ],
+        "batch_best": {
+          "id": "gaussian_nb_0",
+          "family": "gaussian_nb",
+          "values": {
+            "macro_f1": 0.975982087291841,
+            "recall": 0.982056590752243,
+            "precision": 0.9686880069001016,
+            "accuracy": 0.976
+          },
+          "meets_secondary": true
+        },
+        "previous_check": null
+      },
+      "same_anchor_hidden_batch": [
+        "gaussian_nb_1",
+        "logistic_regression_1",
+        "decision_tree_1",
+        "random_forest_1",
+        "gaussian_nb_2",
+        "logistic_regression_2",
+        "decision_tree_2",
+        "random_forest_2"
+      ],
+      "outcome": {
+        "after_trial": 8,
+        "anchor": "gaussian_nb_0",
+        "family": "gaussian_nb",
+        "metric": "macro_f1",
+        "operator": ">=",
+        "expected_min_score": 0.976,
+        "tested_variants": [
+          "gaussian_nb_1",
+          "gaussian_nb_2"
+        ],
+        "best_variant": {
+          "id": "gaussian_nb_1",
+          "family": "gaussian_nb",
+          "values": {
+            "macro_f1": 0.975982087291841,
+            "recall": 0.982056590752243,
+            "precision": 0.9686880069001016,
+            "accuracy": 0.976
+          },
+          "meets_secondary": true
+        },
+        "measured": 8,
+        "planned": 8,
+        "status": "missed"
+      }
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "gaussian_nb_1",
+        "evidence": "gaussian_nb_1",
+        "reason": "gaussian_nb_1 đang là batch_best và thuộc leader_ids; đồng thời họ gaussian_nb_0/1/2 đã cho macro_f1 xấp xỉ nhau (gaussian_nb_0/1/2 đều ~0.975982, cao nhất trong các họ đã đo), nên tiếp tục lấy mốc trong đúng họ này để thử biến thể kế tiếp là hợp lý nhất.",
+        "expectation": "Kỳ vọng ít nhất một biến thể mới cùng họ gaussian_nb (xuất phát từ mốc gaussian_nb_1) đạt macro_f1 ≥ 0.9759 và thỏa điều kiện phụ. Cơ sở: trong dữ liệu hiện có, gaussian_nb_0/1/2 cho macro_f1 gần như trùng nhau (~0.975982) và đều là tốt nhất so với các họ khác đã đo.",
+        "previous_result": "missed",
+        "choice_role": "leader",
+        "expected_min_score": 0.9759
+      },
+      "planned_ids": [
+        "gaussian_nb_3",
+        "logistic_regression_3",
+        "svc_3",
+        "extra_trees_3",
+        "gaussian_nb_4",
+        "logistic_regression_4",
+        "svc_4",
+        "extra_trees_4"
+      ],
+      "feedback": {
+        "through_trial": 16,
+        "metric": "macro_f1",
+        "leader": {
+          "id": "gaussian_nb_0",
+          "family": "gaussian_nb",
+          "values": {
+            "macro_f1": 0.975982087291841,
+            "recall": 0.982056590752243,
+            "precision": 0.9686880069001016,
+            "accuracy": 0.976
+          },
+          "meets_secondary": true
+        },
+        "leader_ids": [
+          "gaussian_nb_0",
+          "gaussian_nb_1",
+          "gaussian_nb_2"
+        ],
+        "batch_best": {
+          "id": "gaussian_nb_1",
+          "family": "gaussian_nb",
+          "values": {
+            "macro_f1": 0.975982087291841,
+            "recall": 0.982056590752243,
+            "precision": 0.9686880069001016,
+            "accuracy": 0.976
+          },
+          "meets_secondary": true
+        },
+        "previous_check": {
+          "after_trial": 8,
+          "anchor": "gaussian_nb_0",
+          "family": "gaussian_nb",
+          "metric": "macro_f1",
+          "operator": ">=",
+          "expected_min_score": 0.976,
+          "tested_variants": [
+            "gaussian_nb_1",
+            "gaussian_nb_2"
+          ],
+          "best_variant": {
+            "id": "gaussian_nb_1",
+            "family": "gaussian_nb",
+            "values": {
+              "macro_f1": 0.975982087291841,
+              "recall": 0.982056590752243,
+              "precision": 0.9686880069001016,
+              "accuracy": 0.976
+            },
+            "meets_secondary": true
+          },
+          "measured": 8,
+          "planned": 8,
+          "status": "missed"
+        }
+      },
+      "same_anchor_hidden_batch": [
+        "gaussian_nb_3",
+        "logistic_regression_3",
+        "decision_tree_1",
+        "random_forest_1",
+        "gaussian_nb_4",
+        "logistic_regression_4",
+        "decision_tree_2",
+        "random_forest_2"
+      ],
+      "outcome": {
+        "after_trial": 16,
+        "anchor": "gaussian_nb_1",
+        "family": "gaussian_nb",
+        "metric": "macro_f1",
+        "operator": ">=",
+        "expected_min_score": 0.9759,
+        "tested_variants": [
+          "gaussian_nb_3",
+          "gaussian_nb_4"
+        ],
+        "best_variant": {
+          "id": "gaussian_nb_3",
+          "family": "gaussian_nb",
+          "values": {
+            "macro_f1": 0.975982087291841,
+            "recall": 0.982056590752243,
+            "precision": 0.9686880069001016,
+            "accuracy": 0.976
+          },
+          "meets_secondary": true
+        },
+        "measured": 8,
+        "planned": 8,
+        "status": "met"
+      }
+    }
+  ],
+  "requests": 3,
+  "usage_usd": 0.0021815999999999997,
+  "budget_usd": 0.0021815999999999997,
+  "selected": {
+    "members": [
+      "gaussian_nb_0"
+    ],
+    "cutoff": 0.32
+  },
+  "usage": 0.0021815999999999997,
+  "charged": 0.0021815999999999997,
+  "automatic": {
+    "members": [
+      "initial_lr",
+      "extra_trees_0",
+      "svc_0",
+      "gaussian_nb_0",
+      "gaussian_nb_1",
+      "svc_1",
+      "logistic_regression_1",
+      "extra_trees_1",
+      "gaussian_nb_2",
+      "svc_2",
+      "logistic_regression_2",
+      "extra_trees_2",
+      "gaussian_nb_3",
+      "logistic_regression_3",
+      "svc_3",
+      "extra_trees_3",
+      "gaussian_nb_4",
+      "logistic_regression_4",
+      "svc_4",
+      "extra_trees_4"
+    ],
+    "coef": [
+      -0.4685876484843429,
+      1.243194390971346,
+      2.95038380885062,
+      0.025857170421979825,
+      0.02585808361442575,
+      2.091952945387406,
+      2.8312676934745795,
+      0.16279183288379234,
+      0.025857161290073157,
+      1.365243560148338,
+      1.2691646067260216,
+      0.25959412571843465,
+      0.025857253439507386,
+      -1.4144626882488673,
+      2.091952945387406,
+      -0.02077219616686783,
+      0.02586638535613279,
+      3.357000031363605,
+      3.1190678027513927,
+      -0.17422822779311664
+    ],
+    "intercept": -9.378115202694826,
+    "prevalence": 0.483,
+    "cutoff": 0.49149754207911633
+  },
+  "single": {
+    "members": [
+      "gaussian_nb_0"
+    ],
+    "cutoff": 0.32
+  }
+}

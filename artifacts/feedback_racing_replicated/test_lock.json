@@ -1,0 +1,389 @@
+{
+  "contract_sha256": "3e25e893a5798a102b9db5d48ec1999153c82d848739bcfade2b7ae336612d9c",
+  "selections": [
+    {
+      "case": "wine_42",
+      "arm": "feedback",
+      "cv": 0.7543837828207175,
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "wine",
+        "seed": 42,
+        "experiment_id": "extra_trees_1"
+      },
+      "plan_valid": true,
+      "auto_ids": [
+        "initial_lr",
+        "random_forest_0",
+        "extra_trees_1",
+        "logistic_regression_1"
+      ],
+      "usage_usd": 0.001573,
+      "budget_usd": 0.001573,
+      "response_status": "response",
+      "complete_sha256": "7d6bbfc130626314c19e72c53ac7b223b8b57d479b7b2f12db451deb1d195514"
+    },
+    {
+      "case": "wine_42",
+      "arm": "blind",
+      "cv": 0.7483968350355105,
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "wine",
+        "seed": 42,
+        "experiment_id": "random_forest_0"
+      },
+      "plan_valid": true,
+      "auto_ids": [
+        "initial_lr",
+        "random_forest_0",
+        "knn_2",
+        "svc_1"
+      ],
+      "usage_usd": 0.001256,
+      "budget_usd": 0.001256,
+      "response_status": "response",
+      "complete_sha256": "ecd6d249d054a6aad4f3185aa38e8036211873ee2cfc25c3f591dc88c81eeb17"
+    },
+    {
+      "case": "wine_137",
+      "arm": "feedback",
+      "cv": 0.7514909861895742,
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "wine",
+        "seed": 137,
+        "experiment_id": "random_forest_1"
+      },
+      "plan_valid": true,
+      "auto_ids": [
+        "initial_lr",
+        "random_forest_0",
+        "random_forest_1",
+        "extra_trees_2"
+      ],
+      "usage_usd": 0.00195725,
+      "budget_usd": 0.00195725,
+      "response_status": "response",
+      "complete_sha256": "a44f9f3de67906c65938c8e3ce2c04f93ae9b2fa8b3ed1d5964d20b1f66d006f"
+    },
+    {
+      "case": "wine_137",
+      "arm": "blind",
+      "cv": 0.7478129690469472,
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": 10,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "wine",
+        "seed": 137,
+        "experiment_id": "random_forest_2"
+      },
+      "plan_valid": true,
+      "auto_ids": [
+        "initial_lr",
+        "random_forest_0",
+        "gaussian_nb_0",
+        "extra_trees_0"
+      ],
+      "usage_usd": 0.00116525,
+      "budget_usd": 0.00116525,
+      "response_status": "response",
+      "complete_sha256": "8d8c489367e108c877a95258abaec03d7933fdce42966cad1b516729b7664df4"
+    },
+    {
+      "case": "hill_42",
+      "arm": "feedback",
+      "cv": 0.6138357498380523,
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "hill",
+        "seed": 42,
+        "experiment_id": "initial_lr"
+      },
+      "plan_valid": false,
+      "auto_ids": [
+        "initial_lr",
+        "random_forest_0",
+        "logistic_regression_2",
+        "hist_gradient_boosting_2"
+      ],
+      "usage_usd": 0,
+      "budget_usd": 0.0028305,
+      "response_status": "unknown",
+      "complete_sha256": "28d8e2ac22b9cce80c8930442761d0f8e32172ba7320810de9a70f3f732a9c51"
+    },
+    {
+      "case": "hill_42",
+      "arm": "blind",
+      "cv": 0.6138357498380523,
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "hill",
+        "seed": 42,
+        "experiment_id": "initial_lr"
+      },
+      "plan_valid": true,
+      "auto_ids": [
+        "initial_lr",
+        "random_forest_0",
+        "knn_2",
+        "svc_1"
+      ],
+      "usage_usd": 0.00162525,
+      "budget_usd": 0.00162525,
+      "response_status": "response",
+      "complete_sha256": "921f7751b6956f842640f670b50a5e427dee7ec5c5ed7d509db9f8efc4987a8a"
+    },
+    {
+      "case": "hill_137",
+      "arm": "feedback",
+      "cv": 0.6167954686287881,
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "hill",
+        "seed": 137,
+        "experiment_id": "initial_lr"
+      },
+      "plan_valid": true,
+      "auto_ids": [
+        "initial_lr",
+        "random_forest_0",
+        "logistic_regression_2",
+        "svc_1"
+      ],
+      "usage_usd": 0.00218275,
+      "budget_usd": 0.00218275,
+      "response_status": "response",
+      "complete_sha256": "e2f9fe055be7f289c63dcf5efbc10efe5d82f6c506892d3d47a35e55dac13e39"
+    },
+    {
+      "case": "hill_137",
+      "arm": "blind",
+      "cv": 0.6167954686287881,
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "hill",
+        "seed": 137,
+        "experiment_id": "initial_lr"
+      },
+      "plan_valid": true,
+      "auto_ids": [
+        "initial_lr",
+        "random_forest_0",
+        "gaussian_nb_0",
+        "extra_trees_0"
+      ],
+      "usage_usd": 0.0013605,
+      "budget_usd": 0.0013605,
+      "response_status": "response",
+      "complete_sha256": "bc9604ecadb66323a36389054265866b3504ff8d60ac9dbaee9936a69376e2e3"
+    },
+    {
+      "case": "phishing_42",
+      "arm": "feedback",
+      "cv": 0.9438057162119262,
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.1,
+          "max_iter": 100,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "phishing",
+        "seed": 42,
+        "experiment_id": "hist_gradient_boosting_1"
+      },
+      "plan_valid": true,
+      "auto_ids": [
+        "initial_lr",
+        "random_forest_0",
+        "hist_gradient_boosting_1",
+        "extra_trees_0"
+      ],
+      "usage_usd": 0.00157475,
+      "budget_usd": 0.00157475,
+      "response_status": "response",
+      "complete_sha256": "00d075c1ed3d8e017859c8127ba4adf66e18d462e054657364ebea24e25ff394"
+    },
+    {
+      "case": "phishing_42",
+      "arm": "blind",
+      "cv": 0.9426192941276617,
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "phishing",
+        "seed": 42,
+        "experiment_id": "random_forest_0"
+      },
+      "plan_valid": true,
+      "auto_ids": [
+        "initial_lr",
+        "random_forest_0",
+        "knn_2",
+        "svc_1"
+      ],
+      "usage_usd": 0.001472,
+      "budget_usd": 0.001472,
+      "response_status": "response",
+      "complete_sha256": "0fcfe4644176ea5bec3d5d4662ab55444de942ce2ca47dba4911e276e0160143"
+    },
+    {
+      "case": "phishing_137",
+      "arm": "feedback",
+      "cv": 0.9447645658081628,
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.1,
+          "max_iter": 100,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "phishing",
+        "seed": 137,
+        "experiment_id": "hist_gradient_boosting_1"
+      },
+      "plan_valid": true,
+      "auto_ids": [
+        "initial_lr",
+        "random_forest_0",
+        "hist_gradient_boosting_1",
+        "random_forest_1"
+      ],
+      "usage_usd": 0.00269275,
+      "budget_usd": 0.00269275,
+      "response_status": "response",
+      "complete_sha256": "caa4a00dbbfeb1e883709999276e1c8196678024501041f4aa8b3e9877906072"
+    },
+    {
+      "case": "phishing_137",
+      "arm": "blind",
+      "cv": 0.9406766945382259,
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "phishing",
+        "seed": 137,
+        "experiment_id": "random_forest_0"
+      },
+      "plan_valid": true,
+      "auto_ids": [
+        "initial_lr",
+        "random_forest_0",
+        "gaussian_nb_0",
+        "extra_trees_0"
+      ],
+      "usage_usd": 0.00142725,
+      "budget_usd": 0.00142725,
+      "response_status": "response",
+      "complete_sha256": "378fd7c77a85045dcd916d83deac8e621a0ca2f6b11691a8cdf241f6660ae88e"
+    }
+  ]
+}

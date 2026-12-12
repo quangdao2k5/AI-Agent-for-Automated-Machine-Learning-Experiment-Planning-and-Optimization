@@ -1,0 +1,701 @@
+{
+  "scope": "Selected post-hoc illustrative examples; verbatim decision and result, not entire API request. Aggregate rubric uses all fixed samples.",
+  "examples": [
+    {
+      "label": "Cập nhật kế hoạch sau giả thuyết không đạt kỳ vọng",
+      "case_id": "case_1464_42_maximize",
+      "slot": 4,
+      "decision_id": "9e61ca86b412",
+      "decision": {
+        "observation": "Balanced logistic regression improved when C was reduced from 1.0 to 0.1, suggesting stronger regularization helps generalization for this dataset.",
+        "hypothesis": "Further increasing regularization by lowering C to 0.01 will improve mean_cv_macro_f1 by reducing variance and better handling the class imbalance.",
+        "action_type": "tune_hyperparameters",
+        "rationale": "The last successful change was a single hyperparameter (C) reduction that improved performance, so continuing to tune C isolates effect and avoids confounding.",
+        "expected_outcome": "Mean_cv_macro_f1 will increase relative to the incumbent if additional regularization reduces overfitting and improves minority-class performance.",
+        "conditional_plan": {
+          "if_improved": "tune_hyperparameters:logistic_regression:C",
+          "otherwise": "switch_model:random_forest"
+        },
+        "evidence_ids": [
+          "4d659a26f179",
+          "1464_42_baseline",
+          "934232c83422"
+        ],
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 0.01
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": "balanced"
+        },
+        "evidence": [
+          {
+            "experiment_id": "4d659a26f179",
+            "metric": "mean_cv_macro_f1",
+            "value": 0.6390155987222919
+          },
+          {
+            "experiment_id": "1464_42_baseline",
+            "metric": "mean_cv_macro_f1",
+            "value": 0.5533315397673139
+          },
+          {
+            "experiment_id": "934232c83422",
+            "metric": "mean_cv_macro_f1",
+            "value": 0.635633185964178
+          }
+        ],
+        "reflection": {
+          "last_experiment_id": "4d659a26f179",
+          "result_vs_incumbent": "improved",
+          "plan_update": "The recorded expectation that C=0.1 would increase mean_cv_macro_f1 was confirmed, so I propose further tuning C to 0.01 next and will switch to random_forest if that fails.",
+          "reviewed_plan_experiment_id": "4d659a26f179"
+        }
+      },
+      "result": {
+        "experiment_id": "af69467e8618",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 0.01
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": "balanced",
+          "dataset": "openml_1464",
+          "seed": 42,
+          "experiment_id": "af69467e8618"
+        },
+        "status": "success",
+        "elapsed_seconds": 1.3372120410203934,
+        "cv_scores": {
+          "macro_f1": [
+            0.5294117647058824,
+            0.6546294470578293,
+            0.6624338624338624
+          ],
+          "balanced_accuracy": [
+            0.6332236842105263,
+            0.7077205882352942,
+            0.7126955051430182
+          ]
+        },
+        "train_scores": {
+          "macro_f1": [
+            0.6460574486060264,
+            0.6094316478124574,
+            0.6068627450980393
+          ],
+          "balanced_accuracy": [
+            0.7059210526315789,
+            0.6828903943025881,
+            0.6785689890710382
+          ]
+        },
+        "mean_cv_macro_f1": 0.6154916913991914,
+        "std_cv_macro_f1": 0.060951032583457264,
+        "mean_train_macro_f1": 0.6207839471721743,
+        "mean_cv_balanced_accuracy": 0.6845465925296129,
+        "confusion_matrices": [
+          [
+            [
+              69,
+              83
+            ],
+            [
+              9,
+              39
+            ]
+          ],
+          [
+            [
+              105,
+              48
+            ],
+            [
+              13,
+              35
+            ]
+          ],
+          [
+            [
+              106,
+              45
+            ],
+            [
+              13,
+              34
+            ]
+          ]
+        ],
+        "error_message": null,
+        "failure_stage": null,
+        "execution_seconds": 0.04043066594749689,
+        "proposal_seconds": 0.0,
+        "turn_elapsed_seconds": null,
+        "proposal_attempts": [],
+        "timestamp": "2026-11-14T11:12:21.449001+00:00"
+      },
+      "incumbent_before": {
+        "experiment_id": "4d659a26f179",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 0.1
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": "balanced",
+          "dataset": "openml_1464",
+          "seed": 42,
+          "experiment_id": "4d659a26f179"
+        },
+        "status": "success",
+        "elapsed_seconds": 1.4520267499610782,
+        "cv_scores": {
+          "macro_f1": [
+            0.5815461868396276,
+            0.674674163046256,
+            0.6608264462809917
+          ],
+          "balanced_accuracy": [
+            0.6726973684210527,
+            0.7279411764705883,
+            0.7013526842327744
+          ]
+        },
+        "train_scores": {
+          "macro_f1": [
+            0.662058570198105,
+            0.6287185157032789,
+            0.6399939691742567
+          ],
+          "balanced_accuracy": [
+            0.7154605263157894,
+            0.697741879451103,
+            0.7067281420765028
+          ]
+        },
+        "mean_cv_macro_f1": 0.6390155987222919,
+        "std_cv_macro_f1": 0.04102836247855238,
+        "mean_train_macro_f1": 0.6435903516918802,
+        "mean_cv_balanced_accuracy": 0.7006637430414718,
+        "confusion_matrices": [
+          [
+            [
+              81,
+              71
+            ],
+            [
+              9,
+              39
+            ]
+          ],
+          [
+            [
+              108,
+              45
+            ],
+            [
+              12,
+              36
+            ]
+          ],
+          [
+            [
+              109,
+              42
+            ],
+            [
+              15,
+              32
+            ]
+          ]
+        ],
+        "error_message": null,
+        "failure_stage": null,
+        "execution_seconds": 0.040637667290866375,
+        "proposal_seconds": 0.0,
+        "turn_elapsed_seconds": null,
+        "proposal_attempts": [],
+        "timestamp": "2026-11-14T11:12:08.684822+00:00"
+      },
+      "source_decisions": "artifacts/main_benchmark_v1/sessions/case_1464_42_maximize/llm_agent/decisions.jsonl",
+      "source_decisions_sha256": "08d637c2a0be03af2abe7cba34c841bf0f390e2c08fb23b4cccb9a8930b612d9",
+      "source_results": "artifacts/main_benchmark_v1/sessions/case_1464_42_maximize/llm_agent/results.jsonl",
+      "source_results_sha256": "d4fdce7afe2642d1d2eb5c19d1f02e8da4d063614c819ecef9c9c0b02df83fcf"
+    },
+    {
+      "label": "Cập nhật kế hoạch sau giả thuyết không đạt kỳ vọng",
+      "case_id": "case_1464_42_maximize",
+      "slot": 5,
+      "decision_id": "448265358367",
+      "decision": {
+        "observation": "Recent logistic_regression runs with class_weight='balanced' and median imputation plus standard scaling show a peak mean_cv_macro_f1 of 0.6390 at C=0.1 and decline at C=0.01.",
+        "hypothesis": "A slightly larger C than 0.1 (milder regularization) will further improve mean_cv_macro_f1 by allowing the model to better separate the minority class without overfitting.",
+        "action_type": "tune_hyperparameters",
+        "rationale": "Prior changes only varied C and showed a sweet spot near 0.1, so tuning C alone isolates its effect and avoids confounding.",
+        "expected_outcome": "Mean_cv_macro_f1 will increase above the incumbent 0.6390155987 if the new C better balances bias and variance for the minority class.",
+        "conditional_plan": {
+          "if_improved": "tune_hyperparameters:logistic_regression:C",
+          "otherwise": "switch_model:random_forest"
+        },
+        "evidence_ids": [
+          "4d659a26f179",
+          "934232c83422",
+          "af69467e8618"
+        ],
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 0.2
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": "balanced"
+        },
+        "evidence": [
+          {
+            "experiment_id": "4d659a26f179",
+            "metric": "mean_cv_macro_f1",
+            "value": 0.6390155987222919
+          },
+          {
+            "experiment_id": "934232c83422",
+            "metric": "mean_cv_macro_f1",
+            "value": 0.635633185964178
+          },
+          {
+            "experiment_id": "af69467e8618",
+            "metric": "mean_cv_macro_f1",
+            "value": 0.6154916913991914
+          }
+        ],
+        "reflection": {
+          "last_experiment_id": "af69467e8618",
+          "result_vs_incumbent": "not_improved",
+          "plan_update": "The tested expectation that stronger regularization (C=0.01) would improve performance was not confirmed; I will instead explore a milder regularization (increase C slightly) while keeping preprocessing and class weight constant.",
+          "reviewed_plan_experiment_id": "af69467e8618"
+        }
+      },
+      "result": {
+        "experiment_id": "811bd062cfb2",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 0.2
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": "balanced",
+          "dataset": "openml_1464",
+          "seed": 42,
+          "experiment_id": "811bd062cfb2"
+        },
+        "status": "success",
+        "elapsed_seconds": 1.4538120003417134,
+        "cv_scores": {
+          "macro_f1": [
+            0.5815461868396276,
+            0.6763285024154589,
+            0.6608264462809917
+          ],
+          "balanced_accuracy": [
+            0.6726973684210527,
+            0.7240604575163399,
+            0.7013526842327744
+          ]
+        },
+        "train_scores": {
+          "macro_f1": [
+            0.6628534286642833,
+            0.6308693244739756,
+            0.6378489326765189
+          ],
+          "balanced_accuracy": [
+            0.7134868421052631,
+            0.6993920444676046,
+            0.7050887978142077
+          ]
+        },
+        "mean_cv_macro_f1": 0.6395670451786928,
+        "std_cv_macro_f1": 0.04151219449672145,
+        "mean_train_macro_f1": 0.6438572286049259,
+        "mean_cv_balanced_accuracy": 0.6993701700567222,
+        "confusion_matrices": [
+          [
+            [
+              81,
+              71
+            ],
+            [
+              9,
+              39
+            ]
+          ],
+          [
+            [
+              110,
+              43
+            ],
+            [
+              13,
+              35
+            ]
+          ],
+          [
+            [
+              109,
+              42
+            ],
+            [
+              15,
+              32
+            ]
+          ]
+        ],
+        "error_message": null,
+        "failure_stage": null,
+        "execution_seconds": 0.0397473331540823,
+        "proposal_seconds": 0.0,
+        "turn_elapsed_seconds": null,
+        "proposal_attempts": [],
+        "timestamp": "2026-11-14T11:12:34.760475+00:00"
+      },
+      "incumbent_before": {
+        "experiment_id": "4d659a26f179",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 0.1
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": "balanced",
+          "dataset": "openml_1464",
+          "seed": 42,
+          "experiment_id": "4d659a26f179"
+        },
+        "status": "success",
+        "elapsed_seconds": 1.4520267499610782,
+        "cv_scores": {
+          "macro_f1": [
+            0.5815461868396276,
+            0.674674163046256,
+            0.6608264462809917
+          ],
+          "balanced_accuracy": [
+            0.6726973684210527,
+            0.7279411764705883,
+            0.7013526842327744
+          ]
+        },
+        "train_scores": {
+          "macro_f1": [
+            0.662058570198105,
+            0.6287185157032789,
+            0.6399939691742567
+          ],
+          "balanced_accuracy": [
+            0.7154605263157894,
+            0.697741879451103,
+            0.7067281420765028
+          ]
+        },
+        "mean_cv_macro_f1": 0.6390155987222919,
+        "std_cv_macro_f1": 0.04102836247855238,
+        "mean_train_macro_f1": 0.6435903516918802,
+        "mean_cv_balanced_accuracy": 0.7006637430414718,
+        "confusion_matrices": [
+          [
+            [
+              81,
+              71
+            ],
+            [
+              9,
+              39
+            ]
+          ],
+          [
+            [
+              108,
+              45
+            ],
+            [
+              12,
+              36
+            ]
+          ],
+          [
+            [
+              109,
+              42
+            ],
+            [
+              15,
+              32
+            ]
+          ]
+        ],
+        "error_message": null,
+        "failure_stage": null,
+        "execution_seconds": 0.040637667290866375,
+        "proposal_seconds": 0.0,
+        "turn_elapsed_seconds": null,
+        "proposal_attempts": [],
+        "timestamp": "2026-11-14T11:12:08.684822+00:00"
+      },
+      "source_decisions": "artifacts/main_benchmark_v1/sessions/case_1464_42_maximize/llm_agent/decisions.jsonl",
+      "source_decisions_sha256": "08d637c2a0be03af2abe7cba34c841bf0f390e2c08fb23b4cccb9a8930b612d9",
+      "source_results": "artifacts/main_benchmark_v1/sessions/case_1464_42_maximize/llm_agent/results.jsonl",
+      "source_results_sha256": "d4fdce7afe2642d1d2eb5c19d1f02e8da4d063614c819ecef9c9c0b02df83fcf"
+    },
+    {
+      "label": "Điểm tăng nhưng giải thích sai chiều regularization",
+      "case_id": "case_1464_2026_maximize",
+      "slot": 4,
+      "decision_id": "6ff9c9dea934",
+      "decision": {
+        "observation": "The last test tuned C to 0.1 (balanced logistic) and produced mean_cv_macro_f1 worse than the incumbent.",
+        "hypothesis": "Increasing regularization strength (higher C) for logistic_regression with class_weight='balanced' will reduce under-regularization and improve mean_cv_macro_f1.",
+        "action_type": "tune_hyperparameters",
+        "rationale": "Only the classifier hyperparameter C will change to isolate its effect after a decrease when C was reduced, avoiding confounding from preprocessing or model switches.",
+        "expected_outcome": "Mean_cv_macro_f1 will exceed the incumbent 0.6312919478 or at least recover the previous best score.",
+        "conditional_plan": {
+          "if_improved": "tune_hyperparameters:logistic_regression:C",
+          "otherwise": "switch_model:random_forest"
+        },
+        "evidence_ids": [
+          "dd8482da8eef",
+          "1464_2026_baseline",
+          "17ade1fec291"
+        ],
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 10.0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": "balanced"
+        },
+        "evidence": [
+          {
+            "experiment_id": "dd8482da8eef",
+            "metric": "mean_cv_macro_f1",
+            "value": 0.6312919478
+          },
+          {
+            "experiment_id": "1464_2026_baseline",
+            "metric": "mean_cv_macro_f1",
+            "value": 0.5256498438
+          },
+          {
+            "experiment_id": "17ade1fec291",
+            "metric": "mean_cv_macro_f1",
+            "value": 0.6252211707
+          }
+        ],
+        "reflection": {
+          "last_experiment_id": "17ade1fec291",
+          "result_vs_incumbent": "not_improved",
+          "plan_update": "The previous plan expected improvement by lowering C but produced a worse score, so I will try the opposite direction (increase C) while retaining class_weight to isolate the effect.",
+          "reviewed_plan_experiment_id": "17ade1fec291"
+        }
+      },
+      "result": {
+        "experiment_id": "f138e25d0f20",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 10.0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": "balanced",
+          "dataset": "openml_1464",
+          "seed": 2026,
+          "experiment_id": "f138e25d0f20"
+        },
+        "status": "success",
+        "elapsed_seconds": 1.1983162090182304,
+        "cv_scores": {
+          "macro_f1": [
+            0.5211341284787613,
+            0.6300062877607371,
+            0.7513096222773642
+          ],
+          "balanced_accuracy": [
+            0.6091825307950728,
+            0.6839402427637722,
+            0.7982950542482738
+          ]
+        },
+        "train_scores": {
+          "macro_f1": [
+            0.6796247032237764,
+            0.6464376590330789,
+            0.5718794968203128
+          ],
+          "balanced_accuracy": [
+            0.7338267543859649,
+            0.7113615616880837,
+            0.6432718579234973
+          ]
+        },
+        "mean_cv_macro_f1": 0.6341500128389542,
+        "std_cv_macro_f1": 0.09401442204789844,
+        "mean_train_macro_f1": 0.6326472863590561,
+        "mean_cv_balanced_accuracy": 0.6971392759357062,
+        "confusion_matrices": [
+          [
+            [
+              72,
+              80
+            ],
+            [
+              12,
+              35
+            ]
+          ],
+          [
+            [
+              100,
+              53
+            ],
+            [
+              14,
+              35
+            ]
+          ],
+          [
+            [
+              119,
+              32
+            ],
+            [
+              9,
+              38
+            ]
+          ]
+        ],
+        "error_message": null,
+        "failure_stage": null,
+        "execution_seconds": 0.03900508303195238,
+        "proposal_seconds": 0.0,
+        "turn_elapsed_seconds": null,
+        "proposal_attempts": [],
+        "timestamp": "2026-11-14T11:35:49.783461+00:00"
+      },
+      "incumbent_before": {
+        "experiment_id": "dd8482da8eef",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 1.0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": "balanced",
+          "dataset": "openml_1464",
+          "seed": 2026,
+          "experiment_id": "dd8482da8eef"
+        },
+        "status": "success",
+        "elapsed_seconds": 1.2600834993645549,
+        "cv_scores": {
+          "macro_f1": [
+            0.5125599332916406,
+            0.6300062877607371,
+            0.7513096222773642
+          ],
+          "balanced_accuracy": [
+            0.6026035834266517,
+            0.6839402427637722,
+            0.7982950542482738
+          ]
+        },
+        "train_scores": {
+          "macro_f1": [
+            0.6796247032237764,
+            0.6464376590330789,
+            0.5718794968203128
+          ],
+          "balanced_accuracy": [
+            0.7338267543859649,
+            0.7113615616880837,
+            0.6432718579234973
+          ]
+        },
+        "mean_cv_macro_f1": 0.6312919477765807,
+        "std_cv_macro_f1": 0.09747339188705871,
+        "mean_train_macro_f1": 0.6326472863590561,
+        "mean_cv_balanced_accuracy": 0.6949462934795658,
+        "confusion_matrices": [
+          [
+            [
+              70,
+              82
+            ],
+            [
+              12,
+              35
+            ]
+          ],
+          [
+            [
+              100,
+              53
+            ],
+            [
+              14,
+              35
+            ]
+          ],
+          [
+            [
+              119,
+              32
+            ],
+            [
+              9,
+              38
+            ]
+          ]
+        ],
+        "error_message": null,
+        "failure_stage": null,
+        "execution_seconds": 0.037105124443769455,
+        "proposal_seconds": 0.0,
+        "turn_elapsed_seconds": null,
+        "proposal_attempts": [],
+        "timestamp": "2026-11-14T11:35:21.071649+00:00"
+      },
+      "source_decisions": "artifacts/main_benchmark_v1/sessions/case_1464_2026_maximize/llm_agent/decisions.jsonl",
+      "source_decisions_sha256": "afdd9c3f3878e7493a39517ca80c81ff91967ac0b8fd1c30dc56642dbd954096",
+      "source_results": "artifacts/main_benchmark_v1/sessions/case_1464_2026_maximize/llm_agent/results.jsonl",
+      "source_results_sha256": "8e1e281f894bb90f983b3202401241ec93b89244b854299da54d226e73e8e0eb"
+    }
+  ]
+}

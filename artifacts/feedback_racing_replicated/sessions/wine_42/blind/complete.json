@@ -1,0 +1,204 @@
+{
+  "winner": {
+    "action": {
+      "id": "random_forest_0",
+      "family": "random_forest",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "wine",
+        "seed": 42,
+        "experiment_id": "random_forest_0"
+      }
+    },
+    "cv": 0.7483968350355105,
+    "scores": [
+      0.7513199002970247,
+      0.7409952345841924,
+      0.7528753702253144
+    ],
+    "confirmation_receipt": {
+      "path": "artifacts/feedback_racing_replicated/cache/wine_42/random_forest_0/991.json",
+      "sha256": "aa5ba4d86307e2f75715d95597bb9187bc9138f5d22e8cb2a95c808769b39709",
+      "score": 0.7528753702253144
+    }
+  },
+  "finalists": [
+    {
+      "action": {
+        "id": "initial_lr",
+        "family": "logistic_regression",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 1.0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "wine",
+          "seed": 42,
+          "experiment_id": "initial_lr"
+        }
+      },
+      "cv": 0.7465617238893435,
+      "scores": [
+        0.7506553777312774,
+        0.7456479613339928,
+        0.7433818326027604
+      ],
+      "confirmation_receipt": {
+        "path": "artifacts/feedback_racing_replicated/cache/wine_42/initial_lr/991.json",
+        "sha256": "0071dad53492b0d2073f0d7366fb4cb9215bd82f0d1a63d5e4ddc05a8d5e5453",
+        "score": 0.7433818326027604
+      }
+    },
+    {
+      "action": {
+        "id": "random_forest_0",
+        "family": "random_forest",
+        "config": {
+          "model_id": "random_forest",
+          "hyperparameters": {
+            "n_estimators": 100,
+            "max_depth": null,
+            "min_samples_leaf": 1,
+            "max_features": "sqrt"
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "wine",
+          "seed": 42,
+          "experiment_id": "random_forest_0"
+        }
+      },
+      "cv": 0.7483968350355105,
+      "scores": [
+        0.7513199002970247,
+        0.7409952345841924,
+        0.7528753702253144
+      ],
+      "confirmation_receipt": {
+        "path": "artifacts/feedback_racing_replicated/cache/wine_42/random_forest_0/991.json",
+        "sha256": "aa5ba4d86307e2f75715d95597bb9187bc9138f5d22e8cb2a95c808769b39709",
+        "score": 0.7528753702253144
+      }
+    },
+    {
+      "action": {
+        "id": "knn_2",
+        "family": "knn",
+        "config": {
+          "model_id": "knn",
+          "hyperparameters": {
+            "n_neighbors": 21,
+            "weights": "distance",
+            "p": 2
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "wine",
+          "seed": 42,
+          "experiment_id": "knn_2"
+        }
+      },
+      "cv": 0.7087258498967453,
+      "scores": [
+        0.7091832304203655,
+        0.7072360915477963,
+        0.709758227722074
+      ],
+      "confirmation_receipt": {
+        "path": "artifacts/feedback_racing_replicated/cache/wine_42/knn_2/991.json",
+        "sha256": "a6ba5b8b6921ee07bdacc39c6cc9fa31a02e619cce4cfa5ae2b6b56dd75e836e",
+        "score": 0.709758227722074
+      }
+    },
+    {
+      "action": {
+        "id": "svc_1",
+        "family": "svc",
+        "config": {
+          "model_id": "svc",
+          "hyperparameters": {
+            "C": 10.0,
+            "gamma": "scale"
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "wine",
+          "seed": 42,
+          "experiment_id": "svc_1"
+        }
+      },
+      "cv": 0.7262730864561592,
+      "scores": [
+        0.7458321937280017,
+        0.7118498127117179,
+        0.721137252928758
+      ],
+      "confirmation_receipt": {
+        "path": "artifacts/feedback_racing_replicated/cache/wine_42/svc_1/991.json",
+        "sha256": "5832f71295604171fbc493e3dfb30f1db235964b29cf32767080a97153f9a996",
+        "score": 0.721137252928758
+      }
+    },
+    {
+      "action": {
+        "id": "hist_gradient_boosting_0",
+        "family": "hist_gradient_boosting",
+        "config": {
+          "model_id": "hist_gradient_boosting",
+          "hyperparameters": {
+            "learning_rate": 0.1,
+            "max_iter": 100,
+            "max_leaf_nodes": 31,
+            "l2_regularization": 0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "wine",
+          "seed": 42,
+          "experiment_id": "hist_gradient_boosting_0"
+        }
+      },
+      "cv": 0.7198495952591767,
+      "scores": [
+        0.7183713009475081,
+        0.7197902727566605,
+        0.7213872120733614
+      ],
+      "confirmation_receipt": {
+        "path": "artifacts/feedback_racing_replicated/cache/wine_42/hist_gradient_boosting_0/991.json",
+        "sha256": "44a9a7fe2f5a3436f363e145bc509b69e963ad6f155182781650beffeead62d0",
+        "score": 0.7213872120733614
+      }
+    }
+  ],
+  "plan_sha256": "e7e8f3bb4f78da3697a28ee9b54c3d523f392382ff0f464673f8e5ec73836bba",
+  "ledger_sha256": "389de272f27b2c074e59badb0aa562f5024657094d46a580c42008c053753310"
+}

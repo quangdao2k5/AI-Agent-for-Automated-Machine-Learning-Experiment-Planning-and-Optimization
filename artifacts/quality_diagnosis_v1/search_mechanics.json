@@ -1,0 +1,809 @@
+{
+  "scope": "Offline counts from completed development study; no new ML or API calls",
+  "date": "2026-11-19",
+  "definition": "Count distinct config.model_id in first eight or all actual ML results; aggregate existing event statuses. Initial LR has no executed proposal event. Cached TPE events are reused observations, not new ML fits.",
+  "summary": {
+    "with_feedback": {
+      "sessions": 18,
+      "first8_mean_families": 8,
+      "all_mean_families": 8,
+      "all_family_count_range": [
+        8,
+        8
+      ],
+      "event_counts": {
+        "executed": 412,
+        "rejected": 53,
+        "budget_exhausted": 1
+      }
+    },
+    "without_feedback": {
+      "sessions": 18,
+      "first8_mean_families": 8,
+      "all_mean_families": 8,
+      "all_family_count_range": [
+        8,
+        8
+      ],
+      "event_counts": {
+        "executed": 414,
+        "rejected": 2
+      }
+    },
+    "random_search": {
+      "sessions": 9,
+      "first8_mean_families": 5,
+      "all_mean_families": 7.333333333333333,
+      "all_family_count_range": [
+        7,
+        8
+      ],
+      "event_counts": {
+        "executed": 207,
+        "rejected": 3
+      }
+    },
+    "optuna_tpe": {
+      "sessions": 9,
+      "first8_mean_families": 5.222222222222222,
+      "all_mean_families": 8,
+      "all_family_count_range": [
+        8,
+        8
+      ],
+      "event_counts": {
+        "executed": 207,
+        "cached": 36
+      }
+    },
+    "rule_based": {
+      "sessions": 9,
+      "first8_mean_families": 4.333333333333333,
+      "all_mean_families": 8,
+      "all_family_count_range": [
+        8,
+        8
+      ],
+      "event_counts": {
+        "executed": 207
+      }
+    }
+  },
+  "sessions": {
+    "with_feedback": [
+      {
+        "id": "openml_43_seed_42/with_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_42/with_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 4
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_42/with_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_42/with_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 3
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_137/with_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_137/with_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 5
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_137/with_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_137/with_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 21,
+          "rejected": 8,
+          "budget_exhausted": 1
+        },
+        "ml_results": 22
+      },
+      {
+        "id": "openml_43_seed_2026/with_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_2026/with_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 1
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_2026/with_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_2026/with_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 2
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_42/with_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_42/with_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 2
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_42/with_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_42/with_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_137/with_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_recovery_v1/sessions/openml_1068_seed_137/with_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 3
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_137/with_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_137/with_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 2
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_2026/with_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_recovery_v1/sessions/openml_1068_seed_2026/with_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 3
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_2026/with_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_recovery_v1/sessions/openml_1068_seed_2026/with_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 5
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_42/with_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_42/with_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 1
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_42/with_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_42/with_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 1
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_137/with_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_137/with_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 3
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_137/with_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_137/with_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 4
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_2026/with_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_2026/with_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 5
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_2026/with_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_2026/with_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 1
+        },
+        "ml_results": 24
+      }
+    ],
+    "without_feedback": [
+      {
+        "id": "openml_43_seed_42/without_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_42/without_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_42/without_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_42/without_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_137/without_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_137/without_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_137/without_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_137/without_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_2026/without_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_2026/without_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_2026/without_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_2026/without_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_42/without_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_42/without_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_42/without_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_42/without_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_137/without_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_137/without_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_137/without_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_137/without_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 1
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_2026/without_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_recovery_v1/sessions/openml_1068_seed_2026/without_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "rejected": 1
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_2026/without_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_recovery_v1/sessions/openml_1068_seed_2026/without_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_42/without_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_42/without_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_42/without_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_42/without_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_137/without_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_137/without_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_137/without_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_137/without_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_2026/without_feedback/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_2026/without_feedback/repeat_1/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_2026/without_feedback/repeat_2",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_2026/without_feedback/repeat_2/state.json",
+        "families_first8": 8,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      }
+    ],
+    "random_search": [
+      {
+        "id": "openml_43_seed_42/random_search/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_42/random_search/repeat_1/state.json",
+        "families_first8": 4,
+        "families_all": 7,
+        "events": {
+          "executed": 23,
+          "rejected": 1
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_137/random_search/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_137/random_search/repeat_1/state.json",
+        "families_first8": 6,
+        "families_all": 7,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_2026/random_search/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_2026/random_search/repeat_1/state.json",
+        "families_first8": 5,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_42/random_search/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_42/random_search/repeat_1/state.json",
+        "families_first8": 4,
+        "families_all": 7,
+        "events": {
+          "executed": 23,
+          "rejected": 1
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_137/random_search/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_137/random_search/repeat_1/state.json",
+        "families_first8": 6,
+        "families_all": 7,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_2026/random_search/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_2026/random_search/repeat_1/state.json",
+        "families_first8": 5,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_42/random_search/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_42/random_search/repeat_1/state.json",
+        "families_first8": 4,
+        "families_all": 7,
+        "events": {
+          "executed": 23,
+          "rejected": 1
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_137/random_search/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_137/random_search/repeat_1/state.json",
+        "families_first8": 6,
+        "families_all": 7,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_2026/random_search/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_2026/random_search/repeat_1/state.json",
+        "families_first8": 5,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      }
+    ],
+    "optuna_tpe": [
+      {
+        "id": "openml_43_seed_42/optuna_tpe/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_42/optuna_tpe/repeat_1/state.json",
+        "families_first8": 5,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "cached": 11
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_137/optuna_tpe/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_137/optuna_tpe/repeat_1/state.json",
+        "families_first8": 5,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "cached": 3
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_2026/optuna_tpe/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_2026/optuna_tpe/repeat_1/state.json",
+        "families_first8": 6,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_42/optuna_tpe/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_42/optuna_tpe/repeat_1/state.json",
+        "families_first8": 5,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "cached": 7
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_137/optuna_tpe/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_137/optuna_tpe/repeat_1/state.json",
+        "families_first8": 5,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "cached": 5
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_2026/optuna_tpe/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_2026/optuna_tpe/repeat_1/state.json",
+        "families_first8": 5,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_42/optuna_tpe/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_42/optuna_tpe/repeat_1/state.json",
+        "families_first8": 5,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "cached": 5
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_137/optuna_tpe/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_137/optuna_tpe/repeat_1/state.json",
+        "families_first8": 5,
+        "families_all": 8,
+        "events": {
+          "executed": 23,
+          "cached": 5
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_2026/optuna_tpe/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_2026/optuna_tpe/repeat_1/state.json",
+        "families_first8": 6,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      }
+    ],
+    "rule_based": [
+      {
+        "id": "openml_43_seed_42/rule_based/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_42/rule_based/repeat_1/state.json",
+        "families_first8": 5,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_137/rule_based/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_137/rule_based/repeat_1/state.json",
+        "families_first8": 6,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_43_seed_2026/rule_based/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_43_seed_2026/rule_based/repeat_1/state.json",
+        "families_first8": 5,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_42/rule_based/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_42/rule_based/repeat_1/state.json",
+        "families_first8": 3,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_137/rule_based/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_137/rule_based/repeat_1/state.json",
+        "families_first8": 3,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1068_seed_2026/rule_based/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1068_seed_2026/rule_based/repeat_1/state.json",
+        "families_first8": 3,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_42/rule_based/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_42/rule_based/repeat_1/state.json",
+        "families_first8": 5,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_137/rule_based/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_137/rule_based/repeat_1/state.json",
+        "families_first8": 5,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      },
+      {
+        "id": "openml_1467_seed_2026/rule_based/repeat_1",
+        "state_path": "artifacts/quality_study_v1/sessions/openml_1467_seed_2026/rule_based/repeat_1/state.json",
+        "families_first8": 4,
+        "families_all": 8,
+        "events": {
+          "executed": 23
+        },
+        "ml_results": 24
+      }
+    ]
+  },
+  "source_sha256": {
+    "artifacts/quality_study_v1/contract.json": "dff65541e3f8b0b5bb4e665cf72d6583a3485ba54e96bd9a5f1c41c9779078c9",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_42/with_feedback/repeat_1/state.json": "caec599bd30d53001a21443610ce97bced8968a9a0799c966b7e03bc46936784",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_42/without_feedback/repeat_1/state.json": "60f841ba8210a99e32be0814b28b8fb51a30616ed238ae9648e2d4e79dc5c220",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_42/without_feedback/repeat_2/state.json": "9cea740680c58760e105abfdad50fcc14085b17b0391e093c26a8b3f71e1aa5b",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_42/with_feedback/repeat_2/state.json": "2c922c6d72588f9546db4178d46e863caf2d2c61e9b7738c1f63530daa97a76e",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_42/random_search/repeat_1/state.json": "50484692671954ce59c3ba1788df53e1d5997b8b333b1d09f472af782da35258",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_42/optuna_tpe/repeat_1/state.json": "f38aa81a56204607d6f38c49afe3c5dfcb417aa54679401b12a3647c8e4c651e",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_42/rule_based/repeat_1/state.json": "95676188e1360915fe7d92ad9cadfbc155ba8cc90b973ded3087e2a4dc2ead3d",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_137/without_feedback/repeat_1/state.json": "cbc8aec60b417b0f82d15f4e8b2782e3d9cc8e3027ed9503ff8a6df5af0cb415",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_137/with_feedback/repeat_1/state.json": "1897e44fcd521d60c90a288a22e7a0a4bf935081ea73bf4dfed7415d15618604",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_137/with_feedback/repeat_2/state.json": "d2a3b55900c415520a63d655682c140228b64c7888efe7da842a0909384552a2",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_137/without_feedback/repeat_2/state.json": "ef9ada1f814f6f247ee9799832c3e1173771bfb1db6e35eb214dd79bbc7f9a33",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_137/random_search/repeat_1/state.json": "9d27330e7073044405b0f7a5f36e33637f66238cf008d1569384c4553531b849",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_137/optuna_tpe/repeat_1/state.json": "0dc31695ef1897841c289c6ef0c5e69986c8b7b320549e9ab244736b2030b338",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_137/rule_based/repeat_1/state.json": "cac1714dd5c291988006f47483971e898edd1672e1b51085aa9b374f549efaef",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_2026/with_feedback/repeat_1/state.json": "2d14a888b7689769064835a375e9883d46d8124117cf01647ecc2c17bd9c792c",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_2026/without_feedback/repeat_1/state.json": "8e39db25ccb5a00a8dd972cf59cd4a5d288cfb9ea4e846fa68483933edd2ebff",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_2026/without_feedback/repeat_2/state.json": "df6dc7e9e00984a529e0bc74a83a4050cec730e8320e97c6005c9890c29f9d41",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_2026/with_feedback/repeat_2/state.json": "3e41b6eb7636c7b126deab31f4808d4a500e7728a7d7bc7ce1ebfadc4beff42f",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_2026/random_search/repeat_1/state.json": "3aa35c28ea036db71b460f36726f7811e17fa0e0b2c58fbfea836023a7c8481d",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_2026/optuna_tpe/repeat_1/state.json": "9664d40584dacb79c890419e6e4b4af2c9c43d4ff4ea466349705b3609569c25",
+    "artifacts/quality_study_v1/sessions/openml_43_seed_2026/rule_based/repeat_1/state.json": "4a0ea05e33f65bbc7f18ac88751248a5e6810bcf5d329433e6a9a96a46354835",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_42/without_feedback/repeat_1/state.json": "6fa0204550c7c5ae4d0e070657b7d3ed6f697b23f7ccc1a7c35348974a1e5303",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_42/with_feedback/repeat_1/state.json": "269751267f7a36bcd21c878d6d9a0509045101632789e7008b279238a385b2e0",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_42/with_feedback/repeat_2/state.json": "716cdc3cf73d01ff0888d576edafecc7a10fcfad4fe52b74a1130965100b5384",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_42/without_feedback/repeat_2/state.json": "47f05f2637499eb0dc0b0ad4fdbcb262bc051faf161a324496768fad4e0ee475",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_42/random_search/repeat_1/state.json": "f6f58490aa13597efbd52acaad3fe96b799282e9d6dbb0b4583ddc4a1a0b2005",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_42/optuna_tpe/repeat_1/state.json": "bd33f50591ba6b7cf596651ac1ecf2498507187424125edaa369ba1705161d10",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_42/rule_based/repeat_1/state.json": "23a6bd309dcfa428f11aaa9e43ca3fb0e2726c71d8b782be8f9cb57b537b9cde",
+    "artifacts/quality_study_recovery_v1/sessions/openml_1068_seed_137/with_feedback/repeat_1/state.json": "219d99e5c9a1da36ef1882cbefd26e8ba0fc0eb3eab7fed81af1fde9b2f48084",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_137/without_feedback/repeat_1/state.json": "50edcab61bb84e1eac849c4a013ef15e0b1fec14b1434bb4011151e117462a2d",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_137/without_feedback/repeat_2/state.json": "4a75ae85741cc7d95f3c4c4989ff4cdcea6843192db36ddfe3b06229747e039f",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_137/with_feedback/repeat_2/state.json": "507169ff207017e0b96a5eb03b97869aa490d57adaf0fa671bed63e9dadf1716",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_137/random_search/repeat_1/state.json": "fe99f8f4335fc194f1f7e8fa93589202449e75618e86fe52d412a416acf47880",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_137/optuna_tpe/repeat_1/state.json": "81b2dbdc0db6a174f7aa5903033171469ded10b7bd0964e7afe974f0edfdca6e",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_137/rule_based/repeat_1/state.json": "4415dd3e8fa79af15430b45caedaccc4815a9fac125956c7a8de0182bdd01a39",
+    "artifacts/quality_study_recovery_v1/sessions/openml_1068_seed_2026/without_feedback/repeat_1/state.json": "c4494da2513deebc05ef4fc9f5889c0b670197cea4b7a7805ed704be0fca8ca3",
+    "artifacts/quality_study_recovery_v1/sessions/openml_1068_seed_2026/with_feedback/repeat_1/state.json": "16e8810f1e52ca31ed8783028c65f0d2e0ab147e3bd3f47a3589ec37189468a4",
+    "artifacts/quality_study_recovery_v1/sessions/openml_1068_seed_2026/with_feedback/repeat_2/state.json": "59c2be691fa92d90d920e016cbd2e3247cd672d3cf56ae0ed8345c76bdc6327c",
+    "artifacts/quality_study_recovery_v1/sessions/openml_1068_seed_2026/without_feedback/repeat_2/state.json": "dd6c5f1b4022e6d59d9caf62088595ae3debf1cc55387c609ee425a9ab4a0b74",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_2026/random_search/repeat_1/state.json": "003068cd2f9a23ed32caed82c0e4c228847576f828667725dc3a38da97047979",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_2026/optuna_tpe/repeat_1/state.json": "0b4a280496acbcbff7010d3d028eab1b4ab01737ba10260b839bc64f02ecf229",
+    "artifacts/quality_study_v1/sessions/openml_1068_seed_2026/rule_based/repeat_1/state.json": "d2b9b1fdb2e03a128a755dc3994441028bac8d0e0875bfcfe2069576967fa44d",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_42/with_feedback/repeat_1/state.json": "db80a3bd6beddcfefb78f00cb722b7cad95dc45abe2a0097ca986a9a1d79ccc8",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_42/without_feedback/repeat_1/state.json": "70899c0b5af435eee359cbe10d5a4680be88bb81de808bb8d92b1483afe0d32b",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_42/without_feedback/repeat_2/state.json": "d7266374a85cbd7232404490da035316210250765630a92a8d63c7698d31a702",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_42/with_feedback/repeat_2/state.json": "4aee345026f0d4aba4e6691593a0c94757aa8948399354e4aeafebb4edae3998",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_42/random_search/repeat_1/state.json": "a09442cca9abec591631f0c8e4ed4da6906e1656a6198acf31441867671980d1",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_42/optuna_tpe/repeat_1/state.json": "72825cf8646e1ebfc0376fac5ccac71c1fd86219de9ab2c48ea7289c244c9e85",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_42/rule_based/repeat_1/state.json": "cefecfd558dfeeb4faba5dc64aa3fa5e307dce70a36ead8ec428a0f3cbccc2e0",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_137/without_feedback/repeat_1/state.json": "1a29ca864ad13acf95433f982377c6e2b92d4e3e1419b2e261a23ff8941cf51b",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_137/with_feedback/repeat_1/state.json": "4b2a55b4827844331436fd4e748fb989061655e95b74385f19efbbf65a590c53",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_137/with_feedback/repeat_2/state.json": "89df872b1926f580581f96a96793d5536f9a21fc2bc505ffcb73cb8f2045acd2",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_137/without_feedback/repeat_2/state.json": "892d92b6fc2c2f7fc398800d469c37d33bce28be025615ffc5e8c00a8cdb13d2",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_137/random_search/repeat_1/state.json": "fb4e3a912c37b148c6ebd4a1dfaf4aa4ebe13a5640a8486da461a659dca87cd8",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_137/optuna_tpe/repeat_1/state.json": "b54ceb5cfedeb7b519a98a1ece10830a61f0d671956910db2c1473455e92696e",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_137/rule_based/repeat_1/state.json": "1a0fe371b6116f22437d021056933b35598cdca6c5e7138e2eb600e8eef9996e",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_2026/with_feedback/repeat_1/state.json": "384e210e323e52408f048552654256e9416ac246bb6cc95b03921439f570a164",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_2026/without_feedback/repeat_1/state.json": "32ff46cf21fd50399a28a038b0822d5f31fbb0f9b2c78bc05dece56899decafd",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_2026/without_feedback/repeat_2/state.json": "9efc4ddf4f4cd79aa529c16bc1a7d54398c9ff1832e28ffe2dedc9f0dc0d2de3",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_2026/with_feedback/repeat_2/state.json": "8b5537557fb766e8eaea283cf82ea2c723cc438ed306970653ed2ec225964c1a",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_2026/random_search/repeat_1/state.json": "086906dee1e0c45b15718cd4eafa59eed0eb40f220e30c6bcf9673e75fc2de95",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_2026/optuna_tpe/repeat_1/state.json": "5213efc61aa9c289c2d3e241cadcd7341f196f01712f404bdc7006d6a39276e0",
+    "artifacts/quality_study_v1/sessions/openml_1467_seed_2026/rule_based/repeat_1/state.json": "e999ba96d81da7a716a80cdf404ccb97fb4845f3a8897b206eddd7350420d4aa"
+  }
+}

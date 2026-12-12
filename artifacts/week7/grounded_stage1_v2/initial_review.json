@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-05",
+  "approved_for_trajectory": true,
+  "gate_scope": "Initialization semantics and executable decision validity only; not a full reasoning-quality pass. Continue the already bounded diagnostic stage, not the full calibration matrix.",
+  "initial_response_hashes": {
+    "artifacts/week7/grounded_stage1_v2/live/case_1120_42_target_2/decisions.jsonl": "bdd9e25206f4545356425f9a942c70543f9ca58bf3def9594c3870645de9effc",
+    "artifacts/week7/grounded_stage1_v2/live/case_1485_42_target_1/decisions.jsonl": "ff3f0f789b3e001a5f619a004e1c889859698b78708ec83c74825a9ced0fd44b",
+    "artifacts/week7/grounded_stage1_v2/live/case_1489_42_target_2/decisions.jsonl": "18df673bbdb1bbe036f396714764672de6d46956f485157416c8052d2d781837",
+    "artifacts/week7/grounded_stage1_v2/live/case_15_42_maximize/decisions.jsonl": "456075eefbe4d7abffeda1f786778cb3370babba85efe8ef4e7098c5e90f14de",
+    "artifacts/week7/grounded_stage1_v2/live/case_15_42_target_1/decisions.jsonl": "a747ae5f616e2bf2b4a170c60ec6bb13120569f278d19deeef0953b22689a1ce",
+    "artifacts/week7/grounded_stage1_v2/live/case_37_42_maximize/decisions.jsonl": "63c8428366bf67fc177da35d349bb770c83d2c034f4178a05b352f03a43db3b8"
+  },
+  "cases": [
+    {
+      "case_id": "case_1120_42_target_2",
+      "claims_checked": 6,
+      "initialization_reflection_correct": true,
+      "status": "executed"
+    },
+    {
+      "case_id": "case_1485_42_target_1",
+      "claims_checked": 5,
+      "initialization_reflection_correct": true,
+      "status": "executed"
+    },
+    {
+      "case_id": "case_1489_42_target_2",
+      "claims_checked": 6,
+      "initialization_reflection_correct": true,
+      "status": "executed"
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "claims_checked": 6,
+      "initialization_reflection_correct": true,
+      "status": "executed"
+    },
+    {
+      "case_id": "case_15_42_target_1",
+      "claims_checked": 6,
+      "initialization_reflection_correct": true,
+      "status": "executed"
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "claims_checked": 4,
+      "initialization_reflection_correct": true,
+      "status": "executed"
+    }
+  ],
+  "full_semantic_validation": false,
+  "issues": [
+    {
+      "case_id": "case_1485_42_target_1",
+      "severity": "reasoning_limitation",
+      "finding": "plan_update claims a single model-family switch but changes imputation, scaling, class_weight too; dataset is balanced so imbalance justification is weak."
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "severity": "plan_scope_limitation",
+      "finding": "conditional_plan suggests repeated CV, unavailable in fixed folds/action space; current execution is valid class_weight change."
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "severity": "attribution_caution",
+      "finding": "model and scaling changed together; do not attribute measured gain to model alone."
+    }
+  ],
+  "known_initial_stage_usd": 0.0177625,
+  "model_or_prompt_changed_after_review": false
+}

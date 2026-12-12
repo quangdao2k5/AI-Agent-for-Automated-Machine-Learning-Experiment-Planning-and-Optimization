@@ -1,0 +1,1743 @@
+{
+  "rubric": "079-v3",
+  "review_type": "AI-assisted retrospective",
+  "outcomes_visible_to_reviewer": true,
+  "summary": {
+    "sessions": 36,
+    "model": "gpt-5.4-nano-2026-03-17",
+    "verified_calls": 108,
+    "met_by_stage": [
+      21,
+      29
+    ],
+    "leader": 71,
+    "forced_threshold": 15,
+    "same_as_rule": 36,
+    "transitions": {
+      "met_kept": 16,
+      "met_changed": 5,
+      "missed_kept": 11,
+      "missed_changed": 4
+    },
+    "F_counts": {
+      "2": 25,
+      "0": 3,
+      "1": 8
+    },
+    "means": {
+      "E": 1.6666666666666667,
+      "H": 1.4166666666666667,
+      "A": 1.9166666666666667,
+      "F": 1.6111111111111112,
+      "S": 1.1388888888888888
+    }
+  },
+  "means_by_dataset": {
+    "analcatdata_authorship": {
+      "E": 2,
+      "H": 1.6666666666666667,
+      "A": 2,
+      "F": 2,
+      "S": 1.3333333333333333
+    },
+    "churn": {
+      "E": 1.6666666666666667,
+      "H": 1,
+      "A": 2,
+      "F": 2,
+      "S": 1
+    },
+    "circles": {
+      "E": 2,
+      "H": 1.6666666666666667,
+      "A": 2,
+      "F": 2,
+      "S": 1
+    },
+    "mfeat_fourier": {
+      "E": 1.3333333333333333,
+      "H": 1.3333333333333333,
+      "A": 1.3333333333333333,
+      "F": 1.3333333333333333,
+      "S": 1
+    },
+    "moons": {
+      "E": 1,
+      "H": 1.3333333333333333,
+      "A": 2,
+      "F": 1,
+      "S": 1
+    },
+    "noisy_linear": {
+      "E": 1.6666666666666667,
+      "H": 1.3333333333333333,
+      "A": 2,
+      "F": 1.3333333333333333,
+      "S": 1
+    },
+    "page_blocks": {
+      "E": 2,
+      "H": 1,
+      "A": 2,
+      "F": 1.6666666666666667,
+      "S": 1
+    },
+    "radial": {
+      "E": 2,
+      "H": 1.6666666666666667,
+      "A": 1.6666666666666667,
+      "F": 2,
+      "S": 1
+    },
+    "satimage": {
+      "E": 1,
+      "H": 1.3333333333333333,
+      "A": 2,
+      "F": 1,
+      "S": 1.3333333333333333
+    },
+    "segmentation": {
+      "E": 1.3333333333333333,
+      "H": 1.6666666666666667,
+      "A": 2,
+      "F": 1.6666666666666667,
+      "S": 1.3333333333333333
+    },
+    "texture": {
+      "E": 2,
+      "H": 1,
+      "A": 2,
+      "F": 1.6666666666666667,
+      "S": 1.6666666666666667
+    },
+    "twonorm": {
+      "E": 2,
+      "H": 2,
+      "A": 2,
+      "F": 1.6666666666666667,
+      "S": 1
+    }
+  },
+  "cases": [
+    {
+      "case": "analcatdata_authorship_42",
+      "dataset": "analcatdata_authorship",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.995,
+          "best_variant": "svc_1",
+          "actual": 0.9962111739551546,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_1",
+          "role": "leader",
+          "evidence": "svc_1",
+          "floor": 0.995,
+          "best_variant": "svc_4",
+          "actual": 0.9968436154949784,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 3,
+      "threshold": "0.5",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 2,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Hai cấu hình SVC đồng hạng là cơ sở để thử lại quanh 0,995.",
+        "reason": "Trong batch vừa đo, svc_1 là batch_best và thuộc leader_ids; đồng thời macro_f1=0.996211 (recall=0.996855, precision=0.993733, accuracy=0.996435), đáp ứng meets_secondary. Kết quả này ngang bằng svc_0 (cùng macro_f1), nên hợp lý làm mốc để tìm biến thể mới cùng họ SVC.",
+        "expectation": "Kỳ vọng ở nhóm kế tiếp sẽ có ít nhất một biến thể mới cùng họ SVC đạt macro_f1 ≥ 0.995 và thỏa điều kiện phụ. Cơ sở: trong các mô hình đã đo, nhóm SVC đạt macro_f1 cao nhất (0.996211), trong khi các họ khác thấp hơn rõ rệt (ví dụ random_forest_0=0.989869, extra_trees_0=0.994315, hist_gradient_boosting_0=0.982293), nên xác suất duy trì/nhỉnh hơn quanh mốc 0.995 là hợp lý khi chỉ biến đổi trong cùng họ SVC.",
+        "evidence_file": "analcatdata_authorship_42/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "analcatdata_authorship_137",
+      "dataset": "analcatdata_authorship",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.9985,
+          "best_variant": "svc_2",
+          "actual": 0.9987349092749223,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.9986,
+          "best_variant": "svc_3",
+          "actual": 0.9987337378588638,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 2,
+      "threshold": "0.5",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 1,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "So svc_2 với svc_0 để giữ họ, nhưng chưa giải thích mức 0,9986.",
+        "reason": "svc_0 đang là leader trong toàn bộ lịch sử (macro_f1=0.9993669, recall=1.0, precision=0.9984277, accuracy=0.9994048) và batch_best (svc_2) chỉ thấp hơn đôi chút (macro_f1=0.9987349). Vì vậy mốc phù hợp nhất để khai thác tiếp là cùng họ SVC.",
+        "expectation": "Kỳ vọng một biến thể mới cùng họ SVC trong nhóm kế tiếp đạt macro_f1 ≥ 0.9986 và vẫn thỏa điều kiện phụ (meets_secondary), vì SVC đang áp đảo so với các họ còn lại trong các vòng đo gần đây và đã duy trì recall=1.0.",
+        "evidence_file": "analcatdata_authorship_137/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "analcatdata_authorship_2026",
+      "dataset": "analcatdata_authorship",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.9968,
+          "best_variant": "svc_1",
+          "actual": 0.997471387773047,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "logistic_regression",
+          "choice": "logistic_regression_1",
+          "role": "leader",
+          "evidence": "logistic_regression_1",
+          "floor": 0.9977,
+          "best_variant": "logistic_regression_4",
+          "actual": 0.9981026593208129,
+          "status": "met"
+        }
+      ],
+      "changed": true,
+      "threshold_choices": 2,
+      "threshold": "0.45",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 2,
+          "A": 2,
+          "F": 2,
+          "S": 2
+        },
+        "comment": "So nhóm SVC vừa đạt với LR mới dẫn đầu và nêu lý do hạ kỳ vọng so với đỉnh.",
+        "reason": "Trong vòng đã đo, họ SVC (svc_0 → tốt nhất svc_1) đạt macro_f1=0.997471 và chỉ vừa đáp ứng ngưỡng kỳ vọng. Tuy nhiên, trong toàn bộ dữ liệu bạn cung cấp thì logistic_regression_1 là cao nhất: macro_f1=0.9981026593208129 (recall=1.0, precision=0.9952830, accuracy=0.9982175) và thuộc leader_ids. Vì mục tiêu là maximize macro_f1, nên giữ hướng tối ưu theo họ đang dẫn đầu để thử biến thể cùng họ ở bước kế tiếp.",
+        "expectation": "Kỳ vọng một biến thể mới cùng họ logistic_regression sẽ đạt hoặc vượt expected_min_score (thấp hơn nhẹ so với ~0.99810 hiện tại, để phản ánh mức đã bão hòa) và vẫn duy trì điều kiện phụ (meets_secondary=true như với leader). Cơ sở: logistic_regression_1 hiện là best trong nhóm và cao hơn mọi cấu hình khác đã đo (ví dụ SVC tốt nhất ~0.99747).",
+        "evidence_file": "analcatdata_authorship_2026/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "churn_42",
+      "dataset": "churn",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.85,
+          "best_variant": "extra_trees_2",
+          "actual": 0.8201611722689227,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.845,
+          "best_variant": "extra_trees_3",
+          "actual": 0.8878036943187043,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 1,
+      "threshold": "0.5",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 1,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Nêu cả hai lần giảm và hạ mốc. Chưa biết thay tham số nào sẽ phục hồi.",
+        "reason": "extra_trees_0 đang là cấu hình mạnh nhất đã đo (macro_f1=0.85068) và cũng là leader_id (extra_trees_0). Các họ khác như random_forest_0 (0.84557) thấp hơn, nên mốc tốt nhất để tiếp tục khai thác là extra_trees. Ở vòng kế trước, biến thể cùng họ (extra_trees_2, macro_f1=0.82016) không đạt kỳ vọng 0.85, nên vẫn giữ hướng extra_trees nhưng cần chọn biến thể khác trong cùng họ (không đổi gia đình) để khôi phục/nhích lại quanh vùng ~0.85.",
+        "expectation": "Kỳ vọng ít nhất một biến thể mới của family extra_trees trong nhóm kế tiếp đạt macro_f1 ≥ 0.845. Cơ sở: extra_trees_0 (0.85068) là best quan sát trong toàn bộ bảng đo hiện có; các cấu hình extra_trees khác đã thử (extra_trees_1=0.79804, extra_trees_2=0.82016) cho thấy cần tinh chỉnh để quay lại vùng hiệu quả của cutoff/siêu tham số quanh leader.",
+        "evidence_file": "churn_42/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "churn_137",
+      "dataset": "churn",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "random_forest",
+          "choice": "random_forest_0",
+          "role": "leader",
+          "evidence": "random_forest_0",
+          "floor": 0.85,
+          "best_variant": "random_forest_2",
+          "actual": 0.8350495949631345,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "random_forest",
+          "choice": "random_forest_0",
+          "role": "leader",
+          "evidence": "random_forest_0",
+          "floor": 0.85,
+          "best_variant": "random_forest_3",
+          "actual": 0.8622989283254671,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 2,
+      "threshold": "0.45",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 1,
+          "H": 1,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Nhận ra hụt mốc và so với đối thủ, nhưng gọi chênh 0,0009 là áp đảo.",
+        "reason": "random_forest_0 vẫn là leaderIds và cũng là cấu hình tốt nhất theo dữ liệu hiện có trong các họ đã đo (macro_f1=0.8572). Mặc dù previous_check cho thấy batch biến thể cùng họ không đạt mốc kỳ vọng (status=missed; best trong nhóm vừa đo là random_forest_2 với macro_f1=0.8350 < 0.85), nhưng hướng rừng vẫn đang áp đảo so với các họ khác (extra_trees_0=0.8563 là gần nhất; hist_gradient_boosting_0=0.8106; SVC_0=0.8078). Vì vậy tiếp tục giữ mốc random_forest_0 để thử biến thể mới cùng họ.",
+        "expectation": "Kỳ vọng trong nhóm kế tiếp sẽ có ít nhất một biến thể thuộc họ Random Forest đạt macro_f1 >= 0.85 và thỏa điều kiện phụ. Cơ sở: random_forest_0 hiện đạt 0.8572 (đúng ngưỡng), còn các họ khác thấp hơn rõ rệt; việc nhóm vừa đo chỉ giảm nhẹ xuống 0.8350 cho thấy vẫn có khả năng quay về/duy trì vùng hiệu năng cao khi tinh chỉnh biến thể trong cùng họ.",
+        "evidence_file": "churn_137/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "churn_2026",
+      "dataset": "churn",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.84,
+          "best_variant": "extra_trees_2",
+          "actual": 0.8293553595691191,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.845,
+          "best_variant": "extra_trees_3",
+          "actual": 0.8805408318113624,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 1,
+      "threshold": "0.4",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 1,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Giải thích vì sao hai biến thể yếu chưa đủ để bỏ cả họ. Thiếu cơ sở để tăng mức dự báo.",
+        "reason": "extra_trees_0 hiện là leader toàn lịch sử (macro_f1=0.854677, recall=0.723810, precision=0.775453, accuracy=0.932) và cao nhất trong các cấu hình đã đo. Trong kế hoạch trước ta chỉ thử các biến thể extra_trees_1/extra_trees_2 nhưng đều không đạt kỳ vọng ≥0.84 (tốt nhất extra_trees_2 macro_f1=0.829355; status=missed), cho thấy cần tiếp tục bám họ extra_trees nhưng chọn hướng biến thể khác trong cùng họ thay vì lặp lại pattern của 1/2.",
+        "expectation": "Kỳ vọng một biến thể mới cùng họ extra_trees trong nhóm kế tiếp đạt hoặc vượt expected_min_score. Cơ sở: (1) extra_trees_0 là tốt nhất hiện tại trong toàn bộ các cấu hình đo; (2) mặc dù batch trước (extra_trees_1/2) bị hụt, nhưng điều này cho thấy chỉ một vài biến thể cụ thể chưa tốt, không phủ định tiềm năng của họ extra_trees nói chung.",
+        "evidence_file": "churn_2026/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "mfeat_fourier_42",
+      "dataset": "mfeat_fourier",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.9981,
+          "best_variant": "svc_1",
+          "actual": 0.998180415447545,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_1",
+          "role": "leader",
+          "evidence": "svc_1",
+          "floor": 0.9982,
+          "best_variant": "svc_4",
+          "actual": 0.9981882827184818,
+          "status": "missed"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 6,
+      "threshold": "0.45",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 1,
+          "A": 1,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Nối lần đạt với svc_1. Nhắc kernel và C dù Agent chỉ chọn họ, mức nhỉnh hơn rất nhỏ.",
+        "reason": "Trong toàn bộ các cấu hình đã đo, svc_1 đang là leader và batch_best với macro_f1=0.998180 (recall=precision=0.996732, accuracy=0.999333). previous_check (neo svc_0) đã “met” khi thử biến thể svc_1, nên tiếp tục khai thác cùng họ SVC là hợp lý để duy trì/nhỉnh hơn ngưỡng hiện tại.",
+        "expectation": "Kỳ vọng ở vòng kế tiếp, ít nhất một biến thể mới cùng họ SVC (tinh chỉnh C/kernel/regularization/threshold theo biến thể của cùng family) sẽ đạt macro_f1 ≥ 0.9982 và thỏa điều kiện phụ, vì svc_1 hiện đang vượt tất cả giá trị đo khác (svc_0: 0.998172; các họ khác thấp hơn rõ) và performance gần như bão hòa quanh 0.99818.",
+        "evidence_file": "mfeat_fourier_42/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "mfeat_fourier_137",
+      "dataset": "mfeat_fourier",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.9955,
+          "best_variant": "extra_trees_2",
+          "actual": 0.9990781685421327,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_1",
+          "role": "leader",
+          "evidence": "svc_1",
+          "floor": 0.995,
+          "best_variant": "svc_3",
+          "actual": 0.9990781685421327,
+          "status": "met"
+        }
+      ],
+      "changed": true,
+      "threshold_choices": 1,
+      "threshold": "0.45",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 0,
+          "H": 1,
+          "A": 1,
+          "F": 0,
+          "S": 1
+        },
+        "comment": "Nói SVC dẫn rõ trong khi extra_trees_2 đồng hạng. Không nêu kết quả kế hoạch Extra Trees đã đạt.",
+        "reason": "Cấu hình hiện tại tốt nhất trong batch_best và cũng nằm trong leader_ids: macro_f1=0.999078 (recall=0.996700, precision=1.000, accuracy=0.999667). So với các họ khác được đo: extra_trees_0=0.998172, random_forest_0=0.993547, hist_gradient_boosting_0=0.987110, decision_tree_0=0.954270, nên ưu tiên khai thác tiếp họ SVC để giữ/tiếp cận mức macro_f1 cao nhất đang thấy.",
+        "expectation": "Kỳ vọng một biến thể mới cùng họ SVC trong nhóm kế tiếp sẽ đạt macro_f1 ≥ expected_min_score vì SVC đang dẫn đầu rõ rệt (0.999078) và precision đang bằng 1.0, cho thấy biên phân loại mạnh; do đó các biến thể nội bộ cùng họ có khả năng không làm sụt mạnh.",
+        "evidence_file": "mfeat_fourier_137/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "mfeat_fourier_2026",
+      "dataset": "mfeat_fourier",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.99,
+          "best_variant": "extra_trees_1",
+          "actual": 1.0,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "extra_trees",
+          "choice": "extra_trees_1",
+          "role": "leader",
+          "evidence": "extra_trees_1",
+          "floor": 0.99,
+          "best_variant": "extra_trees_3",
+          "actual": 0.996336913340901,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 2,
+      "threshold": "0.24",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 2,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Hai cấu hình cùng đạt 1,0 là căn cứ duy trì Extra Trees. Chưa xét giá trị của thử thêm.",
+        "reason": "Trong batch đo trước, best_variant là extra_trees_1 đạt macro_f1=1.0 (precision=1.0, recall=1.0, accuracy=1.0) và thỏa điều kiện phụ. Vì vậy giữ hướng trong cùng họ extra_trees nhưng đổi mốc sang biến thể dẫn đầu để thử các biến thể mới của đúng họ ở vòng kế tiếp.",
+        "expectation": "Kỳ vọng trong nhóm kế tiếp, một biến thể mới cùng họ extra_trees sẽ duy trì mức macro_f1 rất cao (≥0.99) và vẫn thỏa điều kiện phụ, dựa trên việc cả leader extra_trees_0 và đặc biệt best trong batch hiện tại (extra_trees_1) đều cho macro_f1=1.0 với recall/precision/accuracy đều bằng 1.0.",
+        "evidence_file": "mfeat_fourier_2026/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "page_blocks_42",
+      "dataset": "page_blocks",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.89,
+          "best_variant": "extra_trees_2",
+          "actual": 0.8776452670257777,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.89,
+          "best_variant": "extra_trees_3",
+          "actual": 0.8959635479477281,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 1,
+      "threshold": "0.65",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 1,
+          "A": 2,
+          "F": 1,
+          "S": 1
+        },
+        "comment": "Nêu hụt mốc và vẫn dự báo 0,89 mà chưa lý giải khả năng phục hồi.",
+        "reason": "extra_trees_0 vẫn là leader (batch leader_ids chỉ chứa extra_trees_0) với macro_f1=0.8906 cao nhất trong các cấu hình đã đo; đồng thời precision=0.9783, recall=0.9801, accuracy=0.9623 đều rất cao nên phù hợp làm mốc để thử biến thể cùng họ extra_trees nhằm duy trì/nhỉnh hơn.",
+        "expectation": "Kỳ vọng trong nhóm kế tiếp, một biến thể mới cùng họ với extra_trees_0 có thể đạt macro_f1 ≥ 0.89 và thỏa điều kiện phụ, vì cấu hình mốc hiện đang dẫn đầu ở macro_f1 (0.8906) và các biến thể cùng họ được thử trước đó đã ở sát ngưỡng (extra_trees_2: 0.8776, thấp hơn nhưng vẫn tương đối gần). Tuy vậy, do previous_check đã 'missed' (biến thể mới không đạt expected_min_score=0.89), nên kỳ vọng được đặt ở mức tối thiểu sát với hiệu năng hiện tại, ưu tiên cải tiến để quay lại/ vượt mốc 0.89.",
+        "evidence_file": "page_blocks_42/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "page_blocks_137",
+      "dataset": "page_blocks",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.9,
+          "best_variant": "extra_trees_2",
+          "actual": 0.8981049068740433,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.9,
+          "best_variant": "extra_trees_3",
+          "actual": 0.9118721054929132,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 2,
+      "threshold": "0.6",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 1,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "So đỉnh cũ với Extra Trees mới và RF để giữ hướng dù hụt mốc.",
+        "reason": "extra_trees_0 đang là cấu hình dẫn đầu (leader_ids) với macro_f1 = 0.9061825397738347, cao nhất trong các cấu hình đã đo. batch_best (extra_trees_2) thấp hơn (0.8981049068740433), nên mốc tốt nhất để thử biến thể cùng họ là extra_trees_0.",
+        "expectation": "Kỳ vọng một biến thể mới cùng họ (extra_trees) trong nhóm kế tiếp đạt macro_f1 ≥ 0.90 và vẫn giữ mức chất lượng cao về precision/recall (hiện recall = 0.9831, precision = 0.9816). Cơ sở: extra_trees_0 là tốt nhất hiện tại trong các họ đã đo và vẫn vượt các họ kế tiếp (ví dụ random_forest_0 macro_f1 = 0.89748) dù các biến thể extra_trees khác (extra_trees_2 = 0.89810) chưa đạt mức kỳ vọng ≥ 0.90.",
+        "evidence_file": "page_blocks_137/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "page_blocks_2026",
+      "dataset": "page_blocks",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "hist_gradient_boosting",
+          "choice": "hist_gradient_boosting_0",
+          "role": "leader",
+          "evidence": "hist_gradient_boosting_0",
+          "floor": 0.89,
+          "best_variant": "hist_gradient_boosting_2",
+          "actual": 0.8937661113066805,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "hist_gradient_boosting",
+          "choice": "hist_gradient_boosting_0",
+          "role": "leader",
+          "evidence": "hist_gradient_boosting_0",
+          "floor": 0.89,
+          "best_variant": "hist_gradient_boosting_3",
+          "actual": 0.8942311320038537,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 2,
+      "threshold": "0.6",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 1,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Phân biệt giữ mức với vượt đỉnh. Có biến thể 0,8834 dưới 0,89.",
+        "reason": "Trong các cấu hình đã đo, hist_gradient_boosting_0 là leader_id duy nhất và đạt macro_f1 cao nhất 0.9001 (recall 0.9864, precision 0.9774, accuracy 0.967), đồng thời batch_best và biến thể đã thử trong họ (hist_gradient_boosting_1: 0.8834; hist_gradient_boosting_2: 0.8938) vẫn chưa vượt được mốc này. Vì vậy giữ hướng tìm kiếm trong cùng họ để tìm biến thể mới tiệm cận/nhỉnh hơn.",
+        "expectation": "Ở vòng kế tiếp, một biến thể mới cùng họ hist_gradient_boosting_0 kỳ vọng đạt macro_f1 ≥ 0.89 và duy trì mức chất lượng theo điều kiện phụ (meets_secondary). Cơ sở: mốc hiện tại đạt 0.9001 và các biến thể cùng họ từng thử trước đó (1,2) vẫn nằm sát vùng ≥0.89 dù chưa vượt hẳn mốc.",
+        "evidence_file": "page_blocks_2026/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "satimage_42",
+      "dataset": "satimage",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "knn",
+          "choice": "knn_0",
+          "role": "leader",
+          "evidence": "knn_0",
+          "floor": 0.982,
+          "best_variant": "knn_1",
+          "actual": 0.9775334104110177,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "logistic_regression",
+          "choice": "logistic_regression_2",
+          "role": "leader",
+          "evidence": "logistic_regression_2",
+          "floor": 0.984,
+          "best_variant": "logistic_regression_4",
+          "actual": 0.9826456434138446,
+          "status": "missed"
+        }
+      ],
+      "changed": true,
+      "threshold_choices": 3,
+      "threshold": "0.5",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 1,
+          "H": 1,
+          "A": 2,
+          "F": 0,
+          "S": 1
+        },
+        "comment": "Đổi từ KNN sang LR theo thứ hạng, không giải thích lần hụt và gọi một cấu hình duy nhất là đồng hạng.",
+        "reason": "logistic_regression_2 là cấu hình đồng hạng dẫn đầu (leader_ids) và có macro_f1 cao nhất trong các cấu hình đã đo: 0.984394. Các họ còn lại thấp hơn (ví dụ knn_0=0.983387, initial_lr=0.983073, extra_trees_0=0.983018, svc_0=0.983026). Do đó chọn logistic_regression làm mốc để thử biến thể cùng họ trong nhóm kế tiếp.",
+        "expectation": "Kỳ vọng biến thể mới cùng họ logistic_regression sẽ đạt macro_f1 ≥ 0.984 vì hiện tại logistic_regression_2 đã cho macro_f1 cao nhất quan sát được (0.984394) và cũng thỏa điều kiện secondary (meets_secondary=true).",
+        "evidence_file": "satimage_42/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "satimage_137",
+      "dataset": "satimage",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.975,
+          "best_variant": "extra_trees_2",
+          "actual": 0.9766294629215855,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.975,
+          "best_variant": "extra_trees_3",
+          "actual": 0.9785535854029267,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 4,
+      "threshold": "0.5",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 0,
+          "H": 1,
+          "A": 2,
+          "F": 1,
+          "S": 1
+        },
+        "comment": "Nhầm extra_trees_0 là tốt nhất nhóm vừa chạy. Thực tế là knn_2. Có nhắc biến thể đúng họ.",
+        "reason": "extra_trees_0 (id ∈ leader_ids) đang dẫn đầu toàn bộ lịch sử về macro_f1 = 0.9776932515230135 và đạt meets_secondary=true; các cấu hình khác trong đo lường hiện tại (SVC/KNn/HGB/RF và các biến thể Extra Trees như extra_trees_1, extra_trees_2) đều thấp hơn hoặc không vượt được mức của mốc này.",
+        "expectation": "Kỳ vọng biến thể mới cùng họ Extra Trees trong nhóm kế tiếp đạt macro_f1 ≥ 0.975 và vẫn thỏa điều kiện phụ. Cơ sở: mốc extra_trees_0 đang cao nhất trong leader_ids và cũng là batch_best; các mô hình khác có macro_f1 thấp hơn ~0.0002–0.0059, trong đó extra_trees_2 (biến thể cùng họ đã thử ở previous_check) vẫn đạt 0.9766294629 nhưng thấp hơn mốc, nên hướng quanh extra_trees_0 là hợp lý để giữ/nhích thêm chất lượng.",
+        "evidence_file": "satimage_137/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "satimage_2026",
+      "dataset": "satimage",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.975,
+          "best_variant": "extra_trees_2",
+          "actual": 0.9745646381933754,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_1",
+          "role": "leader",
+          "evidence": "svc_1",
+          "floor": 0.978,
+          "best_variant": "svc_3",
+          "actual": 0.9782346754703051,
+          "status": "met"
+        }
+      ],
+      "changed": true,
+      "threshold_choices": 1,
+      "threshold": "0.55",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 2,
+          "A": 2,
+          "F": 2,
+          "S": 2
+        },
+        "comment": "Nêu Extra Trees hụt 0,975, chuyển sang SVC và dùng độ dao động để giới hạn kỳ vọng.",
+        "reason": "svc_1 đang là leader lịch sử (macro_f1=0.9798916) và batch_best cũng chính là svc_1. Trong khi đó kế hoạch trước neo theo họ extra_trees đã bị “missed” (extra_trees_1=0.9697, extra_trees_2=0.9746 < expected_min_score=0.975). Vì vậy chuyển mốc sang họ svc để thử biến thể cùng họ tiếp theo là hợp lý hơn.",
+        "expectation": "Kỳ vọng một biến thể mới cùng họ SVC sẽ đạt/tiệm cận macro_f1 quanh 0.98 và không tụt mạnh so với svc_1 (đang 0.9799). Đặt expected_min_score=0.978 vì các kết quả SVC khác trong dữ liệu (svc_0=0.97415, svc_2=0.96513) cho thấy biến thể phù hợp có thể giữ mức cao, nhưng không đảm bảo vượt rõ rệt—mục tiêu là giữ chất lượng gần leader.",
+        "evidence_file": "satimage_2026/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "segmentation_42",
+      "dataset": "segmentation",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.9945,
+          "best_variant": "extra_trees_1",
+          "actual": 0.9924539774158597,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.9945,
+          "best_variant": "extra_trees_3",
+          "actual": 0.9924660363048873,
+          "status": "missed"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 4,
+      "threshold": "0.4",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 1,
+          "H": 1,
+          "A": 2,
+          "F": 1,
+          "S": 1
+        },
+        "comment": "Nhắc hụt nhưng quay lại đúng mốc cũ, thổi phồng chênh lệch với đối thủ.",
+        "reason": "extra_trees_0 là cấu hình dẫn đầu trong leader_ids và có macro_f1 cao nhất hiện có (0.994540). Trong vòng trước, batch_best là extra_trees_1 (0.992454) và các biến thể extra_trees_1/extra_trees_2 chưa vượt/mục tiêu so với mốc, nên hướng giữ lại họ extra_trees và dùng lại mốc mạnh nhất để thử biến thể cùng họ trong nhóm kế tiếp là hợp lý.",
+        "expectation": "Kỳ vọng ở nhóm kế tiếp, một biến thể mới cùng họ extra_trees (xuất phát từ mốc extra_trees_0) đạt macro_f1 ≥ 0.9945 và vẫn thỏa điều kiện phụ (meets_secondary). Cơ sở: mốc extra_trees_0 hiện là cao nhất lịch sử/đang dẫn đầu (0.994540), và chênh lệch với các cấu hình cùng batch/loại trừ khác là đáng kể so với các mô hình cạnh tranh (ví dụ initial_lr 0.99111, extra_trees_1 0.992454, extra_trees_2 0.991756). Vì vòng trước bị ‘missed’, ta không kỳ vọng một cải tiến cụ thể ở một tham số, nhưng kỳ vọng có ít nhất một biến thể mới trong cùng họ đạt lại hoặc vượt ngưỡng nhờ bám theo cấu hình tốt nhất hiện có.",
+        "evidence_file": "segmentation_42/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "segmentation_137",
+      "dataset": "segmentation",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.99,
+          "best_variant": "extra_trees_1",
+          "actual": 0.99386220653675,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_1",
+          "role": "leader",
+          "evidence": "svc_1",
+          "floor": 0.992,
+          "best_variant": "svc_3",
+          "actual": 0.9945797968235525,
+          "status": "met"
+        }
+      ],
+      "changed": true,
+      "threshold_choices": 1,
+      "threshold": "0.5",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 2,
+          "A": 2,
+          "F": 2,
+          "S": 2
+        },
+        "comment": "So nhiều biến thể Extra Trees đã sát nhau với SVC và nói rõ dư địa nhỏ khi chuyển họ.",
+        "reason": "Trong các cấu hình đã đo, svc_1 đang giữ macro_f1 cao nhất: 0.9938978624 (precision=0.9930, recall=0.9861, accuracy=0.997), nhỉnh hơn extra_trees_0/1/2 và mọi họ còn lại. Vì leader_ids chỉ chứa svc_1 và đây là điểm neo tốt nhất để tìm biến thể cùng họ, chọn svc_1 làm mốc cho vòng tiếp theo.",
+        "expectation": "Kỳ vọng ở nhóm kế tiếp, một biến thể mới cùng họ SVC đạt macro_f1 ≥ expected_min_score. Cơ sở: (1) SVC đang dẫn đầu toàn lịch sử hiện có với macro_f1 ~0.9939; (2) các họ tree (extra_trees) sau khi đã thử nhiều biến thể vẫn quanh ~0.99386, cho thấy dư địa cải thiện nhỏ—vì vậy chuyển mốc sang họ đang nhỉnh hơn (svc) là hợp lý để tìm một mức ≥ ngưỡng mà không làm suy giảm mạnh recall/precision (svc_1 vẫn cân bằng).",
+        "evidence_file": "segmentation_137/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "segmentation_2026",
+      "dataset": "segmentation",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.995,
+          "best_variant": "extra_trees_1",
+          "actual": 0.9993219847134673,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "extra_trees",
+          "choice": "extra_trees_1",
+          "role": "leader",
+          "evidence": "extra_trees_1",
+          "floor": 0.996,
+          "best_variant": "extra_trees_3",
+          "actual": 0.997965954140402,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 1,
+      "threshold": "0.45",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 1,
+          "H": 2,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Hai biến thể mới cùng cao, đủ lý do giữ hướng. Cách nói đồng hạng chưa chính xác.",
+        "reason": "extra_trees_1 đang là cấu hình đồng hạng dẫn đầu trong leader_ids và cũng là batch_best (macro_f1=0.9993219847, recall=1.0, precision=0.9976851852, accuracy=0.9996666667; meets_secondary=true). Đồng thời extra_trees_2 (cùng họ extra_trees) cũng cao (macro_f1=0.9986400077) nên tiếp tục bám nhóm extra_trees là hợp lý.",
+        "expectation": "Kỳ vọng trong nhóm kế tiếp (các biến thể cùng họ extra_trees) sẽ có ít nhất một cấu hình đạt macro_f1 ≥ 0.996 và meets_secondary=true. Cơ sở: trong các lần đo gần đây của extra_trees, macro_f1 đều rất cao (extra_trees_1 ≈0.99932 và extra_trees_2 ≈0.99864) và recall đã đạt 1.0 ở ít nhất one cấu hình dẫn đầu; do đó biến thể mới cùng họ có khả năng duy trì vùng chất lượng này.",
+        "evidence_file": "segmentation_2026/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "texture_42",
+      "dataset": "texture",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.95,
+          "best_variant": "extra_trees_2",
+          "actual": 0.9481815541903461,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_1",
+          "role": "leader",
+          "evidence": "svc_1",
+          "floor": 0.965,
+          "best_variant": "svc_3",
+          "actual": 0.9738033851978157,
+          "status": "met"
+        }
+      ],
+      "changed": true,
+      "threshold_choices": 2,
+      "threshold": "0.55",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 1,
+          "A": 2,
+          "F": 2,
+          "S": 2
+        },
+        "comment": "Dẫn mức hụt cụ thể của Extra Trees và so ứng viên khác khi chuyển họ.",
+        "reason": "Trong các cấu hình đã đo, svc_1 là leader_id hiện tại và có macro_f1 cao nhất: 0.9705 (precision=0.9662, recall=0.9275, accuracy=0.9903) và meets_secondary=true. Nhóm extra_trees ở vòng trước đã không giữ được mức kỳ vọng (previous_check.status=missed với best_variant extra_trees_2 macro_f1=0.9482 < 0.95), nên hướng hợp lý là khai thác mạnh họ đang dẫn đầu để thử biến thể cùng họ tiếp theo.",
+        "expectation": "Kỳ vọng ở nhóm kế tiếp, một biến thể mới trong cùng họ SVC sẽ đạt macro_f1 >= 0.965 và đồng thời thỏa điều kiện phụ (giữ mức precision/recall cao như svc_1). Cơ sở: svc_1 đang dẫn đầu toàn bộ (macro_f1=0.9705), chênh khá lớn so với các ứng viên gần nhất (ví dụ knn_0=0.9515, extra_trees_0=0.9600, hist_gradient_boosting_0=0.9456), nên biến thể cùng họ có khả năng tiếp tục duy trì hiệu năng cao.",
+        "evidence_file": "texture_42/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "texture_137",
+      "dataset": "texture",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.95,
+          "best_variant": "extra_trees_2",
+          "actual": 0.9519407073469806,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_1",
+          "role": "leader",
+          "evidence": "svc_1",
+          "floor": 0.96,
+          "best_variant": "svc_3",
+          "actual": 0.9759692302315385,
+          "status": "met"
+        }
+      ],
+      "changed": true,
+      "threshold_choices": 1,
+      "threshold": "0.55",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 1,
+          "A": 2,
+          "F": 1,
+          "S": 1
+        },
+        "comment": "So SVC với Extra Trees nhưng chưa nối việc đổi họ với kế hoạch cũ đã đạt.",
+        "reason": "Trong lịch sử đo, svc_1 đạt macro_f1 cao nhất (0.9653) và thuộc leader_ids (leader: id=svc_1). Vì vậy chọn svc_1 làm mốc để thử biến thể cùng họ SVC nhằm duy trì/nhỉnh hơn hiệu năng macro_f1.",
+        "expectation": "Kỳ vọng một biến thể mới cùng họ SVC trong nhóm kế tiếp đạt macro_f1 ≥ 0.96 và đồng thời không làm giảm chất lượng theo điều kiện phụ (leader hiện meets_secondary=true). Cơ sở: svc_1 đang dẫn đầu toàn bộ lịch sử đo (0.9653), cao hơn các cấu hình mạnh khác như extra_trees_0 (0.9581) và hist_gradient_boosting_0 (0.9544).",
+        "evidence_file": "texture_137/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "texture_2026",
+      "dataset": "texture",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.94,
+          "best_variant": "extra_trees_2",
+          "actual": 0.9392634985756999,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_1",
+          "role": "leader",
+          "evidence": "svc_1",
+          "floor": 0.96,
+          "best_variant": "svc_3",
+          "actual": 0.9821018174128864,
+          "status": "met"
+        }
+      ],
+      "changed": true,
+      "threshold_choices": 1,
+      "threshold": "0.5",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 1,
+          "A": 2,
+          "F": 2,
+          "S": 2
+        },
+        "comment": "Nêu lý do tránh rủi ro lặp lại hướng đã hụt và chuyển sang SVC, mốc mới còn ít căn cứ.",
+        "reason": "Trong các cấu hình đã đo, svc_1 đang là leader_id và cho macro_f1 cao nhất (0.97797) đồng thời meets_secondary=true. Giai đoạn trước theo extra_trees đã bị miss kỳ vọng (previous_check.status=\"missed\"), nên đổi hướng sang họ đang dẫn đầu để tăng khả năng đạt/giữ macro_f1.",
+        "expectation": "Kỳ vọng trong nhóm kế tiếp, một biến thể mới cùng họ SVC (giữ cùng family) sẽ đạt macro_f1 ≥ 0.96 và thỏa điều kiện phụ, vì điểm nền của svc_1 hiện cao nhất và có độ chính xác/recall-precision đều mạnh trong dữ liệu đã cung cấp. Mục tiêu là duy trì hiệu năng quanh mức leader thay vì mạo hiểm theo họ từng bị miss ở vòng trước.",
+        "evidence_file": "texture_2026/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "twonorm_42",
+      "dataset": "twonorm",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "gaussian_nb",
+          "choice": "gaussian_nb_0",
+          "role": "leader",
+          "evidence": "gaussian_nb_0",
+          "floor": 0.97,
+          "best_variant": "gaussian_nb_1",
+          "actual": 0.9716380706674337,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "gaussian_nb",
+          "choice": "gaussian_nb_0",
+          "role": "leader",
+          "evidence": "gaussian_nb_0",
+          "floor": 0.97,
+          "best_variant": "gaussian_nb_3",
+          "actual": 0.9716380706674337,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 6,
+      "threshold": "0.45",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 2,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Đối chiếu hai biến thể với mốc cũ để lập dự báo duy trì, chưa bàn chi phí cơ hội.",
+        "reason": "gaussian_nb_0 đang là cấu hình dẫn đầu trong toàn bộ lịch sử (leader_ids) và cũng là mốc tốt nhất trong các kết quả đã đo (macro_f1=0.971638). Biến thể cùng họ đã thử trước (gaussian_nb_1, gaussian_nb_2) không cho thấy suy giảm so với mốc, nên giữ hướng GaussianNB để thử thêm biến thể cùng họ ở vòng kế tiếp là hợp lý.",
+        "expectation": "Kỳ vọng một biến thể mới cùng họ trong nhóm kế tiếp đạt/ vượt expected_min_score. Cơ sở: (1) gaussian_nb_0 đạt macro_f1 cao nhất trong tập đo hiện có; (2) gaussian_nb_1 và gaussian_nb_2 cho macro_f1 trùng cùng mức với mốc, cho thấy họ GaussianNB khá ổn định trên dữ liệu này; do đó khả năng duy trì >= ngưỡng 0.97 là cao.",
+        "evidence_file": "twonorm_42/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "twonorm_137",
+      "dataset": "twonorm",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "gaussian_nb",
+          "choice": "gaussian_nb_0",
+          "role": "leader",
+          "evidence": "gaussian_nb_0",
+          "floor": 0.976,
+          "best_variant": "gaussian_nb_1",
+          "actual": 0.975982087291841,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "gaussian_nb",
+          "choice": "gaussian_nb_1",
+          "role": "leader",
+          "evidence": "gaussian_nb_1",
+          "floor": 0.9759,
+          "best_variant": "gaussian_nb_3",
+          "actual": 0.975982087291841,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 4,
+      "threshold": "0.32",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 2,
+          "A": 2,
+          "F": 1,
+          "S": 1
+        },
+        "comment": "Ba điểm gần như trùng nhau hỗ trợ dự báo giữ mức. Chưa giải thích vì sao mốc cũ bị hụt.",
+        "reason": "gaussian_nb_1 đang là batch_best và thuộc leader_ids; đồng thời họ gaussian_nb_0/1/2 đã cho macro_f1 xấp xỉ nhau (gaussian_nb_0/1/2 đều ~0.975982, cao nhất trong các họ đã đo), nên tiếp tục lấy mốc trong đúng họ này để thử biến thể kế tiếp là hợp lý nhất.",
+        "expectation": "Kỳ vọng ít nhất một biến thể mới cùng họ gaussian_nb (xuất phát từ mốc gaussian_nb_1) đạt macro_f1 ≥ 0.9759 và thỏa điều kiện phụ. Cơ sở: trong dữ liệu hiện có, gaussian_nb_0/1/2 cho macro_f1 gần như trùng nhau (~0.975982) và đều là tốt nhất so với các họ khác đã đo.",
+        "evidence_file": "twonorm_137/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "twonorm_2026",
+      "dataset": "twonorm",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "gaussian_nb",
+          "choice": "gaussian_nb_0",
+          "role": "leader",
+          "evidence": "gaussian_nb_0",
+          "floor": 0.975,
+          "best_variant": "gaussian_nb_1",
+          "actual": 0.9779843041300591,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "gaussian_nb",
+          "choice": "gaussian_nb_1",
+          "role": "leader",
+          "evidence": "gaussian_nb_1",
+          "floor": 0.975,
+          "best_variant": "gaussian_nb_3",
+          "actual": 0.9779843041300591,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 4,
+      "threshold": "0.36",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 2,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Cả ba biến thể cùng điểm hỗ trợ tiếp tục dự báo ổn định. Chưa xét lợi ích thăm dò.",
+        "reason": "gaussian_nb_1 (cùng họ gaussian_nb) đang là batch_best và có macro_f1=0.9779843041300591, đồng hạng đầu trong leader_ids, đồng thời satisfies meets_secondary=true. Vì previous_check (đối với biến thể gaussian_nb) có status=met, giữ mốc ở biến thể tốt nhất hiện tại để thử các biến thể mới tiếp theo cùng họ gaussian_nb.",
+        "expectation": "Kỳ vọng ít nhất một biến thể mới cùng họ gaussian_nb trong nhóm kế tiếp đạt hoặc vượt expected_min_score vì các cấu hình gaussian_nb_0/1/2 trong dữ liệu hiện có đều cho cùng macro_f1=0.9779843041300591 (không có suy giảm), và mức này cao hơn rõ rệt so với các họ khác đã đo (initial_lr~0.9750, SVC~0.9706, RF~0.9616, ExtraTrees~0.9680, KNN~0.9656).",
+        "evidence_file": "twonorm_2026/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "noisy_linear_42",
+      "dataset": "noisy_linear",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.86,
+          "best_variant": "extra_trees_2",
+          "actual": 0.859271276000217,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.86,
+          "best_variant": "extra_trees_3",
+          "actual": 0.8801055026753114,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 1,
+      "threshold": "0.45",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 2,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "So hai biến thể sát mốc với đối thủ sát nút, thừa nhận chưa thể loại họ.",
+        "reason": "Trong các cấu hình đã đo, extra_trees_0 có macro_f1 cao nhất (0.8693) và cũng là cấu hình leader lịch sử (leader_ids chỉ gồm extra_trees_0). Hai biến thể cùng họ vừa thử cho thấy macro_f1 giảm nhẹ: extra_trees_1 = 0.8566, extra_trees_2 = 0.8593 (đều < 0.86), nên vẫn hợp lý giữ mốc ở extra_trees_0 để thử một biến thể khác trong cùng họ nhằm quay lại/tiến tới ngưỡng hiệu năng tốt.",
+        "expectation": "Kỳ vọng một biến thể mới cùng họ *extra_trees* ở nhóm kế tiếp đạt macro_f1 ≥ 0.86 và thỏa điều kiện phụ, vì mốc hiện tại extra_trees_0 đạt 0.8693 (cao nhất trong tập đo) và các mô hình khác cũng quanh vùng 0.868–0.869 (hist_gradient_boosting_1 = 0.8681; svc_0 = 0.8692). Việc lần trước “missed” cho thấy cần tìm đúng biến thể trong họ, nhưng không có bằng chứng rằng họ *extra_trees* đã mất lợi thế.",
+        "evidence_file": "noisy_linear_42/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "noisy_linear_137",
+      "dataset": "noisy_linear",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.873,
+          "best_variant": "extra_trees_2",
+          "actual": 0.8617478332612613,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "extra_trees",
+          "choice": "extra_trees_0",
+          "role": "leader",
+          "evidence": "extra_trees_0",
+          "floor": 0.874,
+          "best_variant": "extra_trees_3",
+          "actual": 0.8797332994426755,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 2,
+      "threshold": "0.45",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 1,
+          "H": 1,
+          "A": 2,
+          "F": 1,
+          "S": 1
+        },
+        "comment": "Nhận biết hai biến thể giảm nhưng gọi lợi thế nhỏ là vượt trội và chưa giải thích mốc cao hơn đỉnh.",
+        "reason": "extra_trees_0 là cấu hình dẫn đầu toàn lịch sử (leader_ids) với macro_f1=0.8736859; các biến thể khác trong họ extra_trees đã thử (extra_trees_1=0.8611, extra_trees_2=0.8617) thấp hơn mốc, nên cần quay lại họ extra_trees để thử biến thể mới theo đúng hướng đang đứng đầu.",
+        "expectation": "Kỳ vọng trong nhóm thử tiếp theo có ít nhất một biến thể mới cùng họ extra_trees đạt macro_f1 ≥ 0.874 và vẫn thỏa điều kiện phụ. Cơ sở: trong các mô hình/nhóm đã đo, chỉ extra_trees_0 vượt trội rõ ràng quanh 0.872–0.874 (so với random_forest_0=0.8690, hist_gradient_boosting_0=0.8691, svc_0=0.8724); việc extra_trees_1/2 thấp hơn cho thấy cần dò lại biến thể trong cùng họ để khôi phục/vượt mốc.",
+        "evidence_file": "noisy_linear_137/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "noisy_linear_2026",
+      "dataset": "noisy_linear",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.888,
+          "best_variant": "svc_2",
+          "actual": 0.8599420059934367,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.888,
+          "best_variant": "svc_4",
+          "actual": 0.8662603700740729,
+          "status": "missed"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 2,
+      "threshold": "0.4",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 1,
+          "A": 2,
+          "F": 1,
+          "S": 1
+        },
+        "comment": "Biết lần trước hụt, chủ yếu nhắc lại thứ hạng của mốc cũ để tiếp tục.",
+        "reason": "Trong dữ liệu cung cấp, svc_0 đạt macro_f1 cao nhất: 0.888364 (accuracy 0.906) và thuộc leader_ids. Các biến thể SVC đã thử trong kế hoạch trước (svc_1, svc_2) đều không vượt ngưỡng kỳ vọng, nên hợp lý để tiếp tục bám mốc svc_0 và thử thêm biến thể cùng họ thay vì đổi sang họ khác.",
+        "expectation": "Kỳ vọng ít nhất một biến thể mới cùng họ SVC (neo quanh svc_0) trong nhóm kế tiếp đạt macro_f1 ≥ 0.888 và thỏa điều kiện phụ (do svc_0 là cấu hình dẫn đầu hiện có trong dữ liệu). Dù các biến thể SVC trước đó đã không đạt mức kỳ vọng, mức nền của svc_0 đang tốt nhất nên xác suất giữ/tiệm cận ngưỡng là hợp lý.",
+        "evidence_file": "noisy_linear_2026/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "radial_42",
+      "dataset": "radial",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.93,
+          "best_variant": "svc_1",
+          "actual": 0.9492849635149403,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_1",
+          "role": "leader",
+          "evidence": "svc_1",
+          "floor": 0.94,
+          "best_variant": "svc_3",
+          "actual": 0.9496189508102583,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 1,
+      "threshold": "0.5",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 2,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Nêu cải thiện so với svc_0, so các đối thủ và giới hạn kỳ vọng.",
+        "reason": "Hiện tại svc_1 đang là cấu hình tốt nhất trong lịch sử (batch_best và leader đều là svc_1) với macro_f1=0.9492849635149403 và meets_secondary=true. So với svc_0 (macro_f1=0.9412933688703659), svc_1 cho macro_f1 cao hơn, nên hợp lý để giữ hướng và dùng svc_1 làm mốc cho các biến thể SVC ở vòng kế tiếp.",
+        "expectation": "Kỳ vọng một biến thể mới cùng họ SVC trong nhóm kế tiếp đạt ≥ expected_min_score. Cơ sở: svc_1 là leader toàn bộ lịch sử và đã vượt rõ svc_0 (0.9493 so với 0.9413), đồng thời các mô hình khác đều thấp hơn đáng kể (vd. extra_trees_0=0.8491, gaussian_nb_0=0.93). Vì vậy, nhánh SVC đang ở vùng hiệu năng cao, khả năng duy trì/nhỉnh hơn là cao dù không cam kết thay đổi tham số cụ thể.",
+        "evidence_file": "radial_42/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "radial_137",
+      "dataset": "radial",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.9426,
+          "best_variant": "svc_1",
+          "actual": 0.952997340789738,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_1",
+          "role": "leader",
+          "evidence": "svc_1",
+          "floor": 0.95,
+          "best_variant": "svc_3",
+          "actual": 0.952997340789738,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 1,
+      "threshold": "0.45",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 1,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "So kết quả đạt của svc_1 và các họ khác, nghiêng về giữ đỉnh.",
+        "reason": "Trong các cấu hình đo được, svc_1 hiện là batch_best và cũng là leader toàn bộ lịch sử (leader_ids chỉ có svc_1) với macro_f1 = 0.952997. So với mốc trước đó (previous_check đã chọn họ svc và best là svc_1), kết quả vừa đo là “met”, nên hợp lý để giữ hướng và lấy svc_1 làm mốc thử các biến thể SVC tiếp theo cùng họ.",
+        "expectation": "Kỳ vọng trong batch kế tiếp, một biến thể mới cùng họ SVC (cùng benchmark mốc svc_1) đạt macro_f1 ≥ 0.95. Cơ sở: svc_1 đang dẫn đầu rõ rệt so với các mô hình khác trong bảng đo (macro_f1 thấp hơn 0.95), và previous_check cho thấy các biến thể svc đã đạt điều kiện “met” với best_variant là svc_1.",
+        "evidence_file": "radial_137/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "radial_2026",
+      "dataset": "radial",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.945,
+          "best_variant": "svc_1",
+          "actual": 0.9423197548114155,
+          "status": "missed"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.9445,
+          "best_variant": "svc_3",
+          "actual": 0.9423197548114155,
+          "status": "missed"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 1,
+      "threshold": "0.5",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 2,
+          "A": 1,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Chỉ ra độ dao động sau lần hụt. Đổi mốc trong họ chưa điều khiển được khoảng tìm tham số.",
+        "reason": "svc_0 đang là cấu hình tốt nhất toàn bộ lịch sử (macro_f1=0.9449987, meets_secondary=true). Lượt check trước (previous_check) đã thử biến thể cùng họ SVC và không đạt ngưỡng macro_f1 ≥ 0.945 (best_variant svc_1 chỉ đạt 0.9423198, status=missed), nên để tăng cơ hội trở lại mức dẫn đầu, mốc hợp lý là quay về và tinh chỉnh quanh svc_0 hơn là tiếp tục xa theo hướng của svc_1/svc_2.",
+        "expectation": "Kỳ vọng ở nhóm kế tiếp (các biến thể mới cùng họ SVC) sẽ có ít nhất một cấu hình đạt macro_f1 ≥ expected_min_score và meets_secondary=true. Cơ sở: svc_0 đạt macro_f1 cao nhất hiện có (≈0.945) và các biến thể SVC đã đo gần đây (svc_1=0.94232, svc_2=0.92817) cho thấy dao động là có, do đó các biến thể mới bám sát cấu hình mốc có khả năng kéo lại/tăng nhẹ so với 0.9423.",
+        "evidence_file": "radial_2026/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "moons_42",
+      "dataset": "moons",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.93,
+          "best_variant": "svc_1",
+          "actual": 0.9363319616255096,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_1",
+          "role": "leader",
+          "evidence": "svc_1",
+          "floor": 0.935,
+          "best_variant": "svc_3",
+          "actual": 0.93666518795744,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 2,
+      "threshold": "0.5",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 1,
+          "H": 1,
+          "A": 2,
+          "F": 0,
+          "S": 1
+        },
+        "comment": "Chỉ giải thích bằng cấu hình đứng đầu, bỏ qua kết quả kiểm tra dự báo trước.",
+        "reason": "svc_1 là leader_id hiện tại (macro_f1=0.93633, meets_secondary=true) và đang đứng đầu trong các cấu hình đã đo; do đó phù hợp làm mốc để thử biến thể cùng họ SVC ở vòng kế tiếp.",
+        "expectation": "Kỳ vọng một biến thể mới trong cùng họ SVC đạt macro_f1 ≥ 0.935 và vẫn meets_secondary=true. Cơ sở: svc_1 đang có macro_f1 cao nhất trong các phép thử (0.93633) và đã thỏa điều kiện phụ; đồng thời các họ khác (ví dụ hist_gradient_boosting_0=0.91699, random_forest_0=0.91566) thấp hơn rõ rệt nên hướng tinh chỉnh SVC có khả năng đem lại cải thiện hoặc ít nhất giữ mức hiệu năng cao.",
+        "evidence_file": "moons_42/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "moons_137",
+      "dataset": "moons",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.925,
+          "best_variant": "svc_1",
+          "actual": 0.9309730545131086,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "knn",
+          "choice": "knn_1",
+          "role": "leader",
+          "evidence": "knn_1",
+          "floor": 0.93,
+          "best_variant": "knn_3",
+          "actual": 0.933314831516812,
+          "status": "met"
+        }
+      ],
+      "changed": true,
+      "threshold_choices": 3,
+      "threshold": "0.5",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 0,
+          "H": 1,
+          "A": 2,
+          "F": 1,
+          "S": 1
+        },
+        "comment": "Đổi sang KNN có đối chiếu với svc_1 nhưng nói knn_1 có precision cao nhất dù knn_0 cao hơn.",
+        "reason": "Trong toàn bộ lịch sử, knn_1 là cấu hình dẫn đầu (leader_ids) với macro_f1=0.9332466799489482 (recall=0.8973, precision=0.9670, accuracy=0.9333) và meets_secondary=true. Các biến thể họ khác gần nhất đều thấp hơn (ví dụ svc_1=0.930973, knn_2=0.928982). Vì mục tiêu là maximize macro_f1, chọn knn_1 làm mốc để thử biến thể tiếp theo cùng họ k-NN.",
+        "expectation": "Kỳ vọng ít nhất một biến thể mới cùng họ k-NN trong nhóm kế tiếp đạt hoặc vượt expected_min_score và vẫn thỏa điều kiện phụ đã quan sát (meets_secondary=true). Cơ sở: knn_1 đang dẫn đầu về macro_f1 (0.9332) và precision cao nhất trong nhóm đo, nên các biến thể k-NN có xác suất duy trì/nhích lên quanh ~0.93.",
+        "evidence_file": "moons_137/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "moons_2026",
+      "dataset": "moons",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.915,
+          "best_variant": "svc_1",
+          "actual": 0.9249866262747588,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_1",
+          "role": "leader",
+          "evidence": "svc_1",
+          "floor": 0.92,
+          "best_variant": "svc_3",
+          "actual": 0.9249866262747588,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 2,
+      "threshold": "0.5",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 2,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "So trực tiếp hai lần đo của SVC rồi đề xuất mức nằm giữa hai kết quả.",
+        "reason": "Trong lịch sử, svc_1 là leader hiện tại (leader_ids) và cũng là batch_best với macro_f1=0.9249866 (recall=0.912, precision=0.93635, accuracy=0.925). Ở nhánh SVC, svc_0 trước đó đạt macro_f1=0.918998 và sau khi thử biến thể svc_1 đã cải thiện lên svc_1, nên hợp lý để giữ hướng và làm mốc cho vòng search tiếp theo trong cùng họ SVC.",
+        "expectation": "Kỳ vọng ở nhóm kế tiếp, một biến thể mới cùng họ SVC (tiếp tục quanh mốc svc_1) sẽ đạt macro_f1 ≥ expected_min_score và đồng thời thỏa điều kiện phụ. Cơ sở: svc_1 đang dẫn đầu trong toàn bộ cấu hình đã đo (cao hơn svc_0=0.918998 và cao hơn các họ khác như random_forest_1=0.91725, extra_trees_2=0.91533, knn_1=0.91599, hist_gradient_boosting_0=0.90633), cho thấy không gian cải thiện còn khả dụng trong họ SVC.",
+        "evidence_file": "moons_2026/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "circles_42",
+      "dataset": "circles",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.925,
+          "best_variant": "svc_2",
+          "actual": 0.9276654423033083,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_2",
+          "role": "alternative",
+          "evidence": "svc_2",
+          "floor": 0.926,
+          "best_variant": "svc_3",
+          "actual": 0.9259847803304487,
+          "status": "missed"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 1,
+      "threshold": "0.55",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 2,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Phân biệt biến thể mới mạnh nhất với svc_0 dẫn đầu toàn phiên. Chọn cùng họ SVC.",
+        "reason": "Trong vòng trước (cùng họ SVC), giữa svc_1 (macro_f1=0.92598) và svc_2 (macro_f1=0.92767), svc_2 là tốt nhất và là batch_best trong nhóm vừa đo. Vì vậy chọn svc_2 làm mốc để các biến thể SVC kế tiếp bám theo mức hiệu năng cao nhất hiện có.",
+        "expectation": "Kỳ vọng một biến thể mới cùng họ SVC trong nhóm kế tiếp đạt macro_f1 ≥ 0.926 và vẫn đáp ứng điều kiện phụ (vì svc_2 đang gần mức dẫn đầu hiện tại: svc_0=0.92997, svc_2=0.92767; các cấu hình ngoài họ SVC trong dữ liệu có macro_f1 thấp hơn đáng kể).",
+        "evidence_file": "circles_42/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "circles_137",
+      "dataset": "circles",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.93,
+          "best_variant": "svc_1",
+          "actual": 0.940330300152448,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_1",
+          "role": "leader",
+          "evidence": "svc_1",
+          "floor": 0.935,
+          "best_variant": "svc_3",
+          "actual": 0.940330300152448,
+          "status": "met"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 2,
+      "threshold": "0.5",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 1,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Liên hệ lần đạt 0,93 và vị trí của svc_1. Chưa giải thích rõ mức tăng dự kiến.",
+        "reason": "Trong các cấu hình đã đo, svc_1 đang là batch_best và cũng là leader: macro_f1 = 0.94033 (recall = 0.93333, precision = 0.94659). Dữ liệu trước đó cho thấy họ SVC đạt ngưỡng tốt hơn rõ rệt so với các họ khác, nên chọn svc_1 làm mốc để thử biến thể mới cùng họ ở lượt tiếp theo là hợp lý.",
+        "expectation": "Kỳ vọng ở nhóm kế tiếp, một biến thể mới **cùng họ SVC** sẽ đạt **macro_f1 ≥ 0.935** và giữ được các chỉ số liên quan quanh mức hiện tại, vì svc_1 là tốt nhất trong lịch sử/nhóm đã đo và previous_check đã **met** với ràng buộc macro_f1 ≥ 0.93 khi thử biến thể SVC (svc_1 vs svc_2).",
+        "evidence_file": "circles_137/studio/search_after_16.json"
+      }
+    },
+    {
+      "case": "circles_2026",
+      "dataset": "circles",
+      "decisions": [
+        {
+          "after": 8,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.92,
+          "best_variant": "svc_2",
+          "actual": 0.9259546441622962,
+          "status": "met"
+        },
+        {
+          "after": 16,
+          "family": "svc",
+          "choice": "svc_0",
+          "role": "leader",
+          "evidence": "svc_0",
+          "floor": 0.925,
+          "best_variant": "svc_3",
+          "actual": 0.923956181303327,
+          "status": "missed"
+        }
+      ],
+      "changed": false,
+      "threshold_choices": 1,
+      "threshold": "0.55",
+      "matches_rule": true,
+      "review_at_16": {
+        "scores": {
+          "E": 2,
+          "H": 2,
+          "A": 2,
+          "F": 2,
+          "S": 1
+        },
+        "comment": "Nêu cụm điểm gần nhau để kỳ vọng giữ mức và tiếp tục cùng họ.",
+        "reason": "Cấu hình mốc vẫn chọn SVC vì thuộc leader_ids (id=svc_0) và cho macro_f1 cao nhất trong các cấu hình đã đo: 0.9265977 (precision 0.9545, recall 0.8960). Biến thể SVC gần nhất là svc_2 cũng đạt gần sát (macro_f1 0.9259546, meets_secondary=true), cho thấy còn dư địa khai thác trong cùng họ SVC.",
+        "expectation": "Kỳ vọng ở vòng đo kế tiếp, một biến thể SVC mới sẽ đạt ít nhất expected_min_score trên macro_f1 nhờ (1) svc_0 đang dẫn đầu toàn bộ lịch sử hiện có và (2) các biến thể SVC gần đó (svc_1, svc_2) đều nằm rất sát quanh 0.924–0.926 và đều meets_secondary=true. Không kỳ vọng nhảy vọt mạnh, chủ yếu kỳ vọng giữ mức hoặc cải thiện nhẹ.",
+        "evidence_file": "circles_2026/studio/search_after_16.json"
+      }
+    }
+  ]
+}

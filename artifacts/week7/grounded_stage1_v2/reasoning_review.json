@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-05",
+  "scope": "Manual qualitative examples from six calibration sessions, not a blinded full rubric score",
+  "decisions": 29,
+  "all_structured_evidence_validated": true,
+  "claims_checked": 112,
+  "initialization_error_observed_in_v2": false,
+  "free_text_semantics_verified": false,
+  "examples": [
+    {
+      "case_id": "case_15_42_target_1",
+      "decision_index_1based": 3,
+      "decision_id": "11bbb277bf23",
+      "kind": "positive",
+      "finding_vi": "Sau C=0.3 không cải thiện, Agent chuyển RF và giữ preprocessing/class_weight; bước tiếp theo tăng số cây, thực tế đạt target.",
+      "reflection": {
+        "last_experiment_id": "a86e258f5ff2",
+        "result_vs_incumbent": "not_improved",
+        "plan_update": "The previous plan aimed to tune C after class_weight showed benefit, but the reduction to C=0.3 produced no improvement versus the incumbent; therefore switch_model is justified next and I will keep preprocessing and class_weight the same to avoid confounding model and data-processing effects."
+      },
+      "conditional_plan": "If mean_cv_macro_f1 improves, continue by tuning one random_forest hyperparameter at a time toward the improving direction; if not improved, revert to logistic_regression and then try hist_gradient_boosting.",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced"
+      },
+      "response_sha256": "665dbaf4396e7acf3046b86856284a95778aeb5b26d946c45871f80703fc3825"
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_index_1based": 4,
+      "decision_id": "80fb6eb3cfc8",
+      "kind": "positive",
+      "finding_vi": "HGB kém incumbent, Agent quay lại RF và thử balanced class_weight; score tăng đúng theo log.",
+      "reflection": {
+        "last_experiment_id": "43734bf03406",
+        "result_vs_incumbent": "not_improved",
+        "plan_update": "The prior plan expected hist_gradient_boosting to outperform the incumbent but it underperformed, so I will not pursue more HGB tuning now and instead test class_weight on the incumbent random_forest as a single focused change to address class imbalance."
+      },
+      "conditional_plan": "If balanced improves mean_cv_macro_f1 keep the balanced random_forest and then tune max_depth next; if not improved, revert to the incumbent and then try extra_trees or knn as a single change.",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced"
+      },
+      "response_sha256": "519c127ce7c060ee21d3af84e40fa04514ec303022bec26b085d39fba1d1403b"
+    },
+    {
+      "case_id": "case_1485_42_target_1",
+      "decision_index_1based": 1,
+      "decision_id": "596bc3a70bd3",
+      "kind": "limitation",
+      "finding_vi": "Gọi là single model-family switch nhưng đổi cả imputation/scaling/class_weight; chưa cô lập được nguyên nhân cải thiện.",
+      "reflection": {
+        "last_experiment_id": "1485_42_baseline",
+        "result_vs_incumbent": "initial_baseline",
+        "plan_update": "This is the first planned test after initialization, proposing a single model-family switch to isolate model capacity effects before further tuning."
+      },
+      "conditional_plan": "If mean_cv_macro_f1 improves, continue tuning learning_rate or max_iter; if not improved, revert to testing a random_forest with similar preprocessing.",
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.05,
+          "max_iter": 200,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 0.1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced"
+      },
+      "response_sha256": "ff3f0f789b3e001a5f619a004e1c889859698b78708ec83c74825a9ced0fd44b"
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_index_1based": 1,
+      "decision_id": "e26192c41ebd",
+      "kind": "limitation",
+      "finding_vi": "Conditional plan đề nghị repeated CV; bộ hành động chỉ cho cấu hình ML/preprocessing/class_weight, folds cố định.",
+      "reflection": {
+        "last_experiment_id": "37_42_baseline",
+        "result_vs_incumbent": "initial_baseline",
+        "plan_update": "The baseline suggests reasonable generalization with a small train-CV gap, so the first test will try class_weight='balanced' for the same logistic regression to target minority recall while keeping other factors constant."
+      },
+      "conditional_plan": "If macro F1 improves, validate stability with repeated CV; if it worsens, revert class_weight and next tune C for regularization.",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced"
+      },
+      "response_sha256": "63c8428366bf67fc177da35d349bb770c83d2c034f4178a05b352f03a43db3b8"
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_index_1based": 6,
+      "decision_id": "913dd4756eff",
+      "kind": "limitation",
+      "finding_vi": "Reflection nói về HGB thất bại ở lượt cũ trong khi thí nghiệm ngay trước là RF đổi max_depth không cải thiện; enum/ID đúng nhưng văn bản không phản ánh đúng bước gần nhất.",
+      "reflection": {
+        "last_experiment_id": "9ccc550b6dc6",
+        "result_vs_incumbent": "not_improved",
+        "plan_update": "Previous plan expected hist_gradient_boosting to beat the incumbent but it did not, so I now test a single-model-family change (RandomForest -> ExtraTrees) to isolate variance effects before tuning other hyperparameters."
+      },
+      "conditional_plan": "If mean_cv_macro_f1 improves keep ExtraTrees and then tune n_estimators; if not_improved revert to the incumbent RandomForest and next test knn as a single change.",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced"
+      },
+      "response_sha256": "cfb30fc8ee84ab587ebdf5ef89cddb181bbc4a37bb626ccd736f028bcf3a7175"
+    }
+  ],
+  "next_quality_work": "Explicitly expose fixed evaluation protocol and actual component changes/last tested plan before expanding paid calibration; version any prompt change."
+}

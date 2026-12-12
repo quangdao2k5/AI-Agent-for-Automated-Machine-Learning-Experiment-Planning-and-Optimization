@@ -1,0 +1,574 @@
+{
+  "scope": "development_only",
+  "completed_slots": 20,
+  "budget_remaining": 0,
+  "best_experiment_id": "a869ae9a1e55",
+  "latest_review": {
+    "last_experiment_id": "f501fe107303",
+    "result_vs_incumbent": "not_improved",
+    "previous_best_id": "a869ae9a1e55",
+    "cv_delta_from_previous_best": -0.026562614058362133
+  },
+  "confusion_matrix_convention": "rows=true [0,1], columns=predicted [0,1]; fn=true 1 predicted 0",
+  "diagnostics": [
+    {
+      "experiment_id": "a869ae9a1e55",
+      "status": "success",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      },
+      "metrics": {
+        "mean_cv_macro_f1": 0.9737629389821821,
+        "mean_train_macro_f1": 0.9870119334288215,
+        "std_cv_macro_f1": 0.009182053049888235,
+        "mean_cv_balanced_accuracy": 0.9687447786131996,
+        "elapsed_seconds": 1.4486868749372661,
+        "train_cv_gap": 0.013248994446639406,
+        "cv_scores.macro_f1.fold_1": 0.9715089034676663,
+        "cv_scores.macro_f1.fold_2": 0.9859649122807017,
+        "cv_scores.macro_f1.fold_3": 0.9638150011981788,
+        "cv_scores.balanced_accuracy.fold_1": 0.9649122807017544,
+        "cv_scores.balanced_accuracy.fold_2": 0.9859649122807017,
+        "cv_scores.balanced_accuracy.fold_3": 0.9553571428571428,
+        "train_scores.macro_f1.fold_1": 0.9893570935147349,
+        "train_scores.macro_f1.fold_2": 0.9822618225245583,
+        "train_scores.macro_f1.fold_3": 0.9894168842471714,
+        "train_scores.balanced_accuracy.fold_1": 0.9867256637168141,
+        "train_scores.balanced_accuracy.fold_2": 0.9796693060083838,
+        "train_scores.balanced_accuracy.fold_3": 0.986842105263158,
+        "confusion.fold_1.tn": 95,
+        "confusion.fold_1.fp": 0,
+        "confusion.fold_1.fn": 4,
+        "confusion.fold_1.tp": 53,
+        "confusion.fold_2.tn": 94,
+        "confusion.fold_2.fp": 1,
+        "confusion.fold_2.fn": 1,
+        "confusion.fold_2.tp": 56,
+        "confusion.fold_3.tn": 95,
+        "confusion.fold_3.fp": 0,
+        "confusion.fold_3.fn": 5,
+        "confusion.fold_3.tp": 51
+      },
+      "error": ""
+    },
+    {
+      "experiment_id": "8a883a5213d2",
+      "status": "success",
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.1,
+          "max_iter": 200,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      },
+      "metrics": {
+        "mean_cv_macro_f1": 0.9576840960075765,
+        "mean_train_macro_f1": 1.0,
+        "std_cv_macro_f1": 0.005335497690908087,
+        "mean_cv_balanced_accuracy": 0.956516290726817,
+        "elapsed_seconds": 1.5940029174089432,
+        "train_cv_gap": 0.042315903992423465,
+        "cv_scores.macro_f1.fold_1": 0.9510466988727858,
+        "cv_scores.macro_f1.fold_2": 0.9578947368421052,
+        "cv_scores.macro_f1.fold_3": 0.9641108523078386,
+        "cv_scores.balanced_accuracy.fold_1": 0.9526315789473684,
+        "cv_scores.balanced_accuracy.fold_2": 0.9578947368421052,
+        "cv_scores.balanced_accuracy.fold_3": 0.9590225563909774,
+        "train_scores.macro_f1.fold_1": 1.0,
+        "train_scores.macro_f1.fold_2": 1.0,
+        "train_scores.macro_f1.fold_3": 1.0,
+        "train_scores.balanced_accuracy.fold_1": 1.0,
+        "train_scores.balanced_accuracy.fold_2": 1.0,
+        "train_scores.balanced_accuracy.fold_3": 1.0,
+        "confusion.fold_1.tn": 91,
+        "confusion.fold_1.fp": 4,
+        "confusion.fold_1.fn": 3,
+        "confusion.fold_1.tp": 54,
+        "confusion.fold_2.tn": 92,
+        "confusion.fold_2.fp": 3,
+        "confusion.fold_2.fn": 3,
+        "confusion.fold_2.tp": 54,
+        "confusion.fold_3.tn": 94,
+        "confusion.fold_3.fp": 1,
+        "confusion.fold_3.fn": 4,
+        "confusion.fold_3.tp": 52
+      },
+      "error": ""
+    },
+    {
+      "experiment_id": "17efe049ad99",
+      "status": "success",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 1.0,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      },
+      "metrics": {
+        "mean_cv_macro_f1": 0.9548896825965887,
+        "mean_train_macro_f1": 0.9858094701844702,
+        "std_cv_macro_f1": 0.016964274949884128,
+        "mean_cv_balanced_accuracy": 0.9511487050960735,
+        "elapsed_seconds": 1.320919542107731,
+        "train_cv_gap": 0.030919787587881498,
+        "cv_scores.macro_f1.fold_1": 0.9434523809523809,
+        "cv_scores.macro_f1.fold_2": 0.978872260575453,
+        "cv_scores.macro_f1.fold_3": 0.942344406261932,
+        "cv_scores.balanced_accuracy.fold_1": 0.9403508771929825,
+        "cv_scores.balanced_accuracy.fold_2": 0.9771929824561403,
+        "cv_scores.balanced_accuracy.fold_3": 0.9359022556390978,
+        "train_scores.macro_f1.fold_1": 0.9857826576576576,
+        "train_scores.macro_f1.fold_2": 0.9857826576576576,
+        "train_scores.macro_f1.fold_3": 0.9858630952380952,
+        "train_scores.balanced_accuracy.fold_1": 0.9823008849557522,
+        "train_scores.balanced_accuracy.fold_2": 0.9823008849557522,
+        "train_scores.balanced_accuracy.fold_3": 0.9824561403508771,
+        "confusion.fold_1.tn": 92,
+        "confusion.fold_1.fp": 3,
+        "confusion.fold_1.fn": 5,
+        "confusion.fold_1.tp": 52,
+        "confusion.fold_2.tn": 94,
+        "confusion.fold_2.fp": 1,
+        "confusion.fold_2.fn": 2,
+        "confusion.fold_2.tp": 55,
+        "confusion.fold_3.tn": 93,
+        "confusion.fold_3.fp": 2,
+        "confusion.fold_3.fn": 6,
+        "confusion.fold_3.tp": 50
+      },
+      "error": ""
+    },
+    {
+      "experiment_id": "f501fe107303",
+      "status": "success",
+      "config": {
+        "model_id": "knn",
+        "hyperparameters": {
+          "n_neighbors": 5,
+          "weights": "uniform",
+          "p": 2
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      },
+      "metrics": {
+        "mean_cv_macro_f1": 0.94720032492382,
+        "mean_train_macro_f1": 0.9715025734110667,
+        "std_cv_macro_f1": 0.018423960099154358,
+        "mean_cv_balanced_accuracy": 0.9399331662489557,
+        "elapsed_seconds": 1.360778790898621,
+        "train_cv_gap": 0.024302248487246714,
+        "cv_scores.macro_f1.fold_1": 0.9425547996976569,
+        "cv_scores.macro_f1.fold_2": 0.9717261904761905,
+        "cv_scores.macro_f1.fold_3": 0.9273199845976127,
+        "cv_scores.balanced_accuracy.fold_1": 0.9333333333333333,
+        "cv_scores.balanced_accuracy.fold_2": 0.9684210526315788,
+        "cv_scores.balanced_accuracy.fold_3": 0.9180451127819549,
+        "train_scores.macro_f1.fold_1": 0.9749743371916038,
+        "train_scores.macro_f1.fold_2": 0.9643193593970796,
+        "train_scores.macro_f1.fold_3": 0.9752140236445169,
+        "train_scores.balanced_accuracy.fold_1": 0.9690265486725664,
+        "train_scores.balanced_accuracy.fold_2": 0.9593386120167675,
+        "train_scores.balanced_accuracy.fold_3": 0.9710526315789474,
+        "confusion.fold_1.tn": 94,
+        "confusion.fold_1.fp": 1,
+        "confusion.fold_1.fn": 7,
+        "confusion.fold_1.tp": 50,
+        "confusion.fold_2.tn": 94,
+        "confusion.fold_2.fp": 1,
+        "confusion.fold_2.fn": 3,
+        "confusion.fold_2.tp": 54,
+        "confusion.fold_3.tn": 93,
+        "confusion.fold_3.fp": 2,
+        "confusion.fold_3.fn": 8,
+        "confusion.fold_3.tp": 48
+      },
+      "error": ""
+    }
+  ],
+  "tried_configs": [
+    {
+      "experiment_id": "a869ae9a1e55",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "5e783504f7e5",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "f04408aba44e",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 10.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "0e2462c39d43",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.5
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "f4db8e5f6e98",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.75
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "c318e26f8035",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.9
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "ed6a140291cc",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.8
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "bed10df49a75",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.85
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "f4e40156adc6",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.95
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "47d95b0e348f",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.7
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "5452802eb1b4",
+      "config": {
+        "model_id": "decision_tree",
+        "hyperparameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 2
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "3b373a447ff8",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "21d636c1a1f5",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "08add6c8f216",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "695a58cc4b09",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "acc3d005f8db",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 20,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "41ff8b61279c",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 20,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "8a883a5213d2",
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.1,
+          "max_iter": 200,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "17efe049ad99",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 1.0,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    },
+    {
+      "experiment_id": "f501fe107303",
+      "config": {
+        "model_id": "knn",
+        "hyperparameters": {
+          "n_neighbors": 5,
+          "weights": "uniform",
+          "p": 2
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null
+      }
+    }
+  ],
+  "recent_hypotheses": [
+    {
+      "experiment_id": "8a883a5213d2",
+      "hypothesis": "The extra trees model is not optimally tuned, particularly regarding its complexity and class imbalance, contributing to persistent false negatives and lower performance compared to logistic regression.",
+      "expected_outcome": "I anticipate an improvement in the mean CV macro F1 score, ideally surpassing 0.9738, and a reduction in the number of false negatives.",
+      "conditional_plan": "If the results support the hypothesis with improved metrics, I will continue exploring configurations for the hist gradient boosting model; if not, I may consider switching to another model such as random forest or svc.",
+      "outcome": {
+        "experiment_id": "8a883a5213d2",
+        "status": "success",
+        "mean_cv_macro_f1": 0.9576840960075765,
+        "mean_train_macro_f1": 1.0,
+        "error_message": null
+      }
+    },
+    {
+      "experiment_id": "17efe049ad99",
+      "hypothesis": "The hist_gradient_boosting model may not be effectively capturing the underlying patterns in the data compared to the logistic regression model, leading to lower performance and higher false negatives.",
+      "expected_outcome": "I expect to see an improvement in the mean CV macro F1 score, ideally surpassing 0.9738, and a reduction in false negatives.",
+      "conditional_plan": "If the results support the hypothesis with improved metrics, I will continue exploring configurations for the SVC model; if not, I may consider reverting to logistic regression or trying another model like KNN.",
+      "outcome": {
+        "experiment_id": "17efe049ad99",
+        "status": "success",
+        "mean_cv_macro_f1": 0.9548896825965887,
+        "mean_train_macro_f1": 0.9858094701844702,
+        "error_message": null
+      }
+    },
+    {
+      "experiment_id": "f501fe107303",
+      "hypothesis": "The SVC model may not be effectively capturing the underlying patterns in the data compared to the logistic regression model, leading to lower performance and higher false negatives.",
+      "expected_outcome": "I expect to see an improvement in the mean CV macro F1 score, ideally surpassing 0.9738, and a reduction in false negatives with the KNN model.",
+      "conditional_plan": "If the results support the hypothesis with improved metrics, I will continue exploring configurations for the KNN model; if not, I may consider reverting to logistic regression or trying another model like GaussianNB.",
+      "outcome": {
+        "experiment_id": "f501fe107303",
+        "status": "success",
+        "mean_cv_macro_f1": 0.94720032492382,
+        "mean_train_macro_f1": 0.9715025734110667,
+        "error_message": null
+      }
+    }
+  ],
+  "recent_errors": [],
+  "proposal_rejections": [
+    {
+      "status": "rejected",
+      "reason": "Duplicate configuration (including registry defaults)"
+    }
+  ],
+  "duplicate_proposals": 1,
+  "untried_models": [
+    "gaussian_nb"
+  ],
+  "omitted_tried_configs": 0,
+  "omitted_hypotheses": 0
+}

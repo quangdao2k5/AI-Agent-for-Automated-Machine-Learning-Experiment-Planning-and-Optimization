@@ -1,0 +1,89 @@
+{
+  "experiment_id": "turn_04",
+  "config": {
+    "model_id": "hist_gradient_boosting",
+    "hyperparameters": {
+      "learning_rate": 0.05,
+      "max_iter": 200,
+      "max_leaf_nodes": 15,
+      "l2_regularization": 1
+    },
+    "preprocessing": {
+      "numeric_imputation": "median",
+      "numeric_scaling": "standard"
+    },
+    "class_weight": "balanced",
+    "dataset": "uci_raisin_850",
+    "seed": 42,
+    "experiment_id": "turn_04"
+  },
+  "status": "success",
+  "elapsed_seconds": 1.8021916249999776,
+  "cv_scores": {
+    "macro_f1": [
+      0.8291637007586938,
+      0.8916591429960414,
+      0.837157918544164
+    ],
+    "balanced_accuracy": [
+      0.8291666666666666,
+      0.8916666666666666,
+      0.8374999999999999
+    ]
+  },
+  "train_scores": {
+    "macro_f1": [
+      0.9958332609941145,
+      0.9958333333333333,
+      0.9958332609941145
+    ],
+    "balanced_accuracy": [
+      0.9958333333333333,
+      0.9958333333333333,
+      0.9958333333333333
+    ]
+  },
+  "mean_cv_macro_f1": 0.8526602540996331,
+  "std_cv_macro_f1": 0.02776883001815985,
+  "mean_train_macro_f1": 0.9958332851071875,
+  "mean_cv_balanced_accuracy": 0.8527777777777777,
+  "confusion_matrices": [
+    [
+      [
+        100,
+        20
+      ],
+      [
+        21,
+        99
+      ]
+    ],
+    [
+      [
+        108,
+        12
+      ],
+      [
+        14,
+        106
+      ]
+    ],
+    [
+      [
+        95,
+        25
+      ],
+      [
+        14,
+        106
+      ]
+    ]
+  ],
+  "error_message": null,
+  "failure_stage": null,
+  "execution_seconds": 0.6136254169978201,
+  "proposal_seconds": 0.0,
+  "turn_elapsed_seconds": null,
+  "proposal_attempts": [],
+  "timestamp": "2026-11-29T06:29:44.616093+00:00"
+}

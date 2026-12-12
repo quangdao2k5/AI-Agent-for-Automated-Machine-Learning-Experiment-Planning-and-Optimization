@@ -1,0 +1,3152 @@
+{
+  "scope": "development only; 3 datasets x 3 seeds x 2 LLM repeats; no independent generalization claim",
+  "complete": true,
+  "rows": [
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_42",
+      "method": "with_feedback",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.6518791532139196,
+      "audit_cv": 0.6470214509362016,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/7893912a931ce4c6f871c6a7351701188627d170c80f601b89c7acb852dc43ce_1103.json",
+          "sha256": "a7278549094505627b3a31fea696a30792b8ce291fcddf98b088aff1f1500f8c"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/7893912a931ce4c6f871c6a7351701188627d170c80f601b89c7acb852dc43ce_2207.json",
+          "sha256": "cb73a5174a7e0c0c7066cd8d59dec12ebdb46acff38388a6db9705da678107f3"
+        }
+      ],
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.01,
+          "max_iter": 400,
+          "max_leaf_nodes": 63,
+          "l2_regularization": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_23"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_42",
+      "method": "without_feedback",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.6519698342877762,
+      "audit_cv": 0.6361178795546243,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/00fc4bf6ebb0fe6bcfbe44c6baba52246fca5820b4f0751294cbeea4e4b6a025_1103.json",
+          "sha256": "69cc49e562a7b107d720e5ecbffd543138ea473f765bbf3680a7f99eef1df082"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/00fc4bf6ebb0fe6bcfbe44c6baba52246fca5820b4f0751294cbeea4e4b6a025_2207.json",
+          "sha256": "6d1e163737e580a1ace7a7ea4f2664b35d90a9c9e8bf501e652d179fada96374"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.5
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_18"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_42",
+      "method": "without_feedback",
+      "seed": 42,
+      "repeat": 2,
+      "search_cv": 0.6550378873403746,
+      "audit_cv": 0.6319719197446161,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/5f808603f587a52a030ba0ead2111f05be9cead953d2e9409e0405fe47b1b1ec_1103.json",
+          "sha256": "01f6cd3f5c70fe3c583991caec397e2f6ba24a6857512c25291f21fabb6427a1"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/5f808603f587a52a030ba0ead2111f05be9cead953d2e9409e0405fe47b1b1ec_2207.json",
+          "sha256": "d231ee299e1de7375a6ac24c4c04a6f5ee3a3c2361266d68922b85a3d4edcb89"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 3,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_19"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_42",
+      "method": "with_feedback",
+      "seed": 42,
+      "repeat": 2,
+      "search_cv": 0.6515397193532434,
+      "audit_cv": 0.6343449962565579,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/86add6dfdf1f12b2c02872a1f56db914475b9d9d5e72ca0139871ca2a34f7434_1103.json",
+          "sha256": "d044700078b616fa5cddca28fbd97ec429ab896bf0197ecae0d6d2b5e201207a"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/86add6dfdf1f12b2c02872a1f56db914475b9d9d5e72ca0139871ca2a34f7434_2207.json",
+          "sha256": "9075b9666e4267db028afd3ddd9ce035c0eebecdafacfb06025cedfbfac647a5"
+        }
+      ],
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.01,
+          "max_iter": 400,
+          "max_leaf_nodes": 63,
+          "l2_regularization": 0.1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_09"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_42",
+      "method": "random_search",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.6539402195213259,
+      "audit_cv": 0.6546055435666572,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/e4146813cdce9f80530c68337625bb1c01fc75b1d4c1a725f598c862a98fed8e_1103.json",
+          "sha256": "e306b65653a374c0dc0bc17e34457b70e9497a9120090d2eb419ecbe20dd1bbc"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/e4146813cdce9f80530c68337625bb1c01fc75b1d4c1a725f598c862a98fed8e_2207.json",
+          "sha256": "1c702eff16b8aac2f54467225d72edaa54d8c61f91497e4832cfec736714e154"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 20,
+          "min_samples_leaf": 20,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_24"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_42",
+      "method": "optuna_tpe",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.659419337710375,
+      "audit_cv": 0.650885037798177,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/5436eeb69bd29fbcdcfd797e430b95c16f9fe1317d50c08e6f06c9f42c4f0564_1103.json",
+          "sha256": "5fa6180fc53c32aebfb5e10b625783cc06daaac48a5d3a01c1c903d2a7ed1ece"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/5436eeb69bd29fbcdcfd797e430b95c16f9fe1317d50c08e6f06c9f42c4f0564_2207.json",
+          "sha256": "8b988619d23a39f92d0466e2d6532bd73a93b811d351b65697965aee511d39ea"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 20,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_18"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_42",
+      "method": "rule_based",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.6551110822018905,
+      "audit_cv": 0.6363730973983999,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/f75ec672e2b07adb442b16c0c3fd6f39c641da36afe7a5c8bd96f79c92f4c3de_1103.json",
+          "sha256": "3669ead14706ad3c0e845273b96fb00b24a7b50568805ea7167b5d29fa251d6a"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/f75ec672e2b07adb442b16c0c3fd6f39c641da36afe7a5c8bd96f79c92f4c3de_2207.json",
+          "sha256": "821b727559089fa4b947877d743b687c6091c9a9f11113d8c0984fbb61631f05"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 3.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_03"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_42",
+      "method": "initial_lr",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.5477164738081934,
+      "audit_cv": 0.5482899058361297,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_1103.json",
+          "sha256": "600ab68898f01a9815b95e13a2e1ab7448c692e976648c88aed63e1135d1a7e7"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_42/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_2207.json",
+          "sha256": "a94afc1c50d612eab01c090212ae91b75ca64e9801edeffc3e539002efe8bd18"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_137",
+      "method": "without_feedback",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.6256584630211717,
+      "audit_cv": 0.626056697213548,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/00fc4bf6ebb0fe6bcfbe44c6baba52246fca5820b4f0751294cbeea4e4b6a025_1103.json",
+          "sha256": "ba6f76e42f226122a1f8909684bbdefcdb3d4962b8c7be676fe86dbf2c4aee93"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/00fc4bf6ebb0fe6bcfbe44c6baba52246fca5820b4f0751294cbeea4e4b6a025_2207.json",
+          "sha256": "61e955ec3a3560c9b596db257db1bf4a0d5958ca9527576e64bd392b601bd9e2"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.5
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "turn_23"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_137",
+      "method": "with_feedback",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.6256652854878522,
+      "audit_cv": 0.626056697213548,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/27edd95e2d9c00942e80da816a56163cf929651b6e0b3ce0ef1a909623d44755_1103.json",
+          "sha256": "69659a98268714bb5ffc6b6966e321d320fbef15a3d036fc6905da32841a9087"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/27edd95e2d9c00942e80da816a56163cf929651b6e0b3ce0ef1a909623d44755_2207.json",
+          "sha256": "3ae5bbdee8995880358f06935ee6bf4dd2d32d6ef0b7739dd4900e6cebbb7406"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "turn_24"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_137",
+      "method": "with_feedback",
+      "seed": 137,
+      "repeat": 2,
+      "search_cv": 0.6256652854878522,
+      "audit_cv": 0.626056697213548,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/27edd95e2d9c00942e80da816a56163cf929651b6e0b3ce0ef1a909623d44755_1103.json",
+          "sha256": "69659a98268714bb5ffc6b6966e321d320fbef15a3d036fc6905da32841a9087"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/27edd95e2d9c00942e80da816a56163cf929651b6e0b3ce0ef1a909623d44755_2207.json",
+          "sha256": "3ae5bbdee8995880358f06935ee6bf4dd2d32d6ef0b7739dd4900e6cebbb7406"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "turn_19"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_137",
+      "method": "without_feedback",
+      "seed": 137,
+      "repeat": 2,
+      "search_cv": 0.6256584630211717,
+      "audit_cv": 0.626056697213548,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/00fc4bf6ebb0fe6bcfbe44c6baba52246fca5820b4f0751294cbeea4e4b6a025_1103.json",
+          "sha256": "ba6f76e42f226122a1f8909684bbdefcdb3d4962b8c7be676fe86dbf2c4aee93"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/00fc4bf6ebb0fe6bcfbe44c6baba52246fca5820b4f0751294cbeea4e4b6a025_2207.json",
+          "sha256": "61e955ec3a3560c9b596db257db1bf4a0d5958ca9527576e64bd392b601bd9e2"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.5
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "turn_23"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_137",
+      "method": "random_search",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.6256652854878522,
+      "audit_cv": 0.626056697213548,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/17b0d41bb3dff322e4b21e839cbd02e47aaa87422cbbf0ada339e9dc4eea0297_1103.json",
+          "sha256": "240c229c1e355a71ecf3ddd0e3dac1e29ba11a6d13c5577913211ac691ee5586"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/17b0d41bb3dff322e4b21e839cbd02e47aaa87422cbbf0ada339e9dc4eea0297_2207.json",
+          "sha256": "12c67fc3bc37e1a122665f8da8dc3f9c08252d84136b065c31f0b529e5db6031"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.1158944401343784
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "turn_05"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_137",
+      "method": "optuna_tpe",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.6336500610002067,
+      "audit_cv": 0.6345412188652775,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/afe70634e48e36ff14bca5b9a7e8dbb2ffc084210ba6eb7468e7364a3031abc4_1103.json",
+          "sha256": "036f90ac0a8fe22c47ff9eca54e1ce279a35d6572edb4eacef7f486c59d27f38"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/afe70634e48e36ff14bca5b9a7e8dbb2ffc084210ba6eb7468e7364a3031abc4_2207.json",
+          "sha256": "b9468d220671a7ddd659e5b6059b93a7fd107aa7825697476dfadac0d4b67a4f"
+        }
+      ],
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 80.34582296678661,
+          "gamma": 0.01
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "turn_19"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_137",
+      "method": "rule_based",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.6265893607957067,
+      "audit_cv": 0.626056697213548,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/91aaeb9f532a5172c65838d4fec8f572ca640f86352e8477dd3fc02965118272_1103.json",
+          "sha256": "00114383c815529c55ff25f1ea188c7d3da213bd2298f1bea6f177fee8d0fe6a"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/91aaeb9f532a5172c65838d4fec8f572ca640f86352e8477dd3fc02965118272_2207.json",
+          "sha256": "6e466b5b84301d826b79e8367a63533dd2b81df575ab3326bf09553bcfd7001f"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 13.689422380280371
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "turn_13"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_137",
+      "method": "initial_lr",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.5242007169111267,
+      "audit_cv": 0.5354306377137514,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_1103.json",
+          "sha256": "551f27d5958f120867a3f05a2374fea2ff31404aa8352e43bca8463470f87bee"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_137/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_2207.json",
+          "sha256": "0169942a3d420c07a5f0b6b16083bd931aed2a6528cdf662b8170417939f2a14"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_2026",
+      "method": "with_feedback",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6357581026683863,
+      "audit_cv": 0.6486247848109175,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/255b0232f596f1634e91cbbd6f568233ac8b9183ac50a18b838ae2e7267537f7_1103.json",
+          "sha256": "b277ff61be91a2743cb66b406ec323eeef2ce37edc73b9d22e2bfdf46ae0d8d5"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/255b0232f596f1634e91cbbd6f568233ac8b9183ac50a18b838ae2e7267537f7_2207.json",
+          "sha256": "3246947455297fc99f64696daab1814ec924c11fa90ba5455d8877b59b090774"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "turn_24"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_2026",
+      "method": "without_feedback",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6393384703183195,
+      "audit_cv": 0.6488419388456621,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/00fc4bf6ebb0fe6bcfbe44c6baba52246fca5820b4f0751294cbeea4e4b6a025_1103.json",
+          "sha256": "343019ac9d47758b2983057bbc92e154d6c9e43e3bce7d01d983de915433472e"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/00fc4bf6ebb0fe6bcfbe44c6baba52246fca5820b4f0751294cbeea4e4b6a025_2207.json",
+          "sha256": "d4348e2f059b3befd0f907d678db8ef817fcc4a686c0705fde76f319c38fda4f"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.5
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "turn_22"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_2026",
+      "method": "without_feedback",
+      "seed": 2026,
+      "repeat": 2,
+      "search_cv": 0.6393384703183195,
+      "audit_cv": 0.6488419388456621,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/00fc4bf6ebb0fe6bcfbe44c6baba52246fca5820b4f0751294cbeea4e4b6a025_1103.json",
+          "sha256": "343019ac9d47758b2983057bbc92e154d6c9e43e3bce7d01d983de915433472e"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/00fc4bf6ebb0fe6bcfbe44c6baba52246fca5820b4f0751294cbeea4e4b6a025_2207.json",
+          "sha256": "d4348e2f059b3befd0f907d678db8ef817fcc4a686c0705fde76f319c38fda4f"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.5
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "turn_16"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_2026",
+      "method": "with_feedback",
+      "seed": 2026,
+      "repeat": 2,
+      "search_cv": 0.6417321180023252,
+      "audit_cv": 0.6067187859693703,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/25b4551aa7fd9f5ed974de44ee53bb2add7e85b6b0a53f614070adcb5037f7a8_1103.json",
+          "sha256": "fd33fb1712d1bee33d300a96c26921d7279e904c8c2b9c5bf9cdfbf848723e33"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/25b4551aa7fd9f5ed974de44ee53bb2add7e85b6b0a53f614070adcb5037f7a8_2207.json",
+          "sha256": "43c450453ebdd06f9842cedf5299f8ff668554c8b8a6793b0dee7af82107ec0e"
+        }
+      ],
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 0.2,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "turn_20"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_2026",
+      "method": "random_search",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6327057676635819,
+      "audit_cv": 0.6468908392506443,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/d897e84567ed20f59c1f0152b487a218f149200530bf32db438cea05cb44c463_1103.json",
+          "sha256": "b05f6bed6a97292e7d2247996a4aedd09ab64a5749d1f7761c7e19d9b460a984"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/d897e84567ed20f59c1f0152b487a218f149200530bf32db438cea05cb44c463_2207.json",
+          "sha256": "2a89d737f615a19ef26a62a88404a54b028a01b12e95eecab595cfa456f5cde0"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": 3,
+          "min_samples_leaf": 20,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "turn_11"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_2026",
+      "method": "optuna_tpe",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6526126874326975,
+      "audit_cv": 0.654433785263685,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/030ee3b6673d1ba3b742e89bf7f53ef2955a809f7a507440916014a86e912bd2_1103.json",
+          "sha256": "d40d9ed0bef7cdb6a4e88d7a7e0814ecbc6a239319b402bdc2c99572cf026e92"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/030ee3b6673d1ba3b742e89bf7f53ef2955a809f7a507440916014a86e912bd2_2207.json",
+          "sha256": "6aa2a1c4e28a2bbeda0107013a9e435e33fcb5c811de6cf3c6eeb05c75640390"
+        }
+      ],
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 1.3123029990841126,
+          "gamma": 0.1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "turn_22"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_2026",
+      "method": "rule_based",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6417741980139797,
+      "audit_cv": 0.6518662198111195,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/f75ec672e2b07adb442b16c0c3fd6f39c641da36afe7a5c8bd96f79c92f4c3de_1103.json",
+          "sha256": "286742533f2c0cc34a53e12ce1ac816175a476a92706524a429dfeaa38c13aec"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/f75ec672e2b07adb442b16c0c3fd6f39c641da36afe7a5c8bd96f79c92f4c3de_2207.json",
+          "sha256": "2cc1ed4e85696e5cfb4612fa001a06aebd123e7a7a30fb5f1ce98538d2d66dcf"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 3.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "turn_03"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_2026",
+      "method": "initial_lr",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.5517204130552481,
+      "audit_cv": 0.5718025360839272,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_1103.json",
+          "sha256": "d69f6d99c12b192da5a71fe9db22af7a9a980aa6cd424fcb9ec5b9b69c7a8817"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_43_seed_2026/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_2207.json",
+          "sha256": "8ae814a7bb30ef7ab0c8271f2750b2ce91ec600efcbbd90db7fad5b656b8decb"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_42",
+      "method": "without_feedback",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.647158239675703,
+      "audit_cv": 0.6408205231630174,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/3efc9b63fd64e6ca6e9f5e5e90cfd480c1e8feaf25b5ea7054721dcec68a1347_1103.json",
+          "sha256": "24417e76db4fd911a2751c90cda3dbe86074bdd0fab719a0e9a650c3bd202930"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/3efc9b63fd64e6ca6e9f5e5e90cfd480c1e8feaf25b5ea7054721dcec68a1347_2207.json",
+          "sha256": "fd7818340132c99468d598666e1d22d431d66356f8add5ff9ace3d0447404e01"
+        }
+      ],
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.05,
+          "max_iter": 200,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_04"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_42",
+      "method": "with_feedback",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.6499630140515477,
+      "audit_cv": 0.6477176226528811,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/f6a187f8036d2dfdcb03ce7b6e3e69142949a3801ced8cd46ac2f6623aa5045f_1103.json",
+          "sha256": "44151fb09beb366aec68182b503d8f77843241340ef5c3a96706bb451e3648df"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/f6a187f8036d2dfdcb03ce7b6e3e69142949a3801ced8cd46ac2f6623aa5045f_2207.json",
+          "sha256": "ef38562419648daf5d92907c950a035e96dd17b50b1c8f9929394d25b5f7f3ab"
+        }
+      ],
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.05,
+          "max_iter": 400,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 10
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_17"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_42",
+      "method": "with_feedback",
+      "seed": 42,
+      "repeat": 2,
+      "search_cv": 0.6584362588706254,
+      "audit_cv": 0.6610751316503543,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/0f8114c9fc8dcd5a16e62af11a129368c25a07b65adb2aa4221f2d444bf40361_1103.json",
+          "sha256": "a10b8d04df1aa7f69bb5dcd6a198ca87e1435eef36a0e25d2aa6a5fe9d5b7fb6"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/0f8114c9fc8dcd5a16e62af11a129368c25a07b65adb2aa4221f2d444bf40361_2207.json",
+          "sha256": "b2f172d37116a58f9717bab571cad215819b17e47893607fcb9cc719a9133292"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 20,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_16"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_42",
+      "method": "without_feedback",
+      "seed": 42,
+      "repeat": 2,
+      "search_cv": 0.6433918742687238,
+      "audit_cv": 0.6523558628027779,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/d4b4070d5544454b88c95e86acd94d43002a2c1a15c7a2bb83ebc9ea4adbbc4a_1103.json",
+          "sha256": "8d15f8efbf7a12daa0250b969d66288fa1294e855870c010825d0e5ee8b28982"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/d4b4070d5544454b88c95e86acd94d43002a2c1a15c7a2bb83ebc9ea4adbbc4a_2207.json",
+          "sha256": "9be27f43a3f4aa2b99b735b1cd977261c7dd5b0a0d14bfbe41d009ec0ed935d8"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_15"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_42",
+      "method": "random_search",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.6360949792263143,
+      "audit_cv": 0.6357472768780352,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/d59d3777a3e44a50879edae2b46dbee31390636b2c349c752c7295b1ffcb3f5b_1103.json",
+          "sha256": "f3ff9228a3fa39689183e0778a28ae24736e7873f388c9806ace56f1cbd9ef35"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/d59d3777a3e44a50879edae2b46dbee31390636b2c349c752c7295b1ffcb3f5b_2207.json",
+          "sha256": "fd26c9d00b3ddf881b65376af3f7e62e8358bc500807e842c81c11974bb2f81d"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": 20,
+          "min_samples_leaf": 5,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_10"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_42",
+      "method": "optuna_tpe",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.6275547969680653,
+      "audit_cv": 0.6259855071457269,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/40ca6167192300d216084661158db5ae0d915d719d564a7e181dc00c4ee7de3a_1103.json",
+          "sha256": "c27eed82f3c0dc0ec6f8d445c894c61b12deed23304d223886db9f85b14f1d24"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/40ca6167192300d216084661158db5ae0d915d719d564a7e181dc00c4ee7de3a_2207.json",
+          "sha256": "ea9484a6b22749c7e4396f9a86dd800a7e65b3bf340ad8cbef378dd1f43d266b"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": null,
+          "min_samples_leaf": 5,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_18"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_42",
+      "method": "rule_based",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.6342654294854975,
+      "audit_cv": 0.6466464242943022,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/28658303be83d63bdd32c57eaa5060bc4f026dc1f29a882a2842f9656a672ef2_1103.json",
+          "sha256": "acf35992d86074e0dfe649f3319b9128c693b08fbed4b86c522edfba598fe14c"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/28658303be83d63bdd32c57eaa5060bc4f026dc1f29a882a2842f9656a672ef2_2207.json",
+          "sha256": "2a858404ab0e585dbe44e7608d0afff9f1cb3eddea40099393bdaedbef633da0"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_08"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_42",
+      "method": "initial_lr",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.5849088983845472,
+      "audit_cv": 0.5914224202412017,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_1103.json",
+          "sha256": "c9c7ce66d0a3e4d2a5f70a07d8784f96f09fe5e27b38b6c8194f392dc2edb89b"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_42/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_2207.json",
+          "sha256": "2a4f80ecb8f9751701c6252c0027c6c130f17382acc1d8133636e90025f2265c"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_137",
+      "method": "with_feedback",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.7344701771024899,
+      "audit_cv": 0.7410394860677993,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/91fd43acb2ca6bbb6089702350920dc7e6e870385879e4da30982d67ad232740_1103.json",
+          "sha256": "0d9d5e7840a46a48d6d309584fad75b5954319910d742983ec771173192e30e7"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/91fd43acb2ca6bbb6089702350920dc7e6e870385879e4da30982d67ad232740_2207.json",
+          "sha256": "40003df9d23315cf6ddd488327c42c27282e4ac8eba7fa25f508cb3eee6925bb"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "turn_03"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_137",
+      "method": "without_feedback",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.7344701771024899,
+      "audit_cv": 0.7410394860677993,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/94d91b2d7e675e2cef5fb4c58d4ca9ba4e260d945413a9d0ce21e812ce15d809_1103.json",
+          "sha256": "759e52574352a20ff4b038ac77078a57c26c254cde3aa9e33602efc72cc09d19"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/94d91b2d7e675e2cef5fb4c58d4ca9ba4e260d945413a9d0ce21e812ce15d809_2207.json",
+          "sha256": "eded0c4112ea8a168dd511f71c5ccccdd79f7235664734b2268971c76f407a8c"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "turn_04"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_137",
+      "method": "without_feedback",
+      "seed": 137,
+      "repeat": 2,
+      "search_cv": 0.7344701771024899,
+      "audit_cv": 0.7410394860677993,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/94d91b2d7e675e2cef5fb4c58d4ca9ba4e260d945413a9d0ce21e812ce15d809_1103.json",
+          "sha256": "759e52574352a20ff4b038ac77078a57c26c254cde3aa9e33602efc72cc09d19"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/94d91b2d7e675e2cef5fb4c58d4ca9ba4e260d945413a9d0ce21e812ce15d809_2207.json",
+          "sha256": "eded0c4112ea8a168dd511f71c5ccccdd79f7235664734b2268971c76f407a8c"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "turn_04"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_137",
+      "method": "with_feedback",
+      "seed": 137,
+      "repeat": 2,
+      "search_cv": 0.7344701771024899,
+      "audit_cv": 0.7410394860677993,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/91fd43acb2ca6bbb6089702350920dc7e6e870385879e4da30982d67ad232740_1103.json",
+          "sha256": "0d9d5e7840a46a48d6d309584fad75b5954319910d742983ec771173192e30e7"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/91fd43acb2ca6bbb6089702350920dc7e6e870385879e4da30982d67ad232740_2207.json",
+          "sha256": "40003df9d23315cf6ddd488327c42c27282e4ac8eba7fa25f508cb3eee6925bb"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "turn_04"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_137",
+      "method": "random_search",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.704501490299905,
+      "audit_cv": 0.7125916257242785,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/1f9789dc8698a9fae665658b16ff43c45b2f952531284b1814d80edda5d5ffe0_1103.json",
+          "sha256": "8a94885904670aba76a4d00f68c3eb3fe5e3603d2749d651f7e0edda68a64c65"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/1f9789dc8698a9fae665658b16ff43c45b2f952531284b1814d80edda5d5ffe0_2207.json",
+          "sha256": "d06f196793daf5a70cb3cac7a196d905a20c3317a2b6dc21fb9221c45ad523b3"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "turn_11"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_137",
+      "method": "optuna_tpe",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.7086735508712919,
+      "audit_cv": 0.7029322331631138,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/46d0bf216e1d3f1fbe7ea541df3c8805386fd94d1a04cf034cbe0c135770c9ea_1103.json",
+          "sha256": "8d8ac8cc619d621e7c457fed80f92bfd9ee690d2b5a9f8fef389addf49ea86a1"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/46d0bf216e1d3f1fbe7ea541df3c8805386fd94d1a04cf034cbe0c135770c9ea_2207.json",
+          "sha256": "d72fb6462a516e8138ef8579ad511b440cbd496577303e13c4741560ac3c67fb"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "turn_10"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_137",
+      "method": "rule_based",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.7086735508712919,
+      "audit_cv": 0.7029322331631138,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/46d0bf216e1d3f1fbe7ea541df3c8805386fd94d1a04cf034cbe0c135770c9ea_1103.json",
+          "sha256": "8d8ac8cc619d621e7c457fed80f92bfd9ee690d2b5a9f8fef389addf49ea86a1"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/46d0bf216e1d3f1fbe7ea541df3c8805386fd94d1a04cf034cbe0c135770c9ea_2207.json",
+          "sha256": "d72fb6462a516e8138ef8579ad511b440cbd496577303e13c4741560ac3c67fb"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "turn_08"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_137",
+      "method": "initial_lr",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.5997907278057438,
+      "audit_cv": 0.5961038026273198,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_1103.json",
+          "sha256": "f734dbbc12d2dce4c214651d063058659774723b750138e53904d4d4f6c2af60"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_137/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_2207.json",
+          "sha256": "73aef3a4e1013c8f0cc94c99b10b96fc34faeecfd0d83be8623ba94d59e66d07"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_2026",
+      "method": "without_feedback",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6938333344884549,
+      "audit_cv": 0.661934438457932,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/91fd43acb2ca6bbb6089702350920dc7e6e870385879e4da30982d67ad232740_1103.json",
+          "sha256": "b37bb96df05f2dc93284972794b517d7e423eeecb8fa1df925990c5ab29df4e9"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/91fd43acb2ca6bbb6089702350920dc7e6e870385879e4da30982d67ad232740_2207.json",
+          "sha256": "e242cbb50358a2ade65cc92520af156e6a0a666c46b3fa0d1fcb366d013a8033"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "turn_03"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_2026",
+      "method": "with_feedback",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6894573697787735,
+      "audit_cv": 0.6541883694196965,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/cf60fa669e146133fb423ad5a33480e54ebdbde49ca1ceecd1ee908ef1bece1b_1103.json",
+          "sha256": "7fc4616d7c78fd5f6e6fa375799fcd19806dfd42d35f92e5e179c6cb145232ab"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/cf60fa669e146133fb423ad5a33480e54ebdbde49ca1ceecd1ee908ef1bece1b_2207.json",
+          "sha256": "4d1be1a5365a7513cebd05ace10c22a729d60ccba8403e8569ba1eca408957b0"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "turn_12"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_2026",
+      "method": "with_feedback",
+      "seed": 2026,
+      "repeat": 2,
+      "search_cv": 0.7046033591772152,
+      "audit_cv": 0.6595105698861059,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/2a7c06980adb2f9b4b4ea8fbf8b9518ff1a79a6bae6b4380db1d2ab078e743eb_1103.json",
+          "sha256": "df4d67eaa155117c387078ac71d703b83a44de61839696997a42d2000de71ed7"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/2a7c06980adb2f9b4b4ea8fbf8b9518ff1a79a6bae6b4380db1d2ab078e743eb_2207.json",
+          "sha256": "aa0bee98436f365d17832ffc7bea3b543c28b054377b6e1efb9f8778a861d290"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "turn_12"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_2026",
+      "method": "without_feedback",
+      "seed": 2026,
+      "repeat": 2,
+      "search_cv": 0.6938333344884549,
+      "audit_cv": 0.661934438457932,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/91fd43acb2ca6bbb6089702350920dc7e6e870385879e4da30982d67ad232740_1103.json",
+          "sha256": "b37bb96df05f2dc93284972794b517d7e423eeecb8fa1df925990c5ab29df4e9"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/91fd43acb2ca6bbb6089702350920dc7e6e870385879e4da30982d67ad232740_2207.json",
+          "sha256": "e242cbb50358a2ade65cc92520af156e6a0a666c46b3fa0d1fcb366d013a8033"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "turn_04"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_2026",
+      "method": "random_search",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6901411272780235,
+      "audit_cv": 0.650989993861472,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/df7d64363dec5fcdfabe3e68045e555fd1a50ce6b20cb133280c157db74f6410_1103.json",
+          "sha256": "5fd4ee559cc1cea3ef41a9d7f3d3c1eb5c1fdc0b6b10a87915e3c232209e6361"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/df7d64363dec5fcdfabe3e68045e555fd1a50ce6b20cb133280c157db74f6410_2207.json",
+          "sha256": "253f53d424d85ab6abb7cd5d34202385e12252d5bb713a5c11be0856dd424e78"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "turn_23"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_2026",
+      "method": "optuna_tpe",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6844120984014197,
+      "audit_cv": 0.6554541150917019,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/cc9269bd3753f3b688abe8d966519762bc34da2d541be42b7189b45a8a85bed9_1103.json",
+          "sha256": "2ad184e38a784b97296dbcd0a18b7111a093c197e6fed3655426511c3e9c1fa6"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/cc9269bd3753f3b688abe8d966519762bc34da2d541be42b7189b45a8a85bed9_2207.json",
+          "sha256": "d2bd1f93903354138a7f50f149790ab769777d8bd81a4acbe1cfbe51b781bfa5"
+        }
+      ],
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.04690398111807628,
+          "max_iter": 100,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 0
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "turn_23"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_2026",
+      "method": "rule_based",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6897267446955522,
+      "audit_cv": 0.6865200657746502,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/28658303be83d63bdd32c57eaa5060bc4f026dc1f29a882a2842f9656a672ef2_1103.json",
+          "sha256": "37fec71be9ef4315f5a371b944084de24fa548aa6a0946053ef40365edd39822"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/28658303be83d63bdd32c57eaa5060bc4f026dc1f29a882a2842f9656a672ef2_2207.json",
+          "sha256": "edbe338c11b0ddb794879faf93062bfb5b4867e33eb791ea8f278c4b80f60fd6"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "turn_09"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_2026",
+      "method": "initial_lr",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.5786652319227907,
+      "audit_cv": 0.5677016958437673,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_1103.json",
+          "sha256": "07a0cdc4d72c6b2805c0bc1f45387175162f2602ee4600c4b158b2f6b9228828"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1068_seed_2026/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_2207.json",
+          "sha256": "cb101f640df2947855c13522dafed58720b6638cbc7f8cd51ca89884c48b646c"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_42",
+      "method": "with_feedback",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.6694206714326759,
+      "audit_cv": 0.6491342236316966,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/df8bcffcb5c6db6351135cb2028d02caeb852d8b9c1be01686d1a9899afa5f59_1103.json",
+          "sha256": "911646aa14a8b351d4ac63292c2161802e34f928e9260c85933485996de2527f"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/df8bcffcb5c6db6351135cb2028d02caeb852d8b9c1be01686d1a9899afa5f59_2207.json",
+          "sha256": "06fc10a5123be29c7b9a338ff5a4dbf6f522814bde94e5b0b903c32e1e5cacc9"
+        }
+      ],
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 20,
+          "gamma": 0.01
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_18"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_42",
+      "method": "without_feedback",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.6634692605268104,
+      "audit_cv": 0.6625191505021457,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/23dd0ae57b1dac49c7c9f9bfcc4bdd00a37d25fc0596660bd631d3bc2a3edbbb_1103.json",
+          "sha256": "b29aa0b461d99e4154de92c93649ab25c21a07b99b5fb4d53742c2c7438428a0"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/23dd0ae57b1dac49c7c9f9bfcc4bdd00a37d25fc0596660bd631d3bc2a3edbbb_2207.json",
+          "sha256": "cbe3665e01d3e3243ab75bb1b0a239c41203949ed51427cabfc28fffbc4a5383"
+        }
+      ],
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.01,
+          "max_iter": 200,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_12"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_42",
+      "method": "without_feedback",
+      "seed": 42,
+      "repeat": 2,
+      "search_cv": 0.6667323598021002,
+      "audit_cv": 0.6715535732729798,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/463ccb5e14beae4e9dadc1b33aaa58eed4b04b56861c84c9186fa6137144b82a_1103.json",
+          "sha256": "260ff770b3c714c7bb2cc62f2b33e26de265fdbb271c0902636513d1f91097ef"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/463ccb5e14beae4e9dadc1b33aaa58eed4b04b56861c84c9186fa6137144b82a_2207.json",
+          "sha256": "14c2ee7565a1cc9a206a05a0be7d95c3a394279eac53d4808e46460f28aa12bc"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": null,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_15"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_42",
+      "method": "with_feedback",
+      "seed": 42,
+      "repeat": 2,
+      "search_cv": 0.6694206714326759,
+      "audit_cv": 0.6491342236316966,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/cb6a6f6c1052c87804a2630e43a14124a8da1718646f5c5c6b38b5778609ec1d_1103.json",
+          "sha256": "da1c3df192f583a95049153d01af1865ecd695048064eb3eda0b1f5144d9a8f1"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/cb6a6f6c1052c87804a2630e43a14124a8da1718646f5c5c6b38b5778609ec1d_2207.json",
+          "sha256": "547a4653331380289d74e3afb0e6fd1789fa4cfe0522b5e92738e710288fe816"
+        }
+      ],
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 20.0,
+          "gamma": 0.01
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_17"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_42",
+      "method": "random_search",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.6681539392553997,
+      "audit_cv": 0.6498886880317964,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/b428d825f7b2366c03eda519a2232474d14dacc28db8d34a1f3247b5f5d6e806_1103.json",
+          "sha256": "b425e6373f1f79d26cf65b3ece0be920334cc4217376903f92ef3f8d66bbe7ee"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/b428d825f7b2366c03eda519a2232474d14dacc28db8d34a1f3247b5f5d6e806_2207.json",
+          "sha256": "61a58f4840ca369db18571f04fc43f63560469681ace2e4476273b8a000eff68"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": 20,
+          "min_samples_leaf": 10,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_12"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_42",
+      "method": "optuna_tpe",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.6643645485015583,
+      "audit_cv": 0.6628534271773229,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/294dcd017f58d3a6b8d9f9033f67de82e5161e393b91c1624703f693b1dbdead_1103.json",
+          "sha256": "18c255fadc6ea08a6f640ae4cc1efc3c1635b125388f11d285eb302c834b8dd3"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/294dcd017f58d3a6b8d9f9033f67de82e5161e393b91c1624703f693b1dbdead_2207.json",
+          "sha256": "78820fad389e02834fb127d01622843e9bbaae32e4855cf0bdfd031fdcec3381"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_18"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_42",
+      "method": "rule_based",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.6524252093943929,
+      "audit_cv": 0.6336250956434593,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/a3becd2cc85413b9c56638bc2415d4c316af941ea28094b1522431339fec8386_1103.json",
+          "sha256": "b75ae450e1c844c173047cc841b4c8be57074042a6c59ffc36ffb5bde2958e0d"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/a3becd2cc85413b9c56638bc2415d4c316af941ea28094b1522431339fec8386_2207.json",
+          "sha256": "4936e34c5c8cefc2be4553035a3af125846e0d6df9f7f7dc821ab46827a422e5"
+        }
+      ],
+      "config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1e-09
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_10"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_42",
+      "method": "initial_lr",
+      "seed": 42,
+      "repeat": 1,
+      "search_cv": 0.585106695794952,
+      "audit_cv": 0.5861069498905187,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_1103.json",
+          "sha256": "922b75de69e7a7ccdec615d182a1e32a1ef4b3e559625e366aa5bf0196cc40d5"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_42/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_2207.json",
+          "sha256": "be48c111eb2ae3864e54f8a06eae87cecf0b63469c1d794ebf8ee68719d9eb0e"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_137",
+      "method": "without_feedback",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.7462822146661966,
+      "audit_cv": 0.7203136981260585,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/c153949ac32e6d46973f3df1fd0a16029ea7d7ad6ea65947dca98625c8f301f6_1103.json",
+          "sha256": "37334d66488f33db07b8158e17067a205052fb915c785b17dbb4b793a7c9b42f"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/c153949ac32e6d46973f3df1fd0a16029ea7d7ad6ea65947dca98625c8f301f6_2207.json",
+          "sha256": "ffc82775c0006443ff2c1e5a4bf104e319a7d73bfdf55d9d9062302029122757"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "turn_12"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_137",
+      "method": "with_feedback",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.7513685155047767,
+      "audit_cv": 0.7520296071680479,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/598ace01b2576a0659b39f9646e6e499b66531fa7b429684161bb88e509d5d64_1103.json",
+          "sha256": "5fb2911c3fdd10f9251229ad26736eb51d427ed27e4388cf64857b21c67a0344"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/598ace01b2576a0659b39f9646e6e499b66531fa7b429684161bb88e509d5d64_2207.json",
+          "sha256": "46e03e6a1a871abf14c230fca221ae4089a73f04d995834e1c1406aa6c7c01e7"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 10,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "turn_19"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_137",
+      "method": "with_feedback",
+      "seed": 137,
+      "repeat": 2,
+      "search_cv": 0.7513685155047767,
+      "audit_cv": 0.7520296071680479,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/785cb27ed0c1ef56341541022fe367c9e7dfd3dd452bf97532ffa1eee1faf345_1103.json",
+          "sha256": "716c5c37e941d62051f5e7a81a4cad7abccd62c48af68123ec18c97be526f38d"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/785cb27ed0c1ef56341541022fe367c9e7dfd3dd452bf97532ffa1eee1faf345_2207.json",
+          "sha256": "280698a9c3cfdf6619b23a75a136d8f6acbb380b7821f8e25b5333c7257258ac"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 10,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "turn_09"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_137",
+      "method": "without_feedback",
+      "seed": 137,
+      "repeat": 2,
+      "search_cv": 0.7654373591036125,
+      "audit_cv": 0.7545433634695893,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/712b9a2065b1d9fbd0a28a48c06bbaaafa57892b29a728990febbc9b68e039c9_1103.json",
+          "sha256": "a01dfed5efacecc7c609c731810fd9f7d6d9b788699a6e46517a85bc72ea0b0f"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/712b9a2065b1d9fbd0a28a48c06bbaaafa57892b29a728990febbc9b68e039c9_2207.json",
+          "sha256": "68cb08aa488f3852537b7908dc58e3640db512553341cc2dc4add1fd881bc8d8"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 5,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "turn_22"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_137",
+      "method": "random_search",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.7521889263832413,
+      "audit_cv": 0.7678769166002648,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/0aa306992b89d9f06ba582225fc45374e147d1e7ddd1fd51713c57a6e0f55156_1103.json",
+          "sha256": "3931e3db75e77bedf7eccc506200802ea01fcb4bb3a19ce0f200e37d1421807d"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/0aa306992b89d9f06ba582225fc45374e147d1e7ddd1fd51713c57a6e0f55156_2207.json",
+          "sha256": "a4cb0b9fbbcfbc9a5ce0bd6a74fecc558571b45079b4a51088853e9051f2ac62"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "turn_11"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_137",
+      "method": "optuna_tpe",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.7453474747566663,
+      "audit_cv": 0.7195513581159291,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/5c74b6b507a8832bd8641c0bc9a0477581a45c4a64f3c0988a1697cdef8f60f7_1103.json",
+          "sha256": "9e2b7463b7848b20c7c64cbc3a3ac3e5f14a2e53ea6f31dc234706f5c4a50610"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/5c74b6b507a8832bd8641c0bc9a0477581a45c4a64f3c0988a1697cdef8f60f7_2207.json",
+          "sha256": "9937eddae3da11623d8dff08429e86de96631db2d2e44d8e7fac503060b338fe"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "turn_23"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_137",
+      "method": "rule_based",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.7513685155047767,
+      "audit_cv": 0.7520296071680479,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/598ace01b2576a0659b39f9646e6e499b66531fa7b429684161bb88e509d5d64_1103.json",
+          "sha256": "5fb2911c3fdd10f9251229ad26736eb51d427ed27e4388cf64857b21c67a0344"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/598ace01b2576a0659b39f9646e6e499b66531fa7b429684161bb88e509d5d64_2207.json",
+          "sha256": "46e03e6a1a871abf14c230fca221ae4089a73f04d995834e1c1406aa6c7c01e7"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 10,
+          "min_samples_leaf": 5,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "turn_24"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_137",
+      "method": "initial_lr",
+      "seed": 137,
+      "repeat": 1,
+      "search_cv": 0.7036284891402009,
+      "audit_cv": 0.6918763916500257,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_1103.json",
+          "sha256": "d7ad9f87599f02449e33dc17e7ef7f798fbaad371fbffe7e8694c943b13133a8"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_137/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_2207.json",
+          "sha256": "526305727a158954e891fb64755ad9b8477c8a151f9c6d1fd0864c3679cbbe8c"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_2026",
+      "method": "with_feedback",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6728217719269162,
+      "audit_cv": 0.6731656015252816,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/71281376ed0f266e6ed25fae63ec264ea95a57e8e156df615bdccf0989f863c6_1103.json",
+          "sha256": "71cfd9a261666aa5697fc4f90068901af5fc71a5c541132eefeab33eca0f04b0"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/71281376ed0f266e6ed25fae63ec264ea95a57e8e156df615bdccf0989f863c6_2207.json",
+          "sha256": "29c19d7728f34a99a8cccc6c3d004c095be4e2b90fada86dec2de8bafda36b4b"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 5,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "turn_22"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_2026",
+      "method": "without_feedback",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6630965557597315,
+      "audit_cv": 0.6853709157134964,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/a3becd2cc85413b9c56638bc2415d4c316af941ea28094b1522431339fec8386_1103.json",
+          "sha256": "4a0b391b6c549e9edf145411295b314f477f19f7c73f7acf29a420fd84d2f749"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/a3becd2cc85413b9c56638bc2415d4c316af941ea28094b1522431339fec8386_2207.json",
+          "sha256": "5a6d9b87070a9d38113b5a14f5e5f6d8e0c8222589d83182cf8f2f230f943af4"
+        }
+      ],
+      "config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1e-09
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "turn_08"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_2026",
+      "method": "without_feedback",
+      "seed": 2026,
+      "repeat": 2,
+      "search_cv": 0.6630965557597315,
+      "audit_cv": 0.6853709157134964,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/46f483cc45acd91eb318732af9afede774bb3c07e0d746e13f4132809b931aa9_1103.json",
+          "sha256": "790001d32dabe79707157d1aa58670580ca2409ba450a6d56a6d92f38c30711c"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/46f483cc45acd91eb318732af9afede774bb3c07e0d746e13f4132809b931aa9_2207.json",
+          "sha256": "9a6090c97bdf4fdb4c50f71c3cf351d704d9f23e122d8e31a5d2a72c073566dd"
+        }
+      ],
+      "config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1e-08
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "turn_08"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_2026",
+      "method": "with_feedback",
+      "seed": 2026,
+      "repeat": 2,
+      "search_cv": 0.6630965557597315,
+      "audit_cv": 0.6853709157134964,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/46f483cc45acd91eb318732af9afede774bb3c07e0d746e13f4132809b931aa9_1103.json",
+          "sha256": "790001d32dabe79707157d1aa58670580ca2409ba450a6d56a6d92f38c30711c"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/46f483cc45acd91eb318732af9afede774bb3c07e0d746e13f4132809b931aa9_2207.json",
+          "sha256": "9a6090c97bdf4fdb4c50f71c3cf351d704d9f23e122d8e31a5d2a72c073566dd"
+        }
+      ],
+      "config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1e-08
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "turn_08"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_2026",
+      "method": "random_search",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6630965557597315,
+      "audit_cv": 0.6853709157134964,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/06d318ec350564cf2e9928b2de07006bcd6bb147ac963f5eb7142bb5e82f0f8f_1103.json",
+          "sha256": "d57821fb1501c503ce616709f21f315c6b79571ce558e0bc1444d39578c43f5c"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/06d318ec350564cf2e9928b2de07006bcd6bb147ac963f5eb7142bb5e82f0f8f_2207.json",
+          "sha256": "8ab7702ae14b2ac181c8d2dee735448a8974bc956343489f0289d7a258306404"
+        }
+      ],
+      "config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1.1921575569073917e-08
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "turn_05"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_2026",
+      "method": "optuna_tpe",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6630965557597315,
+      "audit_cv": 0.6853709157134964,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/463ed7cb3bcbcfa09c94d027e9bac49da6ab8b66d08525799a955521b66cb3b0_1103.json",
+          "sha256": "7ad2f31d4e1d2ee045ff42c08387403444a7f5d277b1f8b63a22663f36697f16"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/463ed7cb3bcbcfa09c94d027e9bac49da6ab8b66d08525799a955521b66cb3b0_2207.json",
+          "sha256": "f5478af8bcadf162c792e74a4c6a501d30913220db1fea03a047e821c2d8176c"
+        }
+      ],
+      "config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 6.2351383707137e-10
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "turn_10"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_2026",
+      "method": "rule_based",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6630965557597315,
+      "audit_cv": 0.6853709157134964,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/a3becd2cc85413b9c56638bc2415d4c316af941ea28094b1522431339fec8386_1103.json",
+          "sha256": "4a0b391b6c549e9edf145411295b314f477f19f7c73f7acf29a420fd84d2f749"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/a3becd2cc85413b9c56638bc2415d4c316af941ea28094b1522431339fec8386_2207.json",
+          "sha256": "5a6d9b87070a9d38113b5a14f5e5f6d8e0c8222589d83182cf8f2f230f943af4"
+        }
+      ],
+      "config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1e-09
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "turn_11"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_2026",
+      "method": "initial_lr",
+      "seed": 2026,
+      "repeat": 1,
+      "search_cv": 0.6007940631439407,
+      "audit_cv": 0.583790895374686,
+      "measurements": [
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_1103.json",
+          "sha256": "5084a61d6161f16cd8228d4f37ef7860db86df181f3327bed587893bc0ec1bba"
+        },
+        {
+          "path": "artifacts/quality_study_v1/audit_measurements/openml_1467_seed_2026/0cce57e75469ce64f5549cb289b0c820cfce7df5a9d055ac315663a573817c71_2207.json",
+          "sha256": "13bf47dfc27238e25d9a3e08c3ff591ac28fd6c4921cc852fce1bbcc71c7e0c2"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "initial_lr"
+      }
+    }
+  ],
+  "means": {
+    "initial_lr": 0.5858361372512586,
+    "optuna_tpe": 0.665778622037159,
+    "random_search": 0.6700020552044659,
+    "rule_based": 0.6690467062422375,
+    "with_feedback": 0.6696810142768359,
+    "without_feedback": 0.6720379401795936
+  },
+  "per_dataset": [
+    {
+      "dataset": "haberman",
+      "method": "with_feedback",
+      "mean_audit_cv": 0.6314705687333572
+    },
+    {
+      "dataset": "haberman",
+      "method": "without_feedback",
+      "mean_audit_cv": 0.6363145119029434
+    },
+    {
+      "dataset": "haberman",
+      "method": "random_search",
+      "mean_audit_cv": 0.6425176933436165
+    },
+    {
+      "dataset": "haberman",
+      "method": "optuna_tpe",
+      "mean_audit_cv": 0.6466200139757131
+    },
+    {
+      "dataset": "haberman",
+      "method": "rule_based",
+      "mean_audit_cv": 0.6380986714743557
+    },
+    {
+      "dataset": "haberman",
+      "method": "initial_lr",
+      "mean_audit_cv": 0.5518410265446028
+    },
+    {
+      "dataset": "pc1",
+      "method": "without_feedback",
+      "mean_audit_cv": 0.6831873725028763
+    },
+    {
+      "dataset": "pc1",
+      "method": "with_feedback",
+      "mean_audit_cv": 0.6840951109574394
+    },
+    {
+      "dataset": "pc1",
+      "method": "random_search",
+      "mean_audit_cv": 0.6664429654879286
+    },
+    {
+      "dataset": "pc1",
+      "method": "optuna_tpe",
+      "mean_audit_cv": 0.6614572851335142
+    },
+    {
+      "dataset": "pc1",
+      "method": "rule_based",
+      "mean_audit_cv": 0.6786995744106887
+    },
+    {
+      "dataset": "pc1",
+      "method": "initial_lr",
+      "mean_audit_cv": 0.5850759729040963
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "method": "with_feedback",
+      "mean_audit_cv": 0.6934773631397112
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "method": "without_feedback",
+      "mean_audit_cv": 0.696611936132961
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "method": "random_search",
+      "mean_audit_cv": 0.7010455067818525
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "method": "optuna_tpe",
+      "mean_audit_cv": 0.6892585670022494
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "method": "rule_based",
+      "mean_audit_cv": 0.6903418728416678
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "method": "initial_lr",
+      "mean_audit_cv": 0.6205914123050768
+    }
+  ],
+  "paired_deltas": [
+    {
+      "case_id": "openml_43_seed_42",
+      "repeat": 1,
+      "delta": 0.01090357138157727
+    },
+    {
+      "case_id": "openml_43_seed_42",
+      "repeat": 2,
+      "delta": 0.0023730765119418518
+    },
+    {
+      "case_id": "openml_43_seed_137",
+      "repeat": 1,
+      "delta": 0.0
+    },
+    {
+      "case_id": "openml_43_seed_137",
+      "repeat": 2,
+      "delta": 0.0
+    },
+    {
+      "case_id": "openml_43_seed_2026",
+      "repeat": 1,
+      "delta": -0.00021715403474464878
+    },
+    {
+      "case_id": "openml_43_seed_2026",
+      "repeat": 2,
+      "delta": -0.04212315287629176
+    },
+    {
+      "case_id": "openml_1068_seed_42",
+      "repeat": 1,
+      "delta": 0.006897099489863723
+    },
+    {
+      "case_id": "openml_1068_seed_42",
+      "repeat": 2,
+      "delta": 0.008719268847576345
+    },
+    {
+      "case_id": "openml_1068_seed_137",
+      "repeat": 1,
+      "delta": 0.0
+    },
+    {
+      "case_id": "openml_1068_seed_137",
+      "repeat": 2,
+      "delta": 0.0
+    },
+    {
+      "case_id": "openml_1068_seed_2026",
+      "repeat": 1,
+      "delta": -0.007746069038235492
+    },
+    {
+      "case_id": "openml_1068_seed_2026",
+      "repeat": 2,
+      "delta": -0.002423868571826082
+    },
+    {
+      "case_id": "openml_1467_seed_42",
+      "repeat": 1,
+      "delta": -0.013384926870449121
+    },
+    {
+      "case_id": "openml_1467_seed_42",
+      "repeat": 2,
+      "delta": -0.022419349641283226
+    },
+    {
+      "case_id": "openml_1467_seed_137",
+      "repeat": 1,
+      "delta": 0.0317159090419894
+    },
+    {
+      "case_id": "openml_1467_seed_137",
+      "repeat": 2,
+      "delta": -0.002513756301541381
+    },
+    {
+      "case_id": "openml_1467_seed_2026",
+      "repeat": 1,
+      "delta": -0.0122053141882148
+    },
+    {
+      "case_id": "openml_1467_seed_2026",
+      "repeat": 2,
+      "delta": 0.0
+    }
+  ],
+  "paired_counts": {
+    "wins": 5,
+    "ties": 5,
+    "losses": 8
+  },
+  "audits": [
+    {
+      "session": "openml_43_seed_42/with_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 4,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_42/without_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_42/without_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_42/with_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 3,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_42/random_search/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_42/optuna_tpe/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_42/rule_based/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_137/without_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_137/with_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 5,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_137/with_feedback/repeat_2",
+      "passed": true,
+      "trials": 22,
+      "rejected": 8,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_137/without_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_137/random_search/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_137/optuna_tpe/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_137/rule_based/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_2026/with_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 1,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_2026/without_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_2026/without_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_2026/with_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 2,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_2026/random_search/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_2026/optuna_tpe/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_43_seed_2026/rule_based/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_42/without_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_42/with_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 2,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_42/with_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_42/without_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_42/random_search/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_42/optuna_tpe/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_42/rule_based/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_137/with_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 3,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_137/without_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_137/without_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 1,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_137/with_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 2,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_137/random_search/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_137/optuna_tpe/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_137/rule_based/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_2026/without_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 1,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_2026/with_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 3,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_2026/with_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 5,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_2026/without_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_2026/random_search/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_2026/optuna_tpe/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1068_seed_2026/rule_based/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_42/with_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 1,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_42/without_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_42/without_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_42/with_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 1,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_42/random_search/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_42/optuna_tpe/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_42/rule_based/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_137/without_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_137/with_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 3,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_137/with_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 4,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_137/without_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_137/random_search/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_137/optuna_tpe/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_137/rule_based/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_2026/with_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 5,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_2026/without_feedback/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_2026/without_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_2026/with_feedback/repeat_2",
+      "passed": true,
+      "trials": 24,
+      "rejected": 1,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_2026/random_search/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_2026/optuna_tpe/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    },
+    {
+      "session": "openml_1467_seed_2026/rule_based/repeat_1",
+      "passed": true,
+      "trials": 24,
+      "rejected": 0,
+      "ml_failures": 0
+    }
+  ],
+  "new_usage_usd": 1.85585725,
+  "usage_usd": 2.2282027,
+  "budget_usd": 2.3410505,
+  "retained_unknown_requests": 5,
+  "total_cap_usd": 3.564,
+  "api_responses": 881,
+  "test_access": false,
+  "audit_selection_lock_sha256": "957bdb17c7688275c5d73aecdc1cd083e52315781f80868859328ccc0e42480b"
+}

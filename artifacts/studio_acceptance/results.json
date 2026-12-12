@@ -1,0 +1,245 @@
+[
+  {
+    "id": "23b54f2842574a38a95c70a24080347c",
+    "name": "Breast Cancer Wisconsin.csv",
+    "status": "done",
+    "goal": {
+      "metric": "recall",
+      "secondary": "precision",
+      "minimum": 0.9,
+      "mode": "maximize",
+      "target": null
+    },
+    "positive": "malignant",
+    "group": "maximize__numeric",
+    "cap": 0.036,
+    "winner": "svc_3",
+    "selected": {
+      "cutoff": 0.4,
+      "values": {
+        "macro_f1": 0.952124579454257,
+        "recall": 0.9745098039215686,
+        "precision": 0.910289147245669,
+        "accuracy": 0.9545787545787546
+      },
+      "repeats": [
+        {
+          "macro_f1": 0.9491423810104459,
+          "recall": 0.9764705882352941,
+          "precision": 0.9021739130434783,
+          "accuracy": 0.9516483516483516,
+          "TP": 166,
+          "FP": 18,
+          "FN": 4,
+          "TN": 267
+        },
+        {
+          "macro_f1": 0.9489285714285715,
+          "recall": 0.9647058823529412,
+          "precision": 0.9111111111111111,
+          "accuracy": 0.9516483516483516,
+          "TP": 164,
+          "FP": 16,
+          "FN": 6,
+          "TN": 269
+        },
+        {
+          "macro_f1": 0.9583027859237536,
+          "recall": 0.9823529411764705,
+          "precision": 0.9175824175824175,
+          "accuracy": 0.9604395604395605,
+          "TP": 167,
+          "FP": 15,
+          "FN": 3,
+          "TN": 270
+        }
+      ]
+    },
+    "baseline": {
+      "macro_f1": 0.9731971056632601,
+      "recall": 0.9490196078431371,
+      "precision": 0.9838368720505964,
+      "accuracy": 0.9750915750915751
+    },
+    "test": {
+      "macro_f1": 0.9259740259740259,
+      "recall": 0.9523809523809523,
+      "precision": 0.8695652173913043,
+      "accuracy": 0.9298245614035088,
+      "TP": 40,
+      "FP": 6,
+      "FN": 2,
+      "TN": 66
+    },
+    "test_rows": 114,
+    "usage": 0.0030535,
+    "charged": 0.0030535,
+    "calls": 3,
+    "stop": "Hoàn tất lượt tìm kiếm.",
+    "decisions": [
+      {
+        "after": 8,
+        "purpose": "Chọn cấu hình làm mốc để thử biến thể trong nhóm kế tiếp",
+        "plan": {
+          "choice": "svc_0",
+          "evidence": "svc_0",
+          "reason": "Mục tiêu tối ưu là recall với ngưỡng tối thiểu 0.9; cấu hình svc_0 có recall cao nhất (0.9686) trong các đo lường và macro_f1, precision, accuracy đều ở mức cạnh tranh, phù hợp làm mốc cho các biến thể tiếp theo.",
+          "expectation": "Sử dụng svc_0 làm baseline để so sánh: kiểm tra xem các biến thể có duy trì recall >= 0.9 (và so sánh precision, macro_f1, accuracy so với giá trị hiện tại của svc_0)"
+        },
+        "evidence": {
+          "cutoff": 0.4,
+          "macro_f1": 0.95052315921964,
+          "recall": 0.9686274509803922,
+          "precision": 0.9116316708986395,
+          "accuracy": 0.9531135531135532
+        }
+      },
+      {
+        "after": 16,
+        "purpose": "Chọn cấu hình làm mốc để thử biến thể trong nhóm kế tiếp",
+        "plan": {
+          "choice": "svc_1",
+          "evidence": "svc_1",
+          "reason": "Mục tiêu là tối đa hóa recall với ngưỡng tối thiểu 0.9. Trong các đo lường hiện có, svc_1 có recall cao nhất (0.97255) cùng macro_f1 và precision tốt, phù hợp làm mốc để thử các biến thể tiếp theo.",
+          "expectation": "Dùng svc_1 làm baseline và kiểm tra trên biến thể: đảm bảo recall >= 0.9; so sánh precision, macro_f1 và accuracy so với giá trị của svc_1 (recall=0.97255, precision≈0.9186, macro_f1≈0.9551, accuracy≈0.9575)."
+        },
+        "evidence": {
+          "cutoff": 0.4,
+          "macro_f1": 0.9551182737872773,
+          "recall": 0.9725490196078431,
+          "precision": 0.9185528163056252,
+          "accuracy": 0.9575091575091575
+        }
+      },
+      {
+        "after": 24,
+        "purpose": "Chọn ngưỡng phân loại cho cấu hình đã chọn",
+        "plan": {
+          "choice": "0.4",
+          "evidence": "0.4",
+          "reason": "Ngưỡng 0.4 có recall = 0.9745098039215686 (> 0.9) đồng thời precision = 0.910289147245669 và macro_f1 = 0.952124579454257, thỏa điều kiện tối thiểu về recall và phù hợp với mục tiêu tối đa hóa recall trong khi giữ precision ở mức chấp nhận được.",
+          "expectation": "Kiểm tra trên cấu hình với ngưỡng 0.4: xác nhận recall >= 0.9 (kỳ vọng ~0.9745); so sánh precision, macro_f1 và accuracy với baseline trước đó (precision ~0.9103, macro_f1 ~0.9521, accuracy ~0.9546). Nếu recall duy trì >=0.9, chấp nhận ngưỡng; nếu precision giảm đáng kể so với baseline, đánh giá thêm trade-off."
+        },
+        "evidence": {
+          "macro_f1": 0.952124579454257,
+          "recall": 0.9745098039215686,
+          "precision": 0.910289147245669,
+          "accuracy": 0.9545787545787546
+        }
+      }
+    ],
+    "trial_count": 24,
+    "state_sha256": "0b1957000220f38573c5312fab7c0623f3e970a12b489a1fe1334696782aa263",
+    "usage_receipts": [
+      {
+        "status": "response",
+        "response_id": "chatcmpl-EreOfv2p898VhftPrxwDeXCANqyeb",
+        "prompt_tokens": 813,
+        "completion_tokens": 407,
+        "cost_usd": 0.00101725,
+        "upper_cost_usd": 0.00101725,
+        "budget_anomaly": false
+      },
+      {
+        "status": "response",
+        "response_id": "chatcmpl-EreOm9YVjRfb7tJy94oeS6nzZSRrs",
+        "prompt_tokens": 1574,
+        "completion_tokens": 361,
+        "cost_usd": 0.0011155,
+        "upper_cost_usd": 0.0011155,
+        "budget_anomaly": false
+      },
+      {
+        "status": "response",
+        "response_id": "chatcmpl-EreOzWPXi6DG8pQrYOg9OkMcFoVoF",
+        "prompt_tokens": 411,
+        "completion_tokens": 409,
+        "cost_usd": 0.00092075,
+        "upper_cost_usd": 0.00092075,
+        "budget_anomaly": false
+      }
+    ]
+  },
+  {
+    "id": "7a1d3efef6b64b5dacb56999da9ede62",
+    "name": "ml-studio-upload.csv",
+    "status": "done",
+    "goal": {
+      "metric": "accuracy",
+      "secondary": null,
+      "minimum": null,
+      "mode": "target",
+      "target": 0.8
+    },
+    "positive": "1",
+    "group": "target_lower_gap__numeric",
+    "cap": 0.011,
+    "winner": "initial_lr",
+    "selected": {
+      "cutoff": 0.5,
+      "values": {
+        "macro_f1": 0.9731971056632601,
+        "recall": 0.9906432748538011,
+        "precision": 0.9702395089205392,
+        "accuracy": 0.9750915750915751
+      },
+      "repeats": [
+        {
+          "macro_f1": 0.9738845493584627,
+          "recall": 0.9964912280701754,
+          "precision": 0.9659863945578231,
+          "accuracy": 0.9758241758241758,
+          "TP": 284,
+          "FP": 10,
+          "FN": 1,
+          "TN": 160
+        },
+        {
+          "macro_f1": 0.9740168721609345,
+          "recall": 0.9894736842105263,
+          "precision": 0.9724137931034482,
+          "accuracy": 0.9758241758241758,
+          "TP": 282,
+          "FP": 8,
+          "FN": 3,
+          "TN": 162
+        },
+        {
+          "macro_f1": 0.9716898954703832,
+          "recall": 0.9859649122807017,
+          "precision": 0.972318339100346,
+          "accuracy": 0.9736263736263736,
+          "TP": 281,
+          "FP": 8,
+          "FN": 4,
+          "TN": 162
+        }
+      ]
+    },
+    "baseline": {
+      "macro_f1": 0.9731971056632601,
+      "recall": 0.9906432748538011,
+      "precision": 0.9702395089205392,
+      "accuracy": 0.9750915750915751
+    },
+    "test": {
+      "macro_f1": 1.0,
+      "recall": 1.0,
+      "precision": 1.0,
+      "accuracy": 1.0,
+      "TP": 72,
+      "FP": 0,
+      "FN": 0,
+      "TN": 42
+    },
+    "test_rows": 114,
+    "usage": 0.0,
+    "charged": 0.0,
+    "calls": 0,
+    "stop": "Đạt mục tiêu và các điều kiện trên CV.",
+    "decisions": [],
+    "trial_count": 1,
+    "state_sha256": "eb9bca0794d50de75198d2f0526500d3e63c7e985c52f4edd7f371fbaab5262b",
+    "usage_receipts": []
+  }
+]

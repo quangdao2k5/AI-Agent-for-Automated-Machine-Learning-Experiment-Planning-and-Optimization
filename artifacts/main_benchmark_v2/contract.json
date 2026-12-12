@@ -1,0 +1,2032 @@
+{
+  "analysis_sha256": "120b5a1d40b587df8c14ac13154e86dffe8870e1f8514daabb569fcf49ce85ed",
+  "policy_sha256": "e4bf393a98657f68071fd560c386d6bbfed3e84e1df3f12b13773f155b96506b",
+  "selection_rule": "CV incumbent of admissible contiguous prefix. Test cannot influence selection or continuation.",
+  "selections": [
+    {
+      "case_id": "case_1063_42_maximize",
+      "method": "random_search",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 58.759709171850275
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": null,
+        "dataset": "openml_1063",
+        "seed": 42,
+        "experiment_id": "008cdb8db345"
+      },
+      "best_cv": 0.7297286473977277,
+      "retained_result_ids": [
+        "1063_42_baseline",
+        "7be47993f421",
+        "c826737e4516",
+        "10d4fd14e5ec",
+        "1ddf9b23a8c7",
+        "8f8a1776ca23",
+        "6de170167824",
+        "d79c1e535f3f",
+        "f9e587ede403",
+        "2253c7f9789c",
+        "b9e78a46715c",
+        "27a3d1258e09",
+        "01257c15fff7",
+        "8a387f2c1405",
+        "a9fef7becd65",
+        "4d9e63c26b17",
+        "44ef62745721",
+        "22975cde463c",
+        "3718c0a278b6",
+        "008cdb8db345",
+        "d878219ad0fb",
+        "cebe6fb02a9f",
+        "ccb0c7da8b38",
+        "28631f6b2d62"
+      ]
+    },
+    {
+      "case_id": "case_1063_42_maximize",
+      "method": "optuna_tpe",
+      "selected_config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 2.172424692587564e-09
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1063",
+        "seed": 42,
+        "experiment_id": "968d687a07bc"
+      },
+      "best_cv": 0.743998202623895,
+      "retained_result_ids": [
+        "1063_42_baseline",
+        "c2059573f237",
+        "3fc9e812cd0f",
+        "2101019eed92",
+        "d0239f9a9874",
+        "9131b0b5f0fe",
+        "cf282e8d0c2c",
+        "1a035cb9844b",
+        "42ec4fa683c7",
+        "3a3045981707",
+        "8fb13cdceb28",
+        "968d687a07bc",
+        "053c29dba115",
+        "ea7446ee1c78",
+        "56cb73d7f488",
+        "bb9ab18b6696",
+        "c56606558b5d",
+        "bdac1208bd86",
+        "ac3e9d0bc0b6",
+        "2b3356b2346b",
+        "538aaafcc3d9",
+        "2aeba94c6b3d",
+        "db100cb2b573",
+        "fbf510e1d58e"
+      ]
+    },
+    {
+      "case_id": "case_1063_42_maximize",
+      "method": "rule_based",
+      "selected_config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1e-09
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1063",
+        "seed": 42,
+        "experiment_id": "57659d4d61b1"
+      },
+      "best_cv": 0.7384428132057798,
+      "retained_result_ids": [
+        "1063_42_baseline",
+        "fd4dcdce547a",
+        "770b2e5d8335",
+        "0fd60bae5159",
+        "9a5c832b15bc",
+        "7fad578f8319",
+        "6d839f76caee",
+        "1b40a944d942",
+        "86e9328f6683",
+        "ab4b08d0dbe6",
+        "1a1e2afe6009",
+        "daf96d9a999c",
+        "0e1b50cd6a82",
+        "9d7bdb3e5bdf",
+        "57659d4d61b1",
+        "6b4873babd11",
+        "c805e673bed0",
+        "b73864e6c9c9",
+        "b3777a6eccfc",
+        "9b2dcc1b9fa7",
+        "d276a2c1c6e4",
+        "ac3fc6f55781",
+        "4aee5efca75b",
+        "44091370305f"
+      ]
+    },
+    {
+      "case_id": "case_1063_42_maximize",
+      "method": "llm_agent",
+      "selected_config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1e-09
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1063",
+        "seed": 42,
+        "experiment_id": "6b23ce3bce96"
+      },
+      "best_cv": 0.743998202623895,
+      "retained_result_ids": [
+        "1063_42_baseline",
+        "ba41df5af079",
+        "dad08e58069c",
+        "5b6765950246",
+        "99959cb67f63",
+        "72f8683988df",
+        "e64d9cbae43d",
+        "330fd9a8241f",
+        "18bed7cda318",
+        "321ea0e53b5d",
+        "b6d06c10b4ff",
+        "ea42bf3bd819",
+        "a27485be99e7",
+        "221805e771b1",
+        "15d041b7ca48",
+        "1860487cc486",
+        "2f4e92307f57",
+        "5178ad4106c9",
+        "b3b102847827",
+        "6b23ce3bce96",
+        "f7d825f142e6"
+      ]
+    },
+    {
+      "case_id": "case_1063_42_maximize",
+      "method": "llm_no_feedback",
+      "selected_config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1e-09
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1063",
+        "seed": 42,
+        "experiment_id": "ce8234822aed"
+      },
+      "best_cv": 0.7384428132057798,
+      "retained_result_ids": [
+        "1063_42_baseline",
+        "306d0085be12",
+        "5d7a4abceda5",
+        "e3093d778b61",
+        "cf68af4b46ec",
+        "56a93d67801f",
+        "38540ea4f6e3",
+        "0d836cfcb4a4",
+        "fbb2c75c6659",
+        "7065d02f51f5",
+        "ce8234822aed",
+        "0d6ccf3de316",
+        "f400389ba22d",
+        "fe7bdbed4e94",
+        "df9193c4f08c",
+        "2b428a3254d9",
+        "6a59f9b9ac9f",
+        "7d9658f89ff2",
+        "2057e40483ae",
+        "bf92adda15fa",
+        "fc4e30b407cd",
+        "738c6b2ad3c5",
+        "a2d2ea7f984e",
+        "7d5190339442"
+      ]
+    },
+    {
+      "case_id": "case_1063_137_maximize",
+      "method": "random_search",
+      "selected_config": {
+        "model_id": "knn",
+        "hyperparameters": {
+          "n_neighbors": 11,
+          "weights": "distance",
+          "p": 2
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": null,
+        "dataset": "openml_1063",
+        "seed": 137,
+        "experiment_id": "4c3102bf01bc"
+      },
+      "best_cv": 0.7669068173964577,
+      "retained_result_ids": [
+        "1063_137_baseline",
+        "909e2bde7eef",
+        "78c39a1e338e",
+        "bd6efcc7d381",
+        "fd98c63340b9",
+        "7492c8d0745f",
+        "0193b2b551a1",
+        "910309379e56",
+        "c4367debb350",
+        "6c1ab41829e2",
+        "b425a5d0614a",
+        "2c56ee86caff",
+        "6b957b431c75",
+        "7daacfb88abe",
+        "08f904e5c54b",
+        "0b79ecb8f4b5",
+        "02def589505e",
+        "88038a51557c",
+        "4e7373c69248",
+        "ec6b4f8ac920",
+        "3e458b0559bc",
+        "dfcf1e7d4ee2",
+        "6e0c34240d2c",
+        "4c3102bf01bc"
+      ]
+    },
+    {
+      "case_id": "case_1063_137_maximize",
+      "method": "optuna_tpe",
+      "selected_config": {
+        "model_id": "knn",
+        "hyperparameters": {
+          "n_neighbors": 11,
+          "weights": "uniform",
+          "p": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1063",
+        "seed": 137,
+        "experiment_id": "5e3403adf8c8"
+      },
+      "best_cv": 0.7461866371127517,
+      "retained_result_ids": [
+        "1063_137_baseline",
+        "385d8bac5d01",
+        "aa6031d3214f",
+        "89f6613ab359",
+        "5ca3df82df2d",
+        "388e9dd5a8ea",
+        "bcbe0c435604",
+        "861292d1034e",
+        "136fcb015929",
+        "cff338f10526",
+        "fdf7f24db1a5",
+        "6ff4b9209d6e",
+        "2e43947ea20c",
+        "e9486c93fa33",
+        "f99681458e8d",
+        "5e3403adf8c8",
+        "40b1d426db03",
+        "27574da52367",
+        "83b4db9e6380",
+        "a46ba26fc0e6",
+        "ee8b621ba082",
+        "188d43f75104",
+        "76340955d2ca",
+        "17b85fb7c574"
+      ]
+    },
+    {
+      "case_id": "case_1063_137_maximize",
+      "method": "rule_based",
+      "selected_config": {
+        "model_id": "knn",
+        "hyperparameters": {
+          "n_neighbors": 5,
+          "weights": "uniform",
+          "p": 2
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1063",
+        "seed": 137,
+        "experiment_id": "1e51317f089c"
+      },
+      "best_cv": 0.7422326852656376,
+      "retained_result_ids": [
+        "1063_137_baseline",
+        "509a7b608ddf",
+        "2108ee7eafd4",
+        "fbade322d1ea",
+        "0fcd5b001128",
+        "5ecc39e45caa",
+        "52878cfd4820",
+        "1e51317f089c",
+        "453c644cce2b",
+        "df25e7e84224",
+        "435d8b40d10f",
+        "2690ef0c87ec",
+        "1e13d8cf0300",
+        "d2a8b459364b",
+        "bfcaa39edf7c",
+        "131560c5973d",
+        "778f7e3bf07b",
+        "acedef77f282",
+        "72e602705867",
+        "61bca990eec7",
+        "142fd0c9dc5e",
+        "c1dca481f3bb",
+        "b35642ab4a8f",
+        "3bccba423d2d"
+      ]
+    },
+    {
+      "case_id": "case_1063_137_maximize",
+      "method": "llm_agent",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.001
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1063",
+        "seed": 137,
+        "experiment_id": "4fb6e093c62f"
+      },
+      "best_cv": 0.7693377682472834,
+      "retained_result_ids": [
+        "1063_137_baseline",
+        "8f58e3057c84",
+        "eb65ff0d1aa7",
+        "76061299015d",
+        "668586b4ad97",
+        "330dfa118425",
+        "4fb6e093c62f",
+        "8a87faf86997",
+        "8728259a5f3f",
+        "46d254c44dce",
+        "bd40bdaa8a9d",
+        "fa29baacecfe",
+        "49385ea984fc",
+        "04d28ee36bca",
+        "4ce9bd345744",
+        "4eb7fe934d17",
+        "f05f5f705858",
+        "0b04ddbc12e4",
+        "50b1654b465f",
+        "310996d77afa"
+      ]
+    },
+    {
+      "case_id": "case_1063_137_maximize",
+      "method": "llm_no_feedback",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1063",
+        "seed": 137,
+        "experiment_id": "b2d0d6e14263"
+      },
+      "best_cv": 0.7341998758808984,
+      "retained_result_ids": [
+        "1063_137_baseline",
+        "47901ab9cef3",
+        "b2d0d6e14263"
+      ]
+    },
+    {
+      "case_id": "case_1063_2026_maximize",
+      "method": "random_search",
+      "selected_config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.010320555904417047,
+          "max_iter": 100,
+          "max_leaf_nodes": 63,
+          "l2_regularization": 10
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1063",
+        "seed": 2026,
+        "experiment_id": "10a9d3a7ff37"
+      },
+      "best_cv": 0.7410266738683401,
+      "retained_result_ids": [
+        "1063_2026_baseline",
+        "022804a8717f",
+        "0879272cc692",
+        "cad995c05831",
+        "518a1d8394c8",
+        "590de7bd28f6",
+        "6ea609a74347",
+        "0a229694252d",
+        "4441803d0c57",
+        "907452cef624",
+        "921814bcc0a8",
+        "19b4355f74b5",
+        "e87af8c49d97",
+        "0b3cbbe035fe",
+        "10a9d3a7ff37",
+        "32a209798d40",
+        "c13b82561798",
+        "c37a81815a87",
+        "8aa8eab62d02",
+        "03ca72c868f6",
+        "c7df506d7e50",
+        "60fab2ba8f4a",
+        "c53c76ebe413",
+        "dbb4336ee754"
+      ]
+    },
+    {
+      "case_id": "case_1063_2026_maximize",
+      "method": "optuna_tpe",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.0015136987119207313
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1063",
+        "seed": 2026,
+        "experiment_id": "47ebb5d6d39d"
+      },
+      "best_cv": 0.7528522684628882,
+      "retained_result_ids": [
+        "1063_2026_baseline",
+        "1fd9ec7f5888",
+        "021467f0840c",
+        "ddf5452b1bd2",
+        "1bb03cba3a9e",
+        "d57e222a273c",
+        "781c8ed416b6",
+        "4e414159fc7b",
+        "3ed1d6e0b6c8",
+        "e4b9c1093ac8",
+        "85f1800bbd6d",
+        "8d4e5ddb2911",
+        "9335a8f731cd",
+        "30075d91e465",
+        "cf2da3cb2d37",
+        "137d5f99aede",
+        "47ebb5d6d39d",
+        "1b6b711cf497",
+        "0be185490e5d",
+        "71c2962b5d93",
+        "60039a8e2a6e",
+        "11b738e6fab5",
+        "2aaf21d6b00d",
+        "e6d82e7b8914"
+      ]
+    },
+    {
+      "case_id": "case_1063_2026_maximize",
+      "method": "rule_based",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1063",
+        "seed": 2026,
+        "experiment_id": "ec570a888794"
+      },
+      "best_cv": 0.7351655115738378,
+      "retained_result_ids": [
+        "1063_2026_baseline",
+        "ec570a888794",
+        "26619ab94d19",
+        "b5d2ee54a2e2",
+        "92960230c769",
+        "43092b847388",
+        "3ccae5049c00",
+        "19b337284465",
+        "6a9ed3e1b532",
+        "dd573f80f5f0",
+        "ac219516ebf3",
+        "319c2362ac8e",
+        "0b66ca9dfe88",
+        "ef7635ab2fe7",
+        "a4ee1e25412d",
+        "6e127ac663c3",
+        "fdbc24ac2892",
+        "9493fd3c3888",
+        "1bb92da04867",
+        "c2e95456d7c4",
+        "f08754404c0a",
+        "3d00e6021e63",
+        "0a19cc299a97",
+        "f2159abead07"
+      ]
+    },
+    {
+      "case_id": "case_1063_2026_maximize",
+      "method": "llm_agent",
+      "selected_config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 1.0,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1063",
+        "seed": 2026,
+        "experiment_id": "5488a6f4268b"
+      },
+      "best_cv": 0.7625587966999484,
+      "retained_result_ids": [
+        "1063_2026_baseline",
+        "5c46ac64f9fb",
+        "4f971add8fd6",
+        "0ac7b65481a5",
+        "f705deedab54",
+        "e9db1983f669",
+        "9f2e4bb83d94",
+        "8c7681e2527b",
+        "5c5b5b718dda",
+        "7bc95b047ed0",
+        "99c11393ab80",
+        "5488a6f4268b",
+        "bb944a88e87d",
+        "3c07f21abac1",
+        "5b6a86c80546",
+        "ffe35178ec64",
+        "bcfbfe911b15",
+        "07949cfb5ba0",
+        "f3a5f62bb63c",
+        "4ecdccd78adf",
+        "79a454c293fc"
+      ]
+    },
+    {
+      "case_id": "case_1063_2026_maximize",
+      "method": "llm_no_feedback",
+      "selected_config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 1.0,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1063",
+        "seed": 2026,
+        "experiment_id": "c78fb67ca26c"
+      },
+      "best_cv": 0.7625587966999484,
+      "retained_result_ids": [
+        "1063_2026_baseline",
+        "622d4be549e4",
+        "cd06bb6cb504",
+        "f0d3a2b44150",
+        "7c0d2e9374e9",
+        "93e4141eb353",
+        "c75d297aad77",
+        "1df622d0418b",
+        "ba60ffe49243",
+        "83177f93b195",
+        "346093282a87",
+        "3df3f987b15d",
+        "04f47820a67e",
+        "89d81f557ca1",
+        "8a28d4f22cd1",
+        "fb53fb6a7d82",
+        "1cc9aa362063",
+        "c78fb67ca26c",
+        "913d6138bea5",
+        "2d8036ccab12",
+        "08d9538c16a7",
+        "30eb9db9fe87",
+        "eec2709a53f3",
+        "6ccf86a484d5"
+      ]
+    },
+    {
+      "case_id": "case_1464_42_maximize",
+      "method": "random_search",
+      "selected_config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.13655686073624884,
+          "max_iter": 200,
+          "max_leaf_nodes": 7,
+          "l2_regularization": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 42,
+        "experiment_id": "1c5786e65ece"
+      },
+      "best_cv": 0.6568947828132792,
+      "retained_result_ids": [
+        "1464_42_baseline",
+        "a39b0f6ce8ba",
+        "e2dbfa3f2014",
+        "b40ef0ebdace",
+        "eac7fc32f790",
+        "dc6f3507c42b",
+        "236c77d216ae",
+        "e8bbebe185e2",
+        "b86baa06954f",
+        "910c4b1f7917",
+        "a6d32bc986cd",
+        "4afea9fdd436",
+        "76af138d2473",
+        "659579d37fde",
+        "592004b02831",
+        "928ca5a2523b",
+        "385435c9af95",
+        "df01907f0eae",
+        "1c5786e65ece",
+        "2e40afcfc6c4",
+        "476fdb0b7194",
+        "0fd65bbb4d14",
+        "f910ab85501d",
+        "ee14ea5c48d4"
+      ]
+    },
+    {
+      "case_id": "case_1464_42_maximize",
+      "method": "optuna_tpe",
+      "selected_config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 76.01915114934303,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 42,
+        "experiment_id": "fafc9068006e"
+      },
+      "best_cv": 0.6636649523423597,
+      "retained_result_ids": [
+        "1464_42_baseline",
+        "75ee90338756",
+        "d3d2b2902dbe",
+        "60567a08f902",
+        "163080517015",
+        "8fc8a53d2514",
+        "a9022095b1fb",
+        "0b9e56cd13c1",
+        "9058872c5772",
+        "f347f5a563a6",
+        "403e343abbe2",
+        "01f4415175c0",
+        "82f5f37dbcef",
+        "79935aa2154e",
+        "2a08df30bbe2",
+        "fafc9068006e",
+        "2b1485c4c40a",
+        "3b4df44555e2",
+        "57bd3d2ccc1e",
+        "f7d8e08de577",
+        "fddfb6f61964",
+        "d8a46e253b91",
+        "5b923c96a643",
+        "6d9db4c263be"
+      ]
+    },
+    {
+      "case_id": "case_1464_42_maximize",
+      "method": "rule_based",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 10,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 42,
+        "experiment_id": "4c358d9644fe"
+      },
+      "best_cv": 0.6870036912798811,
+      "retained_result_ids": [
+        "1464_42_baseline",
+        "d3a5b82a6d9d",
+        "426ffb26111e",
+        "335d71b0355f",
+        "f76d2b64b2b0",
+        "2492448e50d3",
+        "d757eb263ba4",
+        "de5f1c2b1517",
+        "7286cebe92f9",
+        "736adccad3fd",
+        "ccec8bb11398",
+        "f7e942eda6b4",
+        "38f7ba97352e",
+        "62141d419639",
+        "6f59aca3db9a",
+        "1c963c70eaa7",
+        "0a366ad163c1",
+        "ba09b3331a54",
+        "1e4c6dbd0cfb",
+        "5b049c7f35ce",
+        "4c358d9644fe",
+        "fee4c25aad68",
+        "131c5af2b064",
+        "0117e175207e"
+      ]
+    },
+    {
+      "case_id": "case_1464_42_maximize",
+      "method": "llm_agent",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 5,
+          "min_samples_leaf": 10,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 42,
+        "experiment_id": "ee426145fca0"
+      },
+      "best_cv": 0.6926845889449206,
+      "retained_result_ids": [
+        "1464_42_baseline",
+        "934232c83422",
+        "4d659a26f179",
+        "af69467e8618",
+        "811bd062cfb2",
+        "c050886d8eaa",
+        "28346444f86e",
+        "230d690090e9",
+        "8bca9cccd40c",
+        "e9c7733d8fd0",
+        "8804a55fe2e3",
+        "d4c4146e14ec",
+        "aadf4e3d100a",
+        "2b257400da05",
+        "a80f6716185b",
+        "ee426145fca0",
+        "63ad219097de",
+        "aba43b002e0d",
+        "0dd567acbe12",
+        "80ddc0b0eaff",
+        "81ec3e6a122f"
+      ]
+    },
+    {
+      "case_id": "case_1464_42_maximize",
+      "method": "llm_no_feedback",
+      "selected_config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 42,
+        "experiment_id": "ebe09469a1f8"
+      },
+      "best_cv": 0.6857279763577946,
+      "retained_result_ids": [
+        "1464_42_baseline",
+        "82f429667f66",
+        "e2fb95ec2851",
+        "d154d599b51e",
+        "eb3df5e476cf",
+        "96087acc820c",
+        "eef026a0af81",
+        "6c6a8b3776d4",
+        "9aa5e4e087eb",
+        "ebe09469a1f8",
+        "d1958b3a2fa7",
+        "375e8f950627",
+        "9448c4da6c6f",
+        "fec2bc6a5e20",
+        "ec442529d52a",
+        "c70a16d82617",
+        "1a1b8cbbe65f",
+        "1250648ca41d",
+        "f145e34a6f21",
+        "9d5a6eb47b71",
+        "b2db1cc59197",
+        "b99e840ef080",
+        "0be95c69d479",
+        "711afaf723b8"
+      ]
+    },
+    {
+      "case_id": "case_1464_137_maximize",
+      "method": "random_search",
+      "selected_config": {
+        "model_id": "knn",
+        "hyperparameters": {
+          "n_neighbors": 11,
+          "weights": "distance",
+          "p": 2
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 137,
+        "experiment_id": "a7ccfd345cad"
+      },
+      "best_cv": 0.6811012337409977,
+      "retained_result_ids": [
+        "1464_137_baseline",
+        "871ce0065ef2",
+        "f62e4b1d67e1",
+        "826f7c785c8b",
+        "6b55200db956",
+        "813ca440163b",
+        "9cfc23618340",
+        "3934a302b7a5",
+        "2b400589197a",
+        "0efd6c4757e8",
+        "906706afbc28",
+        "578d2e927241",
+        "16255aa4ddb1",
+        "a3594e5d0a31",
+        "8a93a880df40",
+        "4501a31abe5f",
+        "2d464bded0bc",
+        "66d2ab3483f1",
+        "1bba138eee33",
+        "b75e3dcb5440",
+        "5c95974590fe",
+        "a8ec82ad79e6",
+        "4fd782a9b0cf",
+        "a7ccfd345cad"
+      ]
+    },
+    {
+      "case_id": "case_1464_137_maximize",
+      "method": "optuna_tpe",
+      "selected_config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": null,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 137,
+        "experiment_id": "79fd8cb45d7f"
+      },
+      "best_cv": 0.69131514932773,
+      "retained_result_ids": [
+        "1464_137_baseline",
+        "de624f38f1b3",
+        "4ffa0357e6d7",
+        "1527171323d9",
+        "21792d786038",
+        "2a98ad47a8a9",
+        "c36e26532553",
+        "40a586863151",
+        "fa27f8486d83",
+        "9d58aef23c9f",
+        "2a8ea230f189",
+        "d47ce7c65e13",
+        "acb21ab896ed",
+        "79fd8cb45d7f",
+        "e8b9b95e8397",
+        "c2dde3832fa9",
+        "f00da7dbdce9",
+        "4985b7036758",
+        "85f047f155e8",
+        "c01473c88372",
+        "076a44c2a0e0",
+        "4b3c5a704441",
+        "ff520157bd07",
+        "fa9cc7ae684b"
+      ]
+    },
+    {
+      "case_id": "case_1464_137_maximize",
+      "method": "rule_based",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 137,
+        "experiment_id": "b58f01f2b37c"
+      },
+      "best_cv": 0.6908124688344488,
+      "retained_result_ids": [
+        "1464_137_baseline",
+        "6b216971bcc6",
+        "c71208804099",
+        "7fb9befddf53",
+        "20da4470fa80",
+        "e704431ec845",
+        "b58f01f2b37c",
+        "a4ff17eec9e7",
+        "1c040ca5ce55",
+        "234afcff2a8a",
+        "33503019fa00",
+        "37968c0cc424",
+        "bea2ded30f15",
+        "d23b80fde66c",
+        "da2f2c1d5fbe",
+        "72d35db8563a",
+        "2492240c8baa",
+        "e96874fb69db",
+        "83812dc355ca",
+        "4eba3d1e38a2",
+        "7a62b5a6c659",
+        "33c558e69401",
+        "838354386e04",
+        "d3a8e8ab25fb"
+      ]
+    },
+    {
+      "case_id": "case_1464_137_maximize",
+      "method": "llm_agent",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 137,
+        "experiment_id": "04dec20c70c9"
+      },
+      "best_cv": 0.6777440377231868,
+      "retained_result_ids": [
+        "1464_137_baseline",
+        "99ae09b2c334",
+        "a62c0d2d3f81",
+        "1bb92cfb1fdc",
+        "e72bfcc5810e",
+        "bb8081630a7e",
+        "edb980f9f46e",
+        "202e35833a94",
+        "cfd77c75f20b",
+        "489a3f3a991d",
+        "d86056b3d19e",
+        "6b8884ff441a",
+        "7e29694cb44e",
+        "7528c659b5c4",
+        "569a3df37bb2",
+        "dcb8237944fc",
+        "95f3b22d83f4",
+        "0fac3b0aae1f",
+        "04dec20c70c9",
+        "d5849f018b68",
+        "948d68d6ace7"
+      ]
+    },
+    {
+      "case_id": "case_1464_137_maximize",
+      "method": "llm_no_feedback",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": null,
+          "min_samples_leaf": 5,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 137,
+        "experiment_id": "23e15272168b"
+      },
+      "best_cv": 0.7035383494513706,
+      "retained_result_ids": [
+        "1464_137_baseline",
+        "38041a35c90e",
+        "f73458f8a66b",
+        "6a014cacf4fb",
+        "e9c87e3a90eb",
+        "1ef6f67f2473",
+        "a4acc2a94165",
+        "849ed519bdb1",
+        "f71b14507014",
+        "a7187ef08e49",
+        "b262916e2ee8",
+        "b67c0941cf1b",
+        "3612c6d99c91",
+        "4f95c04e236a",
+        "6513057e81d0",
+        "95028107e391",
+        "e04cf3e9a0e0",
+        "4439adb41d25",
+        "a3e1a104d604",
+        "d4d9f4301a47",
+        "23e15272168b",
+        "ed6ae49d2ce4",
+        "4d8d70e10024",
+        "2e41e6e38f73"
+      ]
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "random_search",
+      "selected_config": {
+        "model_id": "decision_tree",
+        "hyperparameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 10
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 2026,
+        "experiment_id": "08c2cbf66b1a"
+      },
+      "best_cv": 0.6607225171733413,
+      "retained_result_ids": [
+        "1464_2026_baseline",
+        "d988a5c2d566",
+        "18f855c6b2e7",
+        "3a9e64314f14",
+        "98512bf9de33",
+        "2e00846de91f",
+        "6a1efe3b8a67",
+        "aa4f5915c6ec",
+        "918d6160fa0f",
+        "b3a7a9cd8338",
+        "062e427db4f1",
+        "6436cda7da4a",
+        "e09bf98ba2a9",
+        "7932745b7583",
+        "3a84e51b549f",
+        "f4246150bd60",
+        "ba9a91c777de",
+        "f23d9e92c98a",
+        "08c2cbf66b1a",
+        "cd5780c5570c",
+        "b38d574e046e",
+        "4990638cfd17",
+        "2666dc7cda15",
+        "d5524ffd9557"
+      ]
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "optuna_tpe",
+      "selected_config": {
+        "model_id": "decision_tree",
+        "hyperparameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 10
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 2026,
+        "experiment_id": "378e6af7e42c"
+      },
+      "best_cv": 0.6607225171733413,
+      "retained_result_ids": [
+        "1464_2026_baseline",
+        "8e940198cb44",
+        "e0db90c3a602",
+        "891e0ee7ffe0",
+        "8130120dcb79",
+        "7626017d60f8",
+        "c32a629ff9d9",
+        "378e6af7e42c",
+        "7390a2b02c78",
+        "4a456011a932",
+        "9ead545ef9f6",
+        "733763f285b4",
+        "db55ebb97e6c",
+        "67bd1ee7bf89",
+        "28cd02820ca1",
+        "3994778a356b",
+        "df01870ef84c",
+        "9ac46a6d340d",
+        "302bc77d6b26",
+        "47a5d5c10fe1",
+        "bde12773cb51",
+        "0aa13f7ad6ad",
+        "38f799f87cd6",
+        "fdec76583645"
+      ]
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "rule_based",
+      "selected_config": {
+        "model_id": "decision_tree",
+        "hyperparameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 10
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 2026,
+        "experiment_id": "4d85ce47e755"
+      },
+      "best_cv": 0.6621837214518572,
+      "retained_result_ids": [
+        "1464_2026_baseline",
+        "6e6a97caf8b0",
+        "7846ad548285",
+        "b02c23bff43c",
+        "239ca087bb3f",
+        "f756a415fba6",
+        "673dae384608",
+        "5a1c44d09d14",
+        "3190f4e3d521",
+        "ec0acb046c4b",
+        "4248a4190d2d",
+        "ae20a44a08f3",
+        "e9d420288a69",
+        "e8200e7f868e",
+        "e902849afe1e",
+        "ce1fe1fe4c10",
+        "4d85ce47e755",
+        "63bbcfaa8b7a",
+        "c7717e821b42",
+        "1bfe8bf6559e",
+        "964c5cca45d6",
+        "3ad3be291a00",
+        "f85eda29a41e",
+        "ad04ed624dc8"
+      ]
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "llm_agent",
+      "selected_config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 1.0,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 2026,
+        "experiment_id": "e619c49b47eb"
+      },
+      "best_cv": 0.6422586257518842,
+      "retained_result_ids": [
+        "1464_2026_baseline",
+        "dd8482da8eef",
+        "17ade1fec291",
+        "f138e25d0f20",
+        "21461f2d57cd",
+        "9d46dda5b24c",
+        "568fcd8892e9",
+        "010e4870c526",
+        "f6611ebc1714",
+        "6371eb9f0ed5",
+        "44c35ce5ce8d",
+        "2f105bf94123",
+        "54ac6183d2ef",
+        "dd13d8418ee7",
+        "7cce275214f3",
+        "e619c49b47eb",
+        "0047e0da6cfa",
+        "1af5c08ec4b1"
+      ]
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "llm_no_feedback",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 2026,
+        "experiment_id": "1464_2026_baseline"
+      },
+      "best_cv": 0.5256498437698903,
+      "retained_result_ids": [
+        "1464_2026_baseline"
+      ]
+    },
+    {
+      "case_id": "case_1494_42_maximize",
+      "method": "random_search",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 42,
+        "experiment_id": "1494_42_baseline"
+      },
+      "best_cv": 0.8591957332629617,
+      "retained_result_ids": [
+        "1494_42_baseline",
+        "b9d2531dc624",
+        "6470dca24ec4",
+        "be93b48f27b6",
+        "ff52de50dd96",
+        "5193d4629c2b",
+        "17597b778ab4",
+        "253f4756c226",
+        "5679e9bd0aee",
+        "576e0319fc95",
+        "11e23d65df90",
+        "f3cf1ef86091",
+        "2591b8f9866c",
+        "5001c243a10a",
+        "fb57045b5ada",
+        "ff3742173ed2",
+        "082b4f8a8185",
+        "eb4ba41bd5c1",
+        "14b0ea335b02",
+        "fd291147335d",
+        "1cbc0cd6484d",
+        "c472ba9fe262",
+        "2b83381c6fc3",
+        "8ec1e0ab3886"
+      ]
+    },
+    {
+      "case_id": "case_1494_42_maximize",
+      "method": "optuna_tpe",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.5061392177250366
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 42,
+        "experiment_id": "5965359c52a0"
+      },
+      "best_cv": 0.8606550427269001,
+      "retained_result_ids": [
+        "1494_42_baseline",
+        "963508ed9d0a",
+        "3ea8cd259872",
+        "3506cc8f3c70",
+        "122a638579d5",
+        "c83e8886a68d",
+        "a03e010a7948",
+        "67459111bec2",
+        "67d66ea7f5c3",
+        "acc2de8a8352",
+        "ed5360964f6b",
+        "e66570ab64d1",
+        "441a1505a7a0",
+        "7be6258dfdd0",
+        "2751e276f859",
+        "881ae13be67c",
+        "7953fa7a654e",
+        "7cdc02d172cc",
+        "689f2c457f44",
+        "141af9ab8206",
+        "bbf2727662b9",
+        "5965359c52a0",
+        "2fdc194f9e12",
+        "62e2630c0e0f"
+      ]
+    },
+    {
+      "case_id": "case_1494_42_maximize",
+      "method": "rule_based",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 42,
+        "experiment_id": "1494_42_baseline"
+      },
+      "best_cv": 0.8591957332629617,
+      "retained_result_ids": [
+        "1494_42_baseline",
+        "036c79e826ba",
+        "a577b89f997d",
+        "8595ecb7d0b6",
+        "d60ba70fb48c",
+        "41e465ab9016",
+        "eb05c4221356",
+        "031cd62ae711",
+        "7a9f1bc6e847",
+        "d3397e196cbb",
+        "e94ab98b9eaf",
+        "57425f99919e",
+        "f48e69cf1b82",
+        "59dcced8f507",
+        "47633897b9b9",
+        "fe20a7f5b850",
+        "db49f5782e92",
+        "bf6681a12bab",
+        "6f7518744414",
+        "796036f14ec6",
+        "c751d475a418",
+        "717c86b6c4c2",
+        "5f089a74c23c",
+        "8ba2adaa978d"
+      ]
+    },
+    {
+      "case_id": "case_1494_42_maximize",
+      "method": "llm_agent",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.5
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 42,
+        "experiment_id": "358c79fc66b0"
+      },
+      "best_cv": 0.8646837965303228,
+      "retained_result_ids": [
+        "1494_42_baseline",
+        "f83b9dea4696",
+        "6e082fc47935",
+        "82dd6e9431c7",
+        "fa811bd66534",
+        "f5ad124bac0d",
+        "0f34afc71bc6",
+        "5d8e913f269b",
+        "d3ed61096ff5",
+        "4b94e24fd8b2",
+        "fda46d8ac46d",
+        "1387b9427662",
+        "0c3e2e4165fd",
+        "2fb115a76bf7",
+        "9984014ac312",
+        "c7032a3eae80",
+        "a86459367c7a",
+        "c2827decc3ba",
+        "11b9e271ae3d",
+        "37e17e350daf",
+        "b82c36bee5e7",
+        "358c79fc66b0"
+      ]
+    },
+    {
+      "case_id": "case_1494_42_maximize",
+      "method": "llm_no_feedback",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 42,
+        "experiment_id": "1494_42_baseline"
+      },
+      "best_cv": 0.8591957332629617,
+      "retained_result_ids": [
+        "1494_42_baseline",
+        "bbec2ca5d5da",
+        "f39e14b5f9cf",
+        "794d2d8da44c",
+        "880d8b37e1f4",
+        "37b17d423624",
+        "a13c784f03ab",
+        "f706ac3fe318",
+        "a624d5b931a3",
+        "ff602db9a569",
+        "66723d4c8d00",
+        "806c813e4f59",
+        "cf4f7f567f50",
+        "ee7fdb1d1295",
+        "e0912b0cd39e",
+        "034494d8e8e8",
+        "0932a15c10ad",
+        "33e3ece92509",
+        "3da70f940cd3",
+        "94a0a0dad62b",
+        "d3b52b8515e1",
+        "ea31f6d02a51",
+        "215de97741bc",
+        "a889c86c9533"
+      ]
+    },
+    {
+      "case_id": "case_1494_137_maximize",
+      "method": "random_search",
+      "selected_config": {
+        "model_id": "knn",
+        "hyperparameters": {
+          "n_neighbors": 11,
+          "weights": "distance",
+          "p": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 137,
+        "experiment_id": "1d20ebba603b"
+      },
+      "best_cv": 0.8594647611041054,
+      "retained_result_ids": [
+        "1494_137_baseline",
+        "56d87455838c",
+        "e2205a119b60",
+        "9490a18e5b0b",
+        "2932197dc694",
+        "6217ec68ef30",
+        "8d19ed66e326",
+        "ce8a861e75f8",
+        "4da7e39908dc",
+        "566566ab72a4",
+        "1bd2c6c390dc",
+        "5c44e28a4c9a",
+        "c65921e9b463",
+        "34332622b37e",
+        "5a1eb1d68eed",
+        "e860aa3cc97d",
+        "f3426f0bb487",
+        "ede2ed1ccf5e",
+        "007c04f02abe",
+        "fc3ffd97e0f7",
+        "9530bcc889fd",
+        "1d20ebba603b",
+        "b8e28f510561",
+        "63c28fbcf53f"
+      ]
+    },
+    {
+      "case_id": "case_1494_137_maximize",
+      "method": "optuna_tpe",
+      "selected_config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.15224474839741003,
+          "max_iter": 400,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 137,
+        "experiment_id": "ad46ed95d686"
+      },
+      "best_cv": 0.8506541485212367,
+      "retained_result_ids": [
+        "1494_137_baseline",
+        "a54b5e08fb30",
+        "eab2d527bc19",
+        "59dd496c03ed",
+        "06c533412ba8",
+        "37daf3de01cb",
+        "82fd31896fe8",
+        "d6d04f0f3f48",
+        "275bcf7979a8",
+        "a3521a1cd8be",
+        "7c25c361af3a",
+        "9ab7c840f64b",
+        "fa608e0cfd5c",
+        "b10ef7e40823",
+        "7ab182d7ec2e",
+        "bc0a39af5cc2",
+        "77f20de16cda",
+        "1aaf5265664e",
+        "d10fc2b7045c",
+        "17448a426ae9",
+        "7f71930ce07d",
+        "7fb494ca5125",
+        "ad46ed95d686",
+        "e2cf52b6d560"
+      ]
+    },
+    {
+      "case_id": "case_1494_137_maximize",
+      "method": "rule_based",
+      "selected_config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 3.0,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 137,
+        "experiment_id": "05b265f16f29"
+      },
+      "best_cv": 0.8601066713713615,
+      "retained_result_ids": [
+        "1494_137_baseline",
+        "82fa637c52ce",
+        "4cf22040a871",
+        "04c3fa53d8f6",
+        "05b265f16f29",
+        "f88d327f6456",
+        "22cbfb56d123",
+        "834a6a47d0b3",
+        "4813f5f89500",
+        "726d5e9d67a6",
+        "489124809e6e",
+        "c715b410023f",
+        "7488543d1952",
+        "879fee2480d0",
+        "942a909f8bdf",
+        "b558b85cf406",
+        "b2adf45fb61a",
+        "18cc42cde8d9",
+        "51422356e17a",
+        "42e1be30ec37",
+        "534e7ff1bb59",
+        "a4db53737806",
+        "9793f2aa8008",
+        "ccee8ec48398"
+      ]
+    },
+    {
+      "case_id": "case_1494_137_maximize",
+      "method": "llm_agent",
+      "selected_config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.03,
+          "max_iter": 200,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 0.1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 137,
+        "experiment_id": "fc89b6f79d2f"
+      },
+      "best_cv": 0.8585502159530908,
+      "retained_result_ids": [
+        "1494_137_baseline",
+        "aa5d441afd86",
+        "2eaa2c278064",
+        "995f6a2f95ce",
+        "9c366f2c67e6",
+        "5737bf84a57c",
+        "ee49c9cb2b09",
+        "6838ddf2540a",
+        "387871263f72",
+        "cc6a9a3a0b4f",
+        "a701d5888699",
+        "f22850f3283a",
+        "85cf2730565e",
+        "46f6c4008c7d",
+        "1b63e7fafc9c",
+        "bb22637e0884",
+        "823006ddef62",
+        "8dfba0480ab9",
+        "292a4020b271",
+        "0e38ddccf59d",
+        "15b7b08a4680",
+        "fc89b6f79d2f",
+        "bc9bd162bd6f"
+      ]
+    },
+    {
+      "case_id": "case_1494_137_maximize",
+      "method": "llm_no_feedback",
+      "selected_config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.01,
+          "max_iter": 400,
+          "max_leaf_nodes": 63,
+          "l2_regularization": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1494",
+        "seed": 137,
+        "experiment_id": "a95f12e984d6"
+      },
+      "best_cv": 0.8532828329647124,
+      "retained_result_ids": [
+        "1494_137_baseline",
+        "a14393410c39",
+        "e398d6fb674a",
+        "3f9f9e762535",
+        "cfd311fb6bda",
+        "5759c293d5aa",
+        "9a41fd95a802",
+        "07ffadfc0acd",
+        "7188b379d1e3",
+        "f5d1ff2e5f65",
+        "3126c3e8bdeb",
+        "1254d3333d39",
+        "c57897844a63",
+        "a95f12e984d6",
+        "6875159c9681",
+        "4b210a5c8e49",
+        "4a7961b81be3",
+        "1bd988129e92",
+        "0f9ee4dca61d",
+        "630b9d0cf1c3",
+        "a2c88783668a",
+        "10e0f5080cae",
+        "872ed2b6c15f",
+        "7f7f294893c6"
+      ]
+    },
+    {
+      "case_id": "case_1494_2026_maximize",
+      "method": "random_search",
+      "selected_config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1494",
+        "seed": 2026,
+        "experiment_id": "e9becf997e75"
+      },
+      "best_cv": 0.8516812242674286,
+      "retained_result_ids": [
+        "1494_2026_baseline",
+        "e8083be7b0f4",
+        "4d2b26bd0d1e",
+        "d5bd1f9cc85f",
+        "ae4031985ee0",
+        "f33cb6334152",
+        "9b396ef52a39",
+        "161ad7670971",
+        "353d432d7d24",
+        "632a55eb63d4",
+        "dcc000d84810",
+        "19ca0e39050d",
+        "7ee17c578f8a",
+        "dd68ed6771cb",
+        "56ccd7922d17",
+        "16d55f54f10f",
+        "12aec674a2aa",
+        "6becf35d5724",
+        "760638e59348",
+        "f8c72f564df5",
+        "b829bef209ea",
+        "54d5cb7b8547",
+        "e9becf997e75",
+        "91e931d830d3"
+      ]
+    },
+    {
+      "case_id": "case_1494_2026_maximize",
+      "method": "optuna_tpe",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.1996655544102932
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 2026,
+        "experiment_id": "7deee1357049"
+      },
+      "best_cv": 0.8501432468609975,
+      "retained_result_ids": [
+        "1494_2026_baseline",
+        "dd34b0747f77",
+        "3724878cf944",
+        "b2fc549afb7f",
+        "2c0fcbe44d70",
+        "7deee1357049",
+        "53289822818c",
+        "cd4b640c1230",
+        "f942aac762cc",
+        "d03b435c8194",
+        "32865269a0be",
+        "1af71a012960",
+        "11a0b2891e21",
+        "6f0a3996397e",
+        "6e21b802f93d",
+        "c023b3818918",
+        "1dc081ab0694",
+        "96b6ac1b85fb",
+        "5914cc1884fe",
+        "135cf84fc29e",
+        "9db97641bbb2",
+        "01935f86f2d9",
+        "940d9ac39477",
+        "309a79fe84ba"
+      ]
+    },
+    {
+      "case_id": "case_1494_2026_maximize",
+      "method": "rule_based",
+      "selected_config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 3.0,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 2026,
+        "experiment_id": "312a2809e63b"
+      },
+      "best_cv": 0.8611008433250751,
+      "retained_result_ids": [
+        "1494_2026_baseline",
+        "f22686dc30ae",
+        "f571b2b0ac1c",
+        "29103355b94d",
+        "312a2809e63b",
+        "c15a6eea19f2",
+        "9100f3cb3319",
+        "981f74a17bf6",
+        "9e5cb9ceb679",
+        "6ea83f4bdca8",
+        "a79cd26272b4",
+        "3cfd880d6254",
+        "535c600f6611",
+        "f050bf1fa522",
+        "d5d8a8f5fbbb",
+        "9758018d896b",
+        "11e3bc2211bf",
+        "8f46be12854f",
+        "106aff7ce1ca",
+        "f0d1ac69cd2f",
+        "a25622c1ca29",
+        "eeaf18fe22c2",
+        "06fd555e2284",
+        "36eda3002f66"
+      ]
+    },
+    {
+      "case_id": "case_1494_2026_maximize",
+      "method": "llm_agent",
+      "selected_config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 5.0,
+          "gamma": 0.01
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 2026,
+        "experiment_id": "c36e5e0a1363"
+      },
+      "best_cv": 0.8683592010507782,
+      "retained_result_ids": [
+        "1494_2026_baseline",
+        "bacb1a6ef93b",
+        "25cf2231c11e",
+        "b410a49bb0f0",
+        "19f2dea37c38",
+        "8a0348d99b4d",
+        "78018faf070b",
+        "a8116d26beb7",
+        "b7ef26657022",
+        "47459b2ff70b",
+        "0541bec62c3c",
+        "244913a3a85f",
+        "f20ef7642bae",
+        "30ae008f2d35",
+        "9158b6cbc3d6",
+        "6b59f82b4d1b",
+        "e480a411ddeb",
+        "c36e5e0a1363",
+        "6d60d6929593",
+        "fcc536173e54",
+        "eba53a1d10cb",
+        "718ee0e0d707",
+        "43983f787fb7",
+        "dadd0f7d42e7"
+      ]
+    },
+    {
+      "case_id": "case_1494_2026_maximize",
+      "method": "llm_no_feedback",
+      "selected_config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 20,
+          "min_samples_leaf": 2,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1494",
+        "seed": 2026,
+        "experiment_id": "c535b6f61326"
+      },
+      "best_cv": 0.8536976094814194,
+      "retained_result_ids": [
+        "1494_2026_baseline",
+        "e6afe51df2ff",
+        "19a2cc2e273b",
+        "d6f7dec2880f",
+        "19119d9121ee",
+        "0c9b1cce5b60",
+        "c535b6f61326",
+        "bd2e9ef20c0d",
+        "5be9a0481c0d",
+        "6fcab48845b0",
+        "e560e2c174a6",
+        "d75c38c1fd8c",
+        "f63981c728dc",
+        "5de0ec5c9ba8",
+        "8739b4c52921",
+        "da33098e0a75",
+        "c47795db3e4b",
+        "32bab9a06d69",
+        "5dd01cdf29f5",
+        "b43a3328c853",
+        "b9b0e5f8c97e",
+        "2d615ccaef27",
+        "66735359ba1f",
+        "1ebf167035f1"
+      ]
+    }
+  ],
+  "sources": {
+    "scripts/finalize_main_v2.py": "275eaafa5e3e35ed739451eee81cbfc2bc06e8c762a7b04f0fcfdc0d48daaa8e",
+    "scripts/audit_main_v2.py": "59c1faac0480c1ba01e158d1b60756bd942b4f29ff79699e13f7302949744668"
+  }
+}

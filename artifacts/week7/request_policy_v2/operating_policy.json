@@ -1,0 +1,476 @@
+{
+  "version": "operating-caps-quality-first-v1",
+  "status": "prospectively_evaluated_operating_policy",
+  "classifier_version": "objective-data-v1",
+  "model": "gpt-5-mini-2025-08-07",
+  "max_ml_slots": 24,
+  "metadata_bounds": {
+    "n_samples": [
+      800,
+      960
+    ],
+    "n_features": [
+      2,
+      80
+    ],
+    "minority_fraction": [
+      0.10625,
+      0.5
+    ],
+    "missing_fraction": [
+      0.0,
+      0.1216796875
+    ]
+  },
+  "groups": {
+    "maximize__numeric": {
+      "operating_cap_usd": 0.16,
+      "training_quality_cap_usd": 0.16,
+      "selection_reason": "smallest_cap_passing_training",
+      "training_options": [
+        {
+          "cap_usd": 0.12,
+          "successes": 3,
+          "mean_best_cv": 0.8978388575127537
+        },
+        {
+          "cap_usd": 0.16,
+          "successes": 6,
+          "mean_best_cv": 0.9215864192186906
+        },
+        {
+          "cap_usd": 0.24,
+          "successes": 6,
+          "mean_best_cv": 0.9240861655725996
+        }
+      ],
+      "validation_successes": 3,
+      "validation_n": 3,
+      "quality_gate_passed": true,
+      "mean_validation_spend_usd": 0.053386249999999996,
+      "max_validation_spend_usd": 0.053731999999999995,
+      "usage_complete": true,
+      "conservative_validation_cost_usd": 0.16015875
+    },
+    "maximize__structured": {
+      "operating_cap_usd": 0.16,
+      "training_quality_cap_usd": 0.16,
+      "selection_reason": "smallest_cap_passing_training",
+      "training_options": [
+        {
+          "cap_usd": 0.12,
+          "successes": 4,
+          "mean_best_cv": 0.8512582855101453
+        },
+        {
+          "cap_usd": 0.16,
+          "successes": 6,
+          "mean_best_cv": 0.8815972061333439
+        },
+        {
+          "cap_usd": 0.24,
+          "successes": 6,
+          "mean_best_cv": 0.8826422997610884
+        }
+      ],
+      "validation_successes": 3,
+      "validation_n": 3,
+      "quality_gate_passed": true,
+      "mean_validation_spend_usd": 0.054219416666666666,
+      "max_validation_spend_usd": 0.05450425,
+      "usage_complete": true,
+      "conservative_validation_cost_usd": 0.16265825
+    },
+    "target_modest__numeric": {
+      "operating_cap_usd": 0.16,
+      "training_quality_cap_usd": 0.16,
+      "selection_reason": "smallest_cap_passing_training",
+      "training_options": [
+        {
+          "cap_usd": 0.12,
+          "successes": 4,
+          "mean_best_cv": 0.9043345611057978
+        },
+        {
+          "cap_usd": 0.16,
+          "successes": 5,
+          "mean_best_cv": 0.9234613775633275
+        },
+        {
+          "cap_usd": 0.24,
+          "successes": 6,
+          "mean_best_cv": 0.9244999124903078
+        }
+      ],
+      "validation_successes": 1,
+      "validation_n": 3,
+      "quality_gate_passed": false,
+      "mean_validation_spend_usd": 0.04649388333333334,
+      "max_validation_spend_usd": 0.053789500000000004,
+      "usage_complete": false,
+      "conservative_validation_cost_usd": 0.24969925
+    },
+    "target_modest__structured": {
+      "operating_cap_usd": 0.16,
+      "training_quality_cap_usd": 0.16,
+      "selection_reason": "smallest_cap_passing_training",
+      "training_options": [
+        {
+          "cap_usd": 0.12,
+          "successes": 4,
+          "mean_best_cv": 0.8406313635580407
+        },
+        {
+          "cap_usd": 0.16,
+          "successes": 6,
+          "mean_best_cv": 0.8795054269420947
+        },
+        {
+          "cap_usd": 0.24,
+          "successes": 6,
+          "mean_best_cv": 0.8801314484915895
+        }
+      ],
+      "validation_successes": 2,
+      "validation_n": 3,
+      "quality_gate_passed": false,
+      "mean_validation_spend_usd": 0.022611499999999996,
+      "max_validation_spend_usd": 0.054734,
+      "usage_complete": false,
+      "conservative_validation_cost_usd": 0.1758345
+    },
+    "target_stretch__numeric": {
+      "operating_cap_usd": 0.24,
+      "training_quality_cap_usd": null,
+      "selection_reason": "best_observed_quality_no_passing_cap",
+      "training_options": [
+        {
+          "cap_usd": 0.12,
+          "successes": 3,
+          "mean_best_cv": 0.9047371267346884
+        },
+        {
+          "cap_usd": 0.16,
+          "successes": 4,
+          "mean_best_cv": 0.9184685742005018
+        },
+        {
+          "cap_usd": 0.24,
+          "successes": 4,
+          "mean_best_cv": 0.921174908257434
+        }
+      ],
+      "validation_successes": 1,
+      "validation_n": 3,
+      "quality_gate_passed": false,
+      "mean_validation_spend_usd": 0.05862956666666667,
+      "max_validation_spend_usd": 0.08830195000000002,
+      "usage_complete": true,
+      "conservative_validation_cost_usd": 0.1772135
+    },
+    "target_stretch__structured": {
+      "operating_cap_usd": 0.24,
+      "training_quality_cap_usd": null,
+      "selection_reason": "best_observed_quality_no_passing_cap",
+      "training_options": [
+        {
+          "cap_usd": 0.12,
+          "successes": 3,
+          "mean_best_cv": 0.8543544735306853
+        },
+        {
+          "cap_usd": 0.16,
+          "successes": 3,
+          "mean_best_cv": 0.8822264332043549
+        },
+        {
+          "cap_usd": 0.24,
+          "successes": 4,
+          "mean_best_cv": 0.8832681283365645
+        }
+      ],
+      "validation_successes": 0,
+      "validation_n": 3,
+      "quality_gate_passed": false,
+      "mean_validation_spend_usd": 0.08974606666666667,
+      "max_validation_spend_usd": 0.09133374999999999,
+      "usage_complete": true,
+      "conservative_validation_cost_usd": 0.270563
+    }
+  },
+  "outcomes": [
+    {
+      "group": "maximize__numeric",
+      "task": "validation_linear_maximize",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "cost_usd": 0.052943000000000004,
+      "status": "Session USD reservation limit",
+      "best_cv": 0.9760363036394004,
+      "target_cv": null,
+      "reference_cv": 0.974993486881684,
+      "session": "validation_linear_maximize/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": true,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.052943000000000004
+    },
+    {
+      "group": "target_modest__numeric",
+      "task": "validation_linear_0p1",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "cost_usd": 0.053789500000000004,
+      "status": "Session USD reservation limit",
+      "best_cv": 0.9697809484786593,
+      "target_cv": 0.9699771142581609,
+      "reference_cv": 0.974993486881684,
+      "session": "validation_linear_0p1/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": false,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.053789500000000004
+    },
+    {
+      "group": "target_stretch__numeric",
+      "task": "validation_linear_0p4",
+      "seed": 901,
+      "cap_usd": 0.24,
+      "cost_usd": 0.0844775,
+      "status": "completed",
+      "best_cv": 0.9770775524599911,
+      "target_cv": 0.9799847428387739,
+      "reference_cv": 0.974993486881684,
+      "session": "validation_linear_0p4/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": false,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.0844775
+    },
+    {
+      "group": "maximize__numeric",
+      "task": "validation_moons_maximize",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "cost_usd": 0.053731999999999995,
+      "status": "Session USD reservation limit",
+      "best_cv": 0.9468656487265991,
+      "target_cv": null,
+      "reference_cv": 0.9468661783067197,
+      "session": "validation_moons_maximize__infrastructure_replacement1/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": true,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.053731999999999995
+    },
+    {
+      "group": "target_modest__numeric",
+      "task": "validation_moons_0p1",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "cost_usd": 0.05116765000000001,
+      "status": "Session USD reservation limit",
+      "best_cv": 0.9458207566056048,
+      "target_cv": 0.8733933977032805,
+      "reference_cv": 0.9468661783067197,
+      "session": "validation_moons_0p1/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": true,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.05338525000000001
+    },
+    {
+      "group": "target_stretch__numeric",
+      "task": "validation_moons_0p4",
+      "seed": 901,
+      "cap_usd": 0.24,
+      "cost_usd": 0.00310925,
+      "status": "Requested target reached",
+      "best_cv": 0.9385393776828912,
+      "target_cv": 0.9155955984688536,
+      "reference_cv": 0.9468661783067197,
+      "session": "validation_moons_0p4/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": true,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.00310925
+    },
+    {
+      "group": "maximize__numeric",
+      "task": "validation_noisy_maximize",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "cost_usd": 0.05348375,
+      "status": "Session USD reservation limit",
+      "best_cv": 0.8572594314729312,
+      "target_cv": null,
+      "reference_cv": 0.8603869103891247,
+      "session": "validation_noisy_maximize/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": true,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.05348375
+    },
+    {
+      "group": "target_modest__numeric",
+      "task": "validation_noisy_0p1",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "cost_usd": 0.0345245,
+      "status": "infrastructure_interrupted",
+      "best_cv": 0.8447632823574324,
+      "target_cv": 0.8479941361793053,
+      "reference_cv": 0.8603869103891247,
+      "session": "validation_noisy_0p1/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": false,
+      "usage_complete": false,
+      "conservative_cost_usd": 0.1425245
+    },
+    {
+      "group": "target_stretch__numeric",
+      "task": "validation_noisy_0p4",
+      "seed": 901,
+      "cap_usd": 0.24,
+      "cost_usd": 0.08830195000000002,
+      "status": "completed",
+      "best_cv": 0.8635339452076568,
+      "target_cv": 0.8986627574528702,
+      "reference_cv": 0.8603869103891247,
+      "session": "validation_noisy_0p4/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": false,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.08962675
+    },
+    {
+      "group": "maximize__structured",
+      "task": "validation_mixed_maximize",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "cost_usd": 0.0542915,
+      "status": "Session USD reservation limit",
+      "best_cv": 0.9145649746133669,
+      "target_cv": null,
+      "reference_cv": 0.9135023388020582,
+      "session": "validation_mixed_maximize/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": true,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.0542915
+    },
+    {
+      "group": "target_modest__structured",
+      "task": "validation_mixed_0p1",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "cost_usd": 0.054734,
+      "status": "Session USD reservation limit",
+      "best_cv": 0.9145649746133669,
+      "target_cv": 0.9014745651709768,
+      "reference_cv": 0.9135023388020582,
+      "session": "validation_mixed_0p1/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": true,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.054734
+    },
+    {
+      "group": "target_stretch__structured",
+      "task": "validation_mixed_0p4",
+      "seed": 901,
+      "cap_usd": 0.24,
+      "cost_usd": 0.09133374999999999,
+      "status": "completed",
+      "best_cv": 0.9145649746133669,
+      "target_cv": 0.9343163767806513,
+      "reference_cv": 0.9135023388020582,
+      "session": "validation_mixed_0p4/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": false,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.09133374999999999
+    },
+    {
+      "group": "maximize__structured",
+      "task": "validation_imbalanced_maximize",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "cost_usd": 0.053862499999999994,
+      "status": "Session USD reservation limit",
+      "best_cv": 0.8959302758326878,
+      "target_cv": null,
+      "reference_cv": 0.8858291203265404,
+      "session": "validation_imbalanced_maximize/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": true,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.053862499999999994
+    },
+    {
+      "group": "target_modest__structured",
+      "task": "validation_imbalanced_0p1",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "cost_usd": 0.0065214999999999995,
+      "status": "infrastructure_interrupted",
+      "best_cv": 0.8858291203265404,
+      "target_cv": 0.8972462082938863,
+      "reference_cv": 0.8858291203265404,
+      "session": "validation_imbalanced_0p1/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": false,
+      "usage_complete": false,
+      "conservative_cost_usd": 0.1145215
+    },
+    {
+      "group": "target_stretch__structured",
+      "task": "validation_imbalanced_0p4",
+      "seed": 901,
+      "cap_usd": 0.24,
+      "cost_usd": 0.08885995,
+      "status": "completed",
+      "best_cv": 0.886530423753594,
+      "target_cv": 0.9314974721959243,
+      "reference_cv": 0.8858291203265404,
+      "session": "validation_imbalanced_0p4/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": false,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.09018475000000001
+    },
+    {
+      "group": "maximize__structured",
+      "task": "validation_high_dim_maximize",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "cost_usd": 0.05450425,
+      "status": "Session USD reservation limit",
+      "best_cv": 0.9249508429155915,
+      "target_cv": null,
+      "reference_cv": 0.9218133548212198,
+      "session": "validation_high_dim_maximize/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": true,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.05450425
+    },
+    {
+      "group": "target_modest__structured",
+      "task": "validation_high_dim_0p1",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "cost_usd": 0.006579,
+      "status": "Requested target reached",
+      "best_cv": 0.8947367931542969,
+      "target_cv": 0.8940083116150639,
+      "reference_cv": 0.9218133548212198,
+      "session": "validation_high_dim_0p1/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": true,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.006579
+    },
+    {
+      "group": "target_stretch__structured",
+      "task": "validation_high_dim_0p4",
+      "seed": 901,
+      "cap_usd": 0.24,
+      "cost_usd": 0.0890445,
+      "status": "completed",
+      "best_cv": 0.9259800702357815,
+      "target_cv": 0.9293388744100426,
+      "reference_cv": 0.9218133548212198,
+      "session": "validation_high_dim_0p4/seed_901/gpt-5-mini-2025-08-07",
+      "quality_met": false,
+      "usage_complete": true,
+      "conservative_cost_usd": 0.0890445
+    }
+  ],
+  "scope": "Pilot synthetic tasks; a spend ceiling, not a promise to reach the target. Failed quality gates remain failed.",
+  "cost_note": "Cost fields are recorded usage, lower bounds for retained interrupted cases; conservative_cost_usd includes full unknown reservations.",
+  "execution_amendment": "validation_execution_protocol.json: later target sessions stop on success; transport waits 180s. Earlier sessions retained."
+}

@@ -1,16 +1,52 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ML Studio · Tối ưu thực nghiệm</title><link rel="stylesheet" href="/app.css"><script src="/app.js" defer></script></head>
-<body><aside><div class="brand"><i aria-hidden="true">▥</i> ML Studio</div><nav><button id="navNew" class="active">Tạo thực nghiệm</button><button id="navHistory">Lịch sử phiên</button></nav><a class="replay" href="/artifacts/session_replay/maternal_42.html">Xem demo Maternal ↗</a></aside>
-<main><div class="top"><span>Không gian thực nghiệm</span><span class="status"><i></i> Local</span></div>
-<section id="setup"><header><h1>Tạo thực nghiệm</h1><p>Chọn dữ liệu và mục tiêu. Theo dõi cách Agent dùng kết quả từng lượt để chọn bước tiếp theo.</p></header>
-<form id="form"><div class="layout"><div><article><h2>Dữ liệu huấn luyện</h2>
-<label class="upload" id="drop" for="file"><span class="fileIcon">↑</span><strong id="fileName">Chọn hoặc thả tệp CSV</strong><small id="fileInfo">CSV UTF-8 · Hai lớp · Đặc trưng số · Tối đa 12 MiB</small><input id="file" type="file" accept=".csv,text/csv"></label>
-<button type="button" class="link" id="sample">Dùng thử dữ liệu Breast Cancer ↗</button>
-<div id="fields" hidden><div class="two"><label>Cột nhãn<select id="label"></select></label><label>Lớp dương<select id="positive"></select></label></div>
-<details><summary>Bỏ cột ID hoặc cột tiết lộ nhãn</summary><div id="excludes" class="checks"></div></details></div></article>
-<article><h2>Mục tiêu tối ưu</h2><div class="two"><label>Chỉ số chính<select id="metric"></select></label><label>Chế độ<select id="mode"><option value="maximize">Tìm điểm cao nhất</option><option value="target">Đạt một mức điểm</option></select></label></div>
-<p class="hint" id="metricNote"></p><label id="targetBox" hidden>Điểm CV cần đạt<input id="target" type="number" step="any" min="0" max="1" value="0.85"></label>
-<label class="toggle"><input id="sideOn" type="checkbox"> Thêm điều kiện cho chỉ số thứ hai</label><div id="sideBox" class="two" hidden><label>Chỉ số phụ<select id="secondary"></select></label><label>Điểm tối thiểu<input id="minimum" type="number" step="any" min="0" max="1" value="0.6"></label></div></article></div>
-<article class="brief"><h2>Cấu hình phiên</h2><dl><dt>Agent</dt><dd>GPT-5 mini</dd><dt>Không gian tìm kiếm</dt><dd>8 họ mô hình</dd><dt>Số cấu hình tối đa</dt><dd>24</dd><dt>Đánh giá</dt><dd>CV trên tập phát triển</dd></dl><p>Sau lượt Logistic Regression đầu tiên, hệ thống áp trần API theo nhóm yêu cầu. Dữ liệu CSV được xử lý trên máy.</p><button class="primary" id="start" disabled>Chạy thực nghiệm <b>→</b></button></article></div></form></section>
-<section id="history" hidden><header><h1>Lịch sử phiên</h1></header><div id="historyList"></div></section>
-<section id="run" hidden><header><h1 id="runTitle">Theo dõi phiên</h1><p id="runSubtitle"></p></header><div id="progress" aria-live="polite"></div><div id="output"></div></section><p id="error" role="alert" hidden></p></main></body></html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ML Studio · Tối ưu thực nghiệm</title>
+  <link rel="stylesheet" href="/app.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<aside>
+  <div class="brand"><i aria-hidden="true">▥</i> ML Studio</div>
+  <nav aria-label="Thực nghiệm"><a id="navNew" href="#new">Tạo thực nghiệm</a><a id="navHistory" href="#history">Lịch sử phiên</a></nav>
+  <a id="navDemo" class="replay" href="#demo">Xem phiên mẫu · 0 USD</a>
+</aside>
+<main>
+  <div class="top"><span>Không gian thực nghiệm</span><span class="status"><i></i> Trên máy này</span></div>
+  <section id="setup">
+    <header><h1>Tạo thực nghiệm</h1><p>Chọn dữ liệu và mục tiêu. Theo dõi cách Agent dùng kết quả từng lượt để chọn bước tiếp theo.</p></header>
+    <form id="form"><div class="layout"><div>
+      <article>
+        <h2>Dữ liệu huấn luyện</h2>
+        <label class="upload" id="drop" for="file"><span class="fileIcon" aria-hidden="true">↑</span><strong id="fileName">Chọn hoặc thả tệp CSV</strong><small id="fileInfo">CSV UTF-8, phân cách bằng dấu phẩy · Hai lớp · Đặc trưng số · Tối đa 12 MiB</small><input id="file" type="file" accept=".csv,text/csv"></label>
+        <p id="uploadError" role="alert" class="error" hidden></p>
+        <button type="button" class="link" id="sample">Dùng thử dữ liệu Breast Cancer</button>
+        <div id="fields" hidden>
+          <div class="two"><label>Cột nhãn cần dự đoán<select id="label" required></select></label><label>Lớp dương<select id="positive" required></select></label></div>
+          <p class="hint" id="positiveHint">Recall và Precision được tính cho lớp dương bạn chọn.</p>
+          <details id="columnsBox"><summary>Chọn cột cần loại khỏi huấn luyện</summary><p class="hint">Bỏ cột ID, cột tiết lộ nhãn hoặc cột không dùng làm đặc trưng.</p><div id="excludes" class="checks"></div></details>
+        </div>
+      </article>
+      <article><h2>Mục tiêu tối ưu</h2>
+        <div class="two"><label>Chỉ số chính<select id="metric"></select></label><label>Chế độ<select id="mode"><option value="maximize">Tìm điểm cao nhất</option><option value="target">Đạt một mức điểm</option></select></label></div>
+        <p class="hint" id="metricNote"></p>
+        <label id="targetBox" hidden>Điểm cần đạt trên tập phát triển (0 đến 1)<input id="target" type="number" step="any" min="0" max="1" value="0.85" required></label>
+        <label class="toggle"><input id="sideOn" type="checkbox"> Thêm điều kiện cho chỉ số thứ hai</label>
+        <div id="sideBox" class="two" hidden><label>Chỉ số phụ<select id="secondary"></select></label><label>Điểm tối thiểu (0 đến 1)<input id="minimum" type="number" step="any" min="0" max="1" value="0.6" required></label></div>
+      </article>
+    </div>
+    <article class="brief"><h2>Cấu hình phiên</h2>
+      <dl><dt>Agent</dt><dd>GPT-5.4 nano</dd><dt>Không gian tìm kiếm</dt><dd>8 họ mô hình</dd><dt>Số cấu hình tối đa</dt><dd>24, gồm lượt khởi tạo</dd></dl>
+      <p>Studio chọn cấu hình bằng kiểm định chéo (CV) trên tập phát triển. Tập test được giữ riêng để đánh giá cấu hình đã chọn.</p>
+      <p>Trần API của phiên được xác định sau lượt Logistic Regression đầu tiên.</p>
+      <button class="primary" id="start" disabled aria-describedby="startHint">Chạy thực nghiệm <b aria-hidden="true">→</b></button>
+      <p class="hint" id="startHint" role="status">Chọn tệp CSV hoặc dùng dữ liệu mẫu để bắt đầu.</p>
+    </article></div></form>
+  </section>
+  <section id="history" hidden><header><h1>Lịch sử phiên</h1></header><div id="historyList"></div></section>
+  <section id="run" hidden><header><h1 id="runTitle">Theo dõi phiên</h1><p id="runSubtitle"></p></header>
+    <div id="progress" aria-live="polite"></div><div id="output"></div>
+  </section>
+  <p id="error" class="error" role="alert" hidden></p>
+</main>
+</body></html>

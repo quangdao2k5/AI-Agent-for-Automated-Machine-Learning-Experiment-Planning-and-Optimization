@@ -1,0 +1,278 @@
+{
+  "studies": [
+    {
+      "study": "request_policy_v1",
+      "sessions_with_api_attempts": 3,
+      "attempts": 25,
+      "responses": 25,
+      "unknown_attempts": 0,
+      "known_usd": 0.08006574999999999,
+      "conservative_usd": 0.08467375,
+      "mean_session_known_usd": 0.02668858333333333,
+      "median_session_known_usd": 0.025504999999999996,
+      "max_session_known_usd": 0.030361999999999997,
+      "mean_response_usd": 0.00320263,
+      "tokens": {
+        "prompt_tokens": 129711,
+        "completion_tokens": 26123,
+        "cached_tokens": 20480,
+        "reasoning_tokens": 11008
+      },
+      "cost_parts": {
+        "uncached_input": 0.02730775,
+        "cached_input": 0.000512,
+        "output_including_reasoning": 0.052246,
+        "reasoning_subset": 0.022016
+      },
+      "target_hits": [],
+      "known_post_target_usd": 0,
+      "decision_status_counts": {
+        "executed": 20,
+        "invalid_output": 1,
+        "rejected": 4
+      },
+      "decision_status_costs": {
+        "executed": 0.06471105,
+        "invalid_output": 0.004034,
+        "rejected": 0.0113207
+      }
+    },
+    {
+      "study": "request_policy_v2",
+      "sessions_with_api_attempts": 59,
+      "attempts": 1165,
+      "responses": 1161,
+      "unknown_attempts": 4,
+      "known_usd": 4.26336255,
+      "conservative_usd": 4.716645750000007,
+      "mean_session_known_usd": 0.07226038220338983,
+      "median_session_known_usd": 0.0844775,
+      "max_session_known_usd": 0.09434925,
+      "mean_response_usd": 0.0036721468992248077,
+      "tokens": {
+        "prompt_tokens": 6942871,
+        "completion_tokens": 1274464,
+        "cached_tokens": 94592,
+        "reasoning_tokens": 546112
+      },
+      "cost_parts": {
+        "uncached_input": 1.71206975,
+        "cached_input": 0.0023648000000000002,
+        "output_including_reasoning": 2.548928,
+        "reasoning_subset": 1.092224
+      },
+      "target_hits": [
+        {
+          "session": "train_linear_0p1/seed_301/gpt-5-mini-2025-08-07",
+          "first_met_slot": 8,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.023358,
+          "known_final_cost_usd": 0.08543200000000001,
+          "known_post_target_usd": 0.062074000000000004
+        },
+        {
+          "session": "train_linear_0p4/seed_301/gpt-5-mini-2025-08-07",
+          "first_met_slot": 9,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.027454,
+          "known_final_cost_usd": 0.0833815,
+          "known_post_target_usd": 0.0559275
+        },
+        {
+          "session": "train_moons_0p1/seed_301/gpt-5-mini-2025-08-07",
+          "first_met_slot": 4,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.00918825,
+          "known_final_cost_usd": 0.08268575,
+          "known_post_target_usd": 0.07349750000000001
+        },
+        {
+          "session": "train_moons_0p4/seed_301/gpt-5-mini-2025-08-07",
+          "first_met_slot": 2,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.00264025,
+          "known_final_cost_usd": 0.0845485,
+          "known_post_target_usd": 0.08190825
+        },
+        {
+          "session": "train_noisy_0p1/seed_301/gpt-5-mini-2025-08-07",
+          "first_met_slot": 19,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.06347624999999998,
+          "known_final_cost_usd": 0.08251924999999999,
+          "known_post_target_usd": 0.019043000000000004
+        },
+        {
+          "session": "train_mixed_0p1/seed_301/gpt-5-mini-2025-08-07",
+          "first_met_slot": 2,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.00298,
+          "known_final_cost_usd": 0.09015885,
+          "known_post_target_usd": 0.08717885
+        },
+        {
+          "session": "train_mixed_0p4/seed_301/gpt-5-mini-2025-08-07",
+          "first_met_slot": 23,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.08458339999999999,
+          "known_final_cost_usd": 0.08903064999999999,
+          "known_post_target_usd": 0.00444725
+        },
+        {
+          "session": "train_imbalanced_0p1/seed_301/gpt-5-mini-2025-08-07",
+          "first_met_slot": 8,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.022918,
+          "known_final_cost_usd": 0.08606974999999999,
+          "known_post_target_usd": 0.06315174999999998
+        },
+        {
+          "session": "train_high_dim_0p1/seed_301/gpt-5-mini-2025-08-07",
+          "first_met_slot": 2,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.003035,
+          "known_final_cost_usd": 0.09043865,
+          "known_post_target_usd": 0.08740365
+        },
+        {
+          "session": "train_high_dim_0p4/seed_301/gpt-5-mini-2025-08-07",
+          "first_met_slot": 4,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.00992225,
+          "known_final_cost_usd": 0.09434925,
+          "known_post_target_usd": 0.084427
+        },
+        {
+          "session": "train_linear_0p1/seed_302/gpt-5-mini-2025-08-07",
+          "first_met_slot": 4,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.0091755,
+          "known_final_cost_usd": 0.08218950000000001,
+          "known_post_target_usd": 0.07301400000000001
+        },
+        {
+          "session": "train_linear_0p4/seed_302/gpt-5-mini-2025-08-07",
+          "first_met_slot": 4,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.00841575,
+          "known_final_cost_usd": 0.08074750000000001,
+          "known_post_target_usd": 0.07233175000000001
+        },
+        {
+          "session": "train_moons_0p1/seed_302/gpt-5-mini-2025-08-07",
+          "first_met_slot": 2,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.0034765,
+          "known_final_cost_usd": 0.0833705,
+          "known_post_target_usd": 0.079894
+        },
+        {
+          "session": "train_moons_0p4/seed_302/gpt-5-mini-2025-08-07",
+          "first_met_slot": 5,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.012497,
+          "known_final_cost_usd": 0.08394975,
+          "known_post_target_usd": 0.07145275000000001
+        },
+        {
+          "session": "train_noisy_0p1/seed_302/gpt-5-mini-2025-08-07",
+          "first_met_slot": 4,
+          "final_slots": 21,
+          "first_met_cost_usd": 0.009003,
+          "known_final_cost_usd": 0.07385375,
+          "known_post_target_usd": 0.06485075
+        },
+        {
+          "session": "train_noisy_0p1__infrastructure_replacement1/seed_302/gpt-5-mini-2025-08-07",
+          "first_met_slot": 2,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.002865,
+          "known_final_cost_usd": 0.08598425,
+          "known_post_target_usd": 0.08311924999999999
+        },
+        {
+          "session": "train_mixed_0p1/seed_302/gpt-5-mini-2025-08-07",
+          "first_met_slot": 2,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.003068,
+          "known_final_cost_usd": 0.08614800000000002,
+          "known_post_target_usd": 0.08308000000000001
+        },
+        {
+          "session": "train_mixed_0p4/seed_302/gpt-5-mini-2025-08-07",
+          "first_met_slot": 2,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.00303825,
+          "known_final_cost_usd": 0.08720649999999999,
+          "known_post_target_usd": 0.08416824999999999
+        },
+        {
+          "session": "train_imbalanced_0p1/seed_302/gpt-5-mini-2025-08-07",
+          "first_met_slot": 7,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.02068875,
+          "known_final_cost_usd": 0.08807375,
+          "known_post_target_usd": 0.067385
+        },
+        {
+          "session": "train_high_dim_0p1/seed_302/gpt-5-mini-2025-08-07",
+          "first_met_slot": 4,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.0096665,
+          "known_final_cost_usd": 0.08412125000000001,
+          "known_post_target_usd": 0.07445475000000001
+        },
+        {
+          "session": "train_high_dim_0p4/seed_302/gpt-5-mini-2025-08-07",
+          "first_met_slot": 2,
+          "final_slots": 24,
+          "first_met_cost_usd": 0.0032065,
+          "known_final_cost_usd": 0.09046425000000002,
+          "known_post_target_usd": 0.08725775000000002
+        },
+        {
+          "session": "validation_moons_0p1/seed_901/gpt-5-mini-2025-08-07",
+          "first_met_slot": 2,
+          "final_slots": 15,
+          "first_met_cost_usd": 0.00300275,
+          "known_final_cost_usd": 0.05116765000000001,
+          "known_post_target_usd": 0.04816490000000001
+        },
+        {
+          "session": "validation_mixed_0p1/seed_901/gpt-5-mini-2025-08-07",
+          "first_met_slot": 4,
+          "final_slots": 16,
+          "first_met_cost_usd": 0.0093265,
+          "known_final_cost_usd": 0.054734,
+          "known_post_target_usd": 0.045407499999999996
+        },
+        {
+          "session": "validation_high_dim_0p1/seed_901/gpt-5-mini-2025-08-07",
+          "first_met_slot": 3,
+          "final_slots": 3,
+          "first_met_cost_usd": 0.006579,
+          "known_final_cost_usd": 0.006579,
+          "known_post_target_usd": 0
+        },
+        {
+          "session": "validation_moons_0p4/seed_901/gpt-5-mini-2025-08-07",
+          "first_met_slot": 2,
+          "final_slots": 2,
+          "first_met_cost_usd": 0.00310925,
+          "known_final_cost_usd": 0.00310925,
+          "known_post_target_usd": 0
+        }
+      ],
+      "known_post_target_usd": 1.5536394,
+      "decision_status_counts": {
+        "executed": 1143,
+        "invalid_output": 18
+      },
+      "decision_status_costs": {
+        "executed": 4.196434200000007,
+        "invalid_output": 0.06692835
+      }
+    }
+  ],
+  "note": "Usage-derived estimates at stored prices, not invoice. Post-target spend is retrospective, not demonstrated live savings. Previous trajectories also served cap replay. Reasoning cost is a subset of output, not an added fee."
+}

@@ -1,0 +1,33 @@
+{
+  "dataset": "breast_cancer",
+  "seed": 42,
+  "run_id": "week4_20261011_live",
+  "budget": 10,
+  "n_experiments": 10,
+  "n_success": 10,
+  "best_cv_macro_f1": 0.9737629389821821,
+  "best_model": "logistic_regression",
+  "llm_settings": {
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "max_completion_tokens": 2000,
+    "request_timeout_seconds": 60,
+    "api_max_attempts_per_proposal": 3,
+    "sdk_retries": 0,
+    "endpoint": "chat.completions",
+    "response_format": "json_schema_strict"
+  },
+  "api_usage": {
+    "total_prompt_tokens": 40554,
+    "total_completion_tokens": 3401,
+    "total_cached_prompt_tokens": 17408,
+    "total_tokens": 43955,
+    "total_calls": 9,
+    "total_attempts": 9,
+    "failed_attempts": 0,
+    "total_latency_seconds": 33.601604499388486,
+    "cost_usd": null,
+    "cost_note": "Use dated pricing for returned model and cached/uncached input; no invoice estimate assigned."
+  },
+  "test_score_evaluated": false
+}

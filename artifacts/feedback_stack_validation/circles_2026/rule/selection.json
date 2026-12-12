@@ -1,0 +1,159 @@
+{
+  "method": "rule",
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "svc_1",
+    "knn_1",
+    "gaussian_nb_1",
+    "random_forest_1",
+    "svc_2",
+    "knn_2",
+    "gaussian_nb_2",
+    "random_forest_2",
+    "svc_3",
+    "knn_3",
+    "gaussian_nb_3",
+    "random_forest_3",
+    "svc_4",
+    "knn_4",
+    "gaussian_nb_4",
+    "random_forest_4"
+  ],
+  "scores": {
+    "initial_lr": 0.48621183941726126,
+    "decision_tree_0": 0.8816538715354855,
+    "random_forest_0": 0.9126284571710831,
+    "extra_trees_0": 0.9099717134645878,
+    "hist_gradient_boosting_0": 0.907652092830547,
+    "svc_0": 0.9265976737565328,
+    "knn_0": 0.9216640414789868,
+    "gaussian_nb_0": 0.9175615084418677,
+    "svc_1": 0.923956181303327,
+    "knn_1": 0.9229717857472125,
+    "gaussian_nb_1": 0.9175615084418677,
+    "random_forest_1": 0.9166294244288231,
+    "svc_2": 0.9259546441622962,
+    "knn_2": 0.9229833930508587,
+    "gaussian_nb_2": 0.9175615084418677,
+    "random_forest_2": 0.9153082717982411,
+    "svc_3": 0.923956181303327,
+    "knn_3": 0.9249995196625383,
+    "gaussian_nb_3": 0.9175615084418677,
+    "random_forest_3": 0.9095749798591187,
+    "svc_4": 0.616644725571363,
+    "knn_4": 0.9199736261917993,
+    "gaussian_nb_4": 0.9175615084418677,
+    "random_forest_4": 0.9139717211357571
+  },
+  "winner": "svc_0",
+  "cutoff": 0.55,
+  "product_cutoff": 0.55,
+  "stop": "complete",
+  "decisions": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "svc_0"
+      },
+      "planned_ids": [
+        "svc_1",
+        "knn_1",
+        "gaussian_nb_1",
+        "random_forest_1",
+        "svc_2",
+        "knn_2",
+        "gaussian_nb_2",
+        "random_forest_2"
+      ]
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "svc_0"
+      },
+      "planned_ids": [
+        "svc_3",
+        "knn_3",
+        "gaussian_nb_3",
+        "random_forest_3",
+        "svc_4",
+        "knn_4",
+        "gaussian_nb_4",
+        "random_forest_4"
+      ]
+    }
+  ],
+  "requests": 0,
+  "usage_usd": 0.0,
+  "budget_usd": 0.0,
+  "selected": {
+    "members": [
+      "svc_0"
+    ],
+    "cutoff": 0.55
+  },
+  "usage": 0.0,
+  "charged": 0.0,
+  "automatic": {
+    "members": [
+      "random_forest_0",
+      "svc_0",
+      "knn_0",
+      "gaussian_nb_0",
+      "svc_1",
+      "knn_1",
+      "gaussian_nb_1",
+      "random_forest_1",
+      "svc_2",
+      "knn_2",
+      "gaussian_nb_2",
+      "random_forest_2",
+      "svc_3",
+      "knn_3",
+      "gaussian_nb_3",
+      "random_forest_3",
+      "svc_4",
+      "knn_4",
+      "gaussian_nb_4",
+      "random_forest_4"
+    ],
+    "coef": [
+      0.5202215966274741,
+      2.3982689067325365,
+      0.21791507884159994,
+      1.8902225250874007,
+      -0.3401272211596654,
+      -0.07323548919332012,
+      1.8902220717609033,
+      1.8097231837932253,
+      2.509725500433511,
+      3.444780037445281,
+      1.890222529620681,
+      -2.4715483904265256,
+      -0.3423326042946787,
+      -0.18660622024478132,
+      1.8902224838759114,
+      -1.1902247381163278,
+      -1.235933708501268,
+      0.4269868006516859,
+      1.8902179506115968,
+      0.03956402810263858
+    ],
+    "intercept": -7.003303080954289,
+    "prevalence": 0.5,
+    "cutoff": 0.5
+  },
+  "single": {
+    "members": [
+      "svc_0"
+    ],
+    "cutoff": 0.55
+  }
+}

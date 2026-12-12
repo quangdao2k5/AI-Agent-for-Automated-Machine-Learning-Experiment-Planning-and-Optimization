@@ -1,0 +1,3335 @@
+{
+  "status": "pilot_operating_caps_finalized_and_heldout_evaluated",
+  "policy_sha256": "ea7610cea3fc51c466efefbe771c8dc4911a07651d894fbd8081199ab962d198",
+  "groups": [
+    {
+      "group": "target_lower_gap__numeric",
+      "label": "Đạt ngưỡng, khoảng cải thiện thấp hơn — A",
+      "cap_usd": 0.04,
+      "basis_max_upper_usd": 0.01383725,
+      "reserve_usd": 0.022548,
+      "calibration_n": 3,
+      "calibration_datasets": 1,
+      "calibration_targets_met": 3,
+      "validation_n": 2,
+      "validation_datasets": 2,
+      "validation_targets_met": 2,
+      "validation_improved": 2,
+      "all_validation_within_cap": true,
+      "validation_cases": [
+        "case_1462_2026_target_1",
+        "case_1464_42_target_2"
+      ]
+    },
+    {
+      "group": "target_higher_gap__numeric",
+      "label": "Đạt ngưỡng, khoảng cải thiện cao hơn — A",
+      "cap_usd": 0.09,
+      "basis_max_upper_usd": 0.06424625,
+      "reserve_usd": 0.022548,
+      "calibration_n": 3,
+      "calibration_datasets": 2,
+      "calibration_targets_met": 3,
+      "validation_n": 2,
+      "validation_datasets": 1,
+      "validation_targets_met": 2,
+      "validation_improved": 2,
+      "all_validation_within_cap": true,
+      "validation_cases": [
+        "case_1046_137_target_1",
+        "case_1046_42_target_1"
+      ]
+    },
+    {
+      "group": "target_lower_gap__structured",
+      "label": "Đạt ngưỡng, khoảng cải thiện thấp hơn — B",
+      "cap_usd": 0.06,
+      "basis_max_upper_usd": 0.0346565,
+      "reserve_usd": 0.022548,
+      "calibration_n": 3,
+      "calibration_datasets": 1,
+      "calibration_targets_met": 3,
+      "validation_n": 1,
+      "validation_datasets": 1,
+      "validation_targets_met": 1,
+      "validation_improved": 1,
+      "all_validation_within_cap": true,
+      "validation_cases": [
+        "case_41138_137_target_1"
+      ]
+    },
+    {
+      "group": "target_higher_gap__structured",
+      "label": "Đạt ngưỡng, khoảng cải thiện cao hơn — B",
+      "cap_usd": 0.04,
+      "basis_max_upper_usd": 0.01514625,
+      "reserve_usd": 0.022548,
+      "calibration_n": 3,
+      "calibration_datasets": 1,
+      "calibration_targets_met": 3,
+      "validation_n": 2,
+      "validation_datasets": 1,
+      "validation_targets_met": 1,
+      "validation_improved": 2,
+      "all_validation_within_cap": true,
+      "validation_cases": [
+        "case_41138_2026_target_1",
+        "case_41138_42_target_1"
+      ]
+    },
+    {
+      "group": "maximize__numeric",
+      "label": "Maximize — A",
+      "cap_usd": 0.14,
+      "basis_max_upper_usd": 0.10905275,
+      "reserve_usd": 0.022548,
+      "calibration_n": 3,
+      "calibration_datasets": 3,
+      "calibration_targets_met": 0,
+      "validation_n": 4,
+      "validation_datasets": 4,
+      "validation_targets_met": 0,
+      "validation_improved": 4,
+      "all_validation_within_cap": true,
+      "validation_cases": [
+        "case_1046_42_maximize",
+        "case_1063_137_maximize",
+        "case_1462_2026_maximize",
+        "case_1464_42_maximize"
+      ]
+    },
+    {
+      "group": "maximize__structured",
+      "label": "Maximize — B",
+      "cap_usd": 0.1,
+      "basis_max_upper_usd": 0.07347925,
+      "reserve_usd": 0.022548,
+      "calibration_n": 3,
+      "calibration_datasets": 2,
+      "calibration_targets_met": 0,
+      "validation_n": 2,
+      "validation_datasets": 2,
+      "validation_targets_met": 0,
+      "validation_improved": 2,
+      "all_validation_within_cap": true,
+      "validation_cases": [
+        "case_1494_42_maximize",
+        "case_41138_137_maximize"
+      ]
+    }
+  ],
+  "calibration": [
+    {
+      "case_id": "case_1120_42_target_2",
+      "dataset": "openml_1120",
+      "seed": 42,
+      "group": "target_lower_gap__numeric",
+      "role": "calibration",
+      "objective": "reach_target",
+      "target_cv": 0.7959905835030529,
+      "baseline_cv": 0.7564483511741935,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.8448019903687971,
+      "gain_cv": 0.0883536391946036,
+      "target_met": true,
+      "first_hit": {
+        "calls": 1,
+        "upper_usd": 0.004036,
+        "known_usd": 0.004036,
+        "best_cv": 0.8448019903687971
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.7564483511741935
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.004036,
+          "known_usd": 0.004036,
+          "best_cv": 0.8448019903687971
+        }
+      ],
+      "known_usd": 0.004036,
+      "upper_usd": 0.004036,
+      "api_calls": 1,
+      "new_ml_runs": 1,
+      "successful_ml_runs": 1,
+      "folder": "artifacts/week7/grounded_stage3_v4/live/case_1120_42_target_2"
+    },
+    {
+      "case_id": "case_1485_42_target_1",
+      "dataset": "openml_1485",
+      "seed": 42,
+      "group": "target_higher_gap__structured",
+      "role": "calibration",
+      "objective": "reach_target",
+      "target_cv": 0.6820700428283059,
+      "baseline_cv": 0.5392367841982245,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.7864284139177471,
+      "gain_cv": 0.24719162971952258,
+      "target_met": true,
+      "first_hit": {
+        "calls": 2,
+        "upper_usd": 0.0082285,
+        "known_usd": 0.0082285,
+        "best_cv": 0.7864284139177471
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.5392367841982245
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.0036615,
+          "known_usd": 0.0036615,
+          "best_cv": 0.6701845883146436
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0082285,
+          "known_usd": 0.0082285,
+          "best_cv": 0.7864284139177471
+        }
+      ],
+      "known_usd": 0.0082285,
+      "upper_usd": 0.0082285,
+      "api_calls": 2,
+      "new_ml_runs": 2,
+      "successful_ml_runs": 2,
+      "folder": "artifacts/week7/grounded_stage3_v4/live/case_1485_42_target_1"
+    },
+    {
+      "case_id": "case_1489_42_target_2",
+      "dataset": "openml_1489",
+      "seed": 42,
+      "group": "target_higher_gap__numeric",
+      "role": "calibration",
+      "objective": "reach_target",
+      "target_cv": 0.8795552791374134,
+      "baseline_cv": 0.6839728894382958,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.8797477299561987,
+      "gain_cv": 0.19577484051790284,
+      "target_met": true,
+      "first_hit": {
+        "calls": 10,
+        "upper_usd": 0.03970475,
+        "known_usd": 0.03970475,
+        "best_cv": 0.8797477299561987
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.6839728894382958
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00336625,
+          "known_usd": 0.00336625,
+          "best_cv": 0.8628518327438957
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00665725,
+          "known_usd": 0.00665725,
+          "best_cv": 0.8740660294010341
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01052825,
+          "known_usd": 0.01052825,
+          "best_cv": 0.8740660294010341
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01432825,
+          "known_usd": 0.01432825,
+          "best_cv": 0.8740660294010341
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.0186495,
+          "known_usd": 0.0186495,
+          "best_cv": 0.8740660294010341
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02303225,
+          "known_usd": 0.02303225,
+          "best_cv": 0.8740660294010341
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02682025,
+          "known_usd": 0.02682025,
+          "best_cv": 0.8740660294010341
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03099175,
+          "known_usd": 0.03099175,
+          "best_cv": 0.8740660294010341
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03558225,
+          "known_usd": 0.03558225,
+          "best_cv": 0.8740660294010341
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.03970475,
+          "known_usd": 0.03970475,
+          "best_cv": 0.8797477299561987
+        }
+      ],
+      "known_usd": 0.03970475,
+      "upper_usd": 0.03970475,
+      "api_calls": 10,
+      "new_ml_runs": 10,
+      "successful_ml_runs": 10,
+      "folder": "artifacts/week7/grounded_stage3_v4/live/case_1489_42_target_2"
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "dataset": "openml_15",
+      "seed": 42,
+      "group": "maximize__structured",
+      "role": "calibration",
+      "objective": "maximize",
+      "target_cv": null,
+      "baseline_cv": 0.9641713102651398,
+      "status": "completed",
+      "censored": false,
+      "best_cv": 0.9784570311563666,
+      "gain_cv": 0.014285720891226816,
+      "target_met": false,
+      "first_hit": null,
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.9641713102651398
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.002971,
+          "known_usd": 0.002971,
+          "best_cv": 0.9663056648632328
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00660075,
+          "known_usd": 0.00660075,
+          "best_cv": 0.970391003658249
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01044175,
+          "known_usd": 0.01044175,
+          "best_cv": 0.970391003658249
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01405975,
+          "known_usd": 0.01405975,
+          "best_cv": 0.970391003658249
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01808525,
+          "known_usd": 0.01808525,
+          "best_cv": 0.970391003658249
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02176375,
+          "known_usd": 0.02176375,
+          "best_cv": 0.970391003658249
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.0259185,
+          "known_usd": 0.0259185,
+          "best_cv": 0.970391003658249
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.0303585,
+          "known_usd": 0.0303585,
+          "best_cv": 0.970391003658249
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03475275,
+          "known_usd": 0.03475275,
+          "best_cv": 0.9745459810316975
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.0385665,
+          "known_usd": 0.0385665,
+          "best_cv": 0.9745459810316975
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.04261575,
+          "known_usd": 0.04261575,
+          "best_cv": 0.9745459810316975
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.04680225,
+          "known_usd": 0.04680225,
+          "best_cv": 0.9745459810316975
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.051434,
+          "known_usd": 0.051434,
+          "best_cv": 0.9745459810316975
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05591,
+          "known_usd": 0.05591,
+          "best_cv": 0.9745459810316975
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.060718,
+          "known_usd": 0.060718,
+          "best_cv": 0.9765328994755734
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.06515525,
+          "known_usd": 0.06515525,
+          "best_cv": 0.9765328994755734
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.06928475,
+          "known_usd": 0.06928475,
+          "best_cv": 0.9765328994755734
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.07347925,
+          "known_usd": 0.07347925,
+          "best_cv": 0.9784570311563666
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.07757825,
+          "known_usd": 0.07757825,
+          "best_cv": 0.9784570311563666
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.081688,
+          "known_usd": 0.081688,
+          "best_cv": 0.9784570311563666
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.08636975,
+          "known_usd": 0.08636975,
+          "best_cv": 0.9784570311563666
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.091747,
+          "known_usd": 0.091747,
+          "best_cv": 0.9784570311563666
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.09664525,
+          "known_usd": 0.09664525,
+          "best_cv": 0.9784570311563666
+        }
+      ],
+      "known_usd": 0.09664525,
+      "upper_usd": 0.09664525,
+      "api_calls": 23,
+      "new_ml_runs": 23,
+      "successful_ml_runs": 23,
+      "folder": "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize"
+    },
+    {
+      "case_id": "case_15_42_target_1",
+      "dataset": "openml_15",
+      "seed": 42,
+      "group": "target_lower_gap__structured",
+      "role": "calibration",
+      "objective": "reach_target",
+      "target_cv": 0.9723953723587155,
+      "baseline_cv": 0.9641713102651398,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.972450115595277,
+      "gain_cv": 0.008278805330137251,
+      "target_met": true,
+      "first_hit": {
+        "calls": 9,
+        "upper_usd": 0.0346565,
+        "known_usd": 0.0346565,
+        "best_cv": 0.972450115595277
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.9641713102651398
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.0033615,
+          "known_usd": 0.0033615,
+          "best_cv": 0.9661042013381819
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0067985,
+          "known_usd": 0.0067985,
+          "best_cv": 0.9661042013381819
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01075475,
+          "known_usd": 0.01075475,
+          "best_cv": 0.9704592606072092
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.014581,
+          "known_usd": 0.014581,
+          "best_cv": 0.9704592606072092
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.018567,
+          "known_usd": 0.018567,
+          "best_cv": 0.9705538521431601
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.022507,
+          "known_usd": 0.022507,
+          "best_cv": 0.9705538521431601
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02655325,
+          "known_usd": 0.02655325,
+          "best_cv": 0.9705538521431601
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03056575,
+          "known_usd": 0.03056575,
+          "best_cv": 0.9705538521431601
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.0346565,
+          "known_usd": 0.0346565,
+          "best_cv": 0.972450115595277
+        }
+      ],
+      "known_usd": 0.0346565,
+      "upper_usd": 0.0346565,
+      "api_calls": 9,
+      "new_ml_runs": 9,
+      "successful_ml_runs": 9,
+      "folder": "artifacts/week7/grounded_stage3_v4/live/case_15_42_target_1"
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "dataset": "openml_37",
+      "seed": 42,
+      "group": "maximize__numeric",
+      "role": "calibration",
+      "objective": "maximize",
+      "target_cv": null,
+      "baseline_cv": 0.7313706058635271,
+      "status": "completed",
+      "censored": false,
+      "best_cv": 0.7407628191938006,
+      "gain_cv": 0.009392213330273513,
+      "target_met": false,
+      "first_hit": null,
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.7313706058635271
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00350525,
+          "known_usd": 0.00350525,
+          "best_cv": 0.7313706058635271
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.007493,
+          "known_usd": 0.007493,
+          "best_cv": 0.7371683070381492
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01109325,
+          "known_usd": 0.01109325,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.014965,
+          "known_usd": 0.014965,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.0192325,
+          "known_usd": 0.0192325,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.023055,
+          "known_usd": 0.023055,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02690175,
+          "known_usd": 0.02690175,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03145625,
+          "known_usd": 0.03145625,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.0356785,
+          "known_usd": 0.0356785,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.03997775,
+          "known_usd": 0.03997775,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.044856,
+          "known_usd": 0.044856,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.0498885,
+          "known_usd": 0.0485637,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.05379425,
+          "known_usd": 0.05246945,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.0576315,
+          "known_usd": 0.0563067,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.06202375,
+          "known_usd": 0.06069895,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.066795,
+          "known_usd": 0.0654702,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.0708495,
+          "known_usd": 0.0695247,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.075087,
+          "known_usd": 0.0737622,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.07900825,
+          "known_usd": 0.07768345,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.0839435,
+          "known_usd": 0.0826187,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.0881175,
+          "known_usd": 0.0867927,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.0931975,
+          "known_usd": 0.0918727,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.09777525,
+          "known_usd": 0.09645045,
+          "best_cv": 0.7407628191938006
+        },
+        {
+          "calls": 24,
+          "upper_usd": 0.10234825,
+          "known_usd": 0.10102345,
+          "best_cv": 0.7407628191938006
+        }
+      ],
+      "known_usd": 0.10102345,
+      "upper_usd": 0.10234825,
+      "api_calls": 24,
+      "new_ml_runs": 23,
+      "successful_ml_runs": 23,
+      "folder": "artifacts/week7/grounded_stage3_v4/live/case_37_42_maximize"
+    },
+    {
+      "case_id": "case_1120_137_target_2",
+      "dataset": "openml_1120",
+      "seed": 137,
+      "group": "target_lower_gap__numeric",
+      "role": "calibration",
+      "objective": "reach_target",
+      "target_cv": 0.7953380288794768,
+      "baseline_cv": 0.7544256643311483,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.8514134615128458,
+      "gain_cv": 0.09698779718169748,
+      "target_met": true,
+      "first_hit": {
+        "calls": 4,
+        "upper_usd": 0.01383725,
+        "known_usd": 0.01383725,
+        "best_cv": 0.8514134615128458
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.7544256643311483
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00307725,
+          "known_usd": 0.00307725,
+          "best_cv": 0.7666741620570886
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00679825,
+          "known_usd": 0.00679825,
+          "best_cv": 0.7666741620570886
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.010235,
+          "known_usd": 0.010235,
+          "best_cv": 0.767254438993992
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01383725,
+          "known_usd": 0.01383725,
+          "best_cv": 0.8514134615128458
+        }
+      ],
+      "known_usd": 0.01383725,
+      "upper_usd": 0.01383725,
+      "api_calls": 4,
+      "new_ml_runs": 4,
+      "successful_ml_runs": 4,
+      "folder": "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_137_target_2"
+    },
+    {
+      "case_id": "case_1120_2026_target_2",
+      "dataset": "openml_1120",
+      "seed": 2026,
+      "group": "target_lower_gap__numeric",
+      "role": "calibration",
+      "objective": "reach_target",
+      "target_cv": 0.7888031171693166,
+      "baseline_cv": 0.7581410081891864,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.8470829583264002,
+      "gain_cv": 0.08894195013721384,
+      "target_met": true,
+      "first_hit": {
+        "calls": 4,
+        "upper_usd": 0.01341275,
+        "known_usd": 0.01341275,
+        "best_cv": 0.8470829583264002
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.7581410081891864
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00299225,
+          "known_usd": 0.00299225,
+          "best_cv": 0.7581410081891864
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0061745,
+          "known_usd": 0.0061745,
+          "best_cv": 0.7581410081891864
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.00948525,
+          "known_usd": 0.00948525,
+          "best_cv": 0.7669382291397459
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01341275,
+          "known_usd": 0.01341275,
+          "best_cv": 0.8470829583264002
+        }
+      ],
+      "known_usd": 0.01341275,
+      "upper_usd": 0.01341275,
+      "api_calls": 4,
+      "new_ml_runs": 4,
+      "successful_ml_runs": 4,
+      "folder": "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_2026_target_2"
+    },
+    {
+      "case_id": "case_1120_42_maximize",
+      "dataset": "openml_1120",
+      "seed": 42,
+      "group": "maximize__numeric",
+      "role": "calibration",
+      "objective": "maximize",
+      "target_cv": null,
+      "baseline_cv": 0.7564483511741935,
+      "status": "interrupted",
+      "censored": true,
+      "best_cv": 0.865210525144224,
+      "gain_cv": 0.10876217397003052,
+      "target_met": false,
+      "first_hit": null,
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.7564483511741935
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.0034515,
+          "known_usd": 0.0034515,
+          "best_cv": 0.8581003832974248
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00756425,
+          "known_usd": 0.00756425,
+          "best_cv": 0.8581003832974248
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.0116565,
+          "known_usd": 0.0116565,
+          "best_cv": 0.8584682634488002
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01589125,
+          "known_usd": 0.01589125,
+          "best_cv": 0.8613995105000297
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.02021825,
+          "known_usd": 0.02021825,
+          "best_cv": 0.8621835691508513
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.0244225,
+          "known_usd": 0.0244225,
+          "best_cv": 0.8635962505416798
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.028259,
+          "known_usd": 0.028259,
+          "best_cv": 0.865210525144224
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03246025,
+          "known_usd": 0.03246025,
+          "best_cv": 0.865210525144224
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03740325,
+          "known_usd": 0.03740325,
+          "best_cv": 0.865210525144224
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.0416875,
+          "known_usd": 0.0416875,
+          "best_cv": 0.865210525144224
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.04600775,
+          "known_usd": 0.04600775,
+          "best_cv": 0.865210525144224
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.0501735,
+          "known_usd": 0.0501735,
+          "best_cv": 0.865210525144224
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.05444275,
+          "known_usd": 0.05444275,
+          "best_cv": 0.865210525144224
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05875375,
+          "known_usd": 0.05875375,
+          "best_cv": 0.865210525144224
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.0632195,
+          "known_usd": 0.0632195,
+          "best_cv": 0.865210525144224
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.067705,
+          "known_usd": 0.067705,
+          "best_cv": 0.865210525144224
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.0722025,
+          "known_usd": 0.0722025,
+          "best_cv": 0.865210525144224
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.07688075,
+          "known_usd": 0.07688075,
+          "best_cv": 0.865210525144224
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.08174525,
+          "known_usd": 0.08174525,
+          "best_cv": 0.865210525144224
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.08650475,
+          "known_usd": 0.08650475,
+          "best_cv": 0.865210525144224
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.10905275,
+          "known_usd": 0.08650475,
+          "best_cv": 0.865210525144224
+        }
+      ],
+      "known_usd": 0.08650475,
+      "upper_usd": 0.10905275,
+      "api_calls": 21,
+      "new_ml_runs": 20,
+      "successful_ml_runs": 20,
+      "folder": "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_maximize"
+    },
+    {
+      "case_id": "case_1120_42_target_1",
+      "dataset": "openml_1120",
+      "seed": 42,
+      "group": "target_higher_gap__numeric",
+      "role": "calibration",
+      "objective": "reach_target",
+      "target_cv": 0.8581003832974248,
+      "baseline_cv": 0.7564483511741935,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.8593000033973593,
+      "gain_cv": 0.10285165222316583,
+      "target_met": true,
+      "first_hit": {
+        "calls": 7,
+        "upper_usd": 0.026727,
+        "known_usd": 0.026727,
+        "best_cv": 0.8593000033973593
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.7564483511741935
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.003294,
+          "known_usd": 0.003294,
+          "best_cv": 0.7564483511741935
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.006767,
+          "known_usd": 0.006767,
+          "best_cv": 0.7564483511741935
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01061225,
+          "known_usd": 0.01061225,
+          "best_cv": 0.8448019903687971
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01443175,
+          "known_usd": 0.01443175,
+          "best_cv": 0.8460220869450517
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01848625,
+          "known_usd": 0.01848625,
+          "best_cv": 0.8460220869450517
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.022388,
+          "known_usd": 0.022388,
+          "best_cv": 0.8578501907601885
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.026727,
+          "known_usd": 0.026727,
+          "best_cv": 0.8593000033973593
+        }
+      ],
+      "known_usd": 0.026727,
+      "upper_usd": 0.026727,
+      "api_calls": 7,
+      "new_ml_runs": 7,
+      "successful_ml_runs": 7,
+      "folder": "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_target_1"
+    },
+    {
+      "case_id": "case_1485_137_target_1",
+      "dataset": "openml_1485",
+      "seed": 137,
+      "group": "target_higher_gap__structured",
+      "role": "calibration",
+      "objective": "reach_target",
+      "target_cv": 0.7126193981954057,
+      "baseline_cv": 0.5350256826070153,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.7702978735849052,
+      "gain_cv": 0.23527219097788987,
+      "target_met": true,
+      "first_hit": {
+        "calls": 1,
+        "upper_usd": 0.003852,
+        "known_usd": 0.003852,
+        "best_cv": 0.7702978735849052
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.5350256826070153
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.003852,
+          "known_usd": 0.003852,
+          "best_cv": 0.7702978735849052
+        }
+      ],
+      "known_usd": 0.003852,
+      "upper_usd": 0.003852,
+      "api_calls": 1,
+      "new_ml_runs": 1,
+      "successful_ml_runs": 1,
+      "folder": "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_137_target_1"
+    },
+    {
+      "case_id": "case_1485_2026_target_1",
+      "dataset": "openml_1485",
+      "seed": 2026,
+      "group": "target_higher_gap__structured",
+      "role": "calibration",
+      "objective": "reach_target",
+      "target_cv": 0.6908131115441684,
+      "baseline_cv": 0.5384238961374835,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.6942324396698076,
+      "gain_cv": 0.1558085435323241,
+      "target_met": true,
+      "first_hit": {
+        "calls": 4,
+        "upper_usd": 0.01514625,
+        "known_usd": 0.01514625,
+        "best_cv": 0.6942324396698076
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.5384238961374835
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.0034175,
+          "known_usd": 0.0034175,
+          "best_cv": 0.5384238961374835
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00681625,
+          "known_usd": 0.00681625,
+          "best_cv": 0.5384238961374835
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.011082,
+          "known_usd": 0.011082,
+          "best_cv": 0.6693564963491886
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01514625,
+          "known_usd": 0.01514625,
+          "best_cv": 0.6942324396698076
+        }
+      ],
+      "known_usd": 0.01514625,
+      "upper_usd": 0.01514625,
+      "api_calls": 4,
+      "new_ml_runs": 4,
+      "successful_ml_runs": 4,
+      "folder": "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_2026_target_1"
+    },
+    {
+      "case_id": "case_1489_137_target_2",
+      "dataset": "openml_1489",
+      "seed": 137,
+      "group": "target_higher_gap__numeric",
+      "role": "calibration",
+      "objective": "reach_target",
+      "target_cv": 0.8732999340213242,
+      "baseline_cv": 0.6712576037776442,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.87958472949254,
+      "gain_cv": 0.20832712571489576,
+      "target_met": true,
+      "first_hit": {
+        "calls": 16,
+        "upper_usd": 0.06424625,
+        "known_usd": 0.06424625,
+        "best_cv": 0.87958472949254
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.6712576037776442
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00317925,
+          "known_usd": 0.00317925,
+          "best_cv": 0.7039541099394188
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00699625,
+          "known_usd": 0.00699625,
+          "best_cv": 0.7039541099394188
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01087075,
+          "known_usd": 0.01087075,
+          "best_cv": 0.7039541099394188
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01476375,
+          "known_usd": 0.01476375,
+          "best_cv": 0.8511204966462503
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01872575,
+          "known_usd": 0.01872575,
+          "best_cv": 0.8511204966462503
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02275525,
+          "known_usd": 0.02275525,
+          "best_cv": 0.8511204966462503
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02680575,
+          "known_usd": 0.02680575,
+          "best_cv": 0.8681730831572879
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03051925,
+          "known_usd": 0.03051925,
+          "best_cv": 0.8707819930915649
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.034473,
+          "known_usd": 0.034473,
+          "best_cv": 0.8707819930915649
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.03867725,
+          "known_usd": 0.03867725,
+          "best_cv": 0.8716464832541116
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.04283,
+          "known_usd": 0.04283,
+          "best_cv": 0.8716464832541116
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.04695,
+          "known_usd": 0.04695,
+          "best_cv": 0.8716464832541116
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.051195,
+          "known_usd": 0.051195,
+          "best_cv": 0.8716464832541116
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.055322,
+          "known_usd": 0.055322,
+          "best_cv": 0.8716464832541116
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.05995125,
+          "known_usd": 0.05995125,
+          "best_cv": 0.8716464832541116
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.06424625,
+          "known_usd": 0.06424625,
+          "best_cv": 0.87958472949254
+        }
+      ],
+      "known_usd": 0.06424625,
+      "upper_usd": 0.06424625,
+      "api_calls": 16,
+      "new_ml_runs": 16,
+      "successful_ml_runs": 16,
+      "folder": "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1489_137_target_2"
+    },
+    {
+      "case_id": "case_15_137_target_1",
+      "dataset": "openml_15",
+      "seed": 137,
+      "group": "target_lower_gap__structured",
+      "role": "calibration",
+      "objective": "reach_target",
+      "target_cv": 0.952366733799937,
+      "baseline_cv": 0.9520890000134455,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.9543310092635835,
+      "gain_cv": 0.002242009250137955,
+      "target_met": true,
+      "first_hit": {
+        "calls": 1,
+        "upper_usd": 0.003123,
+        "known_usd": 0.003123,
+        "best_cv": 0.9543310092635835
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.9520890000134455
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.003123,
+          "known_usd": 0.003123,
+          "best_cv": 0.9543310092635835
+        }
+      ],
+      "known_usd": 0.003123,
+      "upper_usd": 0.003123,
+      "api_calls": 1,
+      "new_ml_runs": 1,
+      "successful_ml_runs": 1,
+      "folder": "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_137_target_1"
+    },
+    {
+      "case_id": "case_15_42_target_2",
+      "dataset": "openml_15",
+      "seed": 42,
+      "group": "target_lower_gap__structured",
+      "role": "calibration",
+      "objective": "reach_target",
+      "target_cv": 0.9701631542045029,
+      "baseline_cv": 0.9641713102651398,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.9704592606072092,
+      "gain_cv": 0.006287950342069415,
+      "target_met": true,
+      "first_hit": {
+        "calls": 5,
+        "upper_usd": 0.01816775,
+        "known_usd": 0.01816775,
+        "best_cv": 0.9704592606072092
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.9641713102651398
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.0032815,
+          "known_usd": 0.0032815,
+          "best_cv": 0.9662074327638548
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00696325,
+          "known_usd": 0.00696325,
+          "best_cv": 0.9662074327638548
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01048575,
+          "known_usd": 0.01048575,
+          "best_cv": 0.9662074327638548
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.0142445,
+          "known_usd": 0.0142445,
+          "best_cv": 0.9662074327638548
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01816775,
+          "known_usd": 0.01816775,
+          "best_cv": 0.9704592606072092
+        }
+      ],
+      "known_usd": 0.01816775,
+      "upper_usd": 0.01816775,
+      "api_calls": 5,
+      "new_ml_runs": 5,
+      "successful_ml_runs": 5,
+      "folder": "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_42_target_2"
+    },
+    {
+      "case_id": "case_1485_42_maximize",
+      "dataset": "openml_1485",
+      "seed": 42,
+      "group": "maximize__structured",
+      "role": "calibration",
+      "objective": "maximize",
+      "target_cv": null,
+      "baseline_cv": 0.5392367841982245,
+      "status": "completed",
+      "censored": false,
+      "best_cv": 0.8484855457412048,
+      "gain_cv": 0.3092487615429803,
+      "target_met": false,
+      "first_hit": null,
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.5392367841982245
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.003757,
+          "known_usd": 0.003757,
+          "best_cv": 0.5392367841982245
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0073875,
+          "known_usd": 0.0073875,
+          "best_cv": 0.5392367841982245
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01162525,
+          "known_usd": 0.01162525,
+          "best_cv": 0.6808259161442521
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.0156595,
+          "known_usd": 0.0156595,
+          "best_cv": 0.6808259161442521
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.0197565,
+          "known_usd": 0.0197565,
+          "best_cv": 0.6862043466878842
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02393475,
+          "known_usd": 0.02393475,
+          "best_cv": 0.6862043466878842
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02793075,
+          "known_usd": 0.02793075,
+          "best_cv": 0.7929481793151281
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.032197,
+          "known_usd": 0.032197,
+          "best_cv": 0.7929481793151281
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03709675,
+          "known_usd": 0.03709675,
+          "best_cv": 0.7929481793151281
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.04154325,
+          "known_usd": 0.04154325,
+          "best_cv": 0.7929481793151281
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.046252,
+          "known_usd": 0.046252,
+          "best_cv": 0.8029848215443544
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.05083725,
+          "known_usd": 0.05083725,
+          "best_cv": 0.8029848215443544
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.057654,
+          "known_usd": 0.057654,
+          "best_cv": 0.8451247247285751
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.062406,
+          "known_usd": 0.062406,
+          "best_cv": 0.8455976747392127
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.06693875,
+          "known_usd": 0.06693875,
+          "best_cv": 0.8455976747392127
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.07161275,
+          "known_usd": 0.07161275,
+          "best_cv": 0.8455976747392127
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.076548,
+          "known_usd": 0.076548,
+          "best_cv": 0.847998489407012
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.0811085,
+          "known_usd": 0.0811085,
+          "best_cv": 0.847998489407012
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.08555525,
+          "known_usd": 0.08555525,
+          "best_cv": 0.847998489407012
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.090134,
+          "known_usd": 0.090134,
+          "best_cv": 0.847998489407012
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.094939,
+          "known_usd": 0.094939,
+          "best_cv": 0.847998489407012
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.10018425,
+          "known_usd": 0.10018425,
+          "best_cv": 0.847998489407012
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.10548775,
+          "known_usd": 0.10548775,
+          "best_cv": 0.8484855457412048
+        }
+      ],
+      "known_usd": 0.10548775,
+      "upper_usd": 0.10548775,
+      "api_calls": 23,
+      "new_ml_runs": 23,
+      "successful_ml_runs": 22,
+      "folder": "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1485_42_maximize"
+    },
+    {
+      "case_id": "case_1489_137_maximize",
+      "dataset": "openml_1489",
+      "seed": 137,
+      "group": "maximize__numeric",
+      "role": "calibration",
+      "objective": "maximize",
+      "target_cv": null,
+      "baseline_cv": 0.6712576037776442,
+      "status": "completed",
+      "censored": false,
+      "best_cv": 0.8711164975267085,
+      "gain_cv": 0.1998588937490643,
+      "target_met": false,
+      "first_hit": null,
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.6712576037776442
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00329075,
+          "known_usd": 0.00329075,
+          "best_cv": 0.7039541099394188
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00668375,
+          "known_usd": 0.00668375,
+          "best_cv": 0.7039541099394188
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.0101665,
+          "known_usd": 0.0101665,
+          "best_cv": 0.7039541099394188
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01422825,
+          "known_usd": 0.01422825,
+          "best_cv": 0.8511204966462503
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01809725,
+          "known_usd": 0.01809725,
+          "best_cv": 0.8511204966462503
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.0222025,
+          "known_usd": 0.0222025,
+          "best_cv": 0.8596351075692891
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.0261705,
+          "known_usd": 0.0261705,
+          "best_cv": 0.8596351075692891
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03081225,
+          "known_usd": 0.03081225,
+          "best_cv": 0.8596490194952376
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.0348755,
+          "known_usd": 0.0348755,
+          "best_cv": 0.863746757979939
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.03949075,
+          "known_usd": 0.03949075,
+          "best_cv": 0.863746757979939
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.04339925,
+          "known_usd": 0.04339925,
+          "best_cv": 0.863746757979939
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.0475315,
+          "known_usd": 0.0475315,
+          "best_cv": 0.863746757979939
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.051815,
+          "known_usd": 0.051815,
+          "best_cv": 0.863746757979939
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05624375,
+          "known_usd": 0.05624375,
+          "best_cv": 0.8655006889341651
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.06050125,
+          "known_usd": 0.06050125,
+          "best_cv": 0.8655006889341651
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.0646735,
+          "known_usd": 0.0646735,
+          "best_cv": 0.8655006889341651
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.0686725,
+          "known_usd": 0.0686725,
+          "best_cv": 0.866483745963456
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.0729,
+          "known_usd": 0.0729,
+          "best_cv": 0.866483745963456
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.07775225,
+          "known_usd": 0.07775225,
+          "best_cv": 0.866483745963456
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.08212125,
+          "known_usd": 0.08079645,
+          "best_cv": 0.866483745963456
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.0864565,
+          "known_usd": 0.0851317,
+          "best_cv": 0.8669470488613542
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.09093075,
+          "known_usd": 0.08960595,
+          "best_cv": 0.8711164975267085
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.09538675,
+          "known_usd": 0.09406195,
+          "best_cv": 0.8711164975267085
+        },
+        {
+          "calls": 24,
+          "upper_usd": 0.09956525,
+          "known_usd": 0.09824044999999999,
+          "best_cv": 0.8711164975267085
+        }
+      ],
+      "known_usd": 0.09824044999999999,
+      "upper_usd": 0.09956525,
+      "api_calls": 24,
+      "new_ml_runs": 23,
+      "successful_ml_runs": 23,
+      "folder": "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1489_137_maximize"
+    },
+    {
+      "case_id": "case_15_137_maximize",
+      "dataset": "openml_15",
+      "seed": 137,
+      "group": "maximize__structured",
+      "role": "calibration",
+      "objective": "maximize",
+      "target_cv": null,
+      "baseline_cv": 0.9520890000134455,
+      "status": "completed",
+      "censored": false,
+      "best_cv": 0.9687713279361807,
+      "gain_cv": 0.016682327922735163,
+      "target_met": false,
+      "first_hit": null,
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.9520890000134455
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00334675,
+          "known_usd": 0.00334675,
+          "best_cv": 0.9565502036919721
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0067605,
+          "known_usd": 0.0067605,
+          "best_cv": 0.9565502036919721
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.010904,
+          "known_usd": 0.010904,
+          "best_cv": 0.9565502036919721
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01480875,
+          "known_usd": 0.01480875,
+          "best_cv": 0.9565502036919721
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.018817,
+          "known_usd": 0.018817,
+          "best_cv": 0.9565502036919721
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.0227755,
+          "known_usd": 0.0227755,
+          "best_cv": 0.962584652895877
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02700825,
+          "known_usd": 0.02700825,
+          "best_cv": 0.962584652895877
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03075975,
+          "known_usd": 0.03075975,
+          "best_cv": 0.962584652895877
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03485375,
+          "known_usd": 0.03485375,
+          "best_cv": 0.962584652895877
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.03915275,
+          "known_usd": 0.03915275,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.04315375,
+          "known_usd": 0.04315375,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.04745625,
+          "known_usd": 0.04745625,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.05145525,
+          "known_usd": 0.05145525,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05655425,
+          "known_usd": 0.05655425,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.06088175,
+          "known_usd": 0.06088175,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.06566,
+          "known_usd": 0.0641048,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.0703515,
+          "known_usd": 0.0687963,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.074735,
+          "known_usd": 0.0731798,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.07921825,
+          "known_usd": 0.07766305,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.083929,
+          "known_usd": 0.0823738,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.0881495,
+          "known_usd": 0.0865943,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.0925895,
+          "known_usd": 0.0910343,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.097168,
+          "known_usd": 0.0940576,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 24,
+          "upper_usd": 0.10199025,
+          "known_usd": 0.09887985,
+          "best_cv": 0.9686501128106157
+        },
+        {
+          "calls": 25,
+          "upper_usd": 0.10682725,
+          "known_usd": 0.10371685,
+          "best_cv": 0.9687713279361807
+        }
+      ],
+      "known_usd": 0.10371685,
+      "upper_usd": 0.10682725,
+      "api_calls": 25,
+      "new_ml_runs": 23,
+      "successful_ml_runs": 23,
+      "folder": "artifacts/week7/grounded_budget_final_v3/calibration/live/case_15_137_maximize"
+    }
+  ],
+  "validation": [
+    {
+      "case_id": "case_1046_137_target_1",
+      "dataset": "openml_1046",
+      "seed": 137,
+      "group": "target_higher_gap__numeric",
+      "role": "validation",
+      "objective": "reach_target",
+      "target_cv": 0.9143004617721591,
+      "baseline_cv": 0.8293701158595422,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.9345172909048137,
+      "gain_cv": 0.10514717504527149,
+      "target_met": true,
+      "first_hit": {
+        "calls": 3,
+        "upper_usd": 0.0096475,
+        "known_usd": 0.0096475,
+        "best_cv": 0.9345172909048137
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.8293701158595422
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00301325,
+          "known_usd": 0.00301325,
+          "best_cv": 0.8293701158595422
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0061065,
+          "known_usd": 0.0061065,
+          "best_cv": 0.8293701158595422
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.0096475,
+          "known_usd": 0.0096475,
+          "best_cv": 0.9345172909048137
+        }
+      ],
+      "known_usd": 0.0096475,
+      "upper_usd": 0.0096475,
+      "api_calls": 3,
+      "new_ml_runs": 3,
+      "successful_ml_runs": 3,
+      "folder": "artifacts/week7/grounded_budget_final_v3/validation/live/case_1046_137_target_1"
+    },
+    {
+      "case_id": "case_1046_42_maximize",
+      "dataset": "openml_1046",
+      "seed": 42,
+      "group": "maximize__numeric",
+      "role": "validation",
+      "objective": "maximize",
+      "target_cv": null,
+      "baseline_cv": 0.830984532078964,
+      "status": "completed",
+      "censored": false,
+      "best_cv": 0.9444461179381692,
+      "gain_cv": 0.11346158585920518,
+      "target_met": false,
+      "first_hit": null,
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.830984532078964
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00297025,
+          "known_usd": 0.00297025,
+          "best_cv": 0.830984532078964
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00671125,
+          "known_usd": 0.00671125,
+          "best_cv": 0.830984532078964
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.009961,
+          "known_usd": 0.009961,
+          "best_cv": 0.8310045865376839
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.013574,
+          "known_usd": 0.013574,
+          "best_cv": 0.8310045865376839
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.0176405,
+          "known_usd": 0.0176405,
+          "best_cv": 0.9365853693680752
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02151625,
+          "known_usd": 0.02151625,
+          "best_cv": 0.9368659675854887
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02502775,
+          "known_usd": 0.02502775,
+          "best_cv": 0.9373100732744368
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.0289995,
+          "known_usd": 0.0289995,
+          "best_cv": 0.9406820715518398
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03275425,
+          "known_usd": 0.03275425,
+          "best_cv": 0.9406820715518398
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.03715075,
+          "known_usd": 0.03715075,
+          "best_cv": 0.9406820715518398
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.041458,
+          "known_usd": 0.041458,
+          "best_cv": 0.9406820715518398
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.046074,
+          "known_usd": 0.046074,
+          "best_cv": 0.9417885187035807
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.050119,
+          "known_usd": 0.050119,
+          "best_cv": 0.9421470980750729
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05462925,
+          "known_usd": 0.05462925,
+          "best_cv": 0.9421470980750729
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.05880775,
+          "known_usd": 0.05880775,
+          "best_cv": 0.9421470980750729
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.06305975,
+          "known_usd": 0.06305975,
+          "best_cv": 0.9421470980750729
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.0679875,
+          "known_usd": 0.0679875,
+          "best_cv": 0.9421470980750729
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.072402,
+          "known_usd": 0.072402,
+          "best_cv": 0.9421470980750729
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.07722275,
+          "known_usd": 0.07722275,
+          "best_cv": 0.9444461179381692
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.081893,
+          "known_usd": 0.081893,
+          "best_cv": 0.9444461179381692
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.08598825,
+          "known_usd": 0.08598825,
+          "best_cv": 0.9444461179381692
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.09036625,
+          "known_usd": 0.09036625,
+          "best_cv": 0.9444461179381692
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.09455875,
+          "known_usd": 0.09455875,
+          "best_cv": 0.9444461179381692
+        }
+      ],
+      "known_usd": 0.09455875,
+      "upper_usd": 0.09455875,
+      "api_calls": 23,
+      "new_ml_runs": 23,
+      "successful_ml_runs": 23,
+      "folder": "artifacts/week7/grounded_budget_final_v3/validation/live/case_1046_42_maximize"
+    },
+    {
+      "case_id": "case_1046_42_target_1",
+      "dataset": "openml_1046",
+      "seed": 42,
+      "group": "target_higher_gap__numeric",
+      "role": "validation",
+      "objective": "reach_target",
+      "target_cv": 0.9160940236471488,
+      "baseline_cv": 0.830984532078964,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.9399488542179381,
+      "gain_cv": 0.108964322138974,
+      "target_met": true,
+      "first_hit": {
+        "calls": 7,
+        "upper_usd": 0.02742325,
+        "known_usd": 0.02742325,
+        "best_cv": 0.9399488542179381
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.830984532078964
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00319875,
+          "known_usd": 0.00319875,
+          "best_cv": 0.8310045865376839
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00671375,
+          "known_usd": 0.00671375,
+          "best_cv": 0.8310045865376839
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01129675,
+          "known_usd": 0.01129675,
+          "best_cv": 0.8310045865376839
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01492075,
+          "known_usd": 0.01492075,
+          "best_cv": 0.8310045865376839
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01896475,
+          "known_usd": 0.01896475,
+          "best_cv": 0.8310045865376839
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02328825,
+          "known_usd": 0.02328825,
+          "best_cv": 0.8310045865376839
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02742325,
+          "known_usd": 0.02742325,
+          "best_cv": 0.9399488542179381
+        }
+      ],
+      "known_usd": 0.02742325,
+      "upper_usd": 0.02742325,
+      "api_calls": 7,
+      "new_ml_runs": 7,
+      "successful_ml_runs": 7,
+      "folder": "artifacts/week7/grounded_budget_final_v3/validation/live/case_1046_42_target_1"
+    },
+    {
+      "case_id": "case_1063_137_maximize",
+      "dataset": "openml_1063",
+      "seed": 137,
+      "group": "maximize__numeric",
+      "role": "validation",
+      "objective": "maximize",
+      "target_cv": null,
+      "baseline_cv": 0.7264576890433364,
+      "status": "completed",
+      "censored": false,
+      "best_cv": 0.7728989303013973,
+      "gain_cv": 0.04644124125806093,
+      "target_met": false,
+      "first_hit": null,
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.7264576890433364
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.003531,
+          "known_usd": 0.003531,
+          "best_cv": 0.7341998758808984
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.007243,
+          "known_usd": 0.007243,
+          "best_cv": 0.7341998758808984
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01105325,
+          "known_usd": 0.01105325,
+          "best_cv": 0.7341998758808984
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01506,
+          "known_usd": 0.01506,
+          "best_cv": 0.7341998758808984
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.019318,
+          "known_usd": 0.019318,
+          "best_cv": 0.7341998758808984
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02382575,
+          "known_usd": 0.02382575,
+          "best_cv": 0.7341998758808984
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.0282325,
+          "known_usd": 0.0282325,
+          "best_cv": 0.7341998758808984
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.0326765,
+          "known_usd": 0.0326765,
+          "best_cv": 0.7341998758808984
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03696375,
+          "known_usd": 0.03696375,
+          "best_cv": 0.7482452800800637
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.040656,
+          "known_usd": 0.040656,
+          "best_cv": 0.7482452800800637
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.0447385,
+          "known_usd": 0.0447385,
+          "best_cv": 0.7482452800800637
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.0490015,
+          "known_usd": 0.0490015,
+          "best_cv": 0.7482452800800637
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.0534695,
+          "known_usd": 0.0534695,
+          "best_cv": 0.7624209513918357
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.0579135,
+          "known_usd": 0.0579135,
+          "best_cv": 0.7728989303013973
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.06192775,
+          "known_usd": 0.06192775,
+          "best_cv": 0.7728989303013973
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.06663475,
+          "known_usd": 0.06663475,
+          "best_cv": 0.7728989303013973
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.07133325,
+          "known_usd": 0.07133325,
+          "best_cv": 0.7728989303013973
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.0759705,
+          "known_usd": 0.0759705,
+          "best_cv": 0.7728989303013973
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.0805205,
+          "known_usd": 0.0805205,
+          "best_cv": 0.7728989303013973
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.085601,
+          "known_usd": 0.085601,
+          "best_cv": 0.7728989303013973
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.091047,
+          "known_usd": 0.091047,
+          "best_cv": 0.7728989303013973
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.095699,
+          "known_usd": 0.095699,
+          "best_cv": 0.7728989303013973
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.1002275,
+          "known_usd": 0.1002275,
+          "best_cv": 0.7728989303013973
+        },
+        {
+          "calls": 24,
+          "upper_usd": 0.10451675,
+          "known_usd": 0.10296155,
+          "best_cv": 0.7728989303013973
+        }
+      ],
+      "known_usd": 0.10296155,
+      "upper_usd": 0.10451675,
+      "api_calls": 24,
+      "new_ml_runs": 23,
+      "successful_ml_runs": 23,
+      "folder": "artifacts/week7/grounded_budget_final_v3/validation/live/case_1063_137_maximize"
+    },
+    {
+      "case_id": "case_1462_2026_maximize",
+      "dataset": "openml_1462",
+      "seed": 2026,
+      "group": "maximize__numeric",
+      "role": "validation",
+      "objective": "maximize",
+      "target_cv": null,
+      "baseline_cv": 0.9797747130996238,
+      "status": "completed",
+      "censored": false,
+      "best_cv": 0.9981544502237671,
+      "gain_cv": 0.018379737124143314,
+      "target_met": false,
+      "first_hit": null,
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.9797747130996238
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.0032475,
+          "known_usd": 0.0032475,
+          "best_cv": 0.9834348100188954
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0065195,
+          "known_usd": 0.0065195,
+          "best_cv": 0.9870892385368449
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.0102235,
+          "known_usd": 0.0102235,
+          "best_cv": 0.9870892385368449
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.014039,
+          "known_usd": 0.014039,
+          "best_cv": 0.9880340600200196
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01826225,
+          "known_usd": 0.01826225,
+          "best_cv": 0.9935399446604579
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.022265,
+          "known_usd": 0.022265,
+          "best_cv": 0.9935399446604579
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02624775,
+          "known_usd": 0.02624775,
+          "best_cv": 0.9935399446604579
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03004275,
+          "known_usd": 0.03004275,
+          "best_cv": 0.9935399446604579
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.034188,
+          "known_usd": 0.034188,
+          "best_cv": 0.9935399446604579
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.038771,
+          "known_usd": 0.038771,
+          "best_cv": 0.9935399446604579
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.042976,
+          "known_usd": 0.042976,
+          "best_cv": 0.9935399446604579
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.0476705,
+          "known_usd": 0.0476705,
+          "best_cv": 0.9935399446604579
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.05210175,
+          "known_usd": 0.05210175,
+          "best_cv": 0.9935399446604579
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05663875,
+          "known_usd": 0.05663875,
+          "best_cv": 0.9935636086606635
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.06087525,
+          "known_usd": 0.06087525,
+          "best_cv": 0.9935636086606635
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.06509425,
+          "known_usd": 0.06509425,
+          "best_cv": 0.9935636086606635
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.0698535,
+          "known_usd": 0.0698535,
+          "best_cv": 0.9944798955015274
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.074046,
+          "known_usd": 0.074046,
+          "best_cv": 0.9972343141825822
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.0781505,
+          "known_usd": 0.0781505,
+          "best_cv": 0.9972343141825822
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.0828875,
+          "known_usd": 0.0828875,
+          "best_cv": 0.9981544502237671
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.08695775,
+          "known_usd": 0.08695775,
+          "best_cv": 0.9981544502237671
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.0910525,
+          "known_usd": 0.0910525,
+          "best_cv": 0.9981544502237671
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.095046,
+          "known_usd": 0.095046,
+          "best_cv": 0.9981544502237671
+        }
+      ],
+      "known_usd": 0.095046,
+      "upper_usd": 0.095046,
+      "api_calls": 23,
+      "new_ml_runs": 23,
+      "successful_ml_runs": 23,
+      "folder": "artifacts/week7/grounded_budget_final_v3/validation/live/case_1462_2026_maximize"
+    },
+    {
+      "case_id": "case_1462_2026_target_1",
+      "dataset": "openml_1462",
+      "seed": 2026,
+      "group": "target_lower_gap__numeric",
+      "role": "validation",
+      "objective": "reach_target",
+      "target_cv": 0.980609033116773,
+      "baseline_cv": 0.9797747130996238,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.9806974143392263,
+      "gain_cv": 0.0009227012396024747,
+      "target_met": true,
+      "first_hit": {
+        "calls": 2,
+        "upper_usd": 0.0073805,
+        "known_usd": 0.0073805,
+        "best_cv": 0.9806974143392263
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.9797747130996238
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00346575,
+          "known_usd": 0.00346575,
+          "best_cv": 0.9797747130996238
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0073805,
+          "known_usd": 0.0073805,
+          "best_cv": 0.9806974143392263
+        }
+      ],
+      "known_usd": 0.0073805,
+      "upper_usd": 0.0073805,
+      "api_calls": 2,
+      "new_ml_runs": 2,
+      "successful_ml_runs": 2,
+      "folder": "artifacts/week7/grounded_budget_final_v3/validation/live/case_1462_2026_target_1"
+    },
+    {
+      "case_id": "case_1464_42_maximize",
+      "dataset": "openml_1464",
+      "seed": 42,
+      "group": "maximize__numeric",
+      "role": "validation",
+      "objective": "maximize",
+      "target_cv": null,
+      "baseline_cv": 0.5533315397673139,
+      "status": "completed",
+      "censored": false,
+      "best_cv": 0.679315444646388,
+      "gain_cv": 0.12598390487907418,
+      "target_met": false,
+      "first_hit": null,
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.5533315397673139
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00306825,
+          "known_usd": 0.00306825,
+          "best_cv": 0.635633185964178
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0063145,
+          "known_usd": 0.0063145,
+          "best_cv": 0.6395670451786928
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.00986425,
+          "known_usd": 0.00986425,
+          "best_cv": 0.6395670451786928
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.0137725,
+          "known_usd": 0.0137725,
+          "best_cv": 0.6431785764387764
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01751975,
+          "known_usd": 0.01751975,
+          "best_cv": 0.6474329114349805
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02172225,
+          "known_usd": 0.02172225,
+          "best_cv": 0.6474329114349805
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02578275,
+          "known_usd": 0.02578275,
+          "best_cv": 0.6474329114349805
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.029463,
+          "known_usd": 0.029463,
+          "best_cv": 0.6474329114349805
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.033661,
+          "known_usd": 0.033661,
+          "best_cv": 0.6474329114349805
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.03829575,
+          "known_usd": 0.03829575,
+          "best_cv": 0.6752129388341137
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.0424695,
+          "known_usd": 0.0424695,
+          "best_cv": 0.6752129388341137
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.046781,
+          "known_usd": 0.046781,
+          "best_cv": 0.6752129388341137
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.05098475,
+          "known_usd": 0.05098475,
+          "best_cv": 0.6752129388341137
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05553125,
+          "known_usd": 0.05553125,
+          "best_cv": 0.6780736007141738
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.05979175,
+          "known_usd": 0.05979175,
+          "best_cv": 0.6780736007141738
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.064285,
+          "known_usd": 0.064285,
+          "best_cv": 0.6780736007141738
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.06822675,
+          "known_usd": 0.06822675,
+          "best_cv": 0.6780736007141738
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.072987,
+          "known_usd": 0.072987,
+          "best_cv": 0.679315444646388
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.0774695,
+          "known_usd": 0.0774695,
+          "best_cv": 0.679315444646388
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.08163675,
+          "known_usd": 0.08163675,
+          "best_cv": 0.679315444646388
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.08594525,
+          "known_usd": 0.08594525,
+          "best_cv": 0.679315444646388
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.09073175,
+          "known_usd": 0.09073175,
+          "best_cv": 0.679315444646388
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.095454,
+          "known_usd": 0.095454,
+          "best_cv": 0.679315444646388
+        }
+      ],
+      "known_usd": 0.095454,
+      "upper_usd": 0.095454,
+      "api_calls": 23,
+      "new_ml_runs": 23,
+      "successful_ml_runs": 23,
+      "folder": "artifacts/week7/grounded_budget_final_v3/validation/live/case_1464_42_maximize"
+    },
+    {
+      "case_id": "case_1464_42_target_2",
+      "dataset": "openml_1464",
+      "seed": 42,
+      "group": "target_lower_gap__numeric",
+      "role": "validation",
+      "objective": "reach_target",
+      "target_cv": 0.6043239600655944,
+      "baseline_cv": 0.5533315397673139,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.656232714528672,
+      "gain_cv": 0.10290117476135818,
+      "target_met": true,
+      "first_hit": {
+        "calls": 2,
+        "upper_usd": 0.0075635,
+        "known_usd": 0.0075635,
+        "best_cv": 0.656232714528672
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.5533315397673139
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00355475,
+          "known_usd": 0.00355475,
+          "best_cv": 0.5533315397673139
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0075635,
+          "known_usd": 0.0075635,
+          "best_cv": 0.656232714528672
+        }
+      ],
+      "known_usd": 0.0075635,
+      "upper_usd": 0.0075635,
+      "api_calls": 2,
+      "new_ml_runs": 2,
+      "successful_ml_runs": 2,
+      "folder": "artifacts/week7/grounded_budget_final_v3/validation/live/case_1464_42_target_2"
+    },
+    {
+      "case_id": "case_1494_42_maximize",
+      "dataset": "openml_1494",
+      "seed": 42,
+      "group": "maximize__structured",
+      "role": "validation",
+      "objective": "maximize",
+      "target_cv": null,
+      "baseline_cv": 0.8591957332629617,
+      "status": "interrupted",
+      "censored": true,
+      "best_cv": 0.8606550427269001,
+      "gain_cv": 0.001459309463938352,
+      "target_met": false,
+      "first_hit": null,
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.8591957332629617
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.003346,
+          "known_usd": 0.003346,
+          "best_cv": 0.8591957332629617
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0069305,
+          "known_usd": 0.0069305,
+          "best_cv": 0.8591957332629617
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.010933,
+          "known_usd": 0.010933,
+          "best_cv": 0.8591957332629617
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01486525,
+          "known_usd": 0.01486525,
+          "best_cv": 0.8591957332629617
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01876975,
+          "known_usd": 0.01744495,
+          "best_cv": 0.8591957332629617
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.023088,
+          "known_usd": 0.0217632,
+          "best_cv": 0.8606550427269001
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.026755,
+          "known_usd": 0.0254302,
+          "best_cv": 0.8606550427269001
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03084775,
+          "known_usd": 0.02952295,
+          "best_cv": 0.8606550427269001
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03464425,
+          "known_usd": 0.03331945,
+          "best_cv": 0.8606550427269001
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.0389225,
+          "known_usd": 0.0375977,
+          "best_cv": 0.8606550427269001
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.0430705,
+          "known_usd": 0.0417457,
+          "best_cv": 0.8606550427269001
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.0474185,
+          "known_usd": 0.0460937,
+          "best_cv": 0.8606550427269001
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.05172575,
+          "known_usd": 0.05040095,
+          "best_cv": 0.8606550427269001
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05602,
+          "known_usd": 0.0546952,
+          "best_cv": 0.8606550427269001
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.0606365,
+          "known_usd": 0.0593117,
+          "best_cv": 0.8606550427269001
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.06458075,
+          "known_usd": 0.06325595,
+          "best_cv": 0.8606550427269001
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.06903075,
+          "known_usd": 0.06770595,
+          "best_cv": 0.8606550427269001
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.0731675,
+          "known_usd": 0.0718427,
+          "best_cv": 0.8606550427269001
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.0957155,
+          "known_usd": 0.0718427,
+          "best_cv": 0.8606550427269001
+        }
+      ],
+      "known_usd": 0.0718427,
+      "upper_usd": 0.0957155,
+      "api_calls": 19,
+      "new_ml_runs": 17,
+      "successful_ml_runs": 17,
+      "folder": "artifacts/week7/grounded_budget_final_v3/validation/live/case_1494_42_maximize",
+      "disposition": "API timeout; no budget for another reserved request; retained in validation denominator"
+    },
+    {
+      "case_id": "case_41138_137_target_1",
+      "dataset": "openml_41138",
+      "seed": 137,
+      "group": "target_lower_gap__structured",
+      "role": "validation",
+      "objective": "reach_target",
+      "target_cv": 0.8904578424680546,
+      "baseline_cv": 0.85683680408521,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.8949247708069134,
+      "gain_cv": 0.03808796672170334,
+      "target_met": true,
+      "first_hit": {
+        "calls": 2,
+        "upper_usd": 0.00774225,
+        "known_usd": 0.00774225,
+        "best_cv": 0.8949247708069134
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.85683680408521
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.003472,
+          "known_usd": 0.003472,
+          "best_cv": 0.85683680408521
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00774225,
+          "known_usd": 0.00774225,
+          "best_cv": 0.8949247708069134
+        }
+      ],
+      "known_usd": 0.00774225,
+      "upper_usd": 0.00774225,
+      "api_calls": 2,
+      "new_ml_runs": 2,
+      "successful_ml_runs": 2,
+      "folder": "artifacts/week7/grounded_budget_final_v3/validation/live/case_41138_137_target_1"
+    },
+    {
+      "case_id": "case_41138_2026_target_1",
+      "dataset": "openml_41138",
+      "seed": 2026,
+      "group": "target_higher_gap__structured",
+      "role": "validation",
+      "objective": "reach_target",
+      "target_cv": 0.8984584479258843,
+      "baseline_cv": 0.854430304661904,
+      "status": "target_met",
+      "censored": false,
+      "best_cv": 0.899094589624066,
+      "gain_cv": 0.044664284962162015,
+      "target_met": true,
+      "first_hit": {
+        "calls": 3,
+        "upper_usd": 0.01150925,
+        "known_usd": 0.01150925,
+        "best_cv": 0.899094589624066
+      },
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.854430304661904
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00365025,
+          "known_usd": 0.00365025,
+          "best_cv": 0.854430304661904
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.007403,
+          "known_usd": 0.007403,
+          "best_cv": 0.8557948323459109
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01150925,
+          "known_usd": 0.01150925,
+          "best_cv": 0.899094589624066
+        }
+      ],
+      "known_usd": 0.01150925,
+      "upper_usd": 0.01150925,
+      "api_calls": 3,
+      "new_ml_runs": 3,
+      "successful_ml_runs": 3,
+      "folder": "artifacts/week7/grounded_budget_final_v3/validation/live/case_41138_2026_target_1"
+    },
+    {
+      "case_id": "case_41138_42_target_1",
+      "dataset": "openml_41138",
+      "seed": 42,
+      "group": "target_higher_gap__structured",
+      "role": "validation",
+      "objective": "reach_target",
+      "target_cv": 0.8918904565096705,
+      "baseline_cv": 0.8518096032536752,
+      "status": "budget_exhausted",
+      "censored": false,
+      "best_cv": 0.8800847078665136,
+      "gain_cv": 0.028275104612838442,
+      "target_met": false,
+      "first_hit": null,
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.8518096032536752
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.00361175,
+          "known_usd": 0.00361175,
+          "best_cv": 0.8518096032536752
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0072395,
+          "known_usd": 0.0072395,
+          "best_cv": 0.8537501165720954
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01178625,
+          "known_usd": 0.01178625,
+          "best_cv": 0.8800847078665136
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.0162845,
+          "known_usd": 0.0162845,
+          "best_cv": 0.8800847078665136
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.0206375,
+          "known_usd": 0.0206375,
+          "best_cv": 0.8800847078665136
+        }
+      ],
+      "known_usd": 0.0206375,
+      "upper_usd": 0.0206375,
+      "api_calls": 5,
+      "new_ml_runs": 5,
+      "successful_ml_runs": 3,
+      "folder": "artifacts/week7/grounded_budget_final_v3/validation/live/case_41138_42_target_1"
+    },
+    {
+      "case_id": "case_41138_137_maximize",
+      "dataset": "openml_41138",
+      "seed": 137,
+      "group": "maximize__structured",
+      "role": "validation",
+      "objective": "maximize",
+      "target_cv": null,
+      "baseline_cv": 0.85683680408521,
+      "status": "budget_exhausted",
+      "censored": false,
+      "best_cv": 0.906783401238395,
+      "gain_cv": 0.049946597153184946,
+      "target_met": false,
+      "first_hit": null,
+      "curve": [
+        {
+          "calls": 0,
+          "upper_usd": 0.0,
+          "known_usd": 0.0,
+          "best_cv": 0.85683680408521
+        },
+        {
+          "calls": 1,
+          "upper_usd": 0.0036095,
+          "known_usd": 0.0036095,
+          "best_cv": 0.85683680408521
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.007432,
+          "known_usd": 0.007432,
+          "best_cv": 0.85683680408521
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01162425,
+          "known_usd": 0.01162425,
+          "best_cv": 0.8889046244117847
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.015871,
+          "known_usd": 0.015871,
+          "best_cv": 0.8889046244117847
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.02008025,
+          "known_usd": 0.02008025,
+          "best_cv": 0.8889046244117847
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02408175,
+          "known_usd": 0.02408175,
+          "best_cv": 0.8889046244117847
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.0284935,
+          "known_usd": 0.0284935,
+          "best_cv": 0.8889046244117847
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03368925,
+          "known_usd": 0.03368925,
+          "best_cv": 0.8899014271430946
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03836175,
+          "known_usd": 0.03836175,
+          "best_cv": 0.8899014271430946
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.04266975,
+          "known_usd": 0.04266975,
+          "best_cv": 0.9027251234717593
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.04801425,
+          "known_usd": 0.04801425,
+          "best_cv": 0.9027251234717593
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.05254625,
+          "known_usd": 0.05254625,
+          "best_cv": 0.9067249679150654
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.05763875,
+          "known_usd": 0.05763875,
+          "best_cv": 0.9067249679150654
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.062197,
+          "known_usd": 0.062197,
+          "best_cv": 0.906783401238395
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.0669905,
+          "known_usd": 0.0669905,
+          "best_cv": 0.906783401238395
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.07176275,
+          "known_usd": 0.07176275,
+          "best_cv": 0.906783401238395
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.07654275,
+          "known_usd": 0.07654275,
+          "best_cv": 0.906783401238395
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.082073,
+          "known_usd": 0.082073,
+          "best_cv": 0.906783401238395
+        }
+      ],
+      "known_usd": 0.082073,
+      "upper_usd": 0.082073,
+      "api_calls": 18,
+      "new_ml_runs": 18,
+      "successful_ml_runs": 16,
+      "folder": "artifacts/week7/grounded_budget_final_tail/validation/live/case_41138_137_maximize"
+    }
+  ],
+  "maximize_sensitivity": {
+    "0.9": {
+      "maximize__numeric": 0.14,
+      "maximize__structured": 0.1
+    },
+    "0.95": {
+      "maximize__numeric": 0.14,
+      "maximize__structured": 0.1
+    },
+    "1.0": {
+      "maximize__numeric": 0.14,
+      "maximize__structured": 0.13
+    }
+  },
+  "study_known_usd": 1.89725835,
+  "study_conservative_usd": 1.99105275,
+  "study_remaining_usd": 3.00894725,
+  "new_this_completion_known_usd": 1.1863018,
+  "validation_new_ml_runs": 151,
+  "validation_successful_ml_runs": 147,
+  "validation_target_hits": 6,
+  "validation_target_n": 7,
+  "validation_maximize_improved": 6,
+  "validation_maximize_n": 6,
+  "unknown_api_attempts": 3,
+  "all_validation_within_cap": true,
+  "full_reasoning_semantics_verified": false,
+  "validation_policy_hash_verified": true,
+  "general_target_success_guaranteed": false,
+  "heldout_95pct_gain_retention_verified": false,
+  "ledger_sha256": {
+    "artifacts/week7/grounded_runner_v1/ledger.jsonl": "490aaf274846157ce39507f2b47ac47be9d5f4cc48d3417c521316ba235f9da9",
+    "artifacts/week7/grounded_stage1_v2/ledger.jsonl": "9f6efe023436b469428606cb200d6453cccd4364c4e7ffd95199c99f04fa7850",
+    "artifacts/week7/grounded_stage2_v3/ledger.jsonl": "fbc35e7e2e2b68f6f0ea3f255461478c6f382cda63cc6a8eba2070a9140e9c09",
+    "artifacts/week7/grounded_stage3_v4/ledger.jsonl": "130a7369c3a980b3075f86ff9c903fabccf54d63e68d581b142b756e2af8fece",
+    "artifacts/week7/grounded_budget_final_v1/calibration/ledger.jsonl": "5f9ebc6cabfd3bdef36d81876390a739dde5281858a216405f936af4b6b0d848",
+    "artifacts/week7/grounded_budget_final_v2/calibration/ledger.jsonl": "b9cdb396378044f90fd943818b3ca0cf1fd888abf8c3c6f2408a2d740b852c9b",
+    "artifacts/week7/grounded_budget_final_v3/calibration/ledger.jsonl": "b5dbe8f754b7abc2852d2235cf0d935cc3113421ad3dab8e711c9849d6748d58",
+    "artifacts/week7/grounded_budget_final_v3/validation/ledger.jsonl": "0fc9ebad950bf0b758193af75cc2af4a71c840c8516c238e2f5caa3b2ed658f3",
+    "artifacts/week7/grounded_budget_final_tail/validation/ledger.jsonl": "27aae2f849aaa98b0b91da8794519e5edfd10ff20bf115ecfe95470910b32573"
+  }
+}

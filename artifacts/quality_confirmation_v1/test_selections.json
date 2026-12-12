@@ -1,0 +1,656 @@
+{
+  "summary_sha256": "d08d81c6fbff7b9cb3c4f2120f1b0c5ff17949166aee9c34d6a58412a51eafb6",
+  "contract_sha256": "61c643e8911723abce80983cfd65fa9e389cabafdf9eeee106d77804dfce322a",
+  "source_sha256": "45dd7895f6722ad6c5ccccb0b340702bd0c9ffe71c5ee0776044683dd7320aea",
+  "selections": [
+    {
+      "case_id": "case_1464_42_maximize",
+      "method": "random_search",
+      "selected_config": {
+        "model_id": "knn",
+        "hyperparameters": {
+          "n_neighbors": 21,
+          "weights": "distance",
+          "p": 2
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 42,
+        "experiment_id": "df01907f0eae"
+      },
+      "changed": true,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_42_maximize",
+      "method": "optuna_tpe",
+      "selected_config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 76.01915114934303,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 42,
+        "experiment_id": "fafc9068006e"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_42_maximize",
+      "method": "rule_based",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 10,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 42,
+        "experiment_id": "4c358d9644fe"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_42_maximize",
+      "method": "llm_agent",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 5,
+          "min_samples_leaf": 10,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 42,
+        "experiment_id": "ee426145fca0"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_42_maximize",
+      "method": "llm_no_feedback",
+      "selected_config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 42,
+        "experiment_id": "ebe09469a1f8"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_42_maximize",
+      "method": "planning_v5",
+      "selected_config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 42,
+        "experiment_id": "433c1b6a1e76"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_137_maximize",
+      "method": "random_search",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 137,
+        "experiment_id": "16255aa4ddb1"
+      },
+      "changed": true,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_137_maximize",
+      "method": "optuna_tpe",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 137,
+        "experiment_id": "d47ce7c65e13"
+      },
+      "changed": true,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_137_maximize",
+      "method": "rule_based",
+      "selected_config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.1,
+          "max_iter": 100,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 137,
+        "experiment_id": "33503019fa00"
+      },
+      "changed": true,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_137_maximize",
+      "method": "llm_agent",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 137,
+        "experiment_id": "04dec20c70c9"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_137_maximize",
+      "method": "llm_no_feedback",
+      "selected_config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 137,
+        "experiment_id": "849ed519bdb1"
+      },
+      "changed": true,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_137_maximize",
+      "method": "planning_v5",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 10,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 137,
+        "experiment_id": "481a01a73408"
+      },
+      "changed": true,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "random_search",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 2026,
+        "experiment_id": "d5524ffd9557"
+      },
+      "changed": true,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "optuna_tpe",
+      "selected_config": {
+        "model_id": "decision_tree",
+        "hyperparameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 10
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 2026,
+        "experiment_id": "378e6af7e42c"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "rule_based",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 10,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 2026,
+        "experiment_id": "e9d420288a69"
+      },
+      "changed": true,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "llm_agent",
+      "selected_config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 1.0,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1464",
+        "seed": 2026,
+        "experiment_id": "e619c49b47eb"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "llm_no_feedback",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 2026,
+        "experiment_id": "1464_2026_baseline"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "planning_v5",
+      "selected_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 2026,
+        "experiment_id": "d2d4e50297aa"
+      },
+      "changed": true,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1063_42_maximize",
+      "method": "random_search",
+      "selected_config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.01252473643624852,
+          "max_iter": 400,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 0.1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1063",
+        "seed": 42,
+        "experiment_id": "8a387f2c1405"
+      },
+      "changed": true,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1063_42_maximize",
+      "method": "optuna_tpe",
+      "selected_config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 2.172424692587564e-09
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1063",
+        "seed": 42,
+        "experiment_id": "968d687a07bc"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1063_42_maximize",
+      "method": "rule_based",
+      "selected_config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1e-09
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1063",
+        "seed": 42,
+        "experiment_id": "57659d4d61b1"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1063_42_maximize",
+      "method": "llm_agent",
+      "selected_config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1e-09
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1063",
+        "seed": 42,
+        "experiment_id": "6b23ce3bce96"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1063_42_maximize",
+      "method": "llm_no_feedback",
+      "selected_config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1e-09
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1063",
+        "seed": 42,
+        "experiment_id": "ce8234822aed"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1063_42_maximize",
+      "method": "planning_v5",
+      "selected_config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1e-09
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1063",
+        "seed": 42,
+        "experiment_id": "aa36e9a4fa13"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1494_42_maximize",
+      "method": "random_search",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 42,
+        "experiment_id": "1494_42_baseline"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1494_42_maximize",
+      "method": "optuna_tpe",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.5061392177250366
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 42,
+        "experiment_id": "5965359c52a0"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1494_42_maximize",
+      "method": "rule_based",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 42,
+        "experiment_id": "1494_42_baseline"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1494_42_maximize",
+      "method": "llm_agent",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 42,
+        "experiment_id": "1494_42_baseline"
+      },
+      "changed": true,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1494_42_maximize",
+      "method": "llm_no_feedback",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 42,
+        "experiment_id": "1494_42_baseline"
+      },
+      "changed": false,
+      "fallback_due_to_confirmation_failure": false
+    },
+    {
+      "case_id": "case_1494_42_maximize",
+      "method": "planning_v5",
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 42,
+        "experiment_id": "1494_42_baseline"
+      },
+      "changed": true,
+      "fallback_due_to_confirmation_failure": false
+    }
+  ],
+  "selection_uses_test": false,
+  "test_previously_seen": true
+}

@@ -1,0 +1,2543 @@
+{
+  "llm_agent": {
+    "note": "Offline candidate only; not a provider-ready request. Prompt must explain the table encoding.",
+    "decision_id": "23ddc4ec239b",
+    "packed_context": {
+      "scope": "development_only",
+      "completed_slots": 19,
+      "budget_remaining": 1,
+      "best_experiment_id": "9d3ecb7fa122",
+      "latest_review": {
+        "last_experiment_id": "108c3e5e17b7",
+        "result_vs_incumbent": "not_improved",
+        "previous_best_id": "9d3ecb7fa122",
+        "cv_delta_from_previous_best": -0.026200574189555903
+      },
+      "confusion_matrix_convention": "rows=true [0,1], columns=predicted [0,1]; fn=true 1 predicted 0",
+      "diagnostics": [
+        {
+          "experiment_id": "9d3ecb7fa122",
+          "status": "success",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 1.0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null
+          },
+          "metrics": [
+            [
+              0,
+              0.9737629389821821
+            ],
+            [
+              1,
+              0.9870119334288215
+            ],
+            [
+              2,
+              0.009182053049888235
+            ],
+            [
+              3,
+              0.9687447786131996
+            ],
+            [
+              4,
+              1.2936417497694492
+            ],
+            [
+              5,
+              0.013248994446639406
+            ],
+            [
+              6,
+              0.9715089034676663
+            ],
+            [
+              7,
+              0.9859649122807017
+            ],
+            [
+              8,
+              0.9638150011981788
+            ],
+            [
+              9,
+              0.9649122807017544
+            ],
+            [
+              10,
+              0.9859649122807017
+            ],
+            [
+              11,
+              0.9553571428571428
+            ],
+            [
+              12,
+              0.9893570935147349
+            ],
+            [
+              13,
+              0.9822618225245583
+            ],
+            [
+              14,
+              0.9894168842471714
+            ],
+            [
+              15,
+              0.9867256637168141
+            ],
+            [
+              16,
+              0.9796693060083838
+            ],
+            [
+              17,
+              0.986842105263158
+            ],
+            [
+              18,
+              95
+            ],
+            [
+              19,
+              0
+            ],
+            [
+              20,
+              4
+            ],
+            [
+              21,
+              53
+            ],
+            [
+              22,
+              94
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              25,
+              56
+            ],
+            [
+              26,
+              95
+            ],
+            [
+              27,
+              0
+            ],
+            [
+              28,
+              5
+            ],
+            [
+              29,
+              51
+            ]
+          ],
+          "error": ""
+        },
+        {
+          "experiment_id": "0dc8e4053a39",
+          "status": "success",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 200,
+              "max_depth": 5,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null
+          },
+          "metrics": [
+            [
+              0,
+              0.9376450534156812
+            ],
+            [
+              1,
+              0.9786205613348354
+            ],
+            [
+              2,
+              0.021574486380126354
+            ],
+            [
+              3,
+              0.931641604010025
+            ],
+            [
+              4,
+              1.629002292174846
+            ],
+            [
+              5,
+              0.040975507919154275
+            ],
+            [
+              6,
+              0.9361433972832937
+            ],
+            [
+              7,
+              0.9647871009590883
+            ],
+            [
+              8,
+              0.912004662004662
+            ],
+            [
+              9,
+              0.9315789473684211
+            ],
+            [
+              10,
+              0.9631578947368421
+            ],
+            [
+              11,
+              0.9001879699248121
+            ],
+            [
+              12,
+              0.9749743371916038
+            ],
+            [
+              13,
+              0.9785916156382477
+            ],
+            [
+              14,
+              0.982295731174655
+            ],
+            [
+              15,
+              0.9690265486725664
+            ],
+            [
+              16,
+              0.9734513274336283
+            ],
+            [
+              17,
+              0.9780701754385965
+            ],
+            [
+              18,
+              92
+            ],
+            [
+              19,
+              3
+            ],
+            [
+              20,
+              6
+            ],
+            [
+              21,
+              51
+            ],
+            [
+              22,
+              93
+            ],
+            [
+              23,
+              2
+            ],
+            [
+              24,
+              3
+            ],
+            [
+              25,
+              54
+            ],
+            [
+              26,
+              93
+            ],
+            [
+              27,
+              2
+            ],
+            [
+              28,
+              10
+            ],
+            [
+              29,
+              46
+            ]
+          ],
+          "error": ""
+        },
+        {
+          "experiment_id": "b55218c58c9f",
+          "status": "success",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 200,
+              "max_depth": 10,
+              "min_samples_leaf": 2,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null
+          },
+          "metrics": [
+            [
+              0,
+              0.9450224585578084
+            ],
+            [
+              1,
+              0.9941025187348987
+            ],
+            [
+              2,
+              0.018884379123637704
+            ],
+            [
+              3,
+              0.9404657477025898
+            ],
+            [
+              4,
+              1.6575339999981225
+            ],
+            [
+              5,
+              0.04908006017709032
+            ],
+            [
+              6,
+              0.9503337534425618
+            ],
+            [
+              7,
+              0.9650333563377042
+            ],
+            [
+              8,
+              0.9197002658931593
+            ],
+            [
+              9,
+              0.9456140350877194
+            ],
+            [
+              10,
+              0.9666666666666667
+            ],
+            [
+              11,
+              0.9091165413533835
+            ],
+            [
+              12,
+              0.9893570935147349
+            ],
+            [
+              13,
+              0.9964654418197725
+            ],
+            [
+              14,
+              0.9964850208701885
+            ],
+            [
+              15,
+              0.9867256637168141
+            ],
+            [
+              16,
+              0.995575221238938
+            ],
+            [
+              17,
+              0.9956140350877193
+            ],
+            [
+              18,
+              93
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              20,
+              5
+            ],
+            [
+              21,
+              52
+            ],
+            [
+              22,
+              92
+            ],
+            [
+              23,
+              3
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              25,
+              55
+            ],
+            [
+              26,
+              93
+            ],
+            [
+              27,
+              2
+            ],
+            [
+              28,
+              9
+            ],
+            [
+              29,
+              47
+            ]
+          ],
+          "error": ""
+        },
+        {
+          "experiment_id": "108c3e5e17b7",
+          "status": "success",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 200,
+              "max_depth": 10,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null
+          },
+          "metrics": [
+            [
+              0,
+              0.9475623647926262
+            ],
+            [
+              1,
+              1.0
+            ],
+            [
+              2,
+              0.015520632467532297
+            ],
+            [
+              3,
+              0.9434419381787803
+            ],
+            [
+              4,
+              1.6148362918756902
+            ],
+            [
+              5,
+              0.05243763520737377
+            ],
+            [
+              6,
+              0.9503337534425618
+            ],
+            [
+              7,
+              0.9650333563377042
+            ],
+            [
+              8,
+              0.9273199845976127
+            ],
+            [
+              9,
+              0.9456140350877194
+            ],
+            [
+              10,
+              0.9666666666666667
+            ],
+            [
+              11,
+              0.9180451127819549
+            ],
+            [
+              12,
+              1.0
+            ],
+            [
+              13,
+              1.0
+            ],
+            [
+              14,
+              1.0
+            ],
+            [
+              15,
+              1.0
+            ],
+            [
+              16,
+              1.0
+            ],
+            [
+              17,
+              1.0
+            ],
+            [
+              18,
+              93
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              20,
+              5
+            ],
+            [
+              21,
+              52
+            ],
+            [
+              22,
+              92
+            ],
+            [
+              23,
+              3
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              25,
+              55
+            ],
+            [
+              26,
+              93
+            ],
+            [
+              27,
+              2
+            ],
+            [
+              28,
+              8
+            ],
+            [
+              29,
+              48
+            ]
+          ],
+          "error": ""
+        }
+      ],
+      "recent_hypotheses": [
+        {
+          "experiment_id": "0dc8e4053a39",
+          "hypothesis": "The extra trees model's performance is still hindered by the settings for max_depth and min_samples_leaf, which may be causing underfitting and resulting in higher false negatives compared to logistic regression.",
+          "expected_outcome": "I expect to see an increase in the mean_cv_macro_f1 score, potentially exceeding 0.9738, and a reduction in false negatives in the confusion matrix.",
+          "conditional_plan": "If the results support the hypothesis with improved metrics, I will continue tuning the extra trees model; if not, I will revert to logistic regression and consider tuning its hyperparameters.",
+          "outcome": {
+            "experiment_id": "0dc8e4053a39",
+            "status": "success",
+            "mean_cv_macro_f1": 0.9376450534156812,
+            "mean_train_macro_f1": 0.9786205613348354,
+            "error_message": null
+          }
+        },
+        {
+          "experiment_id": "b55218c58c9f",
+          "hypothesis": "The extra trees model is not performing optimally due to the max_depth and min_samples_leaf settings, leading to underfitting and higher false negatives compared to logistic regression.",
+          "expected_outcome": "I expect to see an increase in the mean_cv_macro_f1 score, potentially exceeding 0.9738, and a reduction in false negatives in the confusion matrix.",
+          "conditional_plan": "If the results support the hypothesis with improved metrics, I will continue tuning the extra trees model; if not, I will revert to logistic regression and consider tuning its hyperparameters.",
+          "outcome": {
+            "experiment_id": "b55218c58c9f",
+            "status": "success",
+            "mean_cv_macro_f1": 0.9450224585578084,
+            "mean_train_macro_f1": 0.9941025187348987,
+            "error_message": null
+          }
+        },
+        {
+          "experiment_id": "108c3e5e17b7",
+          "hypothesis": "The extra trees model's configuration is still not optimal, as evidenced by the higher false negatives compared to logistic regression, indicating potential underfitting.",
+          "expected_outcome": "I expect to see an increase in the mean_cv_macro_f1 score, potentially exceeding 0.9738, and a reduction in false negatives in the confusion matrix.",
+          "conditional_plan": "If the results support the hypothesis with improved metrics, I will continue tuning the extra trees model; if not, I will revert to logistic regression and consider tuning its hyperparameters.",
+          "outcome": {
+            "experiment_id": "108c3e5e17b7",
+            "status": "success",
+            "mean_cv_macro_f1": 0.9475623647926262,
+            "mean_train_macro_f1": 1.0,
+            "error_message": null
+          }
+        }
+      ],
+      "recent_errors": [],
+      "proposal_rejections": [
+        {
+          "status": "rejected",
+          "reason": "Duplicate configuration (including registry defaults)"
+        },
+        {
+          "status": "rejected",
+          "reason": "Duplicate configuration (including registry defaults)"
+        },
+        {
+          "status": "rejected",
+          "reason": "Duplicate configuration (including registry defaults)"
+        }
+      ],
+      "duplicate_proposals": 3,
+      "untried_models": [
+        "gaussian_nb",
+        "hist_gradient_boosting",
+        "knn",
+        "svc"
+      ],
+      "omitted_tried_configs": 0,
+      "omitted_hypotheses": 0,
+      "tried_config_table": {
+        "ids": [
+          "9d3ecb7fa122",
+          "05bef891686e",
+          "dd920c788892",
+          "8590c7009ea9",
+          "8ca16a266f4a",
+          "649aef1b2508",
+          "911c83fa598a",
+          "e0cfb8c66a1f",
+          "0c90c8c63559",
+          "9c67ecaec10c",
+          "e6044aafc30e",
+          "a7530e6d517c",
+          "930bbb22992a",
+          "9e1818f469e5",
+          "c645670536f7",
+          "c5d1537cc2ff",
+          "0dc8e4053a39",
+          "b55218c58c9f",
+          "108c3e5e17b7"
+        ],
+        "configs": {
+          "columns": [
+            "model_id",
+            "hyperparameters",
+            "class_weight",
+            "preprocessing.numeric_imputation",
+            "preprocessing.numeric_scaling"
+          ],
+          "rows": [
+            [
+              "logistic_regression",
+              {
+                "C": 1.0
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "random_forest",
+              {
+                "n_estimators": 100,
+                "max_depth": null,
+                "min_samples_leaf": 1,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "random_forest",
+              {
+                "n_estimators": 200,
+                "max_depth": 10,
+                "min_samples_leaf": 1,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "random_forest",
+              {
+                "n_estimators": 200,
+                "max_depth": 5,
+                "min_samples_leaf": 1,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "random_forest",
+              {
+                "n_estimators": 200,
+                "max_depth": 20,
+                "min_samples_leaf": 1,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "decision_tree",
+              {
+                "max_depth": 10,
+                "min_samples_leaf": 5
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "decision_tree",
+              {
+                "max_depth": 5,
+                "min_samples_leaf": 2
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "decision_tree",
+              {
+                "max_depth": 10,
+                "min_samples_leaf": 1
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "extra_trees",
+              {
+                "n_estimators": 100,
+                "max_depth": 10,
+                "min_samples_leaf": 5,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "extra_trees",
+              {
+                "n_estimators": 100,
+                "max_depth": 20,
+                "min_samples_leaf": 2,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "extra_trees",
+              {
+                "n_estimators": 100,
+                "max_depth": 5,
+                "min_samples_leaf": 1,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "extra_trees",
+              {
+                "n_estimators": 100,
+                "max_depth": 10,
+                "min_samples_leaf": 2,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "extra_trees",
+              {
+                "n_estimators": 100,
+                "max_depth": 20,
+                "min_samples_leaf": 1,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "extra_trees",
+              {
+                "n_estimators": 100,
+                "max_depth": 10,
+                "min_samples_leaf": 1,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "extra_trees",
+              {
+                "n_estimators": 100,
+                "max_depth": 5,
+                "min_samples_leaf": 2,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "extra_trees",
+              {
+                "n_estimators": 200,
+                "max_depth": 10,
+                "min_samples_leaf": 5,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "extra_trees",
+              {
+                "n_estimators": 200,
+                "max_depth": 5,
+                "min_samples_leaf": 1,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "extra_trees",
+              {
+                "n_estimators": 200,
+                "max_depth": 10,
+                "min_samples_leaf": 2,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ],
+            [
+              "extra_trees",
+              {
+                "n_estimators": 200,
+                "max_depth": 10,
+                "min_samples_leaf": 1,
+                "max_features": "sqrt"
+              },
+              null,
+              "median",
+              "standard"
+            ]
+          ]
+        }
+      },
+      "diagnostic_metric_keys": [
+        "mean_cv_macro_f1",
+        "mean_train_macro_f1",
+        "std_cv_macro_f1",
+        "mean_cv_balanced_accuracy",
+        "elapsed_seconds",
+        "train_cv_gap",
+        "cv_scores.macro_f1.fold_1",
+        "cv_scores.macro_f1.fold_2",
+        "cv_scores.macro_f1.fold_3",
+        "cv_scores.balanced_accuracy.fold_1",
+        "cv_scores.balanced_accuracy.fold_2",
+        "cv_scores.balanced_accuracy.fold_3",
+        "train_scores.macro_f1.fold_1",
+        "train_scores.macro_f1.fold_2",
+        "train_scores.macro_f1.fold_3",
+        "train_scores.balanced_accuracy.fold_1",
+        "train_scores.balanced_accuracy.fold_2",
+        "train_scores.balanced_accuracy.fold_3",
+        "confusion.fold_1.tn",
+        "confusion.fold_1.fp",
+        "confusion.fold_1.fn",
+        "confusion.fold_1.tp",
+        "confusion.fold_2.tn",
+        "confusion.fold_2.fp",
+        "confusion.fold_2.fn",
+        "confusion.fold_2.tp",
+        "confusion.fold_3.tn",
+        "confusion.fold_3.fp",
+        "confusion.fold_3.fn",
+        "confusion.fold_3.tp"
+      ]
+    },
+    "factored_response_schema": {
+      "type": "object",
+      "properties": {
+        "observation": {
+          "type": "string"
+        },
+        "hypothesis": {
+          "type": "string"
+        },
+        "action_type": {
+          "type": "string",
+          "enum": [
+            "switch_model",
+            "tune_hyperparameters",
+            "change_preprocessing",
+            "change_class_weight"
+          ]
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "expected_outcome": {
+          "type": "string"
+        },
+        "conditional_plan": {
+          "type": "string"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "9d3ecb7fa122",
+              "0dc8e4053a39",
+              "b55218c58c9f",
+              "108c3e5e17b7"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 6
+        },
+        "config": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "logistic_regression"
+                  ]
+                },
+                "hyperparameters": {
+                  "type": "object",
+                  "properties": {
+                    "C": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "C"
+                  ],
+                  "additionalProperties": false
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "balanced"
+                      ]
+                    },
+                    {
+                      "type": "null",
+                      "enum": [
+                        null
+                      ]
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "decision_tree"
+                  ]
+                },
+                "hyperparameters": {
+                  "type": "object",
+                  "properties": {
+                    "max_depth": {
+                      "anyOf": [
+                        {
+                          "type": "integer",
+                          "enum": [
+                            3,
+                            5,
+                            10,
+                            20
+                          ]
+                        },
+                        {
+                          "type": "null",
+                          "enum": [
+                            null
+                          ]
+                        }
+                      ]
+                    },
+                    "min_samples_leaf": {
+                      "type": "integer",
+                      "enum": [
+                        1,
+                        2,
+                        5,
+                        10,
+                        20
+                      ]
+                    }
+                  },
+                  "required": [
+                    "max_depth",
+                    "min_samples_leaf"
+                  ],
+                  "additionalProperties": false
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "balanced"
+                      ]
+                    },
+                    {
+                      "type": "null",
+                      "enum": [
+                        null
+                      ]
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "random_forest"
+                  ]
+                },
+                "hyperparameters": {
+                  "$ref": "#/$defs/shared_1"
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "balanced"
+                      ]
+                    },
+                    {
+                      "type": "null",
+                      "enum": [
+                        null
+                      ]
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "extra_trees"
+                  ]
+                },
+                "hyperparameters": {
+                  "$ref": "#/$defs/shared_1"
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "balanced"
+                      ]
+                    },
+                    {
+                      "type": "null",
+                      "enum": [
+                        null
+                      ]
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "hist_gradient_boosting"
+                  ]
+                },
+                "hyperparameters": {
+                  "type": "object",
+                  "properties": {
+                    "learning_rate": {
+                      "type": "number"
+                    },
+                    "max_iter": {
+                      "type": "integer",
+                      "enum": [
+                        100,
+                        200,
+                        400
+                      ]
+                    },
+                    "max_leaf_nodes": {
+                      "type": "integer",
+                      "enum": [
+                        7,
+                        15,
+                        31,
+                        63
+                      ]
+                    },
+                    "l2_regularization": {
+                      "anyOf": [
+                        {
+                          "type": "integer",
+                          "enum": [
+                            0,
+                            1,
+                            10
+                          ]
+                        },
+                        {
+                          "type": "number",
+                          "enum": [
+                            0.1
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "learning_rate",
+                    "max_iter",
+                    "max_leaf_nodes",
+                    "l2_regularization"
+                  ],
+                  "additionalProperties": false
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "balanced"
+                      ]
+                    },
+                    {
+                      "type": "null",
+                      "enum": [
+                        null
+                      ]
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "svc"
+                  ]
+                },
+                "hyperparameters": {
+                  "type": "object",
+                  "properties": {
+                    "C": {
+                      "type": "number"
+                    },
+                    "gamma": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "enum": [
+                            "scale",
+                            "auto"
+                          ]
+                        },
+                        {
+                          "type": "integer",
+                          "enum": [
+                            1
+                          ]
+                        },
+                        {
+                          "type": "number",
+                          "enum": [
+                            0.001,
+                            0.01,
+                            0.1
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "C",
+                    "gamma"
+                  ],
+                  "additionalProperties": false
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "balanced"
+                      ]
+                    },
+                    {
+                      "type": "null",
+                      "enum": [
+                        null
+                      ]
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "knn"
+                  ]
+                },
+                "hyperparameters": {
+                  "type": "object",
+                  "properties": {
+                    "n_neighbors": {
+                      "type": "integer",
+                      "enum": [
+                        3,
+                        5,
+                        11,
+                        21,
+                        31
+                      ]
+                    },
+                    "weights": {
+                      "type": "string",
+                      "enum": [
+                        "uniform",
+                        "distance"
+                      ]
+                    },
+                    "p": {
+                      "type": "integer",
+                      "enum": [
+                        1,
+                        2
+                      ]
+                    }
+                  },
+                  "required": [
+                    "n_neighbors",
+                    "weights",
+                    "p"
+                  ],
+                  "additionalProperties": false
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "type": "null",
+                  "enum": [
+                    null
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "gaussian_nb"
+                  ]
+                },
+                "hyperparameters": {
+                  "type": "object",
+                  "properties": {
+                    "var_smoothing": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "var_smoothing"
+                  ],
+                  "additionalProperties": false
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "type": "null",
+                  "enum": [
+                    null
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "experiment_id": {
+                    "type": "string",
+                    "enum": [
+                      "9d3ecb7fa122"
+                    ]
+                  },
+                  "metric": {
+                    "$ref": "#/$defs/shared_2"
+                  },
+                  "value": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "experiment_id",
+                  "metric",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "experiment_id": {
+                    "type": "string",
+                    "enum": [
+                      "0dc8e4053a39"
+                    ]
+                  },
+                  "metric": {
+                    "$ref": "#/$defs/shared_2"
+                  },
+                  "value": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "experiment_id",
+                  "metric",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "experiment_id": {
+                    "type": "string",
+                    "enum": [
+                      "b55218c58c9f"
+                    ]
+                  },
+                  "metric": {
+                    "$ref": "#/$defs/shared_2"
+                  },
+                  "value": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "experiment_id",
+                  "metric",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "experiment_id": {
+                    "type": "string",
+                    "enum": [
+                      "108c3e5e17b7"
+                    ]
+                  },
+                  "metric": {
+                    "$ref": "#/$defs/shared_2"
+                  },
+                  "value": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "experiment_id",
+                  "metric",
+                  "value"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          }
+        },
+        "reflection": {
+          "type": "object",
+          "properties": {
+            "last_experiment_id": {
+              "type": "string",
+              "enum": [
+                "108c3e5e17b7"
+              ]
+            },
+            "result_vs_incumbent": {
+              "type": "string",
+              "enum": [
+                "not_improved"
+              ]
+            },
+            "plan_update": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "last_experiment_id",
+            "result_vs_incumbent",
+            "plan_update"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "observation",
+        "hypothesis",
+        "action_type",
+        "rationale",
+        "expected_outcome",
+        "conditional_plan",
+        "evidence_ids",
+        "config",
+        "evidence",
+        "reflection"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "shared_0": {
+          "type": "object",
+          "properties": {
+            "numeric_imputation": {
+              "type": "string",
+              "enum": [
+                "mean",
+                "median"
+              ]
+            },
+            "numeric_scaling": {
+              "type": "string",
+              "enum": [
+                "none",
+                "standard",
+                "robust"
+              ]
+            }
+          },
+          "required": [
+            "numeric_imputation",
+            "numeric_scaling"
+          ],
+          "additionalProperties": false
+        },
+        "shared_1": {
+          "type": "object",
+          "properties": {
+            "n_estimators": {
+              "type": "integer",
+              "enum": [
+                100,
+                200,
+                400
+              ]
+            },
+            "max_depth": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "enum": [
+                    3,
+                    5,
+                    10,
+                    20
+                  ]
+                },
+                {
+                  "type": "null",
+                  "enum": [
+                    null
+                  ]
+                }
+              ]
+            },
+            "min_samples_leaf": {
+              "type": "integer",
+              "enum": [
+                1,
+                2,
+                5,
+                10,
+                20
+              ]
+            },
+            "max_features": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "enum": [
+                    "sqrt",
+                    "log2"
+                  ]
+                },
+                {
+                  "type": "number",
+                  "enum": [
+                    1.0
+                  ]
+                }
+              ]
+            }
+          },
+          "required": [
+            "n_estimators",
+            "max_depth",
+            "min_samples_leaf",
+            "max_features"
+          ],
+          "additionalProperties": false
+        },
+        "shared_2": {
+          "type": "string",
+          "enum": [
+            "confusion.fold_1.fn",
+            "confusion.fold_1.fp",
+            "confusion.fold_1.tn",
+            "confusion.fold_1.tp",
+            "confusion.fold_2.fn",
+            "confusion.fold_2.fp",
+            "confusion.fold_2.tn",
+            "confusion.fold_2.tp",
+            "confusion.fold_3.fn",
+            "confusion.fold_3.fp",
+            "confusion.fold_3.tn",
+            "confusion.fold_3.tp",
+            "cv_scores.balanced_accuracy.fold_1",
+            "cv_scores.balanced_accuracy.fold_2",
+            "cv_scores.balanced_accuracy.fold_3",
+            "cv_scores.macro_f1.fold_1",
+            "cv_scores.macro_f1.fold_2",
+            "cv_scores.macro_f1.fold_3",
+            "elapsed_seconds",
+            "mean_cv_balanced_accuracy",
+            "mean_cv_macro_f1",
+            "mean_train_macro_f1",
+            "std_cv_macro_f1",
+            "train_cv_gap",
+            "train_scores.balanced_accuracy.fold_1",
+            "train_scores.balanced_accuracy.fold_2",
+            "train_scores.balanced_accuracy.fold_3",
+            "train_scores.macro_f1.fold_1",
+            "train_scores.macro_f1.fold_2",
+            "train_scores.macro_f1.fold_3"
+          ]
+        }
+      }
+    }
+  },
+  "llm_no_feedback": {
+    "note": "Offline candidate only; not a provider-ready request. Prompt must explain the table encoding.",
+    "decision_id": "dd07def9d3cf",
+    "packed_context": {
+      "completed_slots": 19,
+      "budget_remaining": 1,
+      "tried_configs": {
+        "columns": [
+          "model_id",
+          "hyperparameters",
+          "class_weight",
+          "preprocessing.numeric_imputation",
+          "preprocessing.numeric_scaling"
+        ],
+        "rows": [
+          [
+            "logistic_regression",
+            {
+              "C": 1.0
+            },
+            null,
+            "median",
+            "standard"
+          ],
+          [
+            "decision_tree",
+            {
+              "max_depth": 5,
+              "min_samples_leaf": 1
+            },
+            null,
+            "median",
+            "standard"
+          ],
+          [
+            "random_forest",
+            {
+              "n_estimators": 200,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            null,
+            "median",
+            "standard"
+          ],
+          [
+            "extra_trees",
+            {
+              "n_estimators": 100,
+              "max_depth": 10,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            null,
+            "median",
+            "standard"
+          ],
+          [
+            "hist_gradient_boosting",
+            {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 0
+            },
+            null,
+            "median",
+            "standard"
+          ],
+          [
+            "svc",
+            {
+              "C": 1.0,
+              "gamma": "scale"
+            },
+            null,
+            "median",
+            "standard"
+          ],
+          [
+            "knn",
+            {
+              "n_neighbors": 5,
+              "weights": "distance",
+              "p": 2
+            },
+            null,
+            "median",
+            "standard"
+          ],
+          [
+            "random_forest",
+            {
+              "n_estimators": 400,
+              "max_depth": 10,
+              "min_samples_leaf": 2,
+              "max_features": "log2"
+            },
+            null,
+            "median",
+            "standard"
+          ],
+          [
+            "decision_tree",
+            {
+              "max_depth": 5,
+              "min_samples_leaf": 1
+            },
+            "balanced",
+            "median",
+            "standard"
+          ],
+          [
+            "knn",
+            {
+              "n_neighbors": 11,
+              "weights": "distance",
+              "p": 2
+            },
+            null,
+            "median",
+            "standard"
+          ],
+          [
+            "decision_tree",
+            {
+              "max_depth": 10,
+              "min_samples_leaf": 2
+            },
+            null,
+            "median",
+            "standard"
+          ],
+          [
+            "decision_tree",
+            {
+              "max_depth": 10,
+              "min_samples_leaf": 2
+            },
+            "balanced",
+            "median",
+            "standard"
+          ],
+          [
+            "random_forest",
+            {
+              "n_estimators": 200,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "balanced",
+            "median",
+            "standard"
+          ],
+          [
+            "decision_tree",
+            {
+              "max_depth": 10,
+              "min_samples_leaf": 5
+            },
+            null,
+            "median",
+            "standard"
+          ],
+          [
+            "decision_tree",
+            {
+              "max_depth": 10,
+              "min_samples_leaf": 5
+            },
+            "balanced",
+            "median",
+            "standard"
+          ],
+          [
+            "knn",
+            {
+              "n_neighbors": 21,
+              "weights": "distance",
+              "p": 2
+            },
+            null,
+            "median",
+            "standard"
+          ],
+          [
+            "logistic_regression",
+            {
+              "C": 1.0
+            },
+            "balanced",
+            "median",
+            "standard"
+          ],
+          [
+            "random_forest",
+            {
+              "n_estimators": 400,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            null,
+            "median",
+            "standard"
+          ],
+          [
+            "random_forest",
+            {
+              "n_estimators": 200,
+              "max_depth": 20,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            null,
+            "median",
+            "standard"
+          ]
+        ]
+      }
+    },
+    "factored_response_schema": {
+      "type": "object",
+      "properties": {
+        "observation": {
+          "type": "string"
+        },
+        "hypothesis": {
+          "type": "string"
+        },
+        "action_type": {
+          "type": "string",
+          "enum": [
+            "switch_model",
+            "tune_hyperparameters",
+            "change_preprocessing",
+            "change_class_weight"
+          ]
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "expected_outcome": {
+          "type": "string"
+        },
+        "conditional_plan": {
+          "type": "string"
+        },
+        "config": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "logistic_regression"
+                  ]
+                },
+                "hyperparameters": {
+                  "type": "object",
+                  "properties": {
+                    "C": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "C"
+                  ],
+                  "additionalProperties": false
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "balanced"
+                      ]
+                    },
+                    {
+                      "type": "null",
+                      "enum": [
+                        null
+                      ]
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "decision_tree"
+                  ]
+                },
+                "hyperparameters": {
+                  "type": "object",
+                  "properties": {
+                    "max_depth": {
+                      "anyOf": [
+                        {
+                          "type": "integer",
+                          "enum": [
+                            3,
+                            5,
+                            10,
+                            20
+                          ]
+                        },
+                        {
+                          "type": "null",
+                          "enum": [
+                            null
+                          ]
+                        }
+                      ]
+                    },
+                    "min_samples_leaf": {
+                      "type": "integer",
+                      "enum": [
+                        1,
+                        2,
+                        5,
+                        10,
+                        20
+                      ]
+                    }
+                  },
+                  "required": [
+                    "max_depth",
+                    "min_samples_leaf"
+                  ],
+                  "additionalProperties": false
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "balanced"
+                      ]
+                    },
+                    {
+                      "type": "null",
+                      "enum": [
+                        null
+                      ]
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "random_forest"
+                  ]
+                },
+                "hyperparameters": {
+                  "$ref": "#/$defs/shared_1"
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "balanced"
+                      ]
+                    },
+                    {
+                      "type": "null",
+                      "enum": [
+                        null
+                      ]
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "extra_trees"
+                  ]
+                },
+                "hyperparameters": {
+                  "$ref": "#/$defs/shared_1"
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "balanced"
+                      ]
+                    },
+                    {
+                      "type": "null",
+                      "enum": [
+                        null
+                      ]
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "hist_gradient_boosting"
+                  ]
+                },
+                "hyperparameters": {
+                  "type": "object",
+                  "properties": {
+                    "learning_rate": {
+                      "type": "number"
+                    },
+                    "max_iter": {
+                      "type": "integer",
+                      "enum": [
+                        100,
+                        200,
+                        400
+                      ]
+                    },
+                    "max_leaf_nodes": {
+                      "type": "integer",
+                      "enum": [
+                        7,
+                        15,
+                        31,
+                        63
+                      ]
+                    },
+                    "l2_regularization": {
+                      "anyOf": [
+                        {
+                          "type": "integer",
+                          "enum": [
+                            0,
+                            1,
+                            10
+                          ]
+                        },
+                        {
+                          "type": "number",
+                          "enum": [
+                            0.1
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "learning_rate",
+                    "max_iter",
+                    "max_leaf_nodes",
+                    "l2_regularization"
+                  ],
+                  "additionalProperties": false
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "balanced"
+                      ]
+                    },
+                    {
+                      "type": "null",
+                      "enum": [
+                        null
+                      ]
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "svc"
+                  ]
+                },
+                "hyperparameters": {
+                  "type": "object",
+                  "properties": {
+                    "C": {
+                      "type": "number"
+                    },
+                    "gamma": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "enum": [
+                            "scale",
+                            "auto"
+                          ]
+                        },
+                        {
+                          "type": "integer",
+                          "enum": [
+                            1
+                          ]
+                        },
+                        {
+                          "type": "number",
+                          "enum": [
+                            0.001,
+                            0.01,
+                            0.1
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "C",
+                    "gamma"
+                  ],
+                  "additionalProperties": false
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "balanced"
+                      ]
+                    },
+                    {
+                      "type": "null",
+                      "enum": [
+                        null
+                      ]
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "knn"
+                  ]
+                },
+                "hyperparameters": {
+                  "type": "object",
+                  "properties": {
+                    "n_neighbors": {
+                      "type": "integer",
+                      "enum": [
+                        3,
+                        5,
+                        11,
+                        21,
+                        31
+                      ]
+                    },
+                    "weights": {
+                      "type": "string",
+                      "enum": [
+                        "uniform",
+                        "distance"
+                      ]
+                    },
+                    "p": {
+                      "type": "integer",
+                      "enum": [
+                        1,
+                        2
+                      ]
+                    }
+                  },
+                  "required": [
+                    "n_neighbors",
+                    "weights",
+                    "p"
+                  ],
+                  "additionalProperties": false
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "type": "null",
+                  "enum": [
+                    null
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "model_id": {
+                  "type": "string",
+                  "enum": [
+                    "gaussian_nb"
+                  ]
+                },
+                "hyperparameters": {
+                  "type": "object",
+                  "properties": {
+                    "var_smoothing": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "var_smoothing"
+                  ],
+                  "additionalProperties": false
+                },
+                "preprocessing": {
+                  "$ref": "#/$defs/shared_0"
+                },
+                "class_weight": {
+                  "type": "null",
+                  "enum": [
+                    null
+                  ]
+                }
+              },
+              "required": [
+                "model_id",
+                "hyperparameters",
+                "preprocessing",
+                "class_weight"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "required": [
+        "observation",
+        "hypothesis",
+        "action_type",
+        "rationale",
+        "expected_outcome",
+        "conditional_plan",
+        "config"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "shared_0": {
+          "type": "object",
+          "properties": {
+            "numeric_imputation": {
+              "type": "string",
+              "enum": [
+                "mean",
+                "median"
+              ]
+            },
+            "numeric_scaling": {
+              "type": "string",
+              "enum": [
+                "none",
+                "standard",
+                "robust"
+              ]
+            }
+          },
+          "required": [
+            "numeric_imputation",
+            "numeric_scaling"
+          ],
+          "additionalProperties": false
+        },
+        "shared_1": {
+          "type": "object",
+          "properties": {
+            "n_estimators": {
+              "type": "integer",
+              "enum": [
+                100,
+                200,
+                400
+              ]
+            },
+            "max_depth": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "enum": [
+                    3,
+                    5,
+                    10,
+                    20
+                  ]
+                },
+                {
+                  "type": "null",
+                  "enum": [
+                    null
+                  ]
+                }
+              ]
+            },
+            "min_samples_leaf": {
+              "type": "integer",
+              "enum": [
+                1,
+                2,
+                5,
+                10,
+                20
+              ]
+            },
+            "max_features": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "enum": [
+                    "sqrt",
+                    "log2"
+                  ]
+                },
+                {
+                  "type": "number",
+                  "enum": [
+                    1.0
+                  ]
+                }
+              ]
+            }
+          },
+          "required": [
+            "n_estimators",
+            "max_depth",
+            "min_samples_leaf",
+            "max_features"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  }
+}

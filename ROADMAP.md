@@ -1,5 +1,7 @@
 # Roadmap 10 tuần
 
+**Bản bàn giao 12/12/2026.** Đã chốt Studio 079 với GPT‑5.4 nano. [Tổng kết và tài liệu trình bày](reports/088-project-handoff.md) · [Cài đặt](docs/RELEASE.md). Các mốc cũ bên dưới ghi lịch sử thay đổi giao thức.
+
 **Đề tài:** AI Agent for Automated Machine Learning Experiment Planning and Optimization  
 **Ngày lập kế hoạch:** 26/09/2026  
 **Điều kiện:** làm cá nhân, project sinh viên năm cuối, MacBook M2 Pro, có API OpenAI.  
@@ -299,12 +301,12 @@ Bằng chứng ban đầu: [báo cáo 006](reports/006-baseline-and-pilot.md). P
 
 **Mục tiêu:** trình bày hệ thống và kết quả để người khác hiểu và kiểm tra được.
 
-- [ ] Làm dashboard tối giản hiển thị cấu hình, metrics, quyết định, ngân sách và đồ thị tiến độ.
-- [ ] Chuẩn bị demo ngắn trên dataset phát triển; cho phép xem lại phiên đã lưu.
-- [ ] Hoàn thiện bản nháp báo cáo: bài toán, tài liệu liên quan, phương pháp, thực nghiệm, kết quả, giới hạn và hướng phát triển.
-- [ ] Mô tả rõ đóng góp của project và những thành phần sử dụng từ thư viện/API.
-- [ ] Viết hướng dẫn cài đặt, cấu hình môi trường, chạy Agent, chạy baseline và tái tạo bảng/đồ thị.
-- [ ] Rà soát các artifact cần bàn giao và cách truy cập dữ liệu.
+- [x] Làm dashboard tối giản hiển thị cấu hình, metrics, quyết định, ngân sách và đồ thị tiến độ.
+- [x] Chuẩn bị demo ngắn trên dataset phát triển; cho phép xem lại phiên đã lưu.
+- [x] Hoàn thiện bản nháp báo cáo: bài toán, tài liệu liên quan, phương pháp, thực nghiệm, kết quả, giới hạn và hướng phát triển.
+- [x] Mô tả rõ đóng góp của project và những thành phần sử dụng từ thư viện/API.
+- [x] Viết hướng dẫn cài đặt, cấu hình môi trường, chạy Agent, chạy baseline và tái tạo bảng/đồ thị.
+- [x] Rà soát các artifact cần bàn giao và cách truy cập dữ liệu.
 
 **Đầu ra:** dashboard, kịch bản demo, bản nháp báo cáo đầy đủ và hướng dẫn sử dụng.
 
@@ -316,13 +318,13 @@ Bằng chứng ban đầu: [báo cáo 006](reports/006-baseline-and-pilot.md). P
 **Mục tiêu:** sản phẩm ổn định, có thể tái lập và trình bày trong thời gian cho phép.
 
 - [x] Cài đặt và chạy Studio từ môi trường Python sạch, kiểm tra qua HTTP. [Báo cáo 076](reports/076-studio-reliability-and-recovery.md)
-- [ ] Chạy một phiên ngắn của Agent và baseline; tái tạo bảng/đồ thị từ kết quả đã lưu.
-- [ ] Kiểm tra dependency, đường dẫn, biến môi trường và thông báo lỗi cần thiết.
-- [ ] Đối chiếu số liệu giữa báo cáo, slide, dashboard và artifact.
-- [ ] Hoàn thiện báo cáo, trích dẫn, slide và danh sách giới hạn của nghiên cứu.
-- [ ] Quay video demo dự phòng, giữ một phiên kết quả có thể xem offline.
-- [ ] Tập trả lời: tại sao dùng Agent, so sánh có công bằng không, feedback giúp gì, vì sao Agent có thể thua Optuna và chi phí API có đáng không.
-- [ ] Rà soát repo trước bàn giao; giữ API key và dữ liệu không được phép công khai ngoài repo.
+- [x] Chạy một phiên ngắn của Agent và baseline; tái tạo bảng/đồ thị từ kết quả đã lưu.
+- [x] Kiểm tra dependency, đường dẫn, biến môi trường và thông báo lỗi cần thiết.
+- [x] Đối chiếu số liệu giữa báo cáo, slide, dashboard và artifact.
+- [x] Hoàn thiện báo cáo, trích dẫn, slide và danh sách giới hạn của nghiên cứu.
+- [x] Quay video demo dự phòng, giữ một phiên kết quả có thể xem offline.
+- [ ] Tập trả lời trực tiếp với giảng viên theo [kịch bản và hỏi đáp](docs/defense/DEMO.md), gồm các câu hỏi tại sao dùng Agent, so sánh có công bằng không, feedback giúp gì, vì sao Agent có thể thua Optuna và chi phí API có đáng không.
+- [x] Rà soát repo trước bàn giao; giữ API key và dữ liệu không được phép công khai ngoài repo.
 
 **Đầu ra:** repo, báo cáo, slide, video và demo sẵn sàng bàn giao.
 
@@ -400,14 +402,14 @@ Nếu API lỗi hoặc vượt ngân sách, lưu trạng thái để tiếp tụ
 
 ## 6. Checklist bàn giao
 
-- [ ] Mã nguồn Agent và experiment runner dùng chung.
-- [ ] Cấu hình benchmark, dependencies và script tái lập.
-- [ ] Thông tin dataset, splits/folds và seeds.
-- [ ] Log quyết định, metrics, thời gian, API usage và cấu hình tốt nhất.
-- [ ] Bảng/đồ thị so sánh cùng kết quả ablation.
-- [ ] Báo cáo mô tả phương pháp, kết quả, chi phí và giới hạn.
-- [ ] Demo, slide và video dự phòng.
-- [ ] README hướng dẫn người khác cài đặt và chạy.
+- [x] Mã nguồn Agent và experiment runner dùng chung.
+- [x] Cấu hình benchmark, dependencies và script tái lập.
+- [x] Thông tin dataset, splits/folds và seeds.
+- [x] Log quyết định, metrics, thời gian, API usage và cấu hình tốt nhất.
+- [x] Bảng/đồ thị so sánh cùng kết quả ablation.
+- [x] Báo cáo mô tả phương pháp, kết quả, chi phí và giới hạn.
+- [x] Demo, slide và video dự phòng.
+- [x] README hướng dẫn người khác cài đặt và chạy.
 
 ## 7. Nhật ký thực hiện
 
@@ -721,4 +723,25 @@ Sao chép mẫu này mỗi cuối tuần. Liên kết đến file, kết quả h
 
 - [x] Kiểm tra đề cử cấu hình trước khi biết điểm, dùng cùng quy tắc và cùng phần chọn cuối cho hai nhánh. Hoàn tất 18/18 phiên trên German Credit, Climate Simulation Crashes và MiniBooNE. [Giao thức](artifacts/feedback_nominated_finalist/protocol.json)
 - [x] Phiên bản nghiên cứu 082 vượt tiêu chí trên test mới. Chênh lệch +0,00522 macro-F1, 2/3 bộ dương, 4 thắng, 2 hòa, 3 thua. Đã đối chiếu dự đoán và đo ảnh hưởng của 15 hàng đặc trưng cực đoan ở MiniBooNE. [Báo cáo 082](reports/082-feedback-nominated-finalist.md)
-- [ ] Tích hợp cách chọn cuối đã kiểm chứng cho chế độ maximize macro-F1 trong Studio, kiểm tra độ ổn định của bước refit trên dữ liệu khác.
+- [x] So trực tiếp hai bản có feedback trên cùng chín cặp dataset/seed. 079 đạt 0,81854 macro-F1, 082 đạt 0,79565. 082 thắng 5/9 ca nhưng giảm trên hai bộ. [Kết quả và chi phí](reports/083-studio-079-vs-082.md)
+- [x] Giữ cách chọn của 079 trong Studio cho chế độ maximize macro-F1. 082 chưa đạt tiêu chí thay thế đã khóa.
+- [ ] Kiểm tra độ ổn định của quyết định chọn cấu hình khi huấn luyện lại trên dữ liệu phát triển. Đối chứng ứng viên tiếp theo với 079 trên dữ liệu mới trước khi đổi mặc định.
+
+### 11/12/2026 — nghiệm thu sản phẩm ML Studio
+
+- [x] Rà luồng tải CSV, chọn nhãn và mục tiêu, theo dõi quyết định, xem điểm test và xuất bản ghi. Đã kiểm tra phiên 1 và 24 lượt trên Chromium, bốn trạng thái qua HTTP và hai phiên lịch sử cũ. [Báo cáo 084](reports/084-studio-product-review.md)
+- [ ] Quan sát người dùng lần đầu tự đọc bằng chứng, quyết định và kết quả ở một mốc của phiên.
+
+## Kiểm tra tác dụng của feedback khi kết hợp mô hình · 12/12/2026
+
+- [x] Thử ba cách kết hợp, sàng lọc stacking trên 78 ca và khóa phương án trước khi mở 12 bài toán khác. [Báo cáo 085](reports/085-feedback-and-stacking.md)
+- [x] Hoàn tất 36 ca × 6 nhánh trên cùng phần chia. Stacking có feedback đạt 0,95074 và ẩn feedback đạt 0,94808. Chạy lại với kế hoạch cũ trong 10 ca đổi hướng cho 6 tăng, 1 hòa, 3 giảm khi đổi.
+- [x] Chuyển phiên Studio mới sang GPT‑5.4 nano sau khi GPT‑5 mini ngừng phục vụ. Giữ thuật toán 079 và trần v4 hiện hành.
+- [ ] Xác nhận độ ổn định trước khi thay 079. Mức tăng hiện tại so với 079 là 0,00057, chưa đạt 0,002 và chỉ tăng trên 7/12 bộ.
+
+### 12/12/2026 · Bàn giao ML Studio
+
+- [x] Chấm 36 mốc có kế hoạch trước và đối chiếu 108 quyết định khóa sẵn. [Báo cáo 086](reports/086-review-studio-079.md)
+- [x] Chạy phiên thật bằng GPT‑5.4 nano và baseline trên cùng dữ liệu. Kiểm tra ZIP bằng CSV không có nhãn, đảo cột. Bổ sung đồ thị và xem lại miễn phí. [Báo cáo 087](reports/087-studio-release.md)
+- [x] Chạy lại từ bản sao Git sạch, kiểm tra HTTP, trình duyệt, bảng 079, 085 và hồ sơ rubric. Hoàn thành [tổng kết 088](reports/088-project-handoff.md), [slide](docs/defense/ML-Studio.pptx), [video](docs/defense/ML-Studio-demo.mp4) và [hỏi đáp](docs/defense/DEMO.md).
+- [ ] Ghi nhận trải nghiệm từ người dùng lần đầu. Phần tối ưu tiếp để sau theo quyết định giữ 079.

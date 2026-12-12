@@ -1,0 +1,532 @@
+{
+  "scope": "development only; seed 42; one repeat; no independent generalization claim",
+  "complete": true,
+  "rows": [
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_42",
+      "method": "with_feedback",
+      "search_cv": 0.6518791532139196,
+      "audit_cv": 0.6470214509362016,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_repair/sessions/openml_43_seed_42/with_feedback/repeat_1/audit_1103.json",
+          "sha256": "e9ed7f050d9828d2ccd5332a112bf2d3a5279b2ded52e90a709e74a7adbcd181"
+        },
+        {
+          "path": "artifacts/planning_v7_repair/sessions/openml_43_seed_42/with_feedback/repeat_1/audit_2207.json",
+          "sha256": "5f0c613272566890d64a16197166ccce9bb051268834abff824b7e55b0749eb6"
+        }
+      ],
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.01,
+          "max_iter": 400,
+          "max_leaf_nodes": 63,
+          "l2_regularization": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_23"
+      },
+      "repair_applied": true
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_42",
+      "method": "without_feedback",
+      "search_cv": 0.6519698342877762,
+      "audit_cv": 0.6361178795546243,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_43_seed_42/00fc4bf6ebb0fe6bcfbe44c6baba52246fca5820b4f0751294cbeea4e4b6a025_1103.json",
+          "sha256": "69cc49e562a7b107d720e5ecbffd543138ea473f765bbf3680a7f99eef1df082"
+        },
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_43_seed_42/00fc4bf6ebb0fe6bcfbe44c6baba52246fca5820b4f0751294cbeea4e4b6a025_2207.json",
+          "sha256": "6d1e163737e580a1ace7a7ea4f2664b35d90a9c9e8bf501e652d179fada96374"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.5
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_18"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_42",
+      "method": "random_search",
+      "search_cv": 0.6539402195213259,
+      "audit_cv": 0.6546055435666572,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_43_seed_42/e4146813cdce9f80530c68337625bb1c01fc75b1d4c1a725f598c862a98fed8e_1103.json",
+          "sha256": "e306b65653a374c0dc0bc17e34457b70e9497a9120090d2eb419ecbe20dd1bbc"
+        },
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_43_seed_42/e4146813cdce9f80530c68337625bb1c01fc75b1d4c1a725f598c862a98fed8e_2207.json",
+          "sha256": "1c702eff16b8aac2f54467225d72edaa54d8c61f91497e4832cfec736714e154"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 20,
+          "min_samples_leaf": 20,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_24"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_42",
+      "method": "optuna_tpe",
+      "search_cv": 0.659419337710375,
+      "audit_cv": 0.650885037798177,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_43_seed_42/5436eeb69bd29fbcdcfd797e430b95c16f9fe1317d50c08e6f06c9f42c4f0564_1103.json",
+          "sha256": "afae4d68e39afc0db2b534870d7fb7d64d6ecf1bb78c8800b7ec6a52248c5111"
+        },
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_43_seed_42/5436eeb69bd29fbcdcfd797e430b95c16f9fe1317d50c08e6f06c9f42c4f0564_2207.json",
+          "sha256": "9ddf2a9c7e8617ec446fc6c938cc0840fad1f809df5ec032257cad55906f5f88"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 20,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_18"
+      }
+    },
+    {
+      "dataset": "haberman",
+      "case_id": "openml_43_seed_42",
+      "method": "rule_based",
+      "search_cv": 0.6551110822018905,
+      "audit_cv": 0.6363730973983999,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_43_seed_42/f75ec672e2b07adb442b16c0c3fd6f39c641da36afe7a5c8bd96f79c92f4c3de_1103.json",
+          "sha256": "b0afa55d8b49b043db6e60d359c9765909a2097c2d42aaba187e6f5135fd0138"
+        },
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_43_seed_42/f75ec672e2b07adb442b16c0c3fd6f39c641da36afe7a5c8bd96f79c92f4c3de_2207.json",
+          "sha256": "e2981f5de96926eeee1c2062d825b2ed0c100f684b8d285d220da353954fdedc"
+        }
+      ],
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 3.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_03"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_42",
+      "method": "without_feedback",
+      "search_cv": 0.647158239675703,
+      "audit_cv": 0.6408205231630174,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1068_seed_42/3efc9b63fd64e6ca6e9f5e5e90cfd480c1e8feaf25b5ea7054721dcec68a1347_1103.json",
+          "sha256": "10798f855359ed05c8d3b4578c1999571e5b3f0b1aaeb2abb19a11322f4671ce"
+        },
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1068_seed_42/3efc9b63fd64e6ca6e9f5e5e90cfd480c1e8feaf25b5ea7054721dcec68a1347_2207.json",
+          "sha256": "c788393150decd4f9c23c32973990ebd846dee2c6a47397f308317d0e0e7b1b3"
+        }
+      ],
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.05,
+          "max_iter": 200,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_04"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_42",
+      "method": "with_feedback",
+      "search_cv": 0.6499630140515477,
+      "audit_cv": 0.6477176226528811,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1068_seed_42/f6a187f8036d2dfdcb03ce7b6e3e69142949a3801ced8cd46ac2f6623aa5045f_1103.json",
+          "sha256": "04f1900fbd3e8c855c7e4bb4364ac29891bf9f0d18181546fe71fe7dd3a856cf"
+        },
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1068_seed_42/f6a187f8036d2dfdcb03ce7b6e3e69142949a3801ced8cd46ac2f6623aa5045f_2207.json",
+          "sha256": "07d621580127e21249cf949f02bbcf7a66b23b5bb1701a04e82a5bb2a6750b03"
+        }
+      ],
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.05,
+          "max_iter": 400,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 10
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_17"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_42",
+      "method": "random_search",
+      "search_cv": 0.6360949792263143,
+      "audit_cv": 0.6357472768780352,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1068_seed_42/d59d3777a3e44a50879edae2b46dbee31390636b2c349c752c7295b1ffcb3f5b_1103.json",
+          "sha256": "f3ff9228a3fa39689183e0778a28ae24736e7873f388c9806ace56f1cbd9ef35"
+        },
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1068_seed_42/d59d3777a3e44a50879edae2b46dbee31390636b2c349c752c7295b1ffcb3f5b_2207.json",
+          "sha256": "fd26c9d00b3ddf881b65376af3f7e62e8358bc500807e842c81c11974bb2f81d"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": 20,
+          "min_samples_leaf": 5,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_10"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_42",
+      "method": "optuna_tpe",
+      "search_cv": 0.6275547969680653,
+      "audit_cv": 0.6259855071457269,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1068_seed_42/40ca6167192300d216084661158db5ae0d915d719d564a7e181dc00c4ee7de3a_1103.json",
+          "sha256": "d0f430b422a1e679066e189048adefe1a1f69844330d0c0df8ad7ed6617c533d"
+        },
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1068_seed_42/40ca6167192300d216084661158db5ae0d915d719d564a7e181dc00c4ee7de3a_2207.json",
+          "sha256": "d7daa1078a3cf8769db7c5939cbe95dd212111b1e7e19291618dedcd91db827b"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": null,
+          "min_samples_leaf": 5,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_18"
+      }
+    },
+    {
+      "dataset": "pc1",
+      "case_id": "openml_1068_seed_42",
+      "method": "rule_based",
+      "search_cv": 0.6342654294854975,
+      "audit_cv": 0.6466464242943022,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1068_seed_42/28658303be83d63bdd32c57eaa5060bc4f026dc1f29a882a2842f9656a672ef2_1103.json",
+          "sha256": "acf35992d86074e0dfe649f3319b9128c693b08fbed4b86c522edfba598fe14c"
+        },
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1068_seed_42/28658303be83d63bdd32c57eaa5060bc4f026dc1f29a882a2842f9656a672ef2_2207.json",
+          "sha256": "2a858404ab0e585dbe44e7608d0afff9f1cb3eddea40099393bdaedbef633da0"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_08"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_42",
+      "method": "with_feedback",
+      "search_cv": 0.6694206714326759,
+      "audit_cv": 0.6491342236316966,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1467_seed_42/df8bcffcb5c6db6351135cb2028d02caeb852d8b9c1be01686d1a9899afa5f59_1103.json",
+          "sha256": "c6a1a9931005f0cd8d080f6c99554b2c7c00d667baeb12130005d20e202e4b06"
+        },
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1467_seed_42/df8bcffcb5c6db6351135cb2028d02caeb852d8b9c1be01686d1a9899afa5f59_2207.json",
+          "sha256": "001cca7fafd4c3166618ed43d4472f76bbe0b100aed809325810a589dab80ec6"
+        }
+      ],
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 20,
+          "gamma": 0.01
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_18"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_42",
+      "method": "without_feedback",
+      "search_cv": 0.6634692605268104,
+      "audit_cv": 0.6625191505021457,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1467_seed_42/23dd0ae57b1dac49c7c9f9bfcc4bdd00a37d25fc0596660bd631d3bc2a3edbbb_1103.json",
+          "sha256": "d81b60a2d142d250c96d9a2fee4d0b77dc0e2a89e374bb3d96c7bd304f962380"
+        },
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1467_seed_42/23dd0ae57b1dac49c7c9f9bfcc4bdd00a37d25fc0596660bd631d3bc2a3edbbb_2207.json",
+          "sha256": "34f95978311dda21212f0d97b6e0478125f0aafdd1e6d174f6da8e15529f87ae"
+        }
+      ],
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.01,
+          "max_iter": 200,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_12"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_42",
+      "method": "random_search",
+      "search_cv": 0.6681539392553997,
+      "audit_cv": 0.6498886880317964,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1467_seed_42/b428d825f7b2366c03eda519a2232474d14dacc28db8d34a1f3247b5f5d6e806_1103.json",
+          "sha256": "b425e6373f1f79d26cf65b3ece0be920334cc4217376903f92ef3f8d66bbe7ee"
+        },
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1467_seed_42/b428d825f7b2366c03eda519a2232474d14dacc28db8d34a1f3247b5f5d6e806_2207.json",
+          "sha256": "61a58f4840ca369db18571f04fc43f63560469681ace2e4476273b8a000eff68"
+        }
+      ],
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": 20,
+          "min_samples_leaf": 10,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_12"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_42",
+      "method": "optuna_tpe",
+      "search_cv": 0.6643645485015583,
+      "audit_cv": 0.6628534271773229,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1467_seed_42/294dcd017f58d3a6b8d9f9033f67de82e5161e393b91c1624703f693b1dbdead_1103.json",
+          "sha256": "18c255fadc6ea08a6f640ae4cc1efc3c1635b125388f11d285eb302c834b8dd3"
+        },
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1467_seed_42/294dcd017f58d3a6b8d9f9033f67de82e5161e393b91c1624703f693b1dbdead_2207.json",
+          "sha256": "78820fad389e02834fb127d01622843e9bbaae32e4855cf0bdfd031fdcec3381"
+        }
+      ],
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_18"
+      }
+    },
+    {
+      "dataset": "climate-model-simulation-crashes",
+      "case_id": "openml_1467_seed_42",
+      "method": "rule_based",
+      "search_cv": 0.6524252093943929,
+      "audit_cv": 0.6336250956434593,
+      "measurements": [
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1467_seed_42/a3becd2cc85413b9c56638bc2415d4c316af941ea28094b1522431339fec8386_1103.json",
+          "sha256": "e820e524296b1eb19babd99798d872f30022ec033f003840623598b3030fbb20"
+        },
+        {
+          "path": "artifacts/planning_v7_development/audit_measurements/openml_1467_seed_42/a3becd2cc85413b9c56638bc2415d4c316af941ea28094b1522431339fec8386_2207.json",
+          "sha256": "9395c633b35a708ce2eb247de01b4dfb7a88cc03fae0e1a9f464fd9ac5154a56"
+        }
+      ],
+      "config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1e-09
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_10"
+      }
+    }
+  ],
+  "means": {
+    "optuna_tpe": 0.6465746573737422,
+    "random_search": 0.6467471694921629,
+    "rule_based": 0.6388815391120538,
+    "with_feedback": 0.6479577657402598,
+    "without_feedback": 0.6464858510732625
+  },
+  "repairs": [
+    {
+      "session": "openml_43_seed_42/with_feedback/repeat_1",
+      "original_trials": 22,
+      "final_trials": 24,
+      "additional_responses": 2,
+      "additional_usage_usd": 0.0071815,
+      "combined_budget_usd": 0.08181925,
+      "cap_usd": 0.089,
+      "verification": "passed"
+    }
+  ],
+  "usage_usd": 0.37234545,
+  "budget_usd": 0.38144625,
+  "cap_usd": 0.594,
+  "api_responses": 145,
+  "parent_comparison_sha256": "f2650d1f0750d2f034c35f48af8f644a1bdd33c01a81ef21f186949bc4983e59",
+  "parent_results_preserved": true,
+  "test_access": false
+}

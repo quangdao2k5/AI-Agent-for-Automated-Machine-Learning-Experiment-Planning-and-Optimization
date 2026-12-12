@@ -1,0 +1,50 @@
+{
+  "date": "2026-09-29",
+  "tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "count": 108,
+    "elapsed_seconds": 21.2,
+    "status": "passed",
+    "baseline_count": 77
+  },
+  "sessions": {
+    "random_search": {
+      "slots": 20,
+      "successful": 20,
+      "unique_configs": 20,
+      "models_executed": [
+        "decision_tree",
+        "extra_trees",
+        "hist_gradient_boosting",
+        "knn",
+        "logistic_regression",
+        "random_forest",
+        "svc"
+      ],
+      "source_sha256_verified": true,
+      "registry_sha256_verified": true
+    },
+    "optuna_tpe": {
+      "slots": 20,
+      "successful": 20,
+      "unique_configs": 20,
+      "models_executed": [
+        "decision_tree",
+        "extra_trees",
+        "gaussian_nb",
+        "hist_gradient_boosting",
+        "knn",
+        "logistic_regression",
+        "random_forest",
+        "svc"
+      ],
+      "source_sha256_verified": true,
+      "registry_sha256_verified": true
+    }
+  },
+  "optuna_trial_config_score_pairing": "20/20 verified",
+  "source_sha256": "020dfa48f8a5a970d2e86912d5a67f36de75f05a3e354fed31977df5ef262584",
+  "test_holdout_scored": false,
+  "scope": "Development-only pilot on breast_cancer, seed 42; not the final benchmark",
+  "timing_note": "Pilot overlapped the regression suite during part of its execution; timings are diagnostic, not comparative benchmark measurements."
+}

@@ -1,0 +1,56 @@
+{
+  "proposal": "0.55",
+  "applied": "0.50",
+  "evidence": [
+    {
+      "default_counts": {
+        "TN": 2281,
+        "FP": 16,
+        "FN": 45,
+        "TP": 37
+      },
+      "proposed_counts": {
+        "TN": 2286,
+        "FP": 11,
+        "FN": 46,
+        "TP": 36
+      },
+      "changes": {
+        "TN": 5,
+        "FP": -5,
+        "FN": 1,
+        "TP": -1
+      },
+      "macro_f1_delta": 0.005436303582793789,
+      "bootstrap_q05": -0.007446082769469819
+    },
+    {
+      "default_counts": {
+        "TN": 2282,
+        "FP": 15,
+        "FN": 45,
+        "TP": 37
+      },
+      "proposed_counts": {
+        "TN": 2286,
+        "FP": 11,
+        "FN": 46,
+        "TP": 36
+      },
+      "changes": {
+        "TN": 4,
+        "FP": -4,
+        "FN": 1,
+        "TP": -1
+      },
+      "macro_f1_delta": 0.003281416400265358,
+      "bootstrap_q05": -0.009584493308697978
+    }
+  ],
+  "explanation": [
+    "CV 1, ngưỡng 0.55 so với 0.50: TP -1, FP -5, FN +1, TN +5, macro-F1 +0.005436.",
+    "CV 2, ngưỡng 0.55 so với 0.50: TP -1, FP -4, FN +1, TN +4, macro-F1 +0.003281."
+  ],
+  "original_f1": 0.7353936386194451,
+  "guarded_f1": 0.7711442786069651
+}

@@ -1,0 +1,3160 @@
+{
+  "evaluator_only": [
+    {
+      "request_id": "case_15_42_target_1",
+      "reference": {
+        "dataset": "breast-w",
+        "data_id": 15,
+        "data_sha256": "cb44e7f62f4a962881147264e5f985eacc13256712e7a4b9d1731ced05f3ee9b",
+        "rows": 699,
+        "features": 9,
+        "label_mapping": {
+          "benign": 0,
+          "malignant": 1
+        },
+        "missing_cells": 16,
+        "duplicate_feature_rows": 236,
+        "role": "calibration",
+        "seed": 42,
+        "baseline_cv": 0.9641713102651398,
+        "witness_cv": 0.9723953723587155,
+        "eligible_improvement": true,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "source": {
+          "run_id": 10592483,
+          "task_id": 15,
+          "flow_id": 19377,
+          "url": "https://www.openml.org/search?type=run&id=10592483",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9685264663805436,
+          "source_kind": "community_published_run",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed/n_jobs",
+            "Project development split/metric and current sklearn",
+            "SVC probability=deprecated means False in pinned sklearn 1.9.1",
+            "keep_empty_features difference allowed only without all-missing training columns"
+          ]
+        },
+        "result_file": "artifacts/week7/grounded_extension_v1/cases/15/seed_42/run_10592483.json",
+        "split_sha256": "a1dfd9def930efd9207b8eae624ac6720a68c71fb0414ad7242a9be4aefe225e",
+        "metadata": {
+          "n_samples": 559,
+          "n_features": 9,
+          "missing_fraction": 0.002583979328165375,
+          "minority_fraction": 0.3434704830053667
+        },
+        "test_evaluated": false
+      },
+      "reference_cv": 0.9723953723587155
+    },
+    {
+      "request_id": "case_15_42_target_2",
+      "reference": {
+        "dataset": "breast-w",
+        "data_id": 15,
+        "data_sha256": "cb44e7f62f4a962881147264e5f985eacc13256712e7a4b9d1731ced05f3ee9b",
+        "rows": 699,
+        "features": 9,
+        "label_mapping": {
+          "benign": 0,
+          "malignant": 1
+        },
+        "missing_cells": 16,
+        "duplicate_feature_rows": 236,
+        "role": "calibration",
+        "seed": 42,
+        "baseline_cv": 0.9641713102651398,
+        "witness_cv": 0.9701631542045029,
+        "eligible_improvement": true,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "source": {
+          "run_id": 10592523,
+          "task_id": 15,
+          "flow_id": 19383,
+          "url": "https://www.openml.org/search?type=run&id=10592523",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9728183118741058,
+          "source_kind": "community_published_run",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed/n_jobs",
+            "Project development split/metric and current sklearn",
+            "SVC probability=deprecated means False in pinned sklearn 1.9.1",
+            "keep_empty_features difference allowed only without all-missing training columns"
+          ]
+        },
+        "result_file": "artifacts/week7/grounded_extension_v1/cases/15/seed_42/run_10592523.json",
+        "split_sha256": "a1dfd9def930efd9207b8eae624ac6720a68c71fb0414ad7242a9be4aefe225e",
+        "metadata": {
+          "n_samples": 559,
+          "n_features": 9,
+          "missing_fraction": 0.002583979328165375,
+          "minority_fraction": 0.3434704830053667
+        },
+        "test_evaluated": false
+      },
+      "reference_cv": 0.9701631542045029
+    },
+    {
+      "request_id": "case_15_42_maximize",
+      "reference": {
+        "dataset": "breast-w",
+        "data_id": 15,
+        "data_sha256": "cb44e7f62f4a962881147264e5f985eacc13256712e7a4b9d1731ced05f3ee9b",
+        "rows": 699,
+        "features": 9,
+        "label_mapping": {
+          "benign": 0,
+          "malignant": 1
+        },
+        "missing_cells": 16,
+        "duplicate_feature_rows": 236,
+        "role": "calibration",
+        "seed": 42,
+        "baseline_cv": 0.9641713102651398,
+        "witness_cv": 0.9723953723587155,
+        "eligible_improvement": true,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "source": {
+          "run_id": 10592483,
+          "task_id": 15,
+          "flow_id": 19377,
+          "url": "https://www.openml.org/search?type=run&id=10592483",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9685264663805436,
+          "source_kind": "community_published_run",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed/n_jobs",
+            "Project development split/metric and current sklearn",
+            "SVC probability=deprecated means False in pinned sklearn 1.9.1",
+            "keep_empty_features difference allowed only without all-missing training columns"
+          ]
+        },
+        "result_file": "artifacts/week7/grounded_extension_v1/cases/15/seed_42/run_10592483.json",
+        "split_sha256": "a1dfd9def930efd9207b8eae624ac6720a68c71fb0414ad7242a9be4aefe225e",
+        "metadata": {
+          "n_samples": 559,
+          "n_features": 9,
+          "missing_fraction": 0.002583979328165375,
+          "minority_fraction": 0.3434704830053667
+        },
+        "test_evaluated": false
+      },
+      "reference_cv": 0.9723953723587155
+    },
+    {
+      "request_id": "case_15_137_target_1",
+      "reference": {
+        "dataset": "breast-w",
+        "data_id": 15,
+        "data_sha256": "cb44e7f62f4a962881147264e5f985eacc13256712e7a4b9d1731ced05f3ee9b",
+        "rows": 699,
+        "features": 9,
+        "label_mapping": {
+          "benign": 0,
+          "malignant": 1
+        },
+        "missing_cells": 16,
+        "duplicate_feature_rows": 236,
+        "role": "calibration",
+        "seed": 137,
+        "baseline_cv": 0.9520890000134455,
+        "witness_cv": 0.952366733799937,
+        "eligible_improvement": true,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "source": {
+          "run_id": 10592523,
+          "task_id": 15,
+          "flow_id": 19383,
+          "url": "https://www.openml.org/search?type=run&id=10592523",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9728183118741058,
+          "source_kind": "community_published_run",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed/n_jobs",
+            "Project development split/metric and current sklearn",
+            "SVC probability=deprecated means False in pinned sklearn 1.9.1",
+            "keep_empty_features difference allowed only without all-missing training columns"
+          ]
+        },
+        "result_file": "artifacts/week7/grounded_extension_v1/cases/15/seed_137/run_10592523.json",
+        "split_sha256": "0785210b7b8f701cbfbe82f0afafa5e5fa5bcb9bf7a6a264e78bfb11391f2794",
+        "metadata": {
+          "n_samples": 559,
+          "n_features": 9,
+          "missing_fraction": 0.0019876764062810573,
+          "minority_fraction": 0.34525939177101966
+        },
+        "test_evaluated": false
+      },
+      "reference_cv": 0.952366733799937
+    },
+    {
+      "request_id": "case_15_137_maximize",
+      "reference": {
+        "dataset": "breast-w",
+        "data_id": 15,
+        "data_sha256": "cb44e7f62f4a962881147264e5f985eacc13256712e7a4b9d1731ced05f3ee9b",
+        "rows": 699,
+        "features": 9,
+        "label_mapping": {
+          "benign": 0,
+          "malignant": 1
+        },
+        "missing_cells": 16,
+        "duplicate_feature_rows": 236,
+        "role": "calibration",
+        "seed": 137,
+        "baseline_cv": 0.9520890000134455,
+        "witness_cv": 0.952366733799937,
+        "eligible_improvement": true,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "source": {
+          "run_id": 10592523,
+          "task_id": 15,
+          "flow_id": 19383,
+          "url": "https://www.openml.org/search?type=run&id=10592523",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9728183118741058,
+          "source_kind": "community_published_run",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed/n_jobs",
+            "Project development split/metric and current sklearn",
+            "SVC probability=deprecated means False in pinned sklearn 1.9.1",
+            "keep_empty_features difference allowed only without all-missing training columns"
+          ]
+        },
+        "result_file": "artifacts/week7/grounded_extension_v1/cases/15/seed_137/run_10592523.json",
+        "split_sha256": "0785210b7b8f701cbfbe82f0afafa5e5fa5bcb9bf7a6a264e78bfb11391f2794",
+        "metadata": {
+          "n_samples": 559,
+          "n_features": 9,
+          "missing_fraction": 0.0019876764062810573,
+          "minority_fraction": 0.34525939177101966
+        },
+        "test_evaluated": false
+      },
+      "reference_cv": 0.952366733799937
+    },
+    {
+      "request_id": "case_15_2026_maximize",
+      "reference": {
+        "dataset": "breast-w",
+        "data_id": 15,
+        "data_sha256": "cb44e7f62f4a962881147264e5f985eacc13256712e7a4b9d1731ced05f3ee9b",
+        "rows": 699,
+        "features": 9,
+        "label_mapping": {
+          "benign": 0,
+          "malignant": 1
+        },
+        "missing_cells": 16,
+        "duplicate_feature_rows": 236,
+        "role": "calibration",
+        "seed": 2026,
+        "baseline_cv": 0.9624412232708206,
+        "witness_cv": 0.9563647325465418,
+        "eligible_improvement": false,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "source": {
+          "run_id": 10592523,
+          "task_id": 15,
+          "flow_id": 19383,
+          "url": "https://www.openml.org/search?type=run&id=10592523",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9728183118741058,
+          "source_kind": "community_published_run",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed/n_jobs",
+            "Project development split/metric and current sklearn",
+            "SVC probability=deprecated means False in pinned sklearn 1.9.1",
+            "keep_empty_features difference allowed only without all-missing training columns"
+          ]
+        },
+        "result_file": "artifacts/week7/grounded_extension_v1/cases/15/seed_2026/run_10592523.json",
+        "split_sha256": "912079537b1f091c968f6fb8bcaf45097fc98252ce1c393a143f394b31086f90",
+        "metadata": {
+          "n_samples": 559,
+          "n_features": 9,
+          "missing_fraction": 0.0019876764062810573,
+          "minority_fraction": 0.34525939177101966
+        },
+        "test_evaluated": false
+      },
+      "reference_cv": 0.9624412232708206
+    },
+    {
+      "request_id": "case_37_42_maximize",
+      "reference": {
+        "dataset": "diabetes",
+        "data_id": 37,
+        "data_sha256": "4eddd5b2b64679e8888348e306520a393d6a28e1ddc9643cfb76fc5d912d6d40",
+        "rows": 768,
+        "features": 8,
+        "label_mapping": {
+          "tested_negative": 0,
+          "tested_positive": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 42,
+        "role": "calibration",
+        "source": {
+          "run_id": 10588022,
+          "task_id": 37,
+          "flow_id": 19167,
+          "url": "https://www.openml.org/search?type=run&id=10588022",
+          "uploader": "VAIBHAV JAISWAL",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.7721354166666667,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column",
+            "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+          ]
+        },
+        "baseline_cv": 0.7313706058635271,
+        "witness_cv": 0.6942592596190987,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": false,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/37/seed_42/run_10588022.json",
+        "split_sha256": "45f599646c76ac49643f286aabcaedd05eeb65be9f0a945fdc6ab33f14fa88a5",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 614,
+          "n_features": 8,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.3485342019543974
+        }
+      },
+      "reference_cv": 0.7313706058635271
+    },
+    {
+      "request_id": "case_37_137_maximize",
+      "reference": {
+        "dataset": "diabetes",
+        "data_id": 37,
+        "data_sha256": "4eddd5b2b64679e8888348e306520a393d6a28e1ddc9643cfb76fc5d912d6d40",
+        "rows": 768,
+        "features": 8,
+        "label_mapping": {
+          "tested_negative": 0,
+          "tested_positive": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 137,
+        "role": "calibration",
+        "source": {
+          "run_id": 10588022,
+          "task_id": 37,
+          "flow_id": 19167,
+          "url": "https://www.openml.org/search?type=run&id=10588022",
+          "uploader": "VAIBHAV JAISWAL",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.7721354166666667,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column",
+            "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+          ]
+        },
+        "baseline_cv": 0.7430550603628753,
+        "witness_cv": 0.7282833361585447,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": false,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/37/seed_137/run_10588022.json",
+        "split_sha256": "546b965f1191799e5d48bae5048a1343a0e4338073bd8c04eb3ed0daf94e65f3",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 614,
+          "n_features": 8,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.3485342019543974
+        }
+      },
+      "reference_cv": 0.7430550603628753
+    },
+    {
+      "request_id": "case_37_2026_maximize",
+      "reference": {
+        "dataset": "diabetes",
+        "data_id": 37,
+        "data_sha256": "4eddd5b2b64679e8888348e306520a393d6a28e1ddc9643cfb76fc5d912d6d40",
+        "rows": 768,
+        "features": 8,
+        "label_mapping": {
+          "tested_negative": 0,
+          "tested_positive": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 2026,
+        "role": "calibration",
+        "source": {
+          "run_id": 10588022,
+          "task_id": 37,
+          "flow_id": 19167,
+          "url": "https://www.openml.org/search?type=run&id=10588022",
+          "uploader": "VAIBHAV JAISWAL",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.7721354166666667,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column",
+            "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+          ]
+        },
+        "baseline_cv": 0.721682815158749,
+        "witness_cv": 0.7173031925270542,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": false,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/37/seed_2026/run_10588022.json",
+        "split_sha256": "9ff81fdb66caf7a9be363ea32040a0218f3002fe1db18ccedd673bbb3843f3a9",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 614,
+          "n_features": 8,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.3485342019543974
+        }
+      },
+      "reference_cv": 0.721682815158749
+    },
+    {
+      "request_id": "case_1046_42_target_1",
+      "reference": {
+        "dataset": "mozilla4",
+        "data_id": 1046,
+        "data_sha256": "de11e0be0e6dcd541e1f6755b6b555c5b2bb2ba3de16990485012b941ab5f8ed",
+        "rows": 15545,
+        "features": 5,
+        "label_mapping": {
+          "0": 0,
+          "1": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 42,
+        "role": "validation",
+        "source": {
+          "run_id": 10592128,
+          "task_id": 3899,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592128",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9349630106143455,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.830984532078964,
+        "witness_cv": 0.9160940236471488,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1046/seed_42/run_10592128.json",
+        "split_sha256": "7746aed97106b2445f1f1ec6026ca759224ea1a052397d8f24b8e68e9ced4775",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 12436,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.32856223866194917
+        }
+      },
+      "reference_cv": 0.9160940236471488
+    },
+    {
+      "request_id": "case_1046_42_maximize",
+      "reference": {
+        "dataset": "mozilla4",
+        "data_id": 1046,
+        "data_sha256": "de11e0be0e6dcd541e1f6755b6b555c5b2bb2ba3de16990485012b941ab5f8ed",
+        "rows": 15545,
+        "features": 5,
+        "label_mapping": {
+          "0": 0,
+          "1": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 42,
+        "role": "validation",
+        "source": {
+          "run_id": 10592128,
+          "task_id": 3899,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592128",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9349630106143455,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.830984532078964,
+        "witness_cv": 0.9160940236471488,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1046/seed_42/run_10592128.json",
+        "split_sha256": "7746aed97106b2445f1f1ec6026ca759224ea1a052397d8f24b8e68e9ced4775",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 12436,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.32856223866194917
+        }
+      },
+      "reference_cv": 0.9160940236471488
+    },
+    {
+      "request_id": "case_1046_137_target_1",
+      "reference": {
+        "dataset": "mozilla4",
+        "data_id": 1046,
+        "data_sha256": "de11e0be0e6dcd541e1f6755b6b555c5b2bb2ba3de16990485012b941ab5f8ed",
+        "rows": 15545,
+        "features": 5,
+        "label_mapping": {
+          "0": 0,
+          "1": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 137,
+        "role": "validation",
+        "source": {
+          "run_id": 10592128,
+          "task_id": 3899,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592128",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9349630106143455,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.8293701158595422,
+        "witness_cv": 0.9143004617721591,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1046/seed_137/run_10592128.json",
+        "split_sha256": "8677c696ce2b659dd61c5204085f735b8377ac3519f44ffd47a9e63d63ca6b51",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 12436,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.32856223866194917
+        }
+      },
+      "reference_cv": 0.9143004617721591
+    },
+    {
+      "request_id": "case_1046_137_maximize",
+      "reference": {
+        "dataset": "mozilla4",
+        "data_id": 1046,
+        "data_sha256": "de11e0be0e6dcd541e1f6755b6b555c5b2bb2ba3de16990485012b941ab5f8ed",
+        "rows": 15545,
+        "features": 5,
+        "label_mapping": {
+          "0": 0,
+          "1": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 137,
+        "role": "validation",
+        "source": {
+          "run_id": 10592128,
+          "task_id": 3899,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592128",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9349630106143455,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.8293701158595422,
+        "witness_cv": 0.9143004617721591,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1046/seed_137/run_10592128.json",
+        "split_sha256": "8677c696ce2b659dd61c5204085f735b8377ac3519f44ffd47a9e63d63ca6b51",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 12436,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.32856223866194917
+        }
+      },
+      "reference_cv": 0.9143004617721591
+    },
+    {
+      "request_id": "case_1046_2026_target_1",
+      "reference": {
+        "dataset": "mozilla4",
+        "data_id": 1046,
+        "data_sha256": "de11e0be0e6dcd541e1f6755b6b555c5b2bb2ba3de16990485012b941ab5f8ed",
+        "rows": 15545,
+        "features": 5,
+        "label_mapping": {
+          "0": 0,
+          "1": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 2026,
+        "role": "validation",
+        "source": {
+          "run_id": 10592128,
+          "task_id": 3899,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592128",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9349630106143455,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.8338063163975372,
+        "witness_cv": 0.9202781901910506,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1046/seed_2026/run_10592128.json",
+        "split_sha256": "a1c8a9fe1ec934bea0808d330a9ae4432c128b9784de0e8bbe442f9c01b552b1",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 12436,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.3286426503698939
+        }
+      },
+      "reference_cv": 0.9202781901910506
+    },
+    {
+      "request_id": "case_1046_2026_maximize",
+      "reference": {
+        "dataset": "mozilla4",
+        "data_id": 1046,
+        "data_sha256": "de11e0be0e6dcd541e1f6755b6b555c5b2bb2ba3de16990485012b941ab5f8ed",
+        "rows": 15545,
+        "features": 5,
+        "label_mapping": {
+          "0": 0,
+          "1": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 2026,
+        "role": "validation",
+        "source": {
+          "run_id": 10592128,
+          "task_id": 3899,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592128",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9349630106143455,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.8338063163975372,
+        "witness_cv": 0.9202781901910506,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1046/seed_2026/run_10592128.json",
+        "split_sha256": "a1c8a9fe1ec934bea0808d330a9ae4432c128b9784de0e8bbe442f9c01b552b1",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 12436,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.3286426503698939
+        }
+      },
+      "reference_cv": 0.9202781901910506
+    },
+    {
+      "request_id": "case_1063_42_maximize",
+      "reference": {
+        "dataset": "kc2",
+        "data_id": 1063,
+        "data_sha256": "832b27ed0b34faddd8d4b3c23cdc65e5118bd7694f016b449f3d0b70c8575fd5",
+        "rows": 522,
+        "features": 21,
+        "label_mapping": {
+          "no": 0,
+          "yes": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 153,
+        "seed": 42,
+        "role": "validation",
+        "source": {
+          "run_id": 10592131,
+          "task_id": 3913,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592131",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.789272030651341,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.7143300329636255,
+        "witness_cv": 0.7137023099741656,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": false,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1063/seed_42/run_10592131.json",
+        "split_sha256": "c7043ec8a7a5bac5dfdaebc05cc9b84093e5ce9bbf4032e94afe107b299dec85",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 417,
+          "n_features": 21,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.2038369304556355
+        }
+      },
+      "reference_cv": 0.7143300329636255
+    },
+    {
+      "request_id": "case_1063_137_maximize",
+      "reference": {
+        "dataset": "kc2",
+        "data_id": 1063,
+        "data_sha256": "832b27ed0b34faddd8d4b3c23cdc65e5118bd7694f016b449f3d0b70c8575fd5",
+        "rows": 522,
+        "features": 21,
+        "label_mapping": {
+          "no": 0,
+          "yes": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 153,
+        "seed": 137,
+        "role": "validation",
+        "source": {
+          "run_id": 10592131,
+          "task_id": 3913,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592131",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.789272030651341,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.7264576890433364,
+        "witness_cv": 0.6627948730335511,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": false,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1063/seed_137/run_10592131.json",
+        "split_sha256": "d3fba241fcdde39670f4d71e50570be758ac073fea54c15a82465d237cb727c3",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 417,
+          "n_features": 21,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.2038369304556355
+        }
+      },
+      "reference_cv": 0.7264576890433364
+    },
+    {
+      "request_id": "case_1063_2026_maximize",
+      "reference": {
+        "dataset": "kc2",
+        "data_id": 1063,
+        "data_sha256": "832b27ed0b34faddd8d4b3c23cdc65e5118bd7694f016b449f3d0b70c8575fd5",
+        "rows": 522,
+        "features": 21,
+        "label_mapping": {
+          "no": 0,
+          "yes": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 153,
+        "seed": 2026,
+        "role": "validation",
+        "source": {
+          "run_id": 10592131,
+          "task_id": 3913,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592131",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.789272030651341,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.7096024621479619,
+        "witness_cv": 0.6536498612255143,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": false,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1063/seed_2026/run_10592131.json",
+        "split_sha256": "2ff97041d2f26ce20e340981f24a9a7dbce3890331cdce52e1c7afd997a7af92",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 417,
+          "n_features": 21,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.2038369304556355
+        }
+      },
+      "reference_cv": 0.7096024621479619
+    },
+    {
+      "request_id": "case_1120_42_target_1",
+      "reference": {
+        "dataset": "MagicTelescope",
+        "data_id": 1120,
+        "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+        "rows": 19020,
+        "features": 10,
+        "label_mapping": {
+          "g": 0,
+          "h": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 115,
+        "seed": 42,
+        "role": "calibration",
+        "source": {
+          "run_id": 10588922,
+          "task_id": 3954,
+          "flow_id": 19167,
+          "url": "https://www.openml.org/search?type=run&id=10588922",
+          "uploader": "VAIBHAV JAISWAL",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8815983175604627,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column",
+            "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+          ]
+        },
+        "baseline_cv": 0.7564483511741935,
+        "witness_cv": 0.8581003832974248,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1120/seed_42/run_10588922.json",
+        "split_sha256": "4a76fa2a8ee2f8607d5b015c90f87d719258142f2d21f6151b1235557a8f8d5d",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 15216,
+          "n_features": 10,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.3516692954784437
+        }
+      },
+      "reference_cv": 0.8581003832974248
+    },
+    {
+      "request_id": "case_1120_42_target_2",
+      "reference": {
+        "dataset": "MagicTelescope",
+        "data_id": 1120,
+        "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+        "rows": 19020,
+        "features": 10,
+        "label_mapping": {
+          "g": 0,
+          "h": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 115,
+        "seed": 42,
+        "role": "calibration",
+        "source": {
+          "run_id": 10592132,
+          "task_id": 3954,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592132",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8145110410094637,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.7564483511741935,
+        "witness_cv": 0.7959905835030529,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1120/seed_42/run_10592132.json",
+        "split_sha256": "4a76fa2a8ee2f8607d5b015c90f87d719258142f2d21f6151b1235557a8f8d5d",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 15216,
+          "n_features": 10,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.3516692954784437
+        }
+      },
+      "reference_cv": 0.7959905835030529
+    },
+    {
+      "request_id": "case_1120_42_maximize",
+      "reference": {
+        "dataset": "MagicTelescope",
+        "data_id": 1120,
+        "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+        "rows": 19020,
+        "features": 10,
+        "label_mapping": {
+          "g": 0,
+          "h": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 115,
+        "seed": 42,
+        "role": "calibration",
+        "source": {
+          "run_id": 10588922,
+          "task_id": 3954,
+          "flow_id": 19167,
+          "url": "https://www.openml.org/search?type=run&id=10588922",
+          "uploader": "VAIBHAV JAISWAL",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8815983175604627,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column",
+            "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+          ]
+        },
+        "baseline_cv": 0.7564483511741935,
+        "witness_cv": 0.8581003832974248,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1120/seed_42/run_10588922.json",
+        "split_sha256": "4a76fa2a8ee2f8607d5b015c90f87d719258142f2d21f6151b1235557a8f8d5d",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 15216,
+          "n_features": 10,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.3516692954784437
+        }
+      },
+      "reference_cv": 0.8581003832974248
+    },
+    {
+      "request_id": "case_1120_137_target_1",
+      "reference": {
+        "dataset": "MagicTelescope",
+        "data_id": 1120,
+        "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+        "rows": 19020,
+        "features": 10,
+        "label_mapping": {
+          "g": 0,
+          "h": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 115,
+        "seed": 137,
+        "role": "calibration",
+        "source": {
+          "run_id": 10588922,
+          "task_id": 3954,
+          "flow_id": 19167,
+          "url": "https://www.openml.org/search?type=run&id=10588922",
+          "uploader": "VAIBHAV JAISWAL",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8815983175604627,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column",
+            "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+          ]
+        },
+        "baseline_cv": 0.7544256643311483,
+        "witness_cv": 0.8589432807037586,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1120/seed_137/run_10588922.json",
+        "split_sha256": "8c4ba4d39c04430e4d127fae1f64a63ac11411c6e4330241d98b0f0035b6e0cc",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 15216,
+          "n_features": 10,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.3516035751840168
+        }
+      },
+      "reference_cv": 0.8589432807037586
+    },
+    {
+      "request_id": "case_1120_137_target_2",
+      "reference": {
+        "dataset": "MagicTelescope",
+        "data_id": 1120,
+        "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+        "rows": 19020,
+        "features": 10,
+        "label_mapping": {
+          "g": 0,
+          "h": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 115,
+        "seed": 137,
+        "role": "calibration",
+        "source": {
+          "run_id": 10592132,
+          "task_id": 3954,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592132",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8145110410094637,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.7544256643311483,
+        "witness_cv": 0.7953380288794768,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1120/seed_137/run_10592132.json",
+        "split_sha256": "8c4ba4d39c04430e4d127fae1f64a63ac11411c6e4330241d98b0f0035b6e0cc",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 15216,
+          "n_features": 10,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.3516035751840168
+        }
+      },
+      "reference_cv": 0.7953380288794768
+    },
+    {
+      "request_id": "case_1120_137_maximize",
+      "reference": {
+        "dataset": "MagicTelescope",
+        "data_id": 1120,
+        "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+        "rows": 19020,
+        "features": 10,
+        "label_mapping": {
+          "g": 0,
+          "h": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 115,
+        "seed": 137,
+        "role": "calibration",
+        "source": {
+          "run_id": 10588922,
+          "task_id": 3954,
+          "flow_id": 19167,
+          "url": "https://www.openml.org/search?type=run&id=10588922",
+          "uploader": "VAIBHAV JAISWAL",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8815983175604627,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column",
+            "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+          ]
+        },
+        "baseline_cv": 0.7544256643311483,
+        "witness_cv": 0.8589432807037586,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1120/seed_137/run_10588922.json",
+        "split_sha256": "8c4ba4d39c04430e4d127fae1f64a63ac11411c6e4330241d98b0f0035b6e0cc",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 15216,
+          "n_features": 10,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.3516035751840168
+        }
+      },
+      "reference_cv": 0.8589432807037586
+    },
+    {
+      "request_id": "case_1120_2026_target_1",
+      "reference": {
+        "dataset": "MagicTelescope",
+        "data_id": 1120,
+        "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+        "rows": 19020,
+        "features": 10,
+        "label_mapping": {
+          "g": 0,
+          "h": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 115,
+        "seed": 2026,
+        "role": "calibration",
+        "source": {
+          "run_id": 10588922,
+          "task_id": 3954,
+          "flow_id": 19167,
+          "url": "https://www.openml.org/search?type=run&id=10588922",
+          "uploader": "VAIBHAV JAISWAL",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8815983175604627,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column",
+            "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+          ]
+        },
+        "baseline_cv": 0.7581410081891864,
+        "witness_cv": 0.8576647415441632,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1120/seed_2026/run_10588922.json",
+        "split_sha256": "79e3fab8589f7590d5a3d515d6e123d91b0207bc1b114409a750a8ec421d064e",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 15216,
+          "n_features": 10,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.3516035751840168
+        }
+      },
+      "reference_cv": 0.8576647415441632
+    },
+    {
+      "request_id": "case_1120_2026_target_2",
+      "reference": {
+        "dataset": "MagicTelescope",
+        "data_id": 1120,
+        "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+        "rows": 19020,
+        "features": 10,
+        "label_mapping": {
+          "g": 0,
+          "h": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 115,
+        "seed": 2026,
+        "role": "calibration",
+        "source": {
+          "run_id": 10592132,
+          "task_id": 3954,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592132",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8145110410094637,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.7581410081891864,
+        "witness_cv": 0.7888031171693166,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1120/seed_2026/run_10592132.json",
+        "split_sha256": "79e3fab8589f7590d5a3d515d6e123d91b0207bc1b114409a750a8ec421d064e",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 15216,
+          "n_features": 10,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.3516035751840168
+        }
+      },
+      "reference_cv": 0.7888031171693166
+    },
+    {
+      "request_id": "case_1120_2026_maximize",
+      "reference": {
+        "dataset": "MagicTelescope",
+        "data_id": 1120,
+        "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+        "rows": 19020,
+        "features": 10,
+        "label_mapping": {
+          "g": 0,
+          "h": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 115,
+        "seed": 2026,
+        "role": "calibration",
+        "source": {
+          "run_id": 10588922,
+          "task_id": 3954,
+          "flow_id": 19167,
+          "url": "https://www.openml.org/search?type=run&id=10588922",
+          "uploader": "VAIBHAV JAISWAL",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8815983175604627,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column",
+            "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+          ]
+        },
+        "baseline_cv": 0.7581410081891864,
+        "witness_cv": 0.8576647415441632,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1120/seed_2026/run_10588922.json",
+        "split_sha256": "79e3fab8589f7590d5a3d515d6e123d91b0207bc1b114409a750a8ec421d064e",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 15216,
+          "n_features": 10,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.3516035751840168
+        }
+      },
+      "reference_cv": 0.8576647415441632
+    },
+    {
+      "request_id": "case_1462_42_maximize",
+      "reference": {
+        "dataset": "banknote-authentication",
+        "data_id": 1462,
+        "data_sha256": "ba23e986caffafbdce29c651278bb0455cdae5c2274e86afe4716c47a4fb278d",
+        "rows": 1372,
+        "features": 4,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 24,
+        "seed": 42,
+        "role": "validation",
+        "source": {
+          "run_id": 10592153,
+          "task_id": 10093,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592153",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9868804664723032,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.9816024341599778,
+        "witness_cv": 0.9705441981175246,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": false,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1462/seed_42/run_10592153.json",
+        "split_sha256": "2ae12942e05211c37fac36306611c48fca00133d5c72aa207b2e4883b88e0638",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 1097,
+          "n_features": 4,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.4448495897903373
+        }
+      },
+      "reference_cv": 0.9816024341599778
+    },
+    {
+      "request_id": "case_1462_137_maximize",
+      "reference": {
+        "dataset": "banknote-authentication",
+        "data_id": 1462,
+        "data_sha256": "ba23e986caffafbdce29c651278bb0455cdae5c2274e86afe4716c47a4fb278d",
+        "rows": 1372,
+        "features": 4,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 24,
+        "seed": 137,
+        "role": "validation",
+        "source": {
+          "run_id": 10592153,
+          "task_id": 10093,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592153",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9868804664723032,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.9815963492141337,
+        "witness_cv": 0.9687054200913588,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": false,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1462/seed_137/run_10592153.json",
+        "split_sha256": "b1f3215d8ef0c642aecd2fa2e79037d3fc6c329f15a3635ed68e972ee15252f8",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 1097,
+          "n_features": 4,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.4448495897903373
+        }
+      },
+      "reference_cv": 0.9815963492141337
+    },
+    {
+      "request_id": "case_1462_2026_target_1",
+      "reference": {
+        "dataset": "banknote-authentication",
+        "data_id": 1462,
+        "data_sha256": "ba23e986caffafbdce29c651278bb0455cdae5c2274e86afe4716c47a4fb278d",
+        "rows": 1372,
+        "features": 4,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 24,
+        "seed": 2026,
+        "role": "validation",
+        "source": {
+          "run_id": 10592153,
+          "task_id": 10093,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592153",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9868804664723032,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.9797747130996238,
+        "witness_cv": 0.980609033116773,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1462/seed_2026/run_10592153.json",
+        "split_sha256": "e13a626687da39ee23d1fd8e2a1d1450bb93ccfb4cdb31728bc247cb04a104a7",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 1097,
+          "n_features": 4,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.4448495897903373
+        }
+      },
+      "reference_cv": 0.980609033116773
+    },
+    {
+      "request_id": "case_1462_2026_maximize",
+      "reference": {
+        "dataset": "banknote-authentication",
+        "data_id": 1462,
+        "data_sha256": "ba23e986caffafbdce29c651278bb0455cdae5c2274e86afe4716c47a4fb278d",
+        "rows": 1372,
+        "features": 4,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 24,
+        "seed": 2026,
+        "role": "validation",
+        "source": {
+          "run_id": 10592153,
+          "task_id": 10093,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592153",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9868804664723032,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.9797747130996238,
+        "witness_cv": 0.980609033116773,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1462/seed_2026/run_10592153.json",
+        "split_sha256": "e13a626687da39ee23d1fd8e2a1d1450bb93ccfb4cdb31728bc247cb04a104a7",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 1097,
+          "n_features": 4,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.4448495897903373
+        }
+      },
+      "reference_cv": 0.980609033116773
+    },
+    {
+      "request_id": "case_1464_42_target_1",
+      "reference": {
+        "dataset": "blood-transfusion-service-center",
+        "data_id": 1464,
+        "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+        "rows": 748,
+        "features": 4,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 246,
+        "seed": 42,
+        "role": "validation",
+        "source": {
+          "run_id": 10587952,
+          "task_id": 10101,
+          "flow_id": 19155,
+          "url": "https://www.openml.org/search?type=run&id=10587952",
+          "uploader": "VAIBHAV JAISWAL",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.75,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column",
+            "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+          ]
+        },
+        "baseline_cv": 0.5533315397673139,
+        "witness_cv": 0.5968904160188734,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1464/seed_42/run_10587952.json",
+        "split_sha256": "f54afbc3032f68530fdb5584f1bc59f450598daf0dc39a579eff99abed174da8",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 599,
+          "n_features": 4,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.2387312186978297
+        }
+      },
+      "reference_cv": 0.5968904160188734
+    },
+    {
+      "request_id": "case_1464_42_target_2",
+      "reference": {
+        "dataset": "blood-transfusion-service-center",
+        "data_id": 1464,
+        "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+        "rows": 748,
+        "features": 4,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 246,
+        "seed": 42,
+        "role": "validation",
+        "source": {
+          "run_id": 10592154,
+          "task_id": 10101,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592154",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.7112299465240642,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.5533315397673139,
+        "witness_cv": 0.6043239600655944,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1464/seed_42/run_10592154.json",
+        "split_sha256": "f54afbc3032f68530fdb5584f1bc59f450598daf0dc39a579eff99abed174da8",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 599,
+          "n_features": 4,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.2387312186978297
+        }
+      },
+      "reference_cv": 0.6043239600655944
+    },
+    {
+      "request_id": "case_1464_42_maximize",
+      "reference": {
+        "dataset": "blood-transfusion-service-center",
+        "data_id": 1464,
+        "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+        "rows": 748,
+        "features": 4,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 246,
+        "seed": 42,
+        "role": "validation",
+        "source": {
+          "run_id": 10592154,
+          "task_id": 10101,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592154",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.7112299465240642,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.5533315397673139,
+        "witness_cv": 0.6043239600655944,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1464/seed_42/run_10592154.json",
+        "split_sha256": "f54afbc3032f68530fdb5584f1bc59f450598daf0dc39a579eff99abed174da8",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 599,
+          "n_features": 4,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.2387312186978297
+        }
+      },
+      "reference_cv": 0.6043239600655944
+    },
+    {
+      "request_id": "case_1464_137_target_1",
+      "reference": {
+        "dataset": "blood-transfusion-service-center",
+        "data_id": 1464,
+        "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+        "rows": 748,
+        "features": 4,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 246,
+        "seed": 137,
+        "role": "validation",
+        "source": {
+          "run_id": 10587952,
+          "task_id": 10101,
+          "flow_id": 19155,
+          "url": "https://www.openml.org/search?type=run&id=10587952",
+          "uploader": "VAIBHAV JAISWAL",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.75,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column",
+            "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+          ]
+        },
+        "baseline_cv": 0.5579362214942222,
+        "witness_cv": 0.6651004094745304,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1464/seed_137/run_10587952.json",
+        "split_sha256": "bd84aada0a34ed8af5d2b7e6b712b8907e74019d23a06417b022bc3848d3ee3b",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 599,
+          "n_features": 4,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.2387312186978297
+        }
+      },
+      "reference_cv": 0.6651004094745304
+    },
+    {
+      "request_id": "case_1464_137_target_2",
+      "reference": {
+        "dataset": "blood-transfusion-service-center",
+        "data_id": 1464,
+        "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+        "rows": 748,
+        "features": 4,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 246,
+        "seed": 137,
+        "role": "validation",
+        "source": {
+          "run_id": 10592154,
+          "task_id": 10101,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592154",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.7112299465240642,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.5579362214942222,
+        "witness_cv": 0.6352190664324883,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1464/seed_137/run_10592154.json",
+        "split_sha256": "bd84aada0a34ed8af5d2b7e6b712b8907e74019d23a06417b022bc3848d3ee3b",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 599,
+          "n_features": 4,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.2387312186978297
+        }
+      },
+      "reference_cv": 0.6352190664324883
+    },
+    {
+      "request_id": "case_1464_137_maximize",
+      "reference": {
+        "dataset": "blood-transfusion-service-center",
+        "data_id": 1464,
+        "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+        "rows": 748,
+        "features": 4,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 246,
+        "seed": 137,
+        "role": "validation",
+        "source": {
+          "run_id": 10587952,
+          "task_id": 10101,
+          "flow_id": 19155,
+          "url": "https://www.openml.org/search?type=run&id=10587952",
+          "uploader": "VAIBHAV JAISWAL",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.75,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column",
+            "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+          ]
+        },
+        "baseline_cv": 0.5579362214942222,
+        "witness_cv": 0.6651004094745304,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1464/seed_137/run_10587952.json",
+        "split_sha256": "bd84aada0a34ed8af5d2b7e6b712b8907e74019d23a06417b022bc3848d3ee3b",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 599,
+          "n_features": 4,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.2387312186978297
+        }
+      },
+      "reference_cv": 0.6651004094745304
+    },
+    {
+      "request_id": "case_1464_2026_target_1",
+      "reference": {
+        "dataset": "blood-transfusion-service-center",
+        "data_id": 1464,
+        "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+        "rows": 748,
+        "features": 4,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 246,
+        "seed": 2026,
+        "role": "validation",
+        "source": {
+          "run_id": 10587952,
+          "task_id": 10101,
+          "flow_id": 19155,
+          "url": "https://www.openml.org/search?type=run&id=10587952",
+          "uploader": "VAIBHAV JAISWAL",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.75,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column",
+            "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+          ]
+        },
+        "baseline_cv": 0.5256498437698903,
+        "witness_cv": 0.606785820849947,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1464/seed_2026/run_10587952.json",
+        "split_sha256": "c17b0ac0e649ff814b90d24fb85413f9974971633c52e92c09eed6d11a42644d",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 599,
+          "n_features": 4,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.2387312186978297
+        }
+      },
+      "reference_cv": 0.606785820849947
+    },
+    {
+      "request_id": "case_1464_2026_target_2",
+      "reference": {
+        "dataset": "blood-transfusion-service-center",
+        "data_id": 1464,
+        "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+        "rows": 748,
+        "features": 4,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 246,
+        "seed": 2026,
+        "role": "validation",
+        "source": {
+          "run_id": 10592154,
+          "task_id": 10101,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592154",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.7112299465240642,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.5256498437698903,
+        "witness_cv": 0.5984334588065608,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1464/seed_2026/run_10592154.json",
+        "split_sha256": "c17b0ac0e649ff814b90d24fb85413f9974971633c52e92c09eed6d11a42644d",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 599,
+          "n_features": 4,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.2387312186978297
+        }
+      },
+      "reference_cv": 0.5984334588065608
+    },
+    {
+      "request_id": "case_1464_2026_maximize",
+      "reference": {
+        "dataset": "blood-transfusion-service-center",
+        "data_id": 1464,
+        "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+        "rows": 748,
+        "features": 4,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 246,
+        "seed": 2026,
+        "role": "validation",
+        "source": {
+          "run_id": 10587952,
+          "task_id": 10101,
+          "flow_id": 19155,
+          "url": "https://www.openml.org/search?type=run&id=10587952",
+          "uploader": "VAIBHAV JAISWAL",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.75,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column",
+            "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+          ]
+        },
+        "baseline_cv": 0.5256498437698903,
+        "witness_cv": 0.606785820849947,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1464/seed_2026/run_10587952.json",
+        "split_sha256": "c17b0ac0e649ff814b90d24fb85413f9974971633c52e92c09eed6d11a42644d",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 599,
+          "n_features": 4,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.2387312186978297
+        }
+      },
+      "reference_cv": 0.606785820849947
+    },
+    {
+      "request_id": "case_1485_42_target_1",
+      "reference": {
+        "dataset": "madelon",
+        "data_id": 1485,
+        "data_sha256": "ac33b79e8849b0e2e0417c62c50a421237b3dd522c2b344f8da3c0f72a80ad7c",
+        "rows": 2600,
+        "features": 500,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 42,
+        "role": "calibration",
+        "source": {
+          "run_id": 10592144,
+          "task_id": 9976,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592144",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.7596153846153847,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.5392367841982245,
+        "witness_cv": 0.6820700428283059,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1485/seed_42/run_10592144.json",
+        "split_sha256": "d63368b20bfc539edab3888ff9c74448dc461557c6cf85c45c5c80614611e87f",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 2080,
+          "n_features": 500,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.5
+        }
+      },
+      "reference_cv": 0.6820700428283059
+    },
+    {
+      "request_id": "case_1485_42_maximize",
+      "reference": {
+        "dataset": "madelon",
+        "data_id": 1485,
+        "data_sha256": "ac33b79e8849b0e2e0417c62c50a421237b3dd522c2b344f8da3c0f72a80ad7c",
+        "rows": 2600,
+        "features": 500,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 42,
+        "role": "calibration",
+        "source": {
+          "run_id": 10592144,
+          "task_id": 9976,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592144",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.7596153846153847,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.5392367841982245,
+        "witness_cv": 0.6820700428283059,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1485/seed_42/run_10592144.json",
+        "split_sha256": "d63368b20bfc539edab3888ff9c74448dc461557c6cf85c45c5c80614611e87f",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 2080,
+          "n_features": 500,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.5
+        }
+      },
+      "reference_cv": 0.6820700428283059
+    },
+    {
+      "request_id": "case_1485_137_target_1",
+      "reference": {
+        "dataset": "madelon",
+        "data_id": 1485,
+        "data_sha256": "ac33b79e8849b0e2e0417c62c50a421237b3dd522c2b344f8da3c0f72a80ad7c",
+        "rows": 2600,
+        "features": 500,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 137,
+        "role": "calibration",
+        "source": {
+          "run_id": 10592144,
+          "task_id": 9976,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592144",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.7596153846153847,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.5350256826070153,
+        "witness_cv": 0.7126193981954057,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1485/seed_137/run_10592144.json",
+        "split_sha256": "84bc11fbaf4ef46f24950c5c3757388b8bcb2e1038f941e0f980d03f656c3b02",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 2080,
+          "n_features": 500,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.5
+        }
+      },
+      "reference_cv": 0.7126193981954057
+    },
+    {
+      "request_id": "case_1485_137_maximize",
+      "reference": {
+        "dataset": "madelon",
+        "data_id": 1485,
+        "data_sha256": "ac33b79e8849b0e2e0417c62c50a421237b3dd522c2b344f8da3c0f72a80ad7c",
+        "rows": 2600,
+        "features": 500,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 137,
+        "role": "calibration",
+        "source": {
+          "run_id": 10592144,
+          "task_id": 9976,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592144",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.7596153846153847,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.5350256826070153,
+        "witness_cv": 0.7126193981954057,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1485/seed_137/run_10592144.json",
+        "split_sha256": "84bc11fbaf4ef46f24950c5c3757388b8bcb2e1038f941e0f980d03f656c3b02",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 2080,
+          "n_features": 500,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.5
+        }
+      },
+      "reference_cv": 0.7126193981954057
+    },
+    {
+      "request_id": "case_1485_2026_target_1",
+      "reference": {
+        "dataset": "madelon",
+        "data_id": 1485,
+        "data_sha256": "ac33b79e8849b0e2e0417c62c50a421237b3dd522c2b344f8da3c0f72a80ad7c",
+        "rows": 2600,
+        "features": 500,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 2026,
+        "role": "calibration",
+        "source": {
+          "run_id": 10592144,
+          "task_id": 9976,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592144",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.7596153846153847,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.5384238961374835,
+        "witness_cv": 0.6908131115441684,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1485/seed_2026/run_10592144.json",
+        "split_sha256": "c1c653e0e5a7e1c6b6a406b42fafd5205230164c4332c85e79149d281630955e",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 2080,
+          "n_features": 500,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.5
+        }
+      },
+      "reference_cv": 0.6908131115441684
+    },
+    {
+      "request_id": "case_1485_2026_maximize",
+      "reference": {
+        "dataset": "madelon",
+        "data_id": 1485,
+        "data_sha256": "ac33b79e8849b0e2e0417c62c50a421237b3dd522c2b344f8da3c0f72a80ad7c",
+        "rows": 2600,
+        "features": 500,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 0,
+        "seed": 2026,
+        "role": "calibration",
+        "source": {
+          "run_id": 10592144,
+          "task_id": 9976,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592144",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.7596153846153847,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.5384238961374835,
+        "witness_cv": 0.6908131115441684,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1485/seed_2026/run_10592144.json",
+        "split_sha256": "c1c653e0e5a7e1c6b6a406b42fafd5205230164c4332c85e79149d281630955e",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 2080,
+          "n_features": 500,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.5
+        }
+      },
+      "reference_cv": 0.6908131115441684
+    },
+    {
+      "request_id": "case_1489_42_target_1",
+      "reference": {
+        "dataset": "phoneme",
+        "data_id": 1489,
+        "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+        "rows": 5404,
+        "features": 5,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 9,
+        "seed": 42,
+        "role": "calibration",
+        "source": {
+          "run_id": 10591999,
+          "task_id": 9952,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10591999",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8737971872686898,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.6839728894382958,
+        "witness_cv": 0.8282181589496943,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1489/seed_42/run_10591999.json",
+        "split_sha256": "5a2a02a032b0fe77335b8dd79476afbd1ff2b08342169be4422df338f71dc1a4",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 4323,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.29354614850798055
+        }
+      },
+      "reference_cv": 0.8282181589496943
+    },
+    {
+      "request_id": "case_1489_42_target_2",
+      "reference": {
+        "dataset": "phoneme",
+        "data_id": 1489,
+        "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+        "rows": 5404,
+        "features": 5,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 9,
+        "seed": 42,
+        "role": "calibration",
+        "source": {
+          "run_id": 10593676,
+          "task_id": 361444,
+          "flow_id": 19414,
+          "url": "https://www.openml.org/search?type=run&id=10593676",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8912657290895634,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.6839728894382958,
+        "witness_cv": 0.8795552791374134,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1489/seed_42/run_10593676.json",
+        "split_sha256": "5a2a02a032b0fe77335b8dd79476afbd1ff2b08342169be4422df338f71dc1a4",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 4323,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.29354614850798055
+        }
+      },
+      "reference_cv": 0.8795552791374134
+    },
+    {
+      "request_id": "case_1489_42_maximize",
+      "reference": {
+        "dataset": "phoneme",
+        "data_id": 1489,
+        "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+        "rows": 5404,
+        "features": 5,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 9,
+        "seed": 42,
+        "role": "calibration",
+        "source": {
+          "run_id": 10593676,
+          "task_id": 361444,
+          "flow_id": 19414,
+          "url": "https://www.openml.org/search?type=run&id=10593676",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8912657290895634,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.6839728894382958,
+        "witness_cv": 0.8795552791374134,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1489/seed_42/run_10593676.json",
+        "split_sha256": "5a2a02a032b0fe77335b8dd79476afbd1ff2b08342169be4422df338f71dc1a4",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 4323,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.29354614850798055
+        }
+      },
+      "reference_cv": 0.8795552791374134
+    },
+    {
+      "request_id": "case_1489_137_target_1",
+      "reference": {
+        "dataset": "phoneme",
+        "data_id": 1489,
+        "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+        "rows": 5404,
+        "features": 5,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 9,
+        "seed": 137,
+        "role": "calibration",
+        "source": {
+          "run_id": 10591999,
+          "task_id": 9952,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10591999",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8737971872686898,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.6712576037776442,
+        "witness_cv": 0.8266565983372368,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1489/seed_137/run_10591999.json",
+        "split_sha256": "8a6b480525b9f9732f1e4c582c4442ac858ebff827b698b9464c2b5ae4d49530",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 4323,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.29354614850798055
+        }
+      },
+      "reference_cv": 0.8266565983372368
+    },
+    {
+      "request_id": "case_1489_137_target_2",
+      "reference": {
+        "dataset": "phoneme",
+        "data_id": 1489,
+        "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+        "rows": 5404,
+        "features": 5,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 9,
+        "seed": 137,
+        "role": "calibration",
+        "source": {
+          "run_id": 10593676,
+          "task_id": 361444,
+          "flow_id": 19414,
+          "url": "https://www.openml.org/search?type=run&id=10593676",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8912657290895634,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.6712576037776442,
+        "witness_cv": 0.8732999340213242,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1489/seed_137/run_10593676.json",
+        "split_sha256": "8a6b480525b9f9732f1e4c582c4442ac858ebff827b698b9464c2b5ae4d49530",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 4323,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.29354614850798055
+        }
+      },
+      "reference_cv": 0.8732999340213242
+    },
+    {
+      "request_id": "case_1489_137_maximize",
+      "reference": {
+        "dataset": "phoneme",
+        "data_id": 1489,
+        "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+        "rows": 5404,
+        "features": 5,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 9,
+        "seed": 137,
+        "role": "calibration",
+        "source": {
+          "run_id": 10593676,
+          "task_id": 361444,
+          "flow_id": 19414,
+          "url": "https://www.openml.org/search?type=run&id=10593676",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8912657290895634,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.6712576037776442,
+        "witness_cv": 0.8732999340213242,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1489/seed_137/run_10593676.json",
+        "split_sha256": "8a6b480525b9f9732f1e4c582c4442ac858ebff827b698b9464c2b5ae4d49530",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 4323,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.29354614850798055
+        }
+      },
+      "reference_cv": 0.8732999340213242
+    },
+    {
+      "request_id": "case_1489_2026_target_1",
+      "reference": {
+        "dataset": "phoneme",
+        "data_id": 1489,
+        "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+        "rows": 5404,
+        "features": 5,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 9,
+        "seed": 2026,
+        "role": "calibration",
+        "source": {
+          "run_id": 10591999,
+          "task_id": 9952,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10591999",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8737971872686898,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.6764236916552081,
+        "witness_cv": 0.817047754920131,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1489/seed_2026/run_10591999.json",
+        "split_sha256": "4949b1c6bae42f0a32f1fe059e7a9fe6cc3bd714ea79b163f80748c3217477cc",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 4323,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.29354614850798055
+        }
+      },
+      "reference_cv": 0.817047754920131
+    },
+    {
+      "request_id": "case_1489_2026_target_2",
+      "reference": {
+        "dataset": "phoneme",
+        "data_id": 1489,
+        "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+        "rows": 5404,
+        "features": 5,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 9,
+        "seed": 2026,
+        "role": "calibration",
+        "source": {
+          "run_id": 10593676,
+          "task_id": 361444,
+          "flow_id": 19414,
+          "url": "https://www.openml.org/search?type=run&id=10593676",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8912657290895634,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.6764236916552081,
+        "witness_cv": 0.8666063467583879,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1489/seed_2026/run_10593676.json",
+        "split_sha256": "4949b1c6bae42f0a32f1fe059e7a9fe6cc3bd714ea79b163f80748c3217477cc",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 4323,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.29354614850798055
+        }
+      },
+      "reference_cv": 0.8666063467583879
+    },
+    {
+      "request_id": "case_1489_2026_maximize",
+      "reference": {
+        "dataset": "phoneme",
+        "data_id": 1489,
+        "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+        "rows": 5404,
+        "features": 5,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 9,
+        "seed": 2026,
+        "role": "calibration",
+        "source": {
+          "run_id": 10593676,
+          "task_id": 361444,
+          "flow_id": 19414,
+          "url": "https://www.openml.org/search?type=run&id=10593676",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8912657290895634,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.6764236916552081,
+        "witness_cv": 0.8666063467583879,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1489/seed_2026/run_10593676.json",
+        "split_sha256": "4949b1c6bae42f0a32f1fe059e7a9fe6cc3bd714ea79b163f80748c3217477cc",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 4323,
+          "n_features": 5,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.29354614850798055
+        }
+      },
+      "reference_cv": 0.8666063467583879
+    },
+    {
+      "request_id": "case_1494_42_maximize",
+      "reference": {
+        "dataset": "qsar-biodeg",
+        "data_id": 1494,
+        "data_sha256": "959bdf9d436405525d63b01c85d8d5f6f9d5f8ff90f9b1d163ef8b5d7255722c",
+        "rows": 1055,
+        "features": 41,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 3,
+        "seed": 42,
+        "role": "validation",
+        "source": {
+          "run_id": 10592139,
+          "task_id": 9957,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592139",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8180094786729858,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.8591957332629617,
+        "witness_cv": 0.7869390152995223,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": false,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1494/seed_42/run_10592139.json",
+        "split_sha256": "85f48270d06a1c98ff5c01b4c246ad039d261fb951598fd051621d8b7bfc80da",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 844,
+          "n_features": 41,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.33767772511848343
+        }
+      },
+      "reference_cv": 0.8591957332629617
+    },
+    {
+      "request_id": "case_1494_137_maximize",
+      "reference": {
+        "dataset": "qsar-biodeg",
+        "data_id": 1494,
+        "data_sha256": "959bdf9d436405525d63b01c85d8d5f6f9d5f8ff90f9b1d163ef8b5d7255722c",
+        "rows": 1055,
+        "features": 41,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 3,
+        "seed": 137,
+        "role": "validation",
+        "source": {
+          "run_id": 10592139,
+          "task_id": 9957,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592139",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8180094786729858,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.8425318635050916,
+        "witness_cv": 0.7874796930795375,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": false,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1494/seed_137/run_10592139.json",
+        "split_sha256": "1067671b4919f0e90bc1a0a2fc41e2573ce5f4b00a5b6680be6fb6571f87e0a8",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 844,
+          "n_features": 41,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.33767772511848343
+        }
+      },
+      "reference_cv": 0.8425318635050916
+    },
+    {
+      "request_id": "case_1494_2026_maximize",
+      "reference": {
+        "dataset": "qsar-biodeg",
+        "data_id": 1494,
+        "data_sha256": "959bdf9d436405525d63b01c85d8d5f6f9d5f8ff90f9b1d163ef8b5d7255722c",
+        "rows": 1055,
+        "features": 41,
+        "label_mapping": {
+          "1": 0,
+          "2": 1
+        },
+        "missing_cells": 0,
+        "duplicate_feature_rows": 3,
+        "seed": 2026,
+        "role": "validation",
+        "source": {
+          "run_id": 10592139,
+          "task_id": 9957,
+          "flow_id": 19353,
+          "url": "https://www.openml.org/search?type=run&id=10592139",
+          "uploader": "Takeaki Sakabe",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.8180094786729858,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.8489596918221448,
+        "witness_cv": 0.7663195381906521,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": false,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/1494/seed_2026/run_10592139.json",
+        "split_sha256": "5fd314c32d45cb3ff34288ad4d08d7bfe7aa6dda655a2c55308d3dd2c9e8aaac",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 844,
+          "n_features": 41,
+          "missing_fraction": 0.0,
+          "minority_fraction": 0.33767772511848343
+        }
+      },
+      "reference_cv": 0.8489596918221448
+    },
+    {
+      "request_id": "case_41138_42_target_1",
+      "reference": {
+        "dataset": "APSFailure",
+        "data_id": 41138,
+        "data_sha256": "e95128fc82ef5d5bc5a732b0bc63dea0f6e285cc60f31290c81f82ea13429c4f",
+        "rows": 76000,
+        "features": 170,
+        "label_mapping": {
+          "neg": 0,
+          "pos": 1
+        },
+        "missing_cells": 1078695,
+        "duplicate_feature_rows": 0,
+        "seed": 42,
+        "role": "validation",
+        "source": {
+          "run_id": 10592341,
+          "task_id": 189860,
+          "flow_id": 19366,
+          "url": "https://www.openml.org/search?type=run&id=10592341",
+          "uploader": "Yinuo Guo",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9948564593301435,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.8518096032536752,
+        "witness_cv": 0.8918904565096705,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/41138/seed_42/run_10592341.json",
+        "split_sha256": "635f70805b1f3ee28b06f7bd361b726af3e206c533013cb1a07102f66d063452",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 60800,
+          "n_features": 170,
+          "missing_fraction": 0.08352950851393189,
+          "minority_fraction": 0.018092105263157895
+        }
+      },
+      "reference_cv": 0.8918904565096705
+    },
+    {
+      "request_id": "case_41138_42_maximize",
+      "reference": {
+        "dataset": "APSFailure",
+        "data_id": 41138,
+        "data_sha256": "e95128fc82ef5d5bc5a732b0bc63dea0f6e285cc60f31290c81f82ea13429c4f",
+        "rows": 76000,
+        "features": 170,
+        "label_mapping": {
+          "neg": 0,
+          "pos": 1
+        },
+        "missing_cells": 1078695,
+        "duplicate_feature_rows": 0,
+        "seed": 42,
+        "role": "validation",
+        "source": {
+          "run_id": 10592341,
+          "task_id": 189860,
+          "flow_id": 19366,
+          "url": "https://www.openml.org/search?type=run&id=10592341",
+          "uploader": "Yinuo Guo",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9948564593301435,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.8518096032536752,
+        "witness_cv": 0.8918904565096705,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/41138/seed_42/run_10592341.json",
+        "split_sha256": "635f70805b1f3ee28b06f7bd361b726af3e206c533013cb1a07102f66d063452",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 60800,
+          "n_features": 170,
+          "missing_fraction": 0.08352950851393189,
+          "minority_fraction": 0.018092105263157895
+        }
+      },
+      "reference_cv": 0.8918904565096705
+    },
+    {
+      "request_id": "case_41138_137_target_1",
+      "reference": {
+        "dataset": "APSFailure",
+        "data_id": 41138,
+        "data_sha256": "e95128fc82ef5d5bc5a732b0bc63dea0f6e285cc60f31290c81f82ea13429c4f",
+        "rows": 76000,
+        "features": 170,
+        "label_mapping": {
+          "neg": 0,
+          "pos": 1
+        },
+        "missing_cells": 1078695,
+        "duplicate_feature_rows": 0,
+        "seed": 137,
+        "role": "validation",
+        "source": {
+          "run_id": 10592341,
+          "task_id": 189860,
+          "flow_id": 19366,
+          "url": "https://www.openml.org/search?type=run&id=10592341",
+          "uploader": "Yinuo Guo",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9948564593301435,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.85683680408521,
+        "witness_cv": 0.8904578424680546,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/41138/seed_137/run_10592341.json",
+        "split_sha256": "6907fea67728203fe1537297dd99d3a15815e7408d99d93eb66f33ce104dbb1a",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 60800,
+          "n_features": 170,
+          "missing_fraction": 0.08361077786377709,
+          "minority_fraction": 0.018092105263157895
+        }
+      },
+      "reference_cv": 0.8904578424680546
+    },
+    {
+      "request_id": "case_41138_137_maximize",
+      "reference": {
+        "dataset": "APSFailure",
+        "data_id": 41138,
+        "data_sha256": "e95128fc82ef5d5bc5a732b0bc63dea0f6e285cc60f31290c81f82ea13429c4f",
+        "rows": 76000,
+        "features": 170,
+        "label_mapping": {
+          "neg": 0,
+          "pos": 1
+        },
+        "missing_cells": 1078695,
+        "duplicate_feature_rows": 0,
+        "seed": 137,
+        "role": "validation",
+        "source": {
+          "run_id": 10592341,
+          "task_id": 189860,
+          "flow_id": 19366,
+          "url": "https://www.openml.org/search?type=run&id=10592341",
+          "uploader": "Yinuo Guo",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9948564593301435,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.85683680408521,
+        "witness_cv": 0.8904578424680546,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/41138/seed_137/run_10592341.json",
+        "split_sha256": "6907fea67728203fe1537297dd99d3a15815e7408d99d93eb66f33ce104dbb1a",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 60800,
+          "n_features": 170,
+          "missing_fraction": 0.08361077786377709,
+          "minority_fraction": 0.018092105263157895
+        }
+      },
+      "reference_cv": 0.8904578424680546
+    },
+    {
+      "request_id": "case_41138_2026_target_1",
+      "reference": {
+        "dataset": "APSFailure",
+        "data_id": 41138,
+        "data_sha256": "e95128fc82ef5d5bc5a732b0bc63dea0f6e285cc60f31290c81f82ea13429c4f",
+        "rows": 76000,
+        "features": 170,
+        "label_mapping": {
+          "neg": 0,
+          "pos": 1
+        },
+        "missing_cells": 1078695,
+        "duplicate_feature_rows": 0,
+        "seed": 2026,
+        "role": "validation",
+        "source": {
+          "run_id": 10592341,
+          "task_id": 189860,
+          "flow_id": 19366,
+          "url": "https://www.openml.org/search?type=run&id=10592341",
+          "uploader": "Yinuo Guo",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9948564593301435,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.854430304661904,
+        "witness_cv": 0.8984584479258843,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/41138/seed_2026/run_10592341.json",
+        "split_sha256": "186fb8f929c95475220e55a54c2dec905731e8e0f880772a4a9d51e2b623253c",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 60800,
+          "n_features": 170,
+          "missing_fraction": 0.08337906346749226,
+          "minority_fraction": 0.018092105263157895
+        }
+      },
+      "reference_cv": 0.8984584479258843
+    },
+    {
+      "request_id": "case_41138_2026_maximize",
+      "reference": {
+        "dataset": "APSFailure",
+        "data_id": 41138,
+        "data_sha256": "e95128fc82ef5d5bc5a732b0bc63dea0f6e285cc60f31290c81f82ea13429c4f",
+        "rows": 76000,
+        "features": 170,
+        "label_mapping": {
+          "neg": 0,
+          "pos": 1
+        },
+        "missing_cells": 1078695,
+        "duplicate_feature_rows": 0,
+        "seed": 2026,
+        "role": "validation",
+        "source": {
+          "run_id": 10592341,
+          "task_id": 189860,
+          "flow_id": 19366,
+          "url": "https://www.openml.org/search?type=run&id=10592341",
+          "uploader": "Yinuo Guo",
+          "published_metric": "predictive_accuracy",
+          "published_value": 0.9948564593301435,
+          "source_kind": "community_published_run_not_automatically_peer_reviewed",
+          "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+          "adaptations": [
+            "System-owned seed and n_jobs",
+            "Different development folds/metric/library version",
+            "keep_empty_features=True only admitted when no training fold has an all-missing column"
+          ]
+        },
+        "baseline_cv": 0.854430304661904,
+        "witness_cv": 0.8984584479258843,
+        "baseline_status": "success",
+        "witness_status": "success",
+        "eligible_improvement": true,
+        "result_file": "artifacts/week7/grounded_suite_v1/cases/41138/seed_2026/run_10592341.json",
+        "split_sha256": "186fb8f929c95475220e55a54c2dec905731e8e0f880772a4a9d51e2b623253c",
+        "test_evaluated": false,
+        "metadata": {
+          "n_samples": 60800,
+          "n_features": 170,
+          "missing_fraction": 0.08337906346749226,
+          "minority_fraction": 0.018092105263157895
+        }
+      },
+      "reference_cv": 0.8984584479258843
+    }
+  ],
+  "source_manifests": {
+    "artifacts/week7/grounded_suite_v1/evidence.json": "df98479d2af19ba4b12c36f605827b50c117781f8886a225453b166527f7ebb5",
+    "artifacts/week7/grounded_extension_v1/evidence.json": "0ba2c0a057d35ececdc185db5d98e28e244b2467b0452ea381335abf49a73a90"
+  },
+  "api_calls": 0,
+  "test_evaluated": false
+}

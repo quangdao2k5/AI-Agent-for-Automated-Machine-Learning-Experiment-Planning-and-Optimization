@@ -1,0 +1,67 @@
+{
+  "proposal": "0.28",
+  "applied": "0.50",
+  "evidence": [
+    {
+      "default_counts": {
+        "TN": 1393,
+        "FP": 33,
+        "FN": 72,
+        "TP": 55
+      },
+      "proposed_counts": {
+        "TN": 1338,
+        "FP": 88,
+        "FN": 39,
+        "TP": 88
+      },
+      "changes": {
+        "TN": -55,
+        "FP": 55,
+        "FN": -33,
+        "TP": 33
+      },
+      "macro_f1_delta": 0.03012059674592371,
+      "bootstrap_q05": -0.0013450018241605354
+    },
+    {
+      "default_counts": {
+        "TN": 1390,
+        "FP": 36,
+        "FN": 66,
+        "TP": 61
+      },
+      "proposed_counts": {
+        "TN": 1335,
+        "FP": 91,
+        "FN": 31,
+        "TP": 96
+      },
+      "changes": {
+        "TN": -55,
+        "FP": 55,
+        "FN": -35,
+        "TP": 35
+      },
+      "macro_f1_delta": 0.029258962382789577,
+      "bootstrap_q05": -0.001990651930859954
+    }
+  ],
+  "explanation": [
+    "CV 1, ngưỡng 0.28 so với 0.50: TP +33, FP +55, FN -33, TN -55, macro-F1 +0.030121.",
+    "CV 2, ngưỡng 0.28 so với 0.50: TP +35, FP +55, FN -35, TN -55, macro-F1 +0.029259."
+  ],
+  "oof_sha256": "e6dec74b1c62e53f390c98785146c4fa7d7389ce0b0a4cd2387dbd63fd43a296",
+  "api": {
+    "arm": "feedback",
+    "threshold": "0.28",
+    "valid": true,
+    "decision_sha256": "790caacce4e318619c6eb7b495a2e3998be2e9eaf549fcf75940d4e0927ec9cc",
+    "responses": [
+      "chatcmpl-ErOC2hhvfhr9dsdpfteHtmo1sLBsu"
+    ],
+    "usage_usd": 0.0004725,
+    "budget_usd": 0.0004725,
+    "holds": 0
+  }
+}

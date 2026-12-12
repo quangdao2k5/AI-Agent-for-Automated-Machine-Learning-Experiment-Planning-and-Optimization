@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "proposer": {
+    "prompt_version": "week4-v1",
+    "llm": {
+      "model": "gpt-4o-mini",
+      "temperature": 0.3,
+      "max_completion_tokens": 2000,
+      "request_timeout_seconds": 60,
+      "api_max_attempts_per_proposal": 3,
+      "sdk_retries": 0,
+      "endpoint": "chat.completions",
+      "response_format": "json_schema_strict"
+    },
+    "system_prompt_sha256": "e83473eb1f099079a24835bf4ef9996d56417bcc002b4f0331828557ec1f2f72",
+    "response_schema_sha256": "32358dda47410d213922c07433c1dbcb28cf7883eda498d6abba523dfabac79b",
+    "dataset_summary_scope": "development_only"
+  },
+  "dataset": "breast_cancer",
+  "seed": 42,
+  "method": "llm_agent",
+  "run_id": "week4_20261011_live",
+  "budget": 10,
+  "max_proposal_attempts": 3,
+  "timeout_seconds": 120,
+  "source_sha256": "8388a1e399e0845a895579fc5c79265a09a0a6d65d0d7fc2dbc850476ad678cb",
+  "worker_threads": 1,
+  "prepared_sha256": "7c5d3e2e5df6a503655ed53333f584e0e21ec7091423afe7a0aa2063d4033a55",
+  "registry_sha256": "ac17e845d8a7d5011f4cc5eeb1ceabd4a9f6e12ff7d03e0534eaccfc6cfb09d6",
+  "splits_sha256": "a62d564a7c7e77078861e23cf6992cfb74da6805fd0c4e7f4e04253d26cd65aa",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "optuna": "4.9.0",
+    "openai": "1.109.1"
+  },
+  "python_version": "3.11.15",
+  "started_at": "2026-10-11T14:44:47.600905+00:00",
+  "status": "completed",
+  "completed_slots": 10,
+  "wall_seconds": 47.73807316692546,
+  "finished_at": "2026-10-11T14:45:35.339222+00:00"
+}

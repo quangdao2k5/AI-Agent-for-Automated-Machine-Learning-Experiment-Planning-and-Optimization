@@ -1,0 +1,159 @@
+{
+  "method": "rule",
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "gaussian_nb_1",
+    "svc_1",
+    "logistic_regression_1",
+    "extra_trees_1",
+    "gaussian_nb_2",
+    "svc_2",
+    "logistic_regression_2",
+    "extra_trees_2",
+    "gaussian_nb_3",
+    "logistic_regression_3",
+    "svc_3",
+    "extra_trees_3",
+    "gaussian_nb_4",
+    "logistic_regression_4",
+    "svc_4",
+    "extra_trees_4"
+  ],
+  "scores": {
+    "initial_lr": 0.9726375379965946,
+    "decision_tree_0": 0.8155079443992665,
+    "random_forest_0": 0.9619546168085309,
+    "extra_trees_0": 0.9679578117460195,
+    "hist_gradient_boosting_0": 0.9489291310392561,
+    "svc_0": 0.9729682782489969,
+    "knn_0": 0.9659621497786183,
+    "gaussian_nb_0": 0.975982087291841,
+    "gaussian_nb_1": 0.975982087291841,
+    "svc_1": 0.9712959777391307,
+    "logistic_regression_1": 0.9739722801462901,
+    "extra_trees_1": 0.9652832288821204,
+    "gaussian_nb_2": 0.975982087291841,
+    "svc_2": 0.9733036358640562,
+    "logistic_regression_2": 0.9736402904427669,
+    "extra_trees_2": 0.9662966073474601,
+    "gaussian_nb_3": 0.975982087291841,
+    "logistic_regression_3": 0.9716372073246001,
+    "svc_3": 0.9712959777391307,
+    "extra_trees_3": 0.9589580512893683,
+    "gaussian_nb_4": 0.975982087291841,
+    "logistic_regression_4": 0.9743180283708058,
+    "svc_4": 0.9739896051514091,
+    "extra_trees_4": 0.9646256764759986
+  },
+  "winner": "gaussian_nb_0",
+  "cutoff": 0.32,
+  "product_cutoff": 0.32,
+  "stop": "complete",
+  "decisions": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "gaussian_nb_0"
+      },
+      "planned_ids": [
+        "gaussian_nb_1",
+        "svc_1",
+        "logistic_regression_1",
+        "extra_trees_1",
+        "gaussian_nb_2",
+        "svc_2",
+        "logistic_regression_2",
+        "extra_trees_2"
+      ]
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "gaussian_nb_0"
+      },
+      "planned_ids": [
+        "gaussian_nb_3",
+        "logistic_regression_3",
+        "svc_3",
+        "extra_trees_3",
+        "gaussian_nb_4",
+        "logistic_regression_4",
+        "svc_4",
+        "extra_trees_4"
+      ]
+    }
+  ],
+  "requests": 0,
+  "usage_usd": 0.0,
+  "budget_usd": 0.0,
+  "selected": {
+    "members": [
+      "gaussian_nb_0"
+    ],
+    "cutoff": 0.32
+  },
+  "usage": 0.0,
+  "charged": 0.0,
+  "automatic": {
+    "members": [
+      "initial_lr",
+      "extra_trees_0",
+      "svc_0",
+      "gaussian_nb_0",
+      "gaussian_nb_1",
+      "svc_1",
+      "logistic_regression_1",
+      "extra_trees_1",
+      "gaussian_nb_2",
+      "svc_2",
+      "logistic_regression_2",
+      "extra_trees_2",
+      "gaussian_nb_3",
+      "logistic_regression_3",
+      "svc_3",
+      "extra_trees_3",
+      "gaussian_nb_4",
+      "logistic_regression_4",
+      "svc_4",
+      "extra_trees_4"
+    ],
+    "coef": [
+      -0.4685876484843429,
+      1.243194390971346,
+      2.95038380885062,
+      0.025857170421979825,
+      0.02585808361442575,
+      2.091952945387406,
+      2.8312676934745795,
+      0.16279183288379234,
+      0.025857161290073157,
+      1.365243560148338,
+      1.2691646067260216,
+      0.25959412571843465,
+      0.025857253439507386,
+      -1.4144626882488673,
+      2.091952945387406,
+      -0.02077219616686783,
+      0.02586638535613279,
+      3.357000031363605,
+      3.1190678027513927,
+      -0.17422822779311664
+    ],
+    "intercept": -9.378115202694826,
+    "prevalence": 0.483,
+    "cutoff": 0.49149754207911633
+  },
+  "single": {
+    "members": [
+      "gaussian_nb_0"
+    ],
+    "cutoff": 0.32
+  }
+}

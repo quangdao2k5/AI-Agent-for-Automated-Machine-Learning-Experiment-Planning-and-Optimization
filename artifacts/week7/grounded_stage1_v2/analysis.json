@@ -1,0 +1,449 @@
+{
+  "scope": "six calibration representatives, one seed; not validated group caps",
+  "cases": [
+    {
+      "case_id": "case_1120_42_target_2",
+      "group": "target_lower_gap__numeric",
+      "dataset": "openml_1120",
+      "objective": "reach_target",
+      "role": "calibration",
+      "baseline_cv": 0.7564483511741935,
+      "target_cv": 0.7959905835030529,
+      "best_cv": 0.8523592630540197,
+      "gain_cv": 0.09591091187982614,
+      "status": "target_met",
+      "api_calls": 3,
+      "new_ml_runs": 3,
+      "successful_new_ml_runs": 3,
+      "cost_usd": 0.0094315,
+      "first_target_cost_usd": 0.0094315,
+      "post_target_calls": 0,
+      "structured_claims_checked": 13,
+      "full_reasoning_quality_verified": false,
+      "curve": [
+        {
+          "api_calls": 0,
+          "cost_usd": 0.0,
+          "best_cv": 0.7564483511741935,
+          "source": "reused_baseline"
+        },
+        {
+          "api_calls": 1,
+          "cost_usd": 0.00268325,
+          "best_cv": 0.7676656007145329,
+          "decision_status": "executed",
+          "experiment_id": "852e8b50d9f8",
+          "model": "logistic_regression",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 2,
+          "cost_usd": 0.0060585,
+          "best_cv": 0.7676656007145329,
+          "decision_status": "executed",
+          "experiment_id": "6f59bbc2eef0",
+          "model": "logistic_regression",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 3,
+          "cost_usd": 0.0094315,
+          "best_cv": 0.8523592630540197,
+          "decision_status": "executed",
+          "experiment_id": "1f43085127f4",
+          "model": "random_forest",
+          "experiment_status": "success"
+        }
+      ]
+    },
+    {
+      "case_id": "case_1489_42_target_2",
+      "group": "target_higher_gap__numeric",
+      "dataset": "openml_1489",
+      "objective": "reach_target",
+      "role": "calibration",
+      "baseline_cv": 0.6839728894382958,
+      "target_cv": 0.8795552791374134,
+      "best_cv": 0.8746004742687826,
+      "gain_cv": 0.1906275848304868,
+      "status": "paused",
+      "api_calls": 7,
+      "new_ml_runs": 7,
+      "successful_new_ml_runs": 7,
+      "cost_usd": 0.02398425,
+      "first_target_cost_usd": null,
+      "post_target_calls": 0,
+      "structured_claims_checked": 29,
+      "full_reasoning_quality_verified": false,
+      "curve": [
+        {
+          "api_calls": 0,
+          "cost_usd": 0.0,
+          "best_cv": 0.6839728894382958,
+          "source": "reused_baseline"
+        },
+        {
+          "api_calls": 1,
+          "cost_usd": 0.0028875,
+          "best_cv": 0.8628518327438957,
+          "decision_status": "executed",
+          "experiment_id": "6c0d2ed5abe0",
+          "model": "random_forest",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 2,
+          "cost_usd": 0.00600725,
+          "best_cv": 0.8723329440332314,
+          "decision_status": "executed",
+          "experiment_id": "9b26e61a5ac5",
+          "model": "random_forest",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 3,
+          "cost_usd": 0.0090465,
+          "best_cv": 0.8723329440332314,
+          "decision_status": "executed",
+          "experiment_id": "a1f519513246",
+          "model": "random_forest",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 4,
+          "cost_usd": 0.012737,
+          "best_cv": 0.8746004742687826,
+          "decision_status": "executed",
+          "experiment_id": "1b23b03b54eb",
+          "model": "random_forest",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 5,
+          "cost_usd": 0.016383,
+          "best_cv": 0.8746004742687826,
+          "decision_status": "executed",
+          "experiment_id": "ce757b338816",
+          "model": "hist_gradient_boosting",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 6,
+          "cost_usd": 0.02013275,
+          "best_cv": 0.8746004742687826,
+          "decision_status": "executed",
+          "experiment_id": "bf69ef8a0e49",
+          "model": "extra_trees",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 7,
+          "cost_usd": 0.02398425,
+          "best_cv": 0.8746004742687826,
+          "decision_status": "executed",
+          "experiment_id": "d99cc90c3bb8",
+          "model": "random_forest",
+          "experiment_status": "success"
+        }
+      ]
+    },
+    {
+      "case_id": "case_15_42_target_1",
+      "group": "target_lower_gap__structured",
+      "dataset": "openml_15",
+      "objective": "reach_target",
+      "role": "calibration",
+      "baseline_cv": 0.9641713102651398,
+      "target_cv": 0.9723953723587155,
+      "best_cv": 0.9725438618765083,
+      "gain_cv": 0.008372551611368517,
+      "status": "target_met",
+      "api_calls": 4,
+      "new_ml_runs": 4,
+      "successful_new_ml_runs": 4,
+      "cost_usd": 0.0131765,
+      "first_target_cost_usd": 0.0131765,
+      "post_target_calls": 0,
+      "structured_claims_checked": 17,
+      "full_reasoning_quality_verified": false,
+      "curve": [
+        {
+          "api_calls": 0,
+          "cost_usd": 0.0,
+          "best_cv": 0.9641713102651398,
+          "source": "reused_baseline"
+        },
+        {
+          "api_calls": 1,
+          "cost_usd": 0.00325125,
+          "best_cv": 0.9663056648632328,
+          "decision_status": "executed",
+          "experiment_id": "571faa825637",
+          "model": "logistic_regression",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 2,
+          "cost_usd": 0.006136,
+          "best_cv": 0.9663056648632328,
+          "decision_status": "executed",
+          "experiment_id": "a86e258f5ff2",
+          "model": "logistic_regression",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 3,
+          "cost_usd": 0.00993175,
+          "best_cv": 0.9705538521431601,
+          "decision_status": "executed",
+          "experiment_id": "487e898fa374",
+          "model": "random_forest",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 4,
+          "cost_usd": 0.0131765,
+          "best_cv": 0.9725438618765083,
+          "decision_status": "executed",
+          "experiment_id": "03e845dbdc4e",
+          "model": "random_forest",
+          "experiment_status": "success"
+        }
+      ]
+    },
+    {
+      "case_id": "case_1485_42_target_1",
+      "group": "target_higher_gap__structured",
+      "dataset": "openml_1485",
+      "objective": "reach_target",
+      "role": "calibration",
+      "baseline_cv": 0.5392367841982245,
+      "target_cv": 0.6820700428283059,
+      "best_cv": 0.7864284139177471,
+      "gain_cv": 0.24719162971952258,
+      "status": "target_met",
+      "api_calls": 1,
+      "new_ml_runs": 1,
+      "successful_new_ml_runs": 1,
+      "cost_usd": 0.00321275,
+      "first_target_cost_usd": 0.00321275,
+      "post_target_calls": 0,
+      "structured_claims_checked": 5,
+      "full_reasoning_quality_verified": false,
+      "curve": [
+        {
+          "api_calls": 0,
+          "cost_usd": 0.0,
+          "best_cv": 0.5392367841982245,
+          "source": "reused_baseline"
+        },
+        {
+          "api_calls": 1,
+          "cost_usd": 0.00321275,
+          "best_cv": 0.7864284139177471,
+          "decision_status": "executed",
+          "experiment_id": "aa0b7f7f94f9",
+          "model": "hist_gradient_boosting",
+          "experiment_status": "success"
+        }
+      ]
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "group": "maximize__numeric",
+      "dataset": "openml_37",
+      "objective": "maximize",
+      "role": "calibration",
+      "baseline_cv": 0.7313706058635271,
+      "target_cv": null,
+      "best_cv": 0.7407628191938006,
+      "gain_cv": 0.009392213330273513,
+      "status": "paused",
+      "api_calls": 7,
+      "new_ml_runs": 7,
+      "successful_new_ml_runs": 7,
+      "cost_usd": 0.0251135,
+      "first_target_cost_usd": null,
+      "post_target_calls": 0,
+      "structured_claims_checked": 25,
+      "full_reasoning_quality_verified": false,
+      "curve": [
+        {
+          "api_calls": 0,
+          "cost_usd": 0.0,
+          "best_cv": 0.7313706058635271,
+          "source": "reused_baseline"
+        },
+        {
+          "api_calls": 1,
+          "cost_usd": 0.002699,
+          "best_cv": 0.7371683070381492,
+          "decision_status": "executed",
+          "experiment_id": "c9c17439be80",
+          "model": "logistic_regression",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 2,
+          "cost_usd": 0.00572075,
+          "best_cv": 0.7407628191938006,
+          "decision_status": "executed",
+          "experiment_id": "62ee3b160bd0",
+          "model": "logistic_regression",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 3,
+          "cost_usd": 0.00939625,
+          "best_cv": 0.7407628191938006,
+          "decision_status": "executed",
+          "experiment_id": "e1ae71493dfc",
+          "model": "logistic_regression",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 4,
+          "cost_usd": 0.0129535,
+          "best_cv": 0.7407628191938006,
+          "decision_status": "executed",
+          "experiment_id": "53be431c1e80",
+          "model": "random_forest",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 5,
+          "cost_usd": 0.0165135,
+          "best_cv": 0.7407628191938006,
+          "decision_status": "executed",
+          "experiment_id": "3c1ada6b0d1a",
+          "model": "hist_gradient_boosting",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 6,
+          "cost_usd": 0.02072,
+          "best_cv": 0.7407628191938006,
+          "decision_status": "executed",
+          "experiment_id": "1b5600a079ca",
+          "model": "logistic_regression",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 7,
+          "cost_usd": 0.0251135,
+          "best_cv": 0.7407628191938006,
+          "decision_status": "executed",
+          "experiment_id": "d61aae5dc03e",
+          "model": "logistic_regression",
+          "experiment_status": "success"
+        }
+      ]
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "group": "maximize__structured",
+      "dataset": "openml_15",
+      "objective": "maximize",
+      "role": "calibration",
+      "baseline_cv": 0.9641713102651398,
+      "target_cv": null,
+      "best_cv": 0.9764701127124908,
+      "gain_cv": 0.012298802447351043,
+      "status": "paused",
+      "api_calls": 7,
+      "new_ml_runs": 7,
+      "successful_new_ml_runs": 7,
+      "cost_usd": 0.0237325,
+      "first_target_cost_usd": null,
+      "post_target_calls": 0,
+      "structured_claims_checked": 23,
+      "full_reasoning_quality_verified": false,
+      "curve": [
+        {
+          "api_calls": 0,
+          "cost_usd": 0.0,
+          "best_cv": 0.9641713102651398,
+          "source": "reused_baseline"
+        },
+        {
+          "api_calls": 1,
+          "cost_usd": 0.00302875,
+          "best_cv": 0.9704592606072092,
+          "decision_status": "executed",
+          "experiment_id": "a05e693a0afd",
+          "model": "random_forest",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 2,
+          "cost_usd": 0.00587825,
+          "best_cv": 0.9704592606072092,
+          "decision_status": "executed",
+          "experiment_id": "f18ad1aaf04a",
+          "model": "random_forest",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 3,
+          "cost_usd": 0.00926525,
+          "best_cv": 0.9704592606072092,
+          "decision_status": "executed",
+          "experiment_id": "43734bf03406",
+          "model": "hist_gradient_boosting",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 4,
+          "cost_usd": 0.0128215,
+          "best_cv": 0.9725559712983495,
+          "decision_status": "executed",
+          "experiment_id": "f450b16dfcd4",
+          "model": "random_forest",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 5,
+          "cost_usd": 0.0167765,
+          "best_cv": 0.9725559712983495,
+          "decision_status": "executed",
+          "experiment_id": "9ccc550b6dc6",
+          "model": "random_forest",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 6,
+          "cost_usd": 0.02042125,
+          "best_cv": 0.9764701127124908,
+          "decision_status": "executed",
+          "experiment_id": "fb23e34a198e",
+          "model": "extra_trees",
+          "experiment_status": "success"
+        },
+        {
+          "api_calls": 7,
+          "cost_usd": 0.0237325,
+          "best_cv": 0.9764701127124908,
+          "decision_status": "executed",
+          "experiment_id": "bd8bbae121a4",
+          "model": "extra_trees",
+          "experiment_status": "success"
+        }
+      ]
+    }
+  ],
+  "total_api_calls": 29,
+  "new_ml_runs": 29,
+  "successful_new_ml_runs": 29,
+  "known_stage_usd": 0.098651,
+  "new_study_conservative_usd": 0.10177675,
+  "new_study_remaining_usd": 4.89822325,
+  "targets_met": 3,
+  "target_cases": 4,
+  "six_group_caps_validated": false,
+  "source_archive_verified": true,
+  "artifacts_sha256": {
+    "artifacts/week7/grounded_stage1_v2/ledger.jsonl": "9f6efe023436b469428606cb200d6453cccd4364c4e7ffd95199c99f04fa7850",
+    "artifacts/week7/grounded_stage1_v2/live_contract.json": "8c09c0701db12bedead95fecfa47732f75c984f5ceba164f7e332f046b799a1e",
+    "artifacts/week7/grounded_stage1_v2/initial_review.json": "6801ee56d1c48f22e9212523dc1a614a5716f65d67849d681171467d4eeefa5f"
+  }
+}

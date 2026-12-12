@@ -1,0 +1,3354 @@
+{
+  "date": "2026-12-03",
+  "cases": [
+    {
+      "id": "wine_42",
+      "dataset": "wine",
+      "seed": 42,
+      "split_sha256": "206b6d485a63c70ccbc9f621d19dc0e31faa596e2355b06742f44a16ddc78006",
+      "folds_sha256": "f386c7e5b6bc429b1e08a4a671e958e79f5b243613536d643ecba4805bd4a57c",
+      "sample_sha256": "97945ec8862126d26302d1e0d996dbc48e3169d4b3379523786f86e4c19157e3",
+      "metadata": {
+        "name": "wine",
+        "scope": "development_only",
+        "n_samples": 1279,
+        "n_features": 11,
+        "n_numeric": 11,
+        "n_categorical": 0,
+        "numeric_columns": [
+          "fixed acidity",
+          "volatile acidity",
+          "citric acid",
+          "residual sugar",
+          "chlorides",
+          "free sulfur dioxide",
+          "total sulfur dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol"
+        ],
+        "categorical_columns": [],
+        "class_distribution": {
+          "1": 684,
+          "0": 595
+        },
+        "missing_values": {}
+      },
+      "catalogue": [
+        {
+          "id": "initial_lr",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 1.0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "initial_lr"
+          }
+        },
+        {
+          "id": "decision_tree_0",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": null,
+              "min_samples_leaf": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "decision_tree_0"
+          }
+        },
+        {
+          "id": "random_forest_0",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "random_forest_0"
+          }
+        },
+        {
+          "id": "extra_trees_0",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "extra_trees_0"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_0",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_0"
+          }
+        },
+        {
+          "id": "svc_0",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 1.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "svc_0"
+          }
+        },
+        {
+          "id": "knn_0",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 5,
+              "weights": "uniform",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "knn_0"
+          }
+        },
+        {
+          "id": "gaussian_nb_0",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-09
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "gaussian_nb_0"
+          }
+        },
+        {
+          "id": "logistic_regression_1",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 0.05
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "logistic_regression_1"
+          }
+        },
+        {
+          "id": "decision_tree_1",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": 5,
+              "min_samples_leaf": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "decision_tree_1"
+          }
+        },
+        {
+          "id": "random_forest_1",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 5,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "random_forest_1"
+          }
+        },
+        {
+          "id": "extra_trees_1",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 5,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "extra_trees_1"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_1",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_1"
+          }
+        },
+        {
+          "id": "svc_1",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "svc_1"
+          }
+        },
+        {
+          "id": "knn_1",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 11,
+              "weights": "uniform",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "knn_1"
+          }
+        },
+        {
+          "id": "gaussian_nb_1",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-07
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "gaussian_nb_1"
+          }
+        },
+        {
+          "id": "logistic_regression_2",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 0.2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "logistic_regression_2"
+          }
+        },
+        {
+          "id": "decision_tree_2",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": null,
+              "min_samples_leaf": 10
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "decision_tree_2"
+          }
+        },
+        {
+          "id": "random_forest_2",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 10,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "random_forest_2"
+          }
+        },
+        {
+          "id": "extra_trees_2",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 10,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "extra_trees_2"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_2",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_2"
+          }
+        },
+        {
+          "id": "svc_2",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 0.1,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "svc_2"
+          }
+        },
+        {
+          "id": "knn_2",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 21,
+              "weights": "distance",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "knn_2"
+          }
+        },
+        {
+          "id": "gaussian_nb_2",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-11
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 42,
+            "experiment_id": "gaussian_nb_2"
+          }
+        }
+      ],
+      "cap_usd": 0.036
+    },
+    {
+      "id": "wine_137",
+      "dataset": "wine",
+      "seed": 137,
+      "split_sha256": "b924a6c7cf9d1c12bef96ce1f279a6aa40c23ef159e3d2e3338557c506039636",
+      "folds_sha256": "aab0f61ef5474cd20e0e2ecb92a3770e6baf091e53318ce04d9b0a831e884b0e",
+      "sample_sha256": "97945ec8862126d26302d1e0d996dbc48e3169d4b3379523786f86e4c19157e3",
+      "metadata": {
+        "name": "wine",
+        "scope": "development_only",
+        "n_samples": 1279,
+        "n_features": 11,
+        "n_numeric": 11,
+        "n_categorical": 0,
+        "numeric_columns": [
+          "fixed acidity",
+          "volatile acidity",
+          "citric acid",
+          "residual sugar",
+          "chlorides",
+          "free sulfur dioxide",
+          "total sulfur dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol"
+        ],
+        "categorical_columns": [],
+        "class_distribution": {
+          "1": 684,
+          "0": 595
+        },
+        "missing_values": {}
+      },
+      "catalogue": [
+        {
+          "id": "initial_lr",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 1.0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "initial_lr"
+          }
+        },
+        {
+          "id": "decision_tree_0",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": null,
+              "min_samples_leaf": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "decision_tree_0"
+          }
+        },
+        {
+          "id": "random_forest_0",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "random_forest_0"
+          }
+        },
+        {
+          "id": "extra_trees_0",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "extra_trees_0"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_0",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "hist_gradient_boosting_0"
+          }
+        },
+        {
+          "id": "svc_0",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 1.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "svc_0"
+          }
+        },
+        {
+          "id": "knn_0",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 5,
+              "weights": "uniform",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "knn_0"
+          }
+        },
+        {
+          "id": "gaussian_nb_0",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-09
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "gaussian_nb_0"
+          }
+        },
+        {
+          "id": "logistic_regression_1",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 0.05
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "logistic_regression_1"
+          }
+        },
+        {
+          "id": "decision_tree_1",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": 5,
+              "min_samples_leaf": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "decision_tree_1"
+          }
+        },
+        {
+          "id": "random_forest_1",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 5,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "random_forest_1"
+          }
+        },
+        {
+          "id": "extra_trees_1",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 5,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "extra_trees_1"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_1",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "hist_gradient_boosting_1"
+          }
+        },
+        {
+          "id": "svc_1",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "svc_1"
+          }
+        },
+        {
+          "id": "knn_1",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 11,
+              "weights": "uniform",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "knn_1"
+          }
+        },
+        {
+          "id": "gaussian_nb_1",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-07
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "gaussian_nb_1"
+          }
+        },
+        {
+          "id": "logistic_regression_2",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 0.2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "logistic_regression_2"
+          }
+        },
+        {
+          "id": "decision_tree_2",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": null,
+              "min_samples_leaf": 10
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "decision_tree_2"
+          }
+        },
+        {
+          "id": "random_forest_2",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 10,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "random_forest_2"
+          }
+        },
+        {
+          "id": "extra_trees_2",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 10,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "extra_trees_2"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_2",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "hist_gradient_boosting_2"
+          }
+        },
+        {
+          "id": "svc_2",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 0.1,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "svc_2"
+          }
+        },
+        {
+          "id": "knn_2",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 21,
+              "weights": "distance",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "knn_2"
+          }
+        },
+        {
+          "id": "gaussian_nb_2",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-11
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "wine",
+            "seed": 137,
+            "experiment_id": "gaussian_nb_2"
+          }
+        }
+      ],
+      "cap_usd": 0.036
+    },
+    {
+      "id": "hill_42",
+      "dataset": "hill",
+      "seed": 42,
+      "split_sha256": "0e234f41a2a3fa1bf74cce39dee5fb8a07bfcd3bdcb4a4554597b729288ec95c",
+      "folds_sha256": "dcb8886f511f3c15e7cc2fa235b715fe55012a53a0f9c85bc14e9a81e9531c9f",
+      "sample_sha256": "be4f03a3549c53c3968d727014d6faa72244cd6518adb31b7049ae26c59530bb",
+      "metadata": {
+        "name": "hill",
+        "scope": "development_only",
+        "n_samples": 484,
+        "n_features": 100,
+        "n_numeric": 100,
+        "n_categorical": 0,
+        "numeric_columns": [
+          "X1",
+          "X2",
+          "X3",
+          "X4",
+          "X5",
+          "X6",
+          "X7",
+          "X8",
+          "X9",
+          "X10",
+          "X11",
+          "X12",
+          "X13",
+          "X14",
+          "X15",
+          "X16",
+          "X17",
+          "X18",
+          "X19",
+          "X20",
+          "X21",
+          "X22",
+          "X23",
+          "X24",
+          "X25",
+          "X26",
+          "X27",
+          "X28",
+          "X29",
+          "X30",
+          "X31",
+          "X32",
+          "X33",
+          "X34",
+          "X35",
+          "X36",
+          "X37",
+          "X38",
+          "X39",
+          "X40",
+          "X41",
+          "X42",
+          "X43",
+          "X44",
+          "X45",
+          "X46",
+          "X47",
+          "X48",
+          "X49",
+          "X50",
+          "X51",
+          "X52",
+          "X53",
+          "X54",
+          "X55",
+          "X56",
+          "X57",
+          "X58",
+          "X59",
+          "X60",
+          "X61",
+          "X62",
+          "X63",
+          "X64",
+          "X65",
+          "X66",
+          "X67",
+          "X68",
+          "X69",
+          "X70",
+          "X71",
+          "X72",
+          "X73",
+          "X74",
+          "X75",
+          "X76",
+          "X77",
+          "X78",
+          "X79",
+          "X80",
+          "X81",
+          "X82",
+          "X83",
+          "X84",
+          "X85",
+          "X86",
+          "X87",
+          "X88",
+          "X89",
+          "X90",
+          "X91",
+          "X92",
+          "X93",
+          "X94",
+          "X95",
+          "X96",
+          "X97",
+          "X98",
+          "X99",
+          "X100"
+        ],
+        "categorical_columns": [],
+        "class_distribution": {
+          "0": 245,
+          "1": 239
+        },
+        "missing_values": {}
+      },
+      "catalogue": [
+        {
+          "id": "initial_lr",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 1.0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "initial_lr"
+          }
+        },
+        {
+          "id": "decision_tree_0",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": null,
+              "min_samples_leaf": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "decision_tree_0"
+          }
+        },
+        {
+          "id": "random_forest_0",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "random_forest_0"
+          }
+        },
+        {
+          "id": "extra_trees_0",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "extra_trees_0"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_0",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_0"
+          }
+        },
+        {
+          "id": "svc_0",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 1.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "svc_0"
+          }
+        },
+        {
+          "id": "knn_0",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 5,
+              "weights": "uniform",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "knn_0"
+          }
+        },
+        {
+          "id": "gaussian_nb_0",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-09
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "gaussian_nb_0"
+          }
+        },
+        {
+          "id": "logistic_regression_1",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 0.05
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "logistic_regression_1"
+          }
+        },
+        {
+          "id": "decision_tree_1",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": 5,
+              "min_samples_leaf": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "decision_tree_1"
+          }
+        },
+        {
+          "id": "random_forest_1",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 5,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "random_forest_1"
+          }
+        },
+        {
+          "id": "extra_trees_1",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 5,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "extra_trees_1"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_1",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_1"
+          }
+        },
+        {
+          "id": "svc_1",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "svc_1"
+          }
+        },
+        {
+          "id": "knn_1",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 11,
+              "weights": "uniform",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "knn_1"
+          }
+        },
+        {
+          "id": "gaussian_nb_1",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-07
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "gaussian_nb_1"
+          }
+        },
+        {
+          "id": "logistic_regression_2",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 0.2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "logistic_regression_2"
+          }
+        },
+        {
+          "id": "decision_tree_2",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": null,
+              "min_samples_leaf": 10
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "decision_tree_2"
+          }
+        },
+        {
+          "id": "random_forest_2",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 10,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "random_forest_2"
+          }
+        },
+        {
+          "id": "extra_trees_2",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 10,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "extra_trees_2"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_2",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_2"
+          }
+        },
+        {
+          "id": "svc_2",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 0.1,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "svc_2"
+          }
+        },
+        {
+          "id": "knn_2",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 21,
+              "weights": "distance",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "knn_2"
+          }
+        },
+        {
+          "id": "gaussian_nb_2",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-11
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 42,
+            "experiment_id": "gaussian_nb_2"
+          }
+        }
+      ],
+      "cap_usd": 0.066
+    },
+    {
+      "id": "hill_137",
+      "dataset": "hill",
+      "seed": 137,
+      "split_sha256": "6e5958c450f6a2bd21ab85530c9c1375130e43bfeacf604e9393e801e7153895",
+      "folds_sha256": "58fd397feaac0ae8076a0beeab97f43b1596bc934399b128142341b7ca523cc8",
+      "sample_sha256": "be4f03a3549c53c3968d727014d6faa72244cd6518adb31b7049ae26c59530bb",
+      "metadata": {
+        "name": "hill",
+        "scope": "development_only",
+        "n_samples": 485,
+        "n_features": 100,
+        "n_numeric": 100,
+        "n_categorical": 0,
+        "numeric_columns": [
+          "X1",
+          "X2",
+          "X3",
+          "X4",
+          "X5",
+          "X6",
+          "X7",
+          "X8",
+          "X9",
+          "X10",
+          "X11",
+          "X12",
+          "X13",
+          "X14",
+          "X15",
+          "X16",
+          "X17",
+          "X18",
+          "X19",
+          "X20",
+          "X21",
+          "X22",
+          "X23",
+          "X24",
+          "X25",
+          "X26",
+          "X27",
+          "X28",
+          "X29",
+          "X30",
+          "X31",
+          "X32",
+          "X33",
+          "X34",
+          "X35",
+          "X36",
+          "X37",
+          "X38",
+          "X39",
+          "X40",
+          "X41",
+          "X42",
+          "X43",
+          "X44",
+          "X45",
+          "X46",
+          "X47",
+          "X48",
+          "X49",
+          "X50",
+          "X51",
+          "X52",
+          "X53",
+          "X54",
+          "X55",
+          "X56",
+          "X57",
+          "X58",
+          "X59",
+          "X60",
+          "X61",
+          "X62",
+          "X63",
+          "X64",
+          "X65",
+          "X66",
+          "X67",
+          "X68",
+          "X69",
+          "X70",
+          "X71",
+          "X72",
+          "X73",
+          "X74",
+          "X75",
+          "X76",
+          "X77",
+          "X78",
+          "X79",
+          "X80",
+          "X81",
+          "X82",
+          "X83",
+          "X84",
+          "X85",
+          "X86",
+          "X87",
+          "X88",
+          "X89",
+          "X90",
+          "X91",
+          "X92",
+          "X93",
+          "X94",
+          "X95",
+          "X96",
+          "X97",
+          "X98",
+          "X99",
+          "X100"
+        ],
+        "categorical_columns": [],
+        "class_distribution": {
+          "0": 246,
+          "1": 239
+        },
+        "missing_values": {}
+      },
+      "catalogue": [
+        {
+          "id": "initial_lr",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 1.0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "initial_lr"
+          }
+        },
+        {
+          "id": "decision_tree_0",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": null,
+              "min_samples_leaf": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "decision_tree_0"
+          }
+        },
+        {
+          "id": "random_forest_0",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "random_forest_0"
+          }
+        },
+        {
+          "id": "extra_trees_0",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "extra_trees_0"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_0",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "hist_gradient_boosting_0"
+          }
+        },
+        {
+          "id": "svc_0",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 1.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "svc_0"
+          }
+        },
+        {
+          "id": "knn_0",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 5,
+              "weights": "uniform",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "knn_0"
+          }
+        },
+        {
+          "id": "gaussian_nb_0",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-09
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "gaussian_nb_0"
+          }
+        },
+        {
+          "id": "logistic_regression_1",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 0.05
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "logistic_regression_1"
+          }
+        },
+        {
+          "id": "decision_tree_1",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": 5,
+              "min_samples_leaf": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "decision_tree_1"
+          }
+        },
+        {
+          "id": "random_forest_1",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 5,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "random_forest_1"
+          }
+        },
+        {
+          "id": "extra_trees_1",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 5,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "extra_trees_1"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_1",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "hist_gradient_boosting_1"
+          }
+        },
+        {
+          "id": "svc_1",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "svc_1"
+          }
+        },
+        {
+          "id": "knn_1",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 11,
+              "weights": "uniform",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "knn_1"
+          }
+        },
+        {
+          "id": "gaussian_nb_1",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-07
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "gaussian_nb_1"
+          }
+        },
+        {
+          "id": "logistic_regression_2",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 0.2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "logistic_regression_2"
+          }
+        },
+        {
+          "id": "decision_tree_2",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": null,
+              "min_samples_leaf": 10
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "decision_tree_2"
+          }
+        },
+        {
+          "id": "random_forest_2",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 10,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "random_forest_2"
+          }
+        },
+        {
+          "id": "extra_trees_2",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 10,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "extra_trees_2"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_2",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "hist_gradient_boosting_2"
+          }
+        },
+        {
+          "id": "svc_2",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 0.1,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "svc_2"
+          }
+        },
+        {
+          "id": "knn_2",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 21,
+              "weights": "distance",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "knn_2"
+          }
+        },
+        {
+          "id": "gaussian_nb_2",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-11
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "hill",
+            "seed": 137,
+            "experiment_id": "gaussian_nb_2"
+          }
+        }
+      ],
+      "cap_usd": 0.066
+    },
+    {
+      "id": "phishing_42",
+      "dataset": "phishing",
+      "seed": 42,
+      "split_sha256": "d98e43bcd7542b2aad858162756c45023f00b1bc84f24cc71291302d5b408be3",
+      "folds_sha256": "b71d07192034dd21d87d711032b38933d4d9876a1b3fceae5b1897bcd95cd996",
+      "sample_sha256": "6508ac922e8b994802b359b336f7bf9d01540be4d0b2ae7d69dc68ee02a52132",
+      "metadata": {
+        "name": "phishing",
+        "scope": "development_only",
+        "n_samples": 2000,
+        "n_features": 30,
+        "n_numeric": 30,
+        "n_categorical": 0,
+        "numeric_columns": [
+          "having_IP_Address",
+          "URL_Length",
+          "Shortining_Service",
+          "having_At_Symbol",
+          "double_slash_redirecting",
+          "Prefix_Suffix",
+          "having_Sub_Domain",
+          "SSLfinal_State",
+          "Domain_registeration_length",
+          "Favicon",
+          "port",
+          "HTTPS_token",
+          "Request_URL",
+          "URL_of_Anchor",
+          "Links_in_tags",
+          "SFH",
+          "Submitting_to_email",
+          "Abnormal_URL",
+          "Redirect",
+          "on_mouseover",
+          "RightClick",
+          "popUpWidnow",
+          "Iframe",
+          "age_of_domain",
+          "DNSRecord",
+          "web_traffic",
+          "Page_Rank",
+          "Google_Index",
+          "Links_pointing_to_page",
+          "Statistical_report"
+        ],
+        "categorical_columns": [],
+        "class_distribution": {
+          "1": 1108,
+          "0": 892
+        },
+        "missing_values": {}
+      },
+      "catalogue": [
+        {
+          "id": "initial_lr",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 1.0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "initial_lr"
+          }
+        },
+        {
+          "id": "decision_tree_0",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": null,
+              "min_samples_leaf": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "decision_tree_0"
+          }
+        },
+        {
+          "id": "random_forest_0",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "random_forest_0"
+          }
+        },
+        {
+          "id": "extra_trees_0",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "extra_trees_0"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_0",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_0"
+          }
+        },
+        {
+          "id": "svc_0",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 1.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "svc_0"
+          }
+        },
+        {
+          "id": "knn_0",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 5,
+              "weights": "uniform",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "knn_0"
+          }
+        },
+        {
+          "id": "gaussian_nb_0",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-09
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "gaussian_nb_0"
+          }
+        },
+        {
+          "id": "logistic_regression_1",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 0.05
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "logistic_regression_1"
+          }
+        },
+        {
+          "id": "decision_tree_1",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": 5,
+              "min_samples_leaf": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "decision_tree_1"
+          }
+        },
+        {
+          "id": "random_forest_1",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 5,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "random_forest_1"
+          }
+        },
+        {
+          "id": "extra_trees_1",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 5,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "extra_trees_1"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_1",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_1"
+          }
+        },
+        {
+          "id": "svc_1",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "svc_1"
+          }
+        },
+        {
+          "id": "knn_1",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 11,
+              "weights": "uniform",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "knn_1"
+          }
+        },
+        {
+          "id": "gaussian_nb_1",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-07
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "gaussian_nb_1"
+          }
+        },
+        {
+          "id": "logistic_regression_2",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 0.2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "logistic_regression_2"
+          }
+        },
+        {
+          "id": "decision_tree_2",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": null,
+              "min_samples_leaf": 10
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "decision_tree_2"
+          }
+        },
+        {
+          "id": "random_forest_2",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 10,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "random_forest_2"
+          }
+        },
+        {
+          "id": "extra_trees_2",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 10,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "extra_trees_2"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_2",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_2"
+          }
+        },
+        {
+          "id": "svc_2",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 0.1,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "svc_2"
+          }
+        },
+        {
+          "id": "knn_2",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 21,
+              "weights": "distance",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "knn_2"
+          }
+        },
+        {
+          "id": "gaussian_nb_2",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-11
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 42,
+            "experiment_id": "gaussian_nb_2"
+          }
+        }
+      ],
+      "cap_usd": 0.036
+    },
+    {
+      "id": "phishing_137",
+      "dataset": "phishing",
+      "seed": 137,
+      "split_sha256": "d39d0aa9beb1ed5a126fb775875a0a832db0d35c21b6d530b482801accb17404",
+      "folds_sha256": "0c8629c8dce6ebae9976001c8f8353f8bc899e6cabc58074f9d3b4d5a386da40",
+      "sample_sha256": "6508ac922e8b994802b359b336f7bf9d01540be4d0b2ae7d69dc68ee02a52132",
+      "metadata": {
+        "name": "phishing",
+        "scope": "development_only",
+        "n_samples": 1997,
+        "n_features": 30,
+        "n_numeric": 30,
+        "n_categorical": 0,
+        "numeric_columns": [
+          "having_IP_Address",
+          "URL_Length",
+          "Shortining_Service",
+          "having_At_Symbol",
+          "double_slash_redirecting",
+          "Prefix_Suffix",
+          "having_Sub_Domain",
+          "SSLfinal_State",
+          "Domain_registeration_length",
+          "Favicon",
+          "port",
+          "HTTPS_token",
+          "Request_URL",
+          "URL_of_Anchor",
+          "Links_in_tags",
+          "SFH",
+          "Submitting_to_email",
+          "Abnormal_URL",
+          "Redirect",
+          "on_mouseover",
+          "RightClick",
+          "popUpWidnow",
+          "Iframe",
+          "age_of_domain",
+          "DNSRecord",
+          "web_traffic",
+          "Page_Rank",
+          "Google_Index",
+          "Links_pointing_to_page",
+          "Statistical_report"
+        ],
+        "categorical_columns": [],
+        "class_distribution": {
+          "1": 1106,
+          "0": 891
+        },
+        "missing_values": {}
+      },
+      "catalogue": [
+        {
+          "id": "initial_lr",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 1.0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "initial_lr"
+          }
+        },
+        {
+          "id": "decision_tree_0",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": null,
+              "min_samples_leaf": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "decision_tree_0"
+          }
+        },
+        {
+          "id": "random_forest_0",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "random_forest_0"
+          }
+        },
+        {
+          "id": "extra_trees_0",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "extra_trees_0"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_0",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "hist_gradient_boosting_0"
+          }
+        },
+        {
+          "id": "svc_0",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 1.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "svc_0"
+          }
+        },
+        {
+          "id": "knn_0",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 5,
+              "weights": "uniform",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "knn_0"
+          }
+        },
+        {
+          "id": "gaussian_nb_0",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-09
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "gaussian_nb_0"
+          }
+        },
+        {
+          "id": "logistic_regression_1",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 0.05
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "logistic_regression_1"
+          }
+        },
+        {
+          "id": "decision_tree_1",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": 5,
+              "min_samples_leaf": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "decision_tree_1"
+          }
+        },
+        {
+          "id": "random_forest_1",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 5,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "random_forest_1"
+          }
+        },
+        {
+          "id": "extra_trees_1",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 5,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "extra_trees_1"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_1",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "hist_gradient_boosting_1"
+          }
+        },
+        {
+          "id": "svc_1",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "svc_1"
+          }
+        },
+        {
+          "id": "knn_1",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 11,
+              "weights": "uniform",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "knn_1"
+          }
+        },
+        {
+          "id": "gaussian_nb_1",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-07
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "gaussian_nb_1"
+          }
+        },
+        {
+          "id": "logistic_regression_2",
+          "family": "logistic_regression",
+          "config": {
+            "model_id": "logistic_regression",
+            "hyperparameters": {
+              "C": 0.2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "logistic_regression_2"
+          }
+        },
+        {
+          "id": "decision_tree_2",
+          "family": "decision_tree",
+          "config": {
+            "model_id": "decision_tree",
+            "hyperparameters": {
+              "max_depth": null,
+              "min_samples_leaf": 10
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "decision_tree_2"
+          }
+        },
+        {
+          "id": "random_forest_2",
+          "family": "random_forest",
+          "config": {
+            "model_id": "random_forest",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 10,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "random_forest_2"
+          }
+        },
+        {
+          "id": "extra_trees_2",
+          "family": "extra_trees",
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": 10,
+              "min_samples_leaf": 1,
+              "max_features": "sqrt"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "extra_trees_2"
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_2",
+          "family": "hist_gradient_boosting",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "hist_gradient_boosting_2"
+          }
+        },
+        {
+          "id": "svc_2",
+          "family": "svc",
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 0.1,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "svc_2"
+          }
+        },
+        {
+          "id": "knn_2",
+          "family": "knn",
+          "config": {
+            "model_id": "knn",
+            "hyperparameters": {
+              "n_neighbors": 21,
+              "weights": "distance",
+              "p": 2
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "knn_2"
+          }
+        },
+        {
+          "id": "gaussian_nb_2",
+          "family": "gaussian_nb",
+          "config": {
+            "model_id": "gaussian_nb",
+            "hyperparameters": {
+              "var_smoothing": 1e-11
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "phishing",
+            "seed": 137,
+            "experiment_id": "gaussian_nb_2"
+          }
+        }
+      ],
+      "cap_usd": 0.036
+    }
+  ],
+  "arms": [
+    "feedback",
+    "blind"
+  ],
+  "trials": 16,
+  "checkpoints": [
+    9,
+    13
+  ],
+  "model": {
+    "id": "gpt-5-mini-2025-08-07",
+    "input": 0.25,
+    "cached": 0.025,
+    "output": 2.0,
+    "context": 58192,
+    "reasoning_effort": "low"
+  },
+  "profile": {
+    "version": "input-estimate-v2",
+    "model": "gpt-5-mini-2025-08-07",
+    "encoding": "o200k_base",
+    "overhead_tokens": 0,
+    "scope": "empirical calibration maximum residual, not guaranteed provider token count",
+    "calibration_responses": 203,
+    "source_sha256": {
+      "artifacts/week7/grounded_stage3_v4/live/case_1120_42_target_2/decisions.jsonl": "437fa8742eaa68fa7e75ac208c8f84903a8098fb6b887610e5fdd41470b8ef09",
+      "artifacts/week7/grounded_stage3_v4/live/case_1485_42_target_1/decisions.jsonl": "119910bc9ae4ffbc9ebd120e0dbca6eca79f4ba85cc28bbf3e3f1e28bcb3eed4",
+      "artifacts/week7/grounded_stage3_v4/live/case_1489_42_target_2/decisions.jsonl": "762715f0ac2561660f38c2f3b385b62b0f2ef85dcc84f9bf904b825c3010454e",
+      "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize/decisions.jsonl": "c4a2b1def33354b293ec08fc8d0b8ebeb00ce6cfe1ab00af3a2c68d70f2ecb92",
+      "artifacts/week7/grounded_stage3_v4/live/case_15_42_target_1/decisions.jsonl": "ef94f23a155a64488bc6749cb4deb06a415fa420913c5bd50a68c9521a9eb6df",
+      "artifacts/week7/grounded_stage3_v4/live/case_37_42_maximize/decisions.jsonl": "77933007206e743b8eac4faad6b5e75909869dd6512a7a635124d1aefb5ac443",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_137_target_2/decisions.jsonl": "fd294bc3664d5754fd881528b10f9369116f5872733077d0d01a793d157d2ee6",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_2026_target_2/decisions.jsonl": "104dbc1562a381fb77a69473f50517b5777158626c92a5f72903ce388966a38b",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_maximize/decisions.jsonl": "a49831809c84c719462afd639051321468f781eb8e491f051d9a246ec99f921b",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_target_1/decisions.jsonl": "d1d590a02a0cbf998aeb79fbb94ff1677302af348949d456162796e3a120a4ec",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_137_target_1/decisions.jsonl": "2e4c272e5b71db387ac7470fa26c86f565ca4f5352601ea6f9dbe08d2c84f0d3",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_2026_target_1/decisions.jsonl": "e56d4a6988f7948ea12fe1d787c6417c52e0b87b402463378b5a7be1c19e2e7e",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1489_137_target_2/decisions.jsonl": "a3801542b64a8be1993349566f3d603ff66d07859a8ccc5e48d77424d62e096a",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_137_target_1/decisions.jsonl": "cd770626de65cb5b0dd55df1a0046004f7881ad4ace5eb6d2dad121da07c6e2c",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_42_target_2/decisions.jsonl": "60925a1e0871f92e40b05fcba7da39bd68625831a66f73870a4e96114b716048",
+      "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1485_42_maximize/decisions.jsonl": "4f79b1af20addcf50b54557b2d0da26434a71ed689774fccc227dc51829336f1",
+      "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1489_137_maximize/decisions.jsonl": "ee7659ea6fe2e227cc4cca5880d4116fef167e37f6c612cd530cb89c20f4e54f",
+      "artifacts/week7/grounded_budget_final_v3/calibration/live/case_15_137_maximize/decisions.jsonl": "ff99dfa0a862de1446aa83e61f9ee12c1ee44472ae8551ddf305701c62c9fec0"
+    }
+  },
+  "output_tokens": 1000,
+  "scope": "prospective replication after two exploratory trials, outcome-blind input held separately",
+  "primary_gate": "test macro-F1 mean paired delta >= 0.002 and both-seed mean positive on >= two datasets",
+  "trace_gate": "the score-dependent automatic finalists differ in >=4 of six pairs; all choices valid",
+  "selection": "earliest highest mean of nine development CV folds; test after all configurations are locked",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "tiktoken": "0.14.0",
+    "openai": "1.109.1"
+  },
+  "files": {
+    "scripts/feedback_allocation_study.py": "0b74868283129ec870c78843201337c4abba3bc453783e218cda5eed350d4145",
+    "scripts/feedback_allocation.py": "e6821a007adbef96252fb2f93f23da40f6585d9ba96bd10b54819f03e9f2c61e",
+    "configs/experiment_space.json": "ac17e845d8a7d5011f4cc5eeb1ceabd4a9f6e12ff7d03e0534eaccfc6cfb09d6",
+    "configs/selected_llm_holdout_v1.json": "f3afd9b7014e1ad98763b6b9a1e1a0238a43e30ab7a5c45833bbd54d39d2f22a",
+    "configs/grounded_cost_policy_v4.json": "88ff48e6ec1c152262c5223eded18f382f5aaaa9821a65faf23da22c46123332",
+    "uv.lock": "652a4632139b264a3373a0bdf183b3771712fcbef7238760d7092c50112f7670",
+    "artifacts/feedback_racing_replicated/sources/wine.zip": "3ed56667f4b828242bd732d7d1dd7f2861e54432239d7fa63877014cbb0304d4",
+    "artifacts/feedback_racing_replicated/sources/hill.zip": "e1df479ec97604834f9438546ce513af946530166d701ab782b391cc913cea7a",
+    "artifacts/feedback_racing_replicated/sources/phishing.zip": "514f582cb44cba17251baf1d59f64cddff16efa2b644d091ce8d2a1e8d492940",
+    "scripts/feedback_racing_replicated.py": "f04bd93a26be2f06d2ea89cce6cbf18ece341c755b9fb3461ef9e8a116eeb204",
+    "scripts/feedback_racing.py": "dbc6131598e48dc4d989abae08d6aa853230cadf703ddb5b0c3a66247dc5a1bb",
+    "artifacts/feedback_racing_replicated/study_contract.json": "dae5e6689c7e171be00d272e561f31a7ace95a4e95c8ddf8fcede148a333bdef"
+  },
+  "screening": [
+    "primary",
+    "731"
+  ],
+  "confirmation": "991",
+  "finalists": 5,
+  "test_gate": "mean paired macro-F1 delta >= 0.002 with positive means on >=2 datasets"
+}

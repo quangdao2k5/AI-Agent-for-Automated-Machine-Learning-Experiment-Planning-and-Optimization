@@ -1,0 +1,194 @@
+{
+  "selected": "mini",
+  "models": {
+    "nano": {
+      "test_macro_f1": 0.860733695652174,
+      "cv_macro_f1": 0.8736156144924004
+    },
+    "mini": {
+      "test_macro_f1": 0.8607806335232836,
+      "cv_macro_f1": 0.8731476554821977
+    }
+  },
+  "results": [
+    {
+      "model": "nano",
+      "seed": 42,
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.12
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "uci_raisin_850",
+        "seed": 42,
+        "experiment_id": "turn_19"
+      },
+      "cv_macro_f1": 0.8739732434713755,
+      "baseline_cv": 0.8698271924066668,
+      "slots": 19,
+      "attempts": 18,
+      "unknown_requests": 0,
+      "status": "success",
+      "usage_usd": 0.03004045,
+      "budget_usd": 0.03004045,
+      "state_sha256": "4be7b8fc328df34cb11f658d46fb7bf313981cca13befacfd454b11f28ed6b51",
+      "test_macro_f1": 0.84375,
+      "test_balanced_accuracy": 0.8444444444444444,
+      "test_confusion_matrix": [
+        [
+          70,
+          20
+        ],
+        [
+          8,
+          82
+        ]
+      ],
+      "development_samples": 720,
+      "test_samples": 180,
+      "locked_configs_sha256": "ca23c19da877024569f56fdb9d6bd7d5518a3a1bd49c86d5bab10462bb0e827d",
+      "model_sha256": "00590ce0e7e42b29ebeca065a51a064964b00a70bbfd05670456f7558bb0de68"
+    },
+    {
+      "model": "mini",
+      "seed": 42,
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.05
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "uci_raisin_850",
+        "seed": 42,
+        "experiment_id": "turn_13"
+      },
+      "cv_macro_f1": 0.8744135302849184,
+      "baseline_cv": 0.8698271924066668,
+      "slots": 13,
+      "attempts": 12,
+      "unknown_requests": 0,
+      "status": "success",
+      "usage_usd": 0.028063,
+      "budget_usd": 0.028063,
+      "state_sha256": "bd371e0b015f516192bffb88d6e56315ddbfcb0fc0a2ca31ee260ed97f788701",
+      "test_macro_f1": 0.849437714923015,
+      "test_balanced_accuracy": 0.85,
+      "test_confusion_matrix": [
+        [
+          71,
+          19
+        ],
+        [
+          8,
+          82
+        ]
+      ],
+      "development_samples": 720,
+      "test_samples": 180,
+      "locked_configs_sha256": "ca23c19da877024569f56fdb9d6bd7d5518a3a1bd49c86d5bab10462bb0e827d",
+      "model_sha256": "ceb81945ddde3b8a8af4fac0d69c2f8f6357d7ac2d056454122d81e036df6129"
+    },
+    {
+      "model": "nano",
+      "seed": 137,
+      "selected_config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 1.0,
+          "gamma": 0.1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "uci_raisin_850",
+        "seed": 137,
+        "experiment_id": "turn_12"
+      },
+      "cv_macro_f1": 0.8732579855134254,
+      "baseline_cv": 0.8637678575626133,
+      "slots": 19,
+      "attempts": 18,
+      "unknown_requests": 0,
+      "status": "success",
+      "usage_usd": 0.0315378,
+      "budget_usd": 0.0315378,
+      "state_sha256": "291c6c5152ef7ec3e6db96d46c9237a45a4207d4e19e241e0325b3497cf7425e",
+      "test_macro_f1": 0.8777173913043479,
+      "test_balanced_accuracy": 0.8777777777777778,
+      "test_confusion_matrix": [
+        [
+          77,
+          13
+        ],
+        [
+          9,
+          81
+        ]
+      ],
+      "development_samples": 720,
+      "test_samples": 180,
+      "locked_configs_sha256": "ca23c19da877024569f56fdb9d6bd7d5518a3a1bd49c86d5bab10462bb0e827d",
+      "model_sha256": "56bc4c95ce4ccd0045919cf6b518b26413eed6d92ba20cddc698f323c5c07bb3"
+    },
+    {
+      "model": "mini",
+      "seed": 137,
+      "selected_config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 1.0,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "uci_raisin_850",
+        "seed": 137,
+        "experiment_id": "turn_05"
+      },
+      "cv_macro_f1": 0.8718817806794771,
+      "baseline_cv": 0.8637678575626133,
+      "slots": 12,
+      "attempts": 12,
+      "unknown_requests": 0,
+      "status": "success",
+      "usage_usd": 0.0259709,
+      "budget_usd": 0.0266045,
+      "state_sha256": "e166bea5038282c20071a59c0ce2c1b0ef351796954aef6a7fde3eda7008040b",
+      "test_macro_f1": 0.8721235521235522,
+      "test_balanced_accuracy": 0.8722222222222222,
+      "test_confusion_matrix": [
+        [
+          76,
+          14
+        ],
+        [
+          9,
+          81
+        ]
+      ],
+      "development_samples": 720,
+      "test_samples": 180,
+      "locked_configs_sha256": "ca23c19da877024569f56fdb9d6bd7d5518a3a1bd49c86d5bab10462bb0e827d",
+      "model_sha256": "1ac4275426aa100ecaf324c0fd64bf6258c92ff5dce494125895aeb71ffed815"
+    }
+  ],
+  "test_overlap_rows": 35,
+  "new_usage_usd": 0.11561215000000001,
+  "new_budget_usd": 0.11624575,
+  "contract_sha256": "d814dca7504162fe8ebc632cc7c1d676ce9203b147123a9ae64fd91b872baa4f",
+  "locked_configs_sha256": "ca23c19da877024569f56fdb9d6bd7d5518a3a1bd49c86d5bab10462bb0e827d"
+}

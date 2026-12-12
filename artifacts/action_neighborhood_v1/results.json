@@ -1,0 +1,4370 @@
+{
+  "scope": "development attainability diagnostic, not a fair-budget method benchmark or exhaustive optimum",
+  "contexts": [
+    {
+      "context_id": "openml_43_seed_42/prefix_9",
+      "incumbent_cv": 0.64096813208768,
+      "candidates": 24,
+      "successful": 24,
+      "improving": 6,
+      "improving_single_setting": 5,
+      "improving_family_switch": 1,
+      "best": {
+        "id": "openml_43_seed_42/prefix_9/action_010",
+        "context_id": "openml_43_seed_42/prefix_9",
+        "kind": "single_setting",
+        "reference_id": "turn_04",
+        "changes": [
+          {
+            "field": "hyperparameters.min_samples_leaf",
+            "before": 2,
+            "after": 20
+          }
+        ],
+        "status": "success",
+        "cv": 0.6616022741042824,
+        "delta": 0.020634142016602408
+      }
+    },
+    {
+      "context_id": "openml_43_seed_42/prefix_19",
+      "incumbent_cv": 0.6515397193532434,
+      "candidates": 21,
+      "successful": 21,
+      "improving": 2,
+      "improving_single_setting": 1,
+      "improving_family_switch": 1,
+      "best": {
+        "id": "openml_43_seed_42/prefix_19/action_012",
+        "context_id": "openml_43_seed_42/prefix_19",
+        "kind": "switch_family_default",
+        "reference_id": "turn_16",
+        "changes": [
+          {
+            "field": "hyperparameters.C",
+            "before": null,
+            "after": 1.0
+          },
+          {
+            "field": "hyperparameters.l2_regularization",
+            "before": 0.1,
+            "after": null
+          },
+          {
+            "field": "hyperparameters.learning_rate",
+            "before": 0.01,
+            "after": null
+          },
+          {
+            "field": "hyperparameters.max_iter",
+            "before": 400,
+            "after": null
+          },
+          {
+            "field": "hyperparameters.max_leaf_nodes",
+            "before": 31,
+            "after": null
+          },
+          {
+            "field": "model_id",
+            "before": "hist_gradient_boosting",
+            "after": "logistic_regression"
+          }
+        ],
+        "status": "success",
+        "cv": 0.6543811756054906,
+        "delta": 0.0028414562522471876
+      }
+    },
+    {
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "incumbent_cv": 0.6452314636956549,
+      "candidates": 24,
+      "successful": 24,
+      "improving": 0,
+      "improving_single_setting": 0,
+      "improving_family_switch": 0,
+      "best": {
+        "id": "openml_1068_seed_42/prefix_9/action_013",
+        "context_id": "openml_1068_seed_42/prefix_9",
+        "kind": "single_setting",
+        "reference_id": "turn_02",
+        "changes": [
+          {
+            "field": "preprocessing.numeric_scaling",
+            "before": "none",
+            "after": "standard"
+          }
+        ],
+        "status": "success",
+        "cv": 0.6433918742687238,
+        "delta": -0.0018395894269310764
+      }
+    },
+    {
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "incumbent_cv": 0.6499630140515477,
+      "candidates": 23,
+      "successful": 23,
+      "improving": 1,
+      "improving_single_setting": 1,
+      "improving_family_switch": 0,
+      "best": {
+        "id": "openml_1068_seed_42/prefix_19/action_006",
+        "context_id": "openml_1068_seed_42/prefix_19",
+        "kind": "single_setting",
+        "reference_id": "turn_17",
+        "changes": [
+          {
+            "field": "hyperparameters.max_leaf_nodes",
+            "before": 31,
+            "after": 15
+          }
+        ],
+        "status": "success",
+        "cv": 0.6509171288001127,
+        "delta": 0.0009541147485649937
+      }
+    },
+    {
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "incumbent_cv": 0.6679982574812933,
+      "candidates": 21,
+      "successful": 21,
+      "improving": 1,
+      "improving_single_setting": 1,
+      "improving_family_switch": 0,
+      "best": {
+        "id": "openml_1467_seed_42/prefix_9/action_002",
+        "context_id": "openml_1467_seed_42/prefix_9",
+        "kind": "single_setting",
+        "reference_id": "turn_09",
+        "changes": [
+          {
+            "field": "hyperparameters.C",
+            "before": 10,
+            "after": 20
+          }
+        ],
+        "status": "success",
+        "cv": 0.6694206714326759,
+        "delta": 0.0014224139513826506
+      }
+    },
+    {
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "incumbent_cv": 0.6694206714326759,
+      "candidates": 21,
+      "successful": 21,
+      "improving": 0,
+      "improving_single_setting": 0,
+      "improving_family_switch": 0,
+      "best": {
+        "id": "openml_1467_seed_42/prefix_19/action_001",
+        "context_id": "openml_1467_seed_42/prefix_19",
+        "kind": "single_setting",
+        "reference_id": "turn_18",
+        "changes": [
+          {
+            "field": "hyperparameters.C",
+            "before": 20,
+            "after": 10.0
+          }
+        ],
+        "status": "success",
+        "cv": 0.6679982574812933,
+        "delta": -0.0014224139513826506
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "openml_43_seed_42/prefix_9/action_001",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 200,
+          "after": 100
+        }
+      ],
+      "status": "success",
+      "cv": 0.6305196942499709,
+      "delta": -0.010448437837709101
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_002",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 200,
+          "after": 400
+        }
+      ],
+      "status": "success",
+      "cv": 0.6326365809646034,
+      "delta": -0.008331551123076597
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_003",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": 3
+        }
+      ],
+      "status": "success",
+      "cv": 0.6581094473919721,
+      "delta": 0.017141315304292082
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_004",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": 5
+        }
+      ],
+      "status": "success",
+      "cv": 0.6436803015727012,
+      "delta": 0.0027121694850211764
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_005",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": 20
+        }
+      ],
+      "status": "success",
+      "cv": 0.6300307615787798,
+      "delta": -0.010937370508900202
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_006",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        }
+      ],
+      "status": "success",
+      "cv": 0.6300307615787798,
+      "delta": -0.010937370508900202
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_007",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 1
+        }
+      ],
+      "status": "success",
+      "cv": 0.5581552547106038,
+      "delta": -0.08281287737707621
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_008",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 5
+        }
+      ],
+      "status": "success",
+      "cv": 0.6557684223524585,
+      "delta": 0.01480029026477847
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_009",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 10
+        }
+      ],
+      "status": "success",
+      "cv": 0.6563806567537376,
+      "delta": 0.015412524666057581
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_010",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 20
+        }
+      ],
+      "status": "success",
+      "cv": 0.6616022741042824,
+      "delta": 0.020634142016602408
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_011",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": 1.0
+        }
+      ],
+      "status": "success",
+      "cv": 0.6101043510232678,
+      "delta": -0.030863781064412232
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_012",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        }
+      ],
+      "status": "success",
+      "cv": 0.4573319074112223,
+      "delta": -0.18363622467645768
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_013",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.64096813208768,
+      "delta": 0.0
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_014",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "robust"
+        }
+      ],
+      "status": "success",
+      "cv": 0.64096813208768,
+      "delta": 0.0
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_015",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": null,
+          "after": 1.0
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 200,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "extra_trees",
+          "after": "logistic_regression"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6543811756054906,
+      "delta": 0.013413043517810586
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_016",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 200,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "extra_trees",
+          "after": "decision_tree"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5519368162521947,
+      "delta": -0.08903131583548529
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_017",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 200,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "extra_trees",
+          "after": "decision_tree"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.553340995222859,
+      "delta": -0.08762713686482104
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_018",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 200,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "extra_trees",
+          "after": "random_forest"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5637322575526063,
+      "delta": -0.07723587453507375
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_019",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 200,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "extra_trees",
+          "after": "random_forest"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.610039058207403,
+      "delta": -0.03092907388027699
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_020",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": null,
+          "after": 0
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": null,
+          "after": 0.1
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": null,
+          "after": 31
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 200,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "extra_trees",
+          "after": "hist_gradient_boosting"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6001114360894433,
+      "delta": -0.040856695998236714
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_021",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": null,
+          "after": 0
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": null,
+          "after": 0.1
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": null,
+          "after": 31
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 200,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "extra_trees",
+          "after": "hist_gradient_boosting"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6269140495491679,
+      "delta": -0.014054082538512147
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_022",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": null,
+          "after": 1.0
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": null,
+          "after": "scale"
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 200,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "extra_trees",
+          "after": "svc"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5484379124648968,
+      "delta": -0.09253021962278318
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_023",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 200,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_neighbors",
+          "before": null,
+          "after": 5
+        },
+        {
+          "field": "hyperparameters.p",
+          "before": null,
+          "after": 2
+        },
+        {
+          "field": "hyperparameters.weights",
+          "before": null,
+          "after": "uniform"
+        },
+        {
+          "field": "model_id",
+          "before": "extra_trees",
+          "after": "knn"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5478724848771019,
+      "delta": -0.09309564721057806
+    },
+    {
+      "id": "openml_43_seed_42/prefix_9/action_024",
+      "context_id": "openml_43_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_04",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 200,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.var_smoothing",
+          "before": null,
+          "after": 1e-09
+        },
+        {
+          "field": "model_id",
+          "before": "extra_trees",
+          "after": "gaussian_nb"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5703593390235773,
+      "delta": -0.07060879306410273
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_001",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.01,
+          "after": 0.02
+        }
+      ],
+      "status": "success",
+      "cv": 0.6432066655164347,
+      "delta": -0.008333053836808713
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_002",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": 100
+        }
+      ],
+      "status": "success",
+      "cv": 0.6386723671812384,
+      "delta": -0.012867352172004964
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_003",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": 200
+        }
+      ],
+      "status": "success",
+      "cv": 0.6352804568405085,
+      "delta": -0.016259262512734907
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_004",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": 7
+        }
+      ],
+      "status": "success",
+      "cv": 0.6515397193532434,
+      "delta": 0.0
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_005",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": 15
+        }
+      ],
+      "status": "success",
+      "cv": 0.6515397193532434,
+      "delta": 0.0
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_006",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 0.1,
+          "after": 0
+        }
+      ],
+      "status": "success",
+      "cv": 0.6503192917953016,
+      "delta": -0.0012204275579418278
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_007",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 0.1,
+          "after": 1
+        }
+      ],
+      "status": "success",
+      "cv": 0.6518791532139196,
+      "delta": 0.0003394338606762526
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_008",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 0.1,
+          "after": 10
+        }
+      ],
+      "status": "success",
+      "cv": 0.6374116822612899,
+      "delta": -0.014128037091953538
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_009",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        }
+      ],
+      "status": "success",
+      "cv": 0.5726161507424279,
+      "delta": -0.07892356861081551
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_010",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "standard",
+          "after": "none"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6515397193532434,
+      "delta": 0.0
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_011",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "standard",
+          "after": "robust"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6515397193532434,
+      "delta": 0.0
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_012",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": null,
+          "after": 1.0
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 0.1,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "logistic_regression"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6543811756054906,
+      "delta": 0.0028414562522471876
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_013",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 0.1,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "decision_tree"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5519368162521947,
+      "delta": -0.09960290310104869
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_014",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 0.1,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "decision_tree"
+        }
+      ],
+      "status": "success",
+      "cv": 0.553340995222859,
+      "delta": -0.09819872413038444
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_015",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 0.1,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "random_forest"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5637322575526063,
+      "delta": -0.08780746180063714
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_016",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 0.1,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "random_forest"
+        }
+      ],
+      "status": "success",
+      "cv": 0.610039058207403,
+      "delta": -0.04150066114584039
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_017",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 0.1,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "extra_trees"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5490631152642759,
+      "delta": -0.10247660408896753
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_018",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 0.1,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "extra_trees"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5532319366194948,
+      "delta": -0.09830778273374863
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_019",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": null,
+          "after": 1.0
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": null,
+          "after": "scale"
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 0.1,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "svc"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5484379124648968,
+      "delta": -0.10310180688834658
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_020",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 0.1,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_neighbors",
+          "before": null,
+          "after": 5
+        },
+        {
+          "field": "hyperparameters.p",
+          "before": null,
+          "after": 2
+        },
+        {
+          "field": "hyperparameters.weights",
+          "before": null,
+          "after": "uniform"
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "knn"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5478724848771019,
+      "delta": -0.10366723447614146
+    },
+    {
+      "id": "openml_43_seed_42/prefix_19/action_021",
+      "context_id": "openml_43_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_16",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 0.1,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.var_smoothing",
+          "before": null,
+          "after": 1e-09
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "gaussian_nb"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5703593390235773,
+      "delta": -0.08118038032966612
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_001",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 400,
+          "after": 100
+        }
+      ],
+      "status": "success",
+      "cv": 0.6325028401283537,
+      "delta": -0.0127286235673012
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_002",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 400,
+          "after": 200
+        }
+      ],
+      "status": "success",
+      "cv": 0.6414624944671048,
+      "delta": -0.0037689692285500787
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_003",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": 3
+        }
+      ],
+      "status": "success",
+      "cv": 0.56944567995334,
+      "delta": -0.07578578374231493
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_004",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": 5
+        }
+      ],
+      "status": "success",
+      "cv": 0.597287966873681,
+      "delta": -0.04794349682197385
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_005",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": 20
+        }
+      ],
+      "status": "success",
+      "cv": 0.6357051779034071,
+      "delta": -0.00952628579224779
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_006",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        }
+      ],
+      "status": "success",
+      "cv": 0.6357051779034071,
+      "delta": -0.00952628579224779
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_007",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 1
+        }
+      ],
+      "status": "success",
+      "cv": 0.6331466636987899,
+      "delta": -0.012084799996864959
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_008",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 5
+        }
+      ],
+      "status": "success",
+      "cv": 0.6300921644537264,
+      "delta": -0.015139299241928472
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_009",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 10
+        }
+      ],
+      "status": "success",
+      "cv": 0.564945493555985,
+      "delta": -0.08028597013966987
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_010",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 20
+        }
+      ],
+      "status": "success",
+      "cv": 0.5294375418085789,
+      "delta": -0.11579392188707593
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_011",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": 1.0
+        }
+      ],
+      "status": "success",
+      "cv": 0.5699780474665377,
+      "delta": -0.07525341622911719
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_012",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        }
+      ],
+      "status": "success",
+      "cv": 0.5708632672658804,
+      "delta": -0.07436819642977444
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_013",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6433918742687238,
+      "delta": -0.0018395894269310764
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_014",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "robust"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6433918742687238,
+      "delta": -0.0018395894269310764
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_015",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": null,
+          "after": 1.0
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "random_forest",
+          "after": "logistic_regression"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5875732044983112,
+      "delta": -0.057658259197343686
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_016",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "random_forest",
+          "after": "decision_tree"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5789583332981816,
+      "delta": -0.06627313039747329
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_017",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "random_forest",
+          "after": "decision_tree"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5813717471591398,
+      "delta": -0.06385971653651512
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_018",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 400,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "random_forest",
+          "after": "extra_trees"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5721780868075691,
+      "delta": -0.07305337688808577
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_019",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 400,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "random_forest",
+          "after": "extra_trees"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5857439421201662,
+      "delta": -0.059487521575488644
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_020",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": null,
+          "after": 0
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": null,
+          "after": 0.1
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": null,
+          "after": 31
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "random_forest",
+          "after": "hist_gradient_boosting"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5986390738084377,
+      "delta": -0.046592389887217145
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_021",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": null,
+          "after": 0
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": null,
+          "after": 0.1
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": null,
+          "after": 31
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "random_forest",
+          "after": "hist_gradient_boosting"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6292415181176665,
+      "delta": -0.015989945577988385
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_022",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": null,
+          "after": 1.0
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": null,
+          "after": "scale"
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "random_forest",
+          "after": "svc"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5286957102776081,
+      "delta": -0.11653575341804678
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_023",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_neighbors",
+          "before": null,
+          "after": 5
+        },
+        {
+          "field": "hyperparameters.p",
+          "before": null,
+          "after": 2
+        },
+        {
+          "field": "hyperparameters.weights",
+          "before": null,
+          "after": "uniform"
+        },
+        {
+          "field": "model_id",
+          "before": "random_forest",
+          "after": "knn"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5506655061976586,
+      "delta": -0.09456595749799623
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_9/action_024",
+      "context_id": "openml_1068_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_02",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_depth",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": "sqrt",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": 2,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.var_smoothing",
+          "before": null,
+          "after": 1e-09
+        },
+        {
+          "field": "model_id",
+          "before": "random_forest",
+          "after": "gaussian_nb"
+        },
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "none",
+          "after": "standard"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5967363305399067,
+      "delta": -0.04849513315574816
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_001",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.05,
+          "after": 0.025
+        }
+      ],
+      "status": "success",
+      "cv": 0.6346218851044312,
+      "delta": -0.015341128947116478
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_002",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.05,
+          "after": 0.1
+        }
+      ],
+      "status": "success",
+      "cv": 0.63930947681173,
+      "delta": -0.010653537239817656
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_003",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": 100
+        }
+      ],
+      "status": "success",
+      "cv": 0.6040838163996707,
+      "delta": -0.04587919765187698
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_004",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": 200
+        }
+      ],
+      "status": "success",
+      "cv": 0.6338590062200354,
+      "delta": -0.016104007831512224
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_005",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": 7
+        }
+      ],
+      "status": "success",
+      "cv": 0.6429405670555922,
+      "delta": -0.007022446995955445
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_006",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": 15
+        }
+      ],
+      "status": "success",
+      "cv": 0.6509171288001127,
+      "delta": 0.0009541147485649937
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_007",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": 63
+        }
+      ],
+      "status": "success",
+      "cv": 0.6499630140515477,
+      "delta": 0.0
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_008",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 10,
+          "after": 0
+        }
+      ],
+      "status": "success",
+      "cv": 0.6281427202913161,
+      "delta": -0.021820293760231535
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_009",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 10,
+          "after": 0.1
+        }
+      ],
+      "status": "success",
+      "cv": 0.6119018261932494,
+      "delta": -0.03806118785829826
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_010",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 10,
+          "after": 1
+        }
+      ],
+      "status": "success",
+      "cv": 0.6308034551652465,
+      "delta": -0.019159558886301165
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_011",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        }
+      ],
+      "status": "success",
+      "cv": 0.5872455079569401,
+      "delta": -0.06271750609460758
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_012",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "standard",
+          "after": "none"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6499630140515477,
+      "delta": 0.0
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_013",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "standard",
+          "after": "robust"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6499630140515477,
+      "delta": 0.0
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_014",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": null,
+          "after": 1.0
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.05,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "logistic_regression"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5875732044983112,
+      "delta": -0.062389809553236475
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_015",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.05,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "decision_tree"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5789583332981816,
+      "delta": -0.07100468075336608
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_016",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.05,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "decision_tree"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5813717471591398,
+      "delta": -0.06859126689240791
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_017",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.05,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "random_forest"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5914835880360105,
+      "delta": -0.05847942601553713
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_018",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.05,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "random_forest"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6342654294854975,
+      "delta": -0.015697584566050193
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_019",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.05,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "extra_trees"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5721780868075691,
+      "delta": -0.07778492724397856
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_020",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.05,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "extra_trees"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5857439421201662,
+      "delta": -0.06421907193138143
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_021",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": null,
+          "after": 1.0
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": null,
+          "after": "scale"
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.05,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "svc"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5286957102776081,
+      "delta": -0.12126730377393957
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_022",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.05,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_neighbors",
+          "before": null,
+          "after": 5
+        },
+        {
+          "field": "hyperparameters.p",
+          "before": null,
+          "after": 2
+        },
+        {
+          "field": "hyperparameters.weights",
+          "before": null,
+          "after": "uniform"
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "knn"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5506655061976586,
+      "delta": -0.09929750785388902
+    },
+    {
+      "id": "openml_1068_seed_42/prefix_19/action_023",
+      "context_id": "openml_1068_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": 0.05,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": 400,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.var_smoothing",
+          "before": null,
+          "after": 1e-09
+        },
+        {
+          "field": "model_id",
+          "before": "hist_gradient_boosting",
+          "after": "gaussian_nb"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5967363305399067,
+      "delta": -0.05322668351164095
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_001",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": 10,
+          "after": 5.0
+        }
+      ],
+      "status": "success",
+      "cv": 0.6525571818739602,
+      "delta": -0.015441075607333099
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_002",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": 10,
+          "after": 20
+        }
+      ],
+      "status": "success",
+      "cv": 0.6694206714326759,
+      "delta": 0.0014224139513826506
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_003",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": "scale"
+        }
+      ],
+      "status": "success",
+      "cv": 0.57751531502192,
+      "delta": -0.09048294245937327
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_004",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": "auto"
+        }
+      ],
+      "status": "success",
+      "cv": 0.57751531502192,
+      "delta": -0.09048294245937327
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_005",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": 0.001
+        }
+      ],
+      "status": "success",
+      "cv": 0.6120076510986826,
+      "delta": -0.055990606382610664
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_006",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": 0.1
+        }
+      ],
+      "status": "success",
+      "cv": 0.5280425958412057,
+      "delta": -0.13995566164008755
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_007",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": 1
+        }
+      ],
+      "status": "success",
+      "cv": 0.47826086956521746,
+      "delta": -0.1897373879160758
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_008",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        }
+      ],
+      "status": "success",
+      "cv": 0.503210611455613,
+      "delta": -0.1647876460256803
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_009",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "standard",
+          "after": "none"
+        }
+      ],
+      "status": "success",
+      "cv": 0.4993902360666895,
+      "delta": -0.1686080214146038
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_010",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "single_setting",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "standard",
+          "after": "robust"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6183781990279827,
+      "delta": -0.04962005845331052
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_011",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": 10,
+          "after": 1.0
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "logistic_regression"
+        }
+      ],
+      "status": "success",
+      "cv": 0.636262215747851,
+      "delta": -0.031736041733442244
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_012",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "decision_tree"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5907190578451996,
+      "delta": -0.07727919963609364
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_013",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "decision_tree"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5679478645066196,
+      "delta": -0.10005039297467366
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_014",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "random_forest"
+        }
+      ],
+      "status": "success",
+      "cv": 0.49388781957490313,
+      "delta": -0.17411043790639014
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_015",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "random_forest"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5845476265918164,
+      "delta": -0.0834506308894769
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_016",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "extra_trees"
+        }
+      ],
+      "status": "success",
+      "cv": 0.4778392621870883,
+      "delta": -0.190158995294205
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_017",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "extra_trees"
+        }
+      ],
+      "status": "success",
+      "cv": 0.47805006587615284,
+      "delta": -0.18994819160514043
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_018",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": null,
+          "after": 0
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": null,
+          "after": 0.1
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": null,
+          "after": 31
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "hist_gradient_boosting"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5660160538023836,
+      "delta": -0.10198220367890964
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_019",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": null,
+          "after": 0
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": null,
+          "after": 0.1
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": null,
+          "after": 31
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "hist_gradient_boosting"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6054941329202542,
+      "delta": -0.06250412456103904
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_020",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_neighbors",
+          "before": null,
+          "after": 5
+        },
+        {
+          "field": "hyperparameters.p",
+          "before": null,
+          "after": 2
+        },
+        {
+          "field": "hyperparameters.weights",
+          "before": null,
+          "after": "uniform"
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "knn"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5447734058357548,
+      "delta": -0.12322485164553842
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_9/action_021",
+      "context_id": "openml_1467_seed_42/prefix_9",
+      "kind": "switch_family_default",
+      "reference_id": "turn_09",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": 10,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.var_smoothing",
+          "before": null,
+          "after": 1e-09
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "gaussian_nb"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6524252093943929,
+      "delta": -0.01557304808690041
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_001",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": 20,
+          "after": 10.0
+        }
+      ],
+      "status": "success",
+      "cv": 0.6679982574812933,
+      "delta": -0.0014224139513826506
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_002",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": 20,
+          "after": 40
+        }
+      ],
+      "status": "success",
+      "cv": 0.640652250600062,
+      "delta": -0.028768420832613883
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_003",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": "scale"
+        }
+      ],
+      "status": "success",
+      "cv": 0.57751531502192,
+      "delta": -0.09190535641075592
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_004",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": "auto"
+        }
+      ],
+      "status": "success",
+      "cv": 0.57751531502192,
+      "delta": -0.09190535641075592
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_005",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": 0.001
+        }
+      ],
+      "status": "success",
+      "cv": 0.6203241527031598,
+      "delta": -0.04909651872951615
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_006",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": 0.1
+        }
+      ],
+      "status": "success",
+      "cv": 0.5280425958412057,
+      "delta": -0.1413780755914702
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_007",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": 1
+        }
+      ],
+      "status": "success",
+      "cv": 0.47826086956521746,
+      "delta": -0.19115980186745846
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_008",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        }
+      ],
+      "status": "success",
+      "cv": 0.5543167483848822,
+      "delta": -0.11510392304779371
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_009",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "standard",
+          "after": "none"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5264324778044491,
+      "delta": -0.1429881936282268
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_010",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "single_setting",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "preprocessing.numeric_scaling",
+          "before": "standard",
+          "after": "robust"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6423164549788427,
+      "delta": -0.027104216453833208
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_011",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": 20,
+          "after": 1.0
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "logistic_regression"
+        }
+      ],
+      "status": "success",
+      "cv": 0.636262215747851,
+      "delta": -0.033158455684824895
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_012",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": 20,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "decision_tree"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5907190578451996,
+      "delta": -0.0787016135874763
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_013",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": 20,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "decision_tree"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5679478645066196,
+      "delta": -0.10147280692605631
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_014",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": 20,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "random_forest"
+        }
+      ],
+      "status": "success",
+      "cv": 0.49388781957490313,
+      "delta": -0.1755328518577728
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_015",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": 20,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "random_forest"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5845476265918164,
+      "delta": -0.08487304484085956
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_016",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": 20,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "extra_trees"
+        }
+      ],
+      "status": "success",
+      "cv": 0.4778392621870883,
+      "delta": -0.19158140924558764
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_017",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": 20,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.max_features",
+          "before": null,
+          "after": "sqrt"
+        },
+        {
+          "field": "hyperparameters.min_samples_leaf",
+          "before": null,
+          "after": 1
+        },
+        {
+          "field": "hyperparameters.n_estimators",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "extra_trees"
+        }
+      ],
+      "status": "success",
+      "cv": 0.47805006587615284,
+      "delta": -0.19137060555652308
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_018",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": 20,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": null,
+          "after": 0
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": null,
+          "after": 0.1
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": null,
+          "after": 31
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "hist_gradient_boosting"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5660160538023836,
+      "delta": -0.1034046176302923
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_019",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "hyperparameters.C",
+          "before": 20,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.l2_regularization",
+          "before": null,
+          "after": 0
+        },
+        {
+          "field": "hyperparameters.learning_rate",
+          "before": null,
+          "after": 0.1
+        },
+        {
+          "field": "hyperparameters.max_iter",
+          "before": null,
+          "after": 100
+        },
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": null,
+          "after": 31
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "hist_gradient_boosting"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6054941329202542,
+      "delta": -0.0639265385124217
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_020",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": 20,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.n_neighbors",
+          "before": null,
+          "after": 5
+        },
+        {
+          "field": "hyperparameters.p",
+          "before": null,
+          "after": 2
+        },
+        {
+          "field": "hyperparameters.weights",
+          "before": null,
+          "after": "uniform"
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "knn"
+        }
+      ],
+      "status": "success",
+      "cv": 0.5447734058357548,
+      "delta": -0.12464726559692108
+    },
+    {
+      "id": "openml_1467_seed_42/prefix_19/action_021",
+      "context_id": "openml_1467_seed_42/prefix_19",
+      "kind": "switch_family_default",
+      "reference_id": "turn_18",
+      "changes": [
+        {
+          "field": "class_weight",
+          "before": "balanced",
+          "after": null
+        },
+        {
+          "field": "hyperparameters.C",
+          "before": 20,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.gamma",
+          "before": 0.01,
+          "after": null
+        },
+        {
+          "field": "hyperparameters.var_smoothing",
+          "before": null,
+          "after": 1e-09
+        },
+        {
+          "field": "model_id",
+          "before": "svc",
+          "after": "gaussian_nb"
+        }
+      ],
+      "status": "success",
+      "cv": 0.6524252093943929,
+      "delta": -0.01699546203828306
+    }
+  ],
+  "contexts_with_improvement": 4,
+  "total_actions": 134,
+  "successful_actions": 134,
+  "unique_three_fold_measurements": 321,
+  "reused_three_fold_measurements": 114,
+  "new_three_fold_measurements": 207,
+  "contract_sha256": "8075883013446b6d7cb23dd1be2ea0858fe5cc7f681aff884b063df35defff48",
+  "result_files_sha256": {
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_001/result.json": "2bda355d188aa4ba589a73e13c9fde977272817fbd7a2789365771711633e813",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_002/result.json": "6f7cbfcee445a1a8b7983b3c1b5be42b08e7fa639aafa2953347c3d9b198581d",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_003/result.json": "d2d0abb43f62cf8f1e2f03abebc294dfd6b5553acd7acd70126952faa3c589d3",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_004/result.json": "d8f2747b135524f878f28ca60cc8fc8fb607fd5803384ccb60c5f1123adce055",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_005/result.json": "af741a0c3845f7a6bd52cba5c30665cd0c53c7568e4d173414be8e16ee3ce37b",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_006/result.json": "562a440761f7a056aa18d80c888a506fc4c613b86834933e2b750ddc130c39fa",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_007/result.json": "d8e77c3b679ce847b66394e3e6e9fd95afe1a11ea297144ef6a9841421678727",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_008/result.json": "97bb3e5ec3e38e8759ea05ee6c46974bd6888ffad0d8155f80a1fea1823455c5",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_009/result.json": "94fceadfe656f0aff199e48bcdcf4ce8534c3a5ecd19932841afa1057afb736a",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_010/result.json": "c5f2558fd8e3c657b66bd0f98731c7e9e8a50d634f09f608f55987c17f0b7882",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_011/result.json": "26b9dd70b4bba14da9a29252969c577152ddd8c5818616c6027f74a8e25bc64a",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_012/result.json": "9a86adc6a8f855e0e343fd6b8883a3a0f54e75918f1de1cbcdb4eb771bd3dd92",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_013/result.json": "9c445b60f0b580a4be820819e4ed4ec05c7555a62e74606e780bcde150d216c0",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_014/result.json": "cd5cbf3aefd2eef834f0516092948249bf1bc2cad438044a30c8c0b886aacad3",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_015/result.json": "a15afccc71dc39a7304e5eacffa50348f4ca271dca577140e76e5f48a2d4f704",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_016/result.json": "77e8dce6c2ae480ee4c19c97752d28eb6c71537c25f5b143b7ae44aa49017243",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_017/result.json": "44869dad6e924a01db8a4aa6e273fb6f79762c68f7dc2a92054315debed14e6f",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_018/result.json": "01749023cfed97f48c841d75a8d03b2378e81bab8afb6e2403b0c4f04429eef4",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_019/result.json": "0bb618011b0c5cec7468b2069159203cecc107ffe4563b637dde887abf7a5b54",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_020/result.json": "0de06929f4895f6b25fbccc5b99fecff666320946b7690bed396390af0e4f9ef",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_021/result.json": "9919f7fe378af220616876b00e5b7671e01ff8aae1a14fea3361247330f784ec",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_022/result.json": "834394920f4044eb5e1d45fd5887956599a660307fbb0e2b3ff4e0dd47bd83f7",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_023/result.json": "5200535747b5375c8f4681d3e85818c0205d9a07500e1aaac604d87073ebb0f2",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_9/action_024/result.json": "cb23c8332508096dfd3cadefab5f42439f035bb0f8a0a6214e7ce8a72960bb72",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_001/result.json": "030eee56b2580229565682ddd8061ce3024989ea6fe24534420e72dec4fee9e5",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_002/result.json": "5f052311662ef030b3c9bf3413783351346728387361a6e268e28950e4ed2dfe",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_003/result.json": "5c3c18b6ae7d3a5201bc00a271e1a8f6ae14798f17d32ce5ab95b0eaaca596a8",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_004/result.json": "d4b8fa09c774db2547819e3bf8ac924e5e782e42bc8ceec9c8520f843522102c",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_005/result.json": "2f8278dc4b5e4aeade382dbef49c926b2e8cbe6efba1ce7940431dae57713032",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_006/result.json": "59fca1d32be192ff7b19076816c7aa721d792848a431e0e0a0ff277db9ed7eaa",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_007/result.json": "6bd12754315da0763fc89cdbe9f8504be505354ba5984ff42f4377c76f5e24db",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_008/result.json": "ffda08a1b6a8a861be27754125f3f57e0b6a5c23a15e87ed386aa88a5b72bc6e",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_009/result.json": "0230a26cb75072358ae0479c9ab71beb7aa9dd1ad1d5bcbdcd94222aff0a6731",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_010/result.json": "894280a9a323547c515b638d907d111dc17cb1bfe94eb193b1f69d4e9094aa20",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_011/result.json": "a3778b0e4877b395ee4d95058793081fe58682548f895e5dccaa83daa7ecf350",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_012/result.json": "2a53711b888212e987758515a4947a1af874f49050cb3202c645167c3ee6890c",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_013/result.json": "dd05ae92eb592acc9b5a431413a73a6d0bb147ed19db94a36e9a45f7a20608b5",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_014/result.json": "e5b1412b20215b633e8abc7bf7a7f1ad8ab81a35b02ac105e0094dd8cbb8611e",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_015/result.json": "b086e34038141e7d082c4a7b57bad81e63f770e7b78192d9cfb72f1edfbd53b8",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_016/result.json": "426067889ea505fc780a7884db0fb9a0b063cadd643cc1b0e32229f8906dcbce",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_017/result.json": "96ce9c68fa5e4dc019abfcec45ac2b550755365e3ac2fc0588f7cbb531cfa133",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_018/result.json": "e3b21d7b5785c761cc4a812321e91a17261c5a853dcaaacddab149e414a6f756",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_019/result.json": "d5c5d0c762e7dc74eda9d921f91992d112b649660d27bc688b6ccf4ac93a12c0",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_020/result.json": "5d5ad291b240916eff9dd45e80f6b684ccac4bebc3c91bc3d85c52ef48543701",
+    "artifacts/action_neighborhood_v1/tasks/openml_43_seed_42/prefix_19/action_021/result.json": "ea7718110be0834f093d13a4ac9a6874c546e8f424c41dd41e828a14fb94c29b",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_001/result.json": "1c2fbd428ad4d1feb333e3d7e8b20c9644f61aa630b02651cd533a4c25b13ca5",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_002/result.json": "d14bbddf78ccabe1151b2aed9e57830144bb6626130c8771d20fc7ff6d15a1fe",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_003/result.json": "335cd52f6bb5fdbbe9c8a4bcac19dc3b34639a7d4b0c80319fcfd203e9e24cf1",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_004/result.json": "eeec6e18a45fa4bdee43632903efd50ea4750ac40e86541089bc985fcd50199f",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_005/result.json": "4752346f565acba046e288cc3a9d17eeffbdc439ae75a94f7a02e1eee7a2cd49",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_006/result.json": "c7ae8a9b7a66de4401b26fc13217b342d2dedb8c6a8883e56c013d97c8b47ec1",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_007/result.json": "fc96895406f4fc823b84daa8b796a59a857c9b2614d6772f5621ad07c2bdaeb5",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_008/result.json": "4806c262de09492b84602b702dc3359e93fce749d9336eddcd8949a19c90ac04",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_009/result.json": "b5aa2c533c41e2dbace0d7d73e61c3a9937a1bad3f96ce267466b00d080a2659",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_010/result.json": "3d6ab53c8e8a8534069603f003a8d147facdddbdd50fcf27562add92ff772b9a",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_011/result.json": "9872faccbffb2411a89e8e212d1d0e3fd33b0623832db6b94b77338bfddd1e27",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_012/result.json": "9f41309132f22033275a5633180648a1ec028d129bfbb8110c0b7650f0db20cf",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_013/result.json": "1e3f42614801913ae0f35400829db476ab86cf414739753836becc90fea3c8bd",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_014/result.json": "843ceabe2714d7ae868531028ea7da66dc1bc8e9a362feef6dc03aaea0e4dbf6",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_015/result.json": "55601fd7f85cd2e2bbf1d196d8d600754dfa8d25fc21c49666200362e57a377c",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_016/result.json": "eefce16f744eb45a85566ee82066fc9d834cbed506a9db5528529d6523155fe9",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_017/result.json": "2174c461cea1eea6853e5719a1e5f4f77af75516ffa080ba87db16ba0b61a06c",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_018/result.json": "08af45681f0a2256dd28242df1aeb7a4ba4a8752106c360dc68e19a33356a2fc",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_019/result.json": "60bca65f2aa558e751ddb3ad282e9c123cc6403034d903fd8fbe9e7588b83cf6",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_020/result.json": "b5a605b13578c69cb5829c1a238845a3eddf089d0d72539aef65fb5c8757e774",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_021/result.json": "f84394a76691dcd8c151258d4e5a5226ab2bd65e5e1be1d7a3020da90b286a6e",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_022/result.json": "17c8aef8a2e854459f124f95c8ab9b03e48310d0d8895e0cae3d504682f024f2",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_023/result.json": "2732903bbbd460f0ac6e499bc75a9af2624f280ad83786c846b493068e10cd3c",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_9/action_024/result.json": "d8dc1be7a9e90c982f120761cd5626504e3c9eabe278d332f12c808ee87e3b92",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_001/result.json": "cc99ce29d02ce9c325b02b5d9cce7bb2c11fe4d8e9c48261811a816b4f29897d",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_002/result.json": "db902d12973b7fa3d71c7cc9d1111a99b266f3d2f8115ac9876caff6d0d4f612",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_003/result.json": "b72d3570b964e696231e17e11bba4c6e92add30113885057e06b6e55f8fe1c5e",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_004/result.json": "7833d085b767904f3f0b812472a5940b52ac2a84ace30d7b7106ef94f444416f",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_005/result.json": "38ed0b28efde8defce12f4bc2447225388d5a0ab82dac74937b1f1e4c2cbc587",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_006/result.json": "602dc7148e82d0c235a6d45d28cac487bf1f2e7e2dac4b1084c14f4e7568683f",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_007/result.json": "ba21ac30addd38190b136288aaf894580e9ea75af441a96e93e31812ef59b3e4",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_008/result.json": "aea4e534a8e374aceeea29b475eeddd696c640f46c8c9d11f0e99430882855ec",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_009/result.json": "e6a147e119db6f66670437a2e2fc6ad656eaa5e1fb185b73944987a8638471df",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_010/result.json": "2204255c3d57b4a8c9a6d9d46e5fd97be6edb8a9cc2c82b46b7ce9562ff0e51e",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_011/result.json": "229e808b0d00b2dfe952f933df9766340b6a80172f2ca1cd17692bb42caa3a32",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_012/result.json": "6f9ba0bd1a199e6924840758fdd0ff8a4101486ce0b8f188aa85a9d622f0ac76",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_013/result.json": "c9e58af144f4e574d6950f37224065dbb6d7a71d67aa4f2f3a4050f7a38f23ed",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_014/result.json": "8e58c075019b8feea0785fc787f1fe46243f864972d93ac387a196e2a1fb79e4",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_015/result.json": "2017fcdb2daf0682ab773ecd6bbd300def4722170abf78ac9390f5fca9c5a225",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_016/result.json": "264e40a2bef026bdf4f22484c6dfb266fd468ecca1d12cbf291403978696c07e",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_017/result.json": "7cf1d1d1f4175ea2a9194b16f92320be8e750f93253ffc3c564f63be9445ff34",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_018/result.json": "7a13d92c40c2cc238cb15501e4bf42ce9109d33191b352f3860a3e9ae96abcb3",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_019/result.json": "1a23f45b2a0107e41b8304f143b12603bdbf026def7df8b2912f709156f90686",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_020/result.json": "0bfd9281ec9114e5d6e279c902eae98b18f051db8ac9ed3cc32476e2250b9d89",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_021/result.json": "8732f23a7dd231bf5c5728965c1a0eeb68b68c3dc0d5d65a8c1e0fdeff141303",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_022/result.json": "cd0a0938cd5c58d3dc674767c842532d5946cad57242c98a1da18c13bcddfa55",
+    "artifacts/action_neighborhood_v1/tasks/openml_1068_seed_42/prefix_19/action_023/result.json": "03ee7a928704abbda6a39f3c7a8952ef70113a6d4e02aa3420aee221e85fcd03",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_001/result.json": "aff51ccc755fcb44901e84674283ecf61566419b79f7152fea3ecaaece7605ac",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_002/result.json": "25dee065357dabe9c4c9532c33c44e20cf4377f89bc47928f4d243dae9d8b8d6",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_003/result.json": "91c3eea57e9ca33f433b3b2c68818045dd0323e7dc1b3bc35541cf97e89a3575",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_004/result.json": "541ce1ae293697f7a5b304f69b07218bbae94e93356bfe76c836e8e556ceb55e",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_005/result.json": "fcc24788dfb81bcb2a3b9e61f918e288b8a42d1d99eb377dd5b0377166decf93",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_006/result.json": "435edd6ec18e5cd620199595b3225f1309c4cabf8c077266bc0855cdf9fad7f1",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_007/result.json": "6bac3e1baa9ec26d453a024e994523fa1cb7ce5181c860e10838d2de4c408997",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_008/result.json": "812badc7e922f9c73bc1d2d5809cc6abae5959a1217108be893fec50571ecc96",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_009/result.json": "321c27652a616a240dc4c13651248e3dd7941ae5489232190eb8ba2bf83dfd84",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_010/result.json": "6559a82b0927f8f8c0033f337596d39cc12cdd5321c7ee1da7ec35f0a1646570",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_011/result.json": "b92392671f16288b3d212a305d507dea16344ae651bf5b3488341e1ab5cb790d",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_012/result.json": "e947ddbb10968c207dfc4454f47a17249294281635c132debd9ee558a43fdc60",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_013/result.json": "50e888dfac4b1d01a2003ba433b0ca94c5593fb29490c92b936fcb495b3426ba",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_014/result.json": "775596b49652b862aaa44ba189e2ef24d8365fc34057e676a80aef54efc9dae6",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_015/result.json": "ca0aeb4a10d4d80d81dce76535b4a004cfac19ada91cfa42edecfd2acadcf175",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_016/result.json": "f0cfd3ad47cdbda79ff2616c1f76eec0e4f128b4fa5a15430198a41ab00ccbbc",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_017/result.json": "29d05c2245c1a060b727d3ec24b6d51005dea492fe3a156688a9e25c3c2984da",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_018/result.json": "06aa1d0fcc889c2f9773ee09bb641edaf0d234872fa9a128a0da4bb4fbaf5f87",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_019/result.json": "4ef99592732de151520f8d8edab027e3bb58fd3629b01534c82e4e51770b5736",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_020/result.json": "05c3bb8d1945634e22be7ef061843a83bd2ee83acde513dc5a56dd9442461235",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_9/action_021/result.json": "91251f0efa2911187804cf59315445b1290d9b8ad4dcc663f2b49d9a08da4b60",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_001/result.json": "8ba876c2302ddd28f140ccc2e06a3f683ae45a0012ab50c3900edc8803f08a4b",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_002/result.json": "d407f89bc2490ad00f183bdec6debd8457c809d594da27ac107610dbdc0bbd29",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_003/result.json": "ed4588c53d3712828d0cb75e0fa0b056f410da2ba1abe92cc499d0045b7ad739",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_004/result.json": "d5c544fa665366469f279631e40c4007f04b13c167a7f2fc7cce99a948e9b8e0",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_005/result.json": "f9c3eefc5a345c95cc2f914af56959f1a92701e301e583a569ca5ad639c3eeb7",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_006/result.json": "4a8b0a5115ff25c372721980401eaf0ab41d58a566d6a1f0ad5ec3ce46cf56c5",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_007/result.json": "508872133e70eef705ba4635711db152f55f0a67d1176b6fe46cce5ca04a2610",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_008/result.json": "89e762a5c5f74c432fd08def0e26fafc057cb988b46f35947beda98780469bd7",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_009/result.json": "0010d9d0895118d97c69c68b1ad88a023fd776425aace6bbacd6b579a0ea1b8a",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_010/result.json": "38bc0d71270b23aefa0e14d5e365d969ee45786713cb44c5ddc95bd1f1ef803d",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_011/result.json": "0adfc708d91aa268361f7f92fc0b4d785f942df5ca4383cd58fd85b8ecb7e47d",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_012/result.json": "f845cec5867243c98393d553cf7de1e699af3a99727400867d646f1d0dd5cf14",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_013/result.json": "ebc70a61182546ba8483ff63e96daa122e1ac9bfb697e613e0536482d4e75994",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_014/result.json": "e5daff4311e4d3ccc0850a38652c1a602d7c7df7123b97cfaaa05cf499850877",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_015/result.json": "96b2d7ffe84a5f590fc5516539ec3593a4568dde132a42fe653653006ed6bd44",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_016/result.json": "f10d776b1dbcebe5c4ba49fe931110314c5f6c28727379a634c8fb74f8631501",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_017/result.json": "94112eebdf9f74c001035b2b13bfa8b740a9d46f171302f4fe772eb9388fa2b5",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_018/result.json": "52ed08b61e64d9749136587efdfa413b55546bf636bb254b98c52a56ad9b8174",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_019/result.json": "fdaab7b1a9b8464944a03d926263e754be225b26e2cd6082b887a5df5dd53b56",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_020/result.json": "b092b387ccd6a84b48c398d9b770734ff058b34f57f142dfc6ce0947e00014bb",
+    "artifacts/action_neighborhood_v1/tasks/openml_1467_seed_42/prefix_19/action_021/result.json": "89663d95916684402b1e7b9007f66172db24a967a09e0ea1707be09d3e0804d0"
+  },
+  "api_calls": 0
+}

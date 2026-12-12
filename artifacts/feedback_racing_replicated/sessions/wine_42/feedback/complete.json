@@ -1,0 +1,204 @@
+{
+  "winner": {
+    "action": {
+      "id": "extra_trees_1",
+      "family": "extra_trees",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "wine",
+        "seed": 42,
+        "experiment_id": "extra_trees_1"
+      }
+    },
+    "cv": 0.7543837828207175,
+    "scores": [
+      0.7561861615006067,
+      0.7563709527607574,
+      0.7505942342007884
+    ],
+    "confirmation_receipt": {
+      "path": "artifacts/feedback_racing_replicated/cache/wine_42/extra_trees_1/991.json",
+      "sha256": "f9f60fa3fb8dc14ae8317cc249433a7d84ff14853693021f852a3dded191a358",
+      "score": 0.7505942342007884
+    }
+  },
+  "finalists": [
+    {
+      "action": {
+        "id": "initial_lr",
+        "family": "logistic_regression",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 1.0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "wine",
+          "seed": 42,
+          "experiment_id": "initial_lr"
+        }
+      },
+      "cv": 0.7465617238893435,
+      "scores": [
+        0.7506553777312774,
+        0.7456479613339928,
+        0.7433818326027604
+      ],
+      "confirmation_receipt": {
+        "path": "artifacts/feedback_racing_replicated/cache/wine_42/initial_lr/991.json",
+        "sha256": "0071dad53492b0d2073f0d7366fb4cb9215bd82f0d1a63d5e4ddc05a8d5e5453",
+        "score": 0.7433818326027604
+      }
+    },
+    {
+      "action": {
+        "id": "random_forest_0",
+        "family": "random_forest",
+        "config": {
+          "model_id": "random_forest",
+          "hyperparameters": {
+            "n_estimators": 100,
+            "max_depth": null,
+            "min_samples_leaf": 1,
+            "max_features": "sqrt"
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "wine",
+          "seed": 42,
+          "experiment_id": "random_forest_0"
+        }
+      },
+      "cv": 0.7483968350355105,
+      "scores": [
+        0.7513199002970247,
+        0.7409952345841924,
+        0.7528753702253144
+      ],
+      "confirmation_receipt": {
+        "path": "artifacts/feedback_racing_replicated/cache/wine_42/random_forest_0/991.json",
+        "sha256": "aa5ba4d86307e2f75715d95597bb9187bc9138f5d22e8cb2a95c808769b39709",
+        "score": 0.7528753702253144
+      }
+    },
+    {
+      "action": {
+        "id": "extra_trees_1",
+        "family": "extra_trees",
+        "config": {
+          "model_id": "extra_trees",
+          "hyperparameters": {
+            "n_estimators": 100,
+            "max_depth": null,
+            "min_samples_leaf": 5,
+            "max_features": "sqrt"
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "wine",
+          "seed": 42,
+          "experiment_id": "extra_trees_1"
+        }
+      },
+      "cv": 0.7543837828207175,
+      "scores": [
+        0.7561861615006067,
+        0.7563709527607574,
+        0.7505942342007884
+      ],
+      "confirmation_receipt": {
+        "path": "artifacts/feedback_racing_replicated/cache/wine_42/extra_trees_1/991.json",
+        "sha256": "f9f60fa3fb8dc14ae8317cc249433a7d84ff14853693021f852a3dded191a358",
+        "score": 0.7505942342007884
+      }
+    },
+    {
+      "action": {
+        "id": "logistic_regression_1",
+        "family": "logistic_regression",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 0.05
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "wine",
+          "seed": 42,
+          "experiment_id": "logistic_regression_1"
+        }
+      },
+      "cv": 0.749944803910118,
+      "scores": [
+        0.7521562184827473,
+        0.7518472364009693,
+        0.7458309568466372
+      ],
+      "confirmation_receipt": {
+        "path": "artifacts/feedback_racing_replicated/cache/wine_42/logistic_regression_1/991.json",
+        "sha256": "73de3a2f090fcf765faabba1a66db51e96fe21890058cb7f6cca35aec6629728",
+        "score": 0.7458309568466372
+      }
+    },
+    {
+      "action": {
+        "id": "extra_trees_0",
+        "family": "extra_trees",
+        "config": {
+          "model_id": "extra_trees",
+          "hyperparameters": {
+            "n_estimators": 100,
+            "max_depth": null,
+            "min_samples_leaf": 1,
+            "max_features": "sqrt"
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "wine",
+          "seed": 42,
+          "experiment_id": "extra_trees_0"
+        }
+      },
+      "cv": 0.7493001384184735,
+      "scores": [
+        0.7512231316696361,
+        0.758068325674754,
+        0.7386089579110307
+      ],
+      "confirmation_receipt": {
+        "path": "artifacts/feedback_racing_replicated/cache/wine_42/extra_trees_0/991.json",
+        "sha256": "64942352e88839a8ccad00dbcf7f68f4c003b0cf9eba62870c7d8806c77c882a",
+        "score": 0.7386089579110307
+      }
+    }
+  ],
+  "plan_sha256": "be302ae2eaa3fe75fd54767346b77b5fd6821e5739a815c314c2f85520f27eb1",
+  "ledger_sha256": "a1146107e22d9e833b2799ece1a0ea63ec763b02ad4c23b726866d89d6713c10"
+}

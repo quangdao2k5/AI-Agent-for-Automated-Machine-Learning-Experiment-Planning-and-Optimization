@@ -1,0 +1,893 @@
+{
+  "selection_sha": "158abfaa76cd84b2a8a0132c5d883208e965409e4eec6d78d1dad212eb7e6ebd",
+  "summary": {
+    "studio": {
+      "test": 0.8410591904993068,
+      "top_five": 0.8315452860043863,
+      "single": 0.8410591904993068
+    },
+    "feedback": {
+      "test": 0.8299154973090779,
+      "top_five": 0.8312393687540258,
+      "single": 0.8383212316510482
+    },
+    "blind": {
+      "test": 0.8365389592353369,
+      "top_five": 0.8274060052822255,
+      "single": 0.8365169021996987
+    }
+  },
+  "comparisons": {
+    "blind": {
+      "delta": -0.006623461926259029,
+      "by_dataset": {
+        "votes": -0.004945472188869833,
+        "glass": -0.02696418768911324,
+        "spectf": -0.014653554496172413,
+        "vehicle": 0.02020763686458349,
+        "yeast": 0.0014335552768286093,
+        "tictactoe": -0.01481874932481079
+      },
+      "positive": 2,
+      "wins": 6,
+      "ties": 3,
+      "losses": 9,
+      "passed": false
+    },
+    "studio": {
+      "delta": -0.01114369319022888,
+      "by_dataset": {
+        "votes": -0.0073250556115877314,
+        "glass": -0.012415480487666497,
+        "spectf": -0.009874303077856342,
+        "vehicle": -0.024805377882189283,
+        "yeast": -0.005854911073777558,
+        "tictactoe": -0.006587031008295867
+      },
+      "positive": 0,
+      "wins": 2,
+      "ties": 4,
+      "losses": 12,
+      "passed": false
+    }
+  },
+  "passed": false,
+  "first_pass_complete": false,
+  "supplemental_passed": false,
+  "rows": [
+    {
+      "case": "votes_42",
+      "dataset": "votes",
+      "arms": {
+        "studio": {
+          "test": 0.9637518124093796,
+          "top_five": 0.9489153958427701,
+          "single": 0.9637518124093796,
+          "members": [
+            "random_forest_0"
+          ],
+          "cutoff": 0.5,
+          "usage": 0.00190485,
+          "charged": 0.00363685
+        },
+        "feedback": {
+          "test": 0.9489153958427701,
+          "top_five": 0.9489153958427701,
+          "single": 0.9637518124093796,
+          "members": [
+            "initial_lr",
+            "random_forest_0",
+            "extra_trees_2",
+            "hist_gradient_boosting_4",
+            "svc_0"
+          ],
+          "cutoff": 0.4,
+          "usage": 0.0040884,
+          "charged": 0.0040884
+        },
+        "blind": {
+          "test": 0.9637518124093796,
+          "top_five": 0.9489153958427701,
+          "single": 0.9637518124093796,
+          "members": [
+            "random_forest_0",
+            "extra_trees_2",
+            "hist_gradient_boosting_4",
+            "svc_0",
+            "knn_0"
+          ],
+          "cutoff": 0.45,
+          "usage": 0.0025735000000000003,
+          "charged": 0.0025735000000000003
+        }
+      }
+    },
+    {
+      "case": "votes_137",
+      "dataset": "votes",
+      "arms": {
+        "studio": {
+          "test": 0.9783850931677018,
+          "top_five": 0.9783850931677018,
+          "single": 0.9783850931677018,
+          "members": [
+            "extra_trees_2"
+          ],
+          "cutoff": 0.5,
+          "usage": 0.00188885,
+          "charged": 0.00188885
+        },
+        "feedback": {
+          "test": 0.9783850931677018,
+          "top_five": 0.9783850931677018,
+          "single": 0.9571344107213244,
+          "members": [
+            "initial_lr",
+            "random_forest_3",
+            "extra_trees_0",
+            "hist_gradient_boosting_1",
+            "svc_0"
+          ],
+          "cutoff": 0.45,
+          "usage": 0.00342255,
+          "charged": 0.00342255
+        },
+        "blind": {
+          "test": 0.9783850931677018,
+          "top_five": 0.9783850931677018,
+          "single": 0.9783850931677018,
+          "members": [
+            "random_forest_3",
+            "extra_trees_2",
+            "hist_gradient_boosting_1",
+            "svc_0",
+            "knn_0"
+          ],
+          "cutoff": 0.45,
+          "usage": 0.0025844,
+          "charged": 0.0025844
+        }
+      }
+    },
+    {
+      "case": "votes_2026",
+      "dataset": "votes",
+      "arms": {
+        "studio": {
+          "test": 0.9485528916822952,
+          "top_five": 0.9489153958427701,
+          "single": 0.9485528916822952,
+          "members": [
+            "svc_0"
+          ],
+          "cutoff": 0.45,
+          "usage": 0.0020692,
+          "charged": 0.0020692
+        },
+        "feedback": {
+          "test": 0.9414141414141415,
+          "top_five": 0.9414141414141415,
+          "single": 0.9485528916822952,
+          "members": [
+            "initial_lr",
+            "random_forest_0",
+            "extra_trees_1",
+            "hist_gradient_boosting_1",
+            "svc_0"
+          ],
+          "cutoff": 0.45,
+          "usage": 0.0034916,
+          "charged": 0.0034916
+        },
+        "blind": {
+          "test": 0.9414141414141415,
+          "top_five": 0.9414141414141415,
+          "single": 0.9485528916822952,
+          "members": [
+            "initial_lr",
+            "random_forest_0",
+            "extra_trees_1",
+            "hist_gradient_boosting_1",
+            "svc_0"
+          ],
+          "cutoff": 0.45,
+          "usage": 0.002535,
+          "charged": 0.002535
+        }
+      }
+    },
+    {
+      "case": "glass_42",
+      "dataset": "glass",
+      "arms": {
+        "studio": {
+          "test": 0.9614973262032085,
+          "top_five": 0.9614973262032085,
+          "single": 0.9614973262032085,
+          "members": [
+            "extra_trees_2"
+          ],
+          "cutoff": 0.45,
+          "usage": 0.00183455,
+          "charged": 0.00183455
+        },
+        "feedback": {
+          "test": 0.9811271297509829,
+          "top_five": 0.9811271297509829,
+          "single": 0.9614973262032085,
+          "members": [
+            "logistic_regression_1",
+            "random_forest_0",
+            "extra_trees_2",
+            "hist_gradient_boosting_0",
+            "svc_0"
+          ],
+          "cutoff": 0.32,
+          "usage": 0.00364245,
+          "charged": 0.00364245
+        },
+        "blind": {
+          "test": 0.9811271297509829,
+          "top_five": 0.9811271297509829,
+          "single": 0.9614973262032085,
+          "members": [
+            "logistic_regression_1",
+            "random_forest_0",
+            "extra_trees_2",
+            "hist_gradient_boosting_0",
+            "svc_0"
+          ],
+          "cutoff": 0.32,
+          "usage": 0.00230485,
+          "charged": 0.00230485
+        }
+      }
+    },
+    {
+      "case": "glass_137",
+      "dataset": "glass",
+      "arms": {
+        "studio": {
+          "test": 0.8922064777327935,
+          "top_five": 0.8453159041394336,
+          "single": 0.8922064777327935,
+          "members": [
+            "extra_trees_0"
+          ],
+          "cutoff": 0.32,
+          "usage": 0.0018848500000000002,
+          "charged": 0.0018848500000000002
+        },
+        "feedback": {
+          "test": 0.8309523809523809,
+          "top_five": 0.8309523809523809,
+          "single": 0.8922064777327935,
+          "members": [
+            "decision_tree_0",
+            "random_forest_3",
+            "extra_trees_0",
+            "hist_gradient_boosting_0",
+            "svc_0"
+          ],
+          "cutoff": 0.7,
+          "usage": 0.0050647900000000004,
+          "charged": 0.005387350000000001
+        },
+        "blind": {
+          "test": 0.872072072072072,
+          "top_five": 0.8223519599666389,
+          "single": 0.8922064777327935,
+          "members": [
+            "logistic_regression_1",
+            "random_forest_3",
+            "extra_trees_0",
+            "hist_gradient_boosting_3",
+            "svc_0"
+          ],
+          "cutoff": 0.36,
+          "usage": 0.00286755,
+          "charged": 0.00286755
+        }
+      }
+    },
+    {
+      "case": "glass_2026",
+      "dataset": "glass",
+      "arms": {
+        "studio": {
+          "test": 0.8839869281045751,
+          "top_five": 0.8883647798742138,
+          "single": 0.8839869281045751,
+          "members": [
+            "extra_trees_2"
+          ],
+          "cutoff": 0.5,
+          "usage": 0.0019340499999999999,
+          "charged": 0.0019340499999999999
+        },
+        "feedback": {
+          "test": 0.8883647798742138,
+          "top_five": 0.8883647798742138,
+          "single": 0.8839869281045751,
+          "members": [
+            "logistic_regression_3",
+            "random_forest_0",
+            "extra_trees_2",
+            "svc_1",
+            "knn_0"
+          ],
+          "cutoff": 0.36,
+          "usage": 0.0037104500000000006,
+          "charged": 0.0037104500000000006
+        },
+        "blind": {
+          "test": 0.9281376518218624,
+          "top_five": 0.9052069425901201,
+          "single": 0.8839869281045751,
+          "members": [
+            "logistic_regression_3",
+            "random_forest_0",
+            "extra_trees_0",
+            "hist_gradient_boosting_1",
+            "svc_1"
+          ],
+          "cutoff": 0.24,
+          "usage": 0.0025917500000000003,
+          "charged": 0.0025917500000000003
+        }
+      }
+    },
+    {
+      "case": "spectf_42",
+      "dataset": "spectf",
+      "arms": {
+        "studio": {
+          "test": 0.6000816993464052,
+          "top_five": 0.6000816993464052,
+          "single": 0.6000816993464052,
+          "members": [
+            "svc_3"
+          ],
+          "cutoff": 0.5,
+          "usage": 0.00189035,
+          "charged": 0.00189035
+        },
+        "feedback": {
+          "test": 0.5809075342465753,
+          "top_five": 0.5809075342465753,
+          "single": 0.6000816993464052,
+          "members": [
+            "initial_lr",
+            "random_forest_2",
+            "extra_trees_3",
+            "hist_gradient_boosting_1",
+            "svc_3"
+          ],
+          "cutoff": 0.5,
+          "usage": 0.0033382499999999996,
+          "charged": 0.0033382499999999996
+        },
+        "blind": {
+          "test": 0.6265734265734266,
+          "top_five": 0.6466039707419018,
+          "single": 0.6000816993464052,
+          "members": [
+            "logistic_regression_4",
+            "decision_tree_2",
+            "random_forest_2",
+            "extra_trees_3",
+            "svc_3"
+          ],
+          "cutoff": 0.55,
+          "usage": 0.0027367500000000005,
+          "charged": 0.0027367500000000005
+        }
+      }
+    },
+    {
+      "case": "spectf_137",
+      "dataset": "spectf",
+      "arms": {
+        "studio": {
+          "test": 0.7562597809076683,
+          "top_five": 0.7562597809076683,
+          "single": 0.7562597809076683,
+          "members": [
+            "extra_trees_2"
+          ],
+          "cutoff": 0.55,
+          "usage": 0.0018423,
+          "charged": 0.0018423
+        },
+        "feedback": {
+          "test": 0.7562597809076683,
+          "top_five": 0.7562597809076683,
+          "single": 0.7562597809076683,
+          "members": [
+            "logistic_regression_1",
+            "random_forest_2",
+            "extra_trees_2",
+            "hist_gradient_boosting_4",
+            "gaussian_nb_0"
+          ],
+          "cutoff": 0.5,
+          "usage": 0.0036105000000000004,
+          "charged": 0.0036105000000000004
+        },
+        "blind": {
+          "test": 0.7441058079355951,
+          "top_five": 0.7323308270676692,
+          "single": 0.7210031347962382,
+          "members": [
+            "logistic_regression_4",
+            "random_forest_2",
+            "extra_trees_0",
+            "hist_gradient_boosting_4",
+            "svc_0"
+          ],
+          "cutoff": 0.6,
+          "usage": 0.0026192,
+          "charged": 0.0026192
+        }
+      }
+    },
+    {
+      "case": "spectf_2026",
+      "dataset": "spectf",
+      "arms": {
+        "studio": {
+          "test": 0.7394613583138174,
+          "top_five": 0.7394613583138174,
+          "single": 0.7394613583138174,
+          "members": [
+            "extra_trees_4"
+          ],
+          "cutoff": 0.45,
+          "usage": 0.00182135,
+          "charged": 0.00182135
+        },
+        "feedback": {
+          "test": 0.7290126141800783,
+          "top_five": 0.7394613583138174,
+          "single": 0.7394613583138174,
+          "members": [
+            "initial_lr",
+            "random_forest_4",
+            "extra_trees_4",
+            "knn_0",
+            "gaussian_nb_0"
+          ],
+          "cutoff": 0.5,
+          "usage": 0.00385585,
+          "charged": 0.00385585
+        },
+        "blind": {
+          "test": 0.7394613583138174,
+          "top_five": 0.688244360375508,
+          "single": 0.7394613583138174,
+          "members": [
+            "extra_trees_4"
+          ],
+          "cutoff": 0.45,
+          "usage": 0.0024068,
+          "charged": 0.0024068
+        }
+      }
+    },
+    {
+      "case": "vehicle_42",
+      "dataset": "vehicle",
+      "arms": {
+        "studio": {
+          "test": 0.7820332833819701,
+          "top_five": 0.7796875,
+          "single": 0.7820332833819701,
+          "members": [
+            "svc_3"
+          ],
+          "cutoff": 0.55,
+          "usage": 0.00197135,
+          "charged": 0.00197135
+        },
+        "feedback": {
+          "test": 0.7796875,
+          "top_five": 0.7796875,
+          "single": 0.7820332833819701,
+          "members": [
+            "logistic_regression_3",
+            "random_forest_2",
+            "extra_trees_2",
+            "hist_gradient_boosting_0",
+            "svc_3"
+          ],
+          "cutoff": 0.36,
+          "usage": 0.0034604,
+          "charged": 0.0034604
+        },
+        "blind": {
+          "test": 0.7653396399947444,
+          "top_five": 0.7653396399947444,
+          "single": 0.7658405723045478,
+          "members": [
+            "logistic_regression_3",
+            "random_forest_2",
+            "extra_trees_2",
+            "hist_gradient_boosting_2",
+            "svc_1"
+          ],
+          "cutoff": 0.36,
+          "usage": 0.00287435,
+          "charged": 0.00287435
+        }
+      }
+    },
+    {
+      "case": "vehicle_137",
+      "dataset": "vehicle",
+      "arms": {
+        "studio": {
+          "test": 0.8159705742762221,
+          "top_five": 0.7439002240116244,
+          "single": 0.8159705742762221,
+          "members": [
+            "svc_3"
+          ],
+          "cutoff": 0.55,
+          "usage": 0.0022521,
+          "charged": 0.0022521
+        },
+        "feedback": {
+          "test": 0.7439002240116244,
+          "top_five": 0.7439002240116244,
+          "single": 0.8159705742762221,
+          "members": [
+            "logistic_regression_3",
+            "random_forest_2",
+            "extra_trees_3",
+            "hist_gradient_boosting_0",
+            "svc_3"
+          ],
+          "cutoff": 0.45,
+          "usage": 0.0035047,
+          "charged": 0.0035047
+        },
+        "blind": {
+          "test": 0.7365934065934066,
+          "top_five": 0.7365934065934066,
+          "single": 0.8159705742762221,
+          "members": [
+            "logistic_regression_3",
+            "random_forest_2",
+            "extra_trees_0",
+            "svc_3",
+            "knn_3"
+          ],
+          "cutoff": 0.36,
+          "usage": 0.00234715,
+          "charged": 0.00234715
+        }
+      }
+    },
+    {
+      "case": "vehicle_2026",
+      "dataset": "vehicle",
+      "arms": {
+        "studio": {
+          "test": 0.7941765665036105,
+          "top_five": 0.7941765665036105,
+          "single": 0.7941765665036105,
+          "members": [
+            "svc_1"
+          ],
+          "cutoff": 0.4,
+          "usage": 0.00205075,
+          "charged": 0.00205075
+        },
+        "feedback": {
+          "test": 0.7941765665036105,
+          "top_five": 0.7941765665036105,
+          "single": 0.7941765665036105,
+          "members": [
+            "svc_1"
+          ],
+          "cutoff": 0.4,
+          "usage": 0.0038834,
+          "charged": 0.0038834
+        },
+        "blind": {
+          "test": 0.7552083333333334,
+          "top_five": 0.7552083333333334,
+          "single": 0.7638647342995168,
+          "members": [
+            "logistic_regression_3",
+            "random_forest_2",
+            "extra_trees_3",
+            "hist_gradient_boosting_4",
+            "svc_0"
+          ],
+          "cutoff": 0.24,
+          "usage": 0.0027303500000000003,
+          "charged": 0.0027303500000000003
+        }
+      }
+    },
+    {
+      "case": "yeast_42",
+      "dataset": "yeast",
+      "arms": {
+        "studio": {
+          "test": 0.7051656920077973,
+          "top_five": 0.7041456016177958,
+          "single": 0.7051656920077973,
+          "members": [
+            "extra_trees_2"
+          ],
+          "cutoff": 0.55,
+          "usage": 0.00205425,
+          "charged": 0.00205425
+        },
+        "feedback": {
+          "test": 0.7041456016177958,
+          "top_five": 0.7041456016177958,
+          "single": 0.7051656920077973,
+          "members": [
+            "logistic_regression_3",
+            "random_forest_0",
+            "extra_trees_2",
+            "hist_gradient_boosting_0",
+            "svc_0"
+          ],
+          "cutoff": 0.4,
+          "usage": 0.0035010500000000003,
+          "charged": 0.0035010500000000003
+        },
+        "blind": {
+          "test": 0.7198590623630787,
+          "top_five": 0.6924276856361969,
+          "single": 0.7051656920077973,
+          "members": [
+            "random_forest_0",
+            "extra_trees_2",
+            "hist_gradient_boosting_3",
+            "svc_0",
+            "knn_0"
+          ],
+          "cutoff": 0.45,
+          "usage": 0.00236875,
+          "charged": 0.00236875
+        }
+      }
+    },
+    {
+      "case": "yeast_137",
+      "dataset": "yeast",
+      "arms": {
+        "studio": {
+          "test": 0.7001874275685447,
+          "top_five": 0.6866096866096867,
+          "single": 0.7001874275685447,
+          "members": [
+            "random_forest_1"
+          ],
+          "cutoff": 0.4,
+          "usage": 0.0020203,
+          "charged": 0.0020203
+        },
+        "feedback": {
+          "test": 0.6891313733956117,
+          "top_five": 0.702512315270936,
+          "single": 0.6721548507462687,
+          "members": [
+            "logistic_regression_1",
+            "random_forest_0",
+            "extra_trees_2",
+            "hist_gradient_boosting_1",
+            "svc_0"
+          ],
+          "cutoff": 0.45,
+          "usage": 0.0034231500000000002,
+          "charged": 0.0034231500000000002
+        },
+        "blind": {
+          "test": 0.681712962962963,
+          "top_five": 0.681712962962963,
+          "single": 0.7001874275685447,
+          "members": [
+            "logistic_regression_1",
+            "random_forest_1",
+            "extra_trees_2",
+            "hist_gradient_boosting_1",
+            "svc_0"
+          ],
+          "cutoff": 0.45,
+          "usage": 0.0029838000000000004,
+          "charged": 0.0029838000000000004
+        }
+      }
+    },
+    {
+      "case": "yeast_2026",
+      "dataset": "yeast",
+      "arms": {
+        "studio": {
+          "test": 0.6734993413465702,
+          "top_five": 0.668010752688172,
+          "single": 0.6734993413465702,
+          "members": [
+            "random_forest_0"
+          ],
+          "cutoff": 0.4,
+          "usage": 0.00197225,
+          "charged": 0.00197225
+        },
+        "feedback": {
+          "test": 0.668010752688172,
+          "top_five": 0.668010752688172,
+          "single": 0.6734993413465702,
+          "members": [
+            "logistic_regression_3",
+            "random_forest_0",
+            "extra_trees_2",
+            "svc_1",
+            "knn_0"
+          ],
+          "cutoff": 0.4,
+          "usage": 0.0038106000000000004,
+          "charged": 0.0038106000000000004
+        },
+        "blind": {
+          "test": 0.655415036545052,
+          "top_five": 0.6933581626319056,
+          "single": 0.6734993413465702,
+          "members": [
+            "logistic_regression_3",
+            "decision_tree_0",
+            "random_forest_0",
+            "extra_trees_2",
+            "hist_gradient_boosting_2"
+          ],
+          "cutoff": 0.36,
+          "usage": 0.00261705,
+          "charged": 0.00261705
+        }
+      }
+    },
+    {
+      "case": "tictactoe_42",
+      "dataset": "tictactoe",
+      "arms": {
+        "studio": {
+          "test": 0.9861697544161999,
+          "top_five": 0.9861697544161999,
+          "single": 0.9861697544161999,
+          "members": [
+            "logistic_regression_3"
+          ],
+          "cutoff": 0.32,
+          "usage": 0.00214225,
+          "charged": 0.00214225
+        },
+        "feedback": {
+          "test": 0.9861697544161999,
+          "top_five": 0.9861697544161999,
+          "single": 0.9861697544161999,
+          "members": [
+            "logistic_regression_3"
+          ],
+          "cutoff": 0.4,
+          "usage": 0.00358125,
+          "charged": 0.00358125
+        },
+        "blind": {
+          "test": 1.0,
+          "top_five": 0.9861697544161999,
+          "single": 0.9861697544161999,
+          "members": [
+            "logistic_regression_3",
+            "random_forest_3",
+            "extra_trees_3",
+            "hist_gradient_boosting_3",
+            "svc_0"
+          ],
+          "cutoff": 0.55,
+          "usage": 0.0023253,
+          "charged": 0.0023253
+        }
+      }
+    },
+    {
+      "case": "tictactoe_137",
+      "dataset": "tictactoe",
+      "arms": {
+        "studio": {
+          "test": 1.0,
+          "top_five": 0.9895362271001815,
+          "single": 1.0,
+          "members": [
+            "logistic_regression_3"
+          ],
+          "cutoff": 0.2,
+          "usage": 0.00223985,
+          "charged": 0.00223985
+        },
+        "feedback": {
+          "test": 0.9895362271001815,
+          "top_five": 0.9895362271001815,
+          "single": 1.0,
+          "members": [
+            "logistic_regression_3",
+            "decision_tree_0",
+            "random_forest_3",
+            "extra_trees_2",
+            "hist_gradient_boosting_2"
+          ],
+          "cutoff": 0.5,
+          "usage": 0.00418005,
+          "charged": 0.00418005
+        },
+        "blind": {
+          "test": 0.9964968117671762,
+          "top_five": 0.9895362271001815,
+          "single": 1.0,
+          "members": [
+            "logistic_regression_3",
+            "random_forest_3",
+            "extra_trees_2",
+            "hist_gradient_boosting_2",
+            "svc_0"
+          ],
+          "cutoff": 0.55,
+          "usage": 0.0028971500000000002,
+          "charged": 0.0028971500000000002
+        }
+      }
+    },
+    {
+      "case": "tictactoe_2026",
+      "dataset": "tictactoe",
+      "arms": {
+        "studio": {
+          "test": 0.9576794216187621,
+          "top_five": 0.948382101493693,
+          "single": 0.9576794216187621,
+          "members": [
+            "initial_lr"
+          ],
+          "cutoff": 0.55,
+          "usage": 0.002249,
+          "charged": 0.002249
+        },
+        "feedback": {
+          "test": 0.948382101493693,
+          "top_five": 0.948382101493693,
+          "single": 0.9576794216187621,
+          "members": [
+            "initial_lr",
+            "decision_tree_0",
+            "random_forest_3",
+            "extra_trees_0",
+            "hist_gradient_boosting_3"
+          ],
+          "cutoff": 0.5,
+          "usage": 0.0035554500000000004,
+          "charged": 0.0035554500000000004
+        },
+        "blind": {
+          "test": 0.9720475192173306,
+          "top_five": 0.948382101493693,
+          "single": 0.9576794216187621,
+          "members": [
+            "initial_lr",
+            "random_forest_3",
+            "extra_trees_0",
+            "hist_gradient_boosting_3",
+            "svc_0"
+          ],
+          "cutoff": 0.5,
+          "usage": 0.002419,
+          "charged": 0.002419
+        }
+      }
+    }
+  ]
+}

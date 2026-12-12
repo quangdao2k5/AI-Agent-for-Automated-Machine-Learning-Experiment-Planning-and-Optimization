@@ -1,0 +1,206 @@
+{
+  "cases": [
+    "case_1464_42_maximize",
+    "case_1464_137_maximize",
+    "case_1464_2026_maximize",
+    "case_1063_42_maximize",
+    "case_1494_42_maximize"
+  ],
+  "caps": {
+    "case_1464_42_maximize": 0.089,
+    "case_1464_137_maximize": 0.089,
+    "case_1464_2026_maximize": 0.089,
+    "case_1063_42_maximize": 0.089,
+    "case_1494_42_maximize": 0.104
+  },
+  "config": {
+    "backend": "live",
+    "shared_cap_usd": 5.0,
+    "stage_cap_usd": 0.46,
+    "max_output_tokens": 4000,
+    "max_ml_slots": 24,
+    "max_proposal_attempts": 2,
+    "timeout_seconds": 120,
+    "api_timeout_seconds": 300,
+    "max_stage_api_attempts": 140,
+    "model": {
+      "id": "gpt-5-mini-2025-08-07",
+      "input": 0.25,
+      "cached": 0.025,
+      "output": 2.0,
+      "context": 58192,
+      "reasoning_effort": "low"
+    },
+    "prior_ledgers": [
+      {
+        "path": "artifacts/week7/grounded_runner_v1/ledger.jsonl",
+        "sha256": "490aaf274846157ce39507f2b47ac47be9d5f4cc48d3417c521316ba235f9da9"
+      },
+      {
+        "path": "artifacts/week7/grounded_stage1_v2/ledger.jsonl",
+        "sha256": "9f6efe023436b469428606cb200d6453cccd4364c4e7ffd95199c99f04fa7850"
+      },
+      {
+        "path": "artifacts/week7/grounded_stage2_v3/ledger.jsonl",
+        "sha256": "fbc35e7e2e2b68f6f0ea3f255461478c6f382cda63cc6a8eba2070a9140e9c09"
+      },
+      {
+        "path": "artifacts/week7/grounded_stage3_v4/ledger.jsonl",
+        "sha256": "130a7369c3a980b3075f86ff9c903fabccf54d63e68d581b142b756e2af8fece"
+      },
+      {
+        "path": "artifacts/week7/grounded_budget_final_v1/calibration/ledger.jsonl",
+        "sha256": "5f9ebc6cabfd3bdef36d81876390a739dde5281858a216405f936af4b6b0d848"
+      },
+      {
+        "path": "artifacts/week7/grounded_budget_final_v2/calibration/ledger.jsonl",
+        "sha256": "b9cdb396378044f90fd943818b3ca0cf1fd888abf8c3c6f2408a2d740b852c9b"
+      },
+      {
+        "path": "artifacts/week7/grounded_budget_final_v3/calibration/ledger.jsonl",
+        "sha256": "b5dbe8f754b7abc2852d2235cf0d935cc3113421ad3dab8e711c9849d6748d58"
+      },
+      {
+        "path": "artifacts/week7/grounded_budget_final_v3/validation/ledger.jsonl",
+        "sha256": "0fc9ebad950bf0b758193af75cc2af4a71c840c8516c238e2f5caa3b2ed658f3"
+      },
+      {
+        "path": "artifacts/week7/grounded_budget_final_tail/validation/ledger.jsonl",
+        "sha256": "27aae2f849aaa98b0b91da8794519e5edfd10ff20bf115ecfe95470910b32573"
+      },
+      {
+        "path": "artifacts/week7/model_selection_v1/ledger.jsonl",
+        "sha256": "5b5e5a7cbe5a05a65bb1216426bcc8e8ce7bea655b17abcd53fa8eef3a7d2049"
+      },
+      {
+        "path": "artifacts/main_benchmark_v1/ledger.jsonl",
+        "sha256": "07157593215f3d5f773d72b15d35e65e78f8f590e32eb759bdc5a7b665723a04"
+      },
+      {
+        "path": "artifacts/main_benchmark_v1/recovery_01/ledger.jsonl",
+        "sha256": "3679cddf4baaf94c9e63df78e5778d2475c27399670d9055d9b6154b435627f6"
+      },
+      {
+        "path": "artifacts/main_benchmark_v1/recovery_02/ledger.jsonl",
+        "sha256": "d165d317037f37f050b1fe66e3e229a0a639bf1cbf73a7203804429c84642ec2"
+      },
+      {
+        "path": "artifacts/main_benchmark_v1/recovery_03/ledger.jsonl",
+        "sha256": "72f9e5ae7eeb999a0fac6002f5f9b6c6ad96cf61e0cf35c1bd158f36d64537e7"
+      },
+      {
+        "path": "artifacts/week7/budget_recovery_v2/ledger.jsonl",
+        "sha256": "75de9b38b1d4c7fbea2b5b9928756bda1b6608791eab015ea19098ace3b388c0"
+      },
+      {
+        "path": "artifacts/week7/budget_recovery_v2/continuation_01/ledger.jsonl",
+        "sha256": "50d8fb0ebb1761678690d7efc22272ef038defd5c294e2aad1a6b81234b658f9"
+      },
+      {
+        "path": "artifacts/week7/budget_recovery_v2/continuation_02/ledger.jsonl",
+        "sha256": "4815e18fd054283940239767820b73b9d119a16f8f9bbdbc731224a00db7b89a"
+      },
+      {
+        "path": "artifacts/week7/budget_policy_v2_confirmation/ledger.jsonl",
+        "sha256": "74eaa2052703f4009715c17e4a542d2a0ba32d92a75ed9c37058c16219fd9bc8"
+      },
+      {
+        "path": "artifacts/week7/budget_policy_v2_confirmation/recovery_01/ledger.jsonl",
+        "sha256": "79857babc3435381b9ce3d7c75116920857633232456f8c71beee5121ee20496"
+      },
+      {
+        "path": "artifacts/week7/model_selection_v2/ledger.jsonl",
+        "sha256": "702a94eba7ab927406504c52cb4213ef3d586b86cabf8c301d60021114262e9d"
+      },
+      {
+        "path": "artifacts/main_benchmark_v2/ledger.jsonl",
+        "sha256": "c108054a48f347a781996d7f249ca7fd8ae1d89eeafe72ba87d3a15673642960"
+      },
+      {
+        "path": "artifacts/main_benchmark_v2/recovery_01/ledger.jsonl",
+        "sha256": "0a3bfdcadd5047fadbd7028923fd2df20461edd79829eb3618679fa1f858f96b"
+      }
+    ]
+  },
+  "profile": {
+    "model": "gpt-5-mini-2025-08-07",
+    "encoding": "o200k_base",
+    "overhead_tokens": 0,
+    "responses": 69,
+    "sources": {
+      "artifacts/week7/grounded_stage3_v4/live/case_1120_42_target_2": "437fa8742eaa68fa7e75ac208c8f84903a8098fb6b887610e5fdd41470b8ef09",
+      "artifacts/week7/grounded_stage3_v4/live/case_1489_42_target_2": "762715f0ac2561660f38c2f3b385b62b0f2ef85dcc84f9bf904b825c3010454e",
+      "artifacts/week7/grounded_stage3_v4/live/case_15_42_target_1": "ef94f23a155a64488bc6749cb4deb06a415fa420913c5bd50a68c9521a9eb6df",
+      "artifacts/week7/grounded_stage3_v4/live/case_1485_42_target_1": "119910bc9ae4ffbc9ebd120e0dbca6eca79f4ba85cc28bbf3e3f1e28bcb3eed4",
+      "artifacts/week7/grounded_stage3_v4/live/case_37_42_maximize": "77933007206e743b8eac4faad6b5e75909869dd6512a7a635124d1aefb5ac443",
+      "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize": "c4a2b1def33354b293ec08fc8d0b8ebeb00ce6cfe1ab00af3a2c68d70f2ecb92"
+    },
+    "scope": "retrospective token-envelope calibration only; not independent generalization guarantee"
+  },
+  "policy_sha256": "e4bf393a98657f68071fd560c386d6bbfed3e84e1df3f12b13773f155b96506b",
+  "sources": {
+    "scripts/grounded_runtime/__init__.py": "45dd46690e720ad34be5ac6378e379ca12351856af0148df7312049a03671777",
+    "scripts/grounded_runtime/budget.py": "cb96f5995cffd4a0d8b2fe3aafc3acce1601a5ea3c5011b7d8c02c146f0b4532",
+    "scripts/grounded_runtime/client.py": "e816ac5574adbc8eb317a36df1d60c76240d6db7f6025805733336d290dc9165",
+    "scripts/grounded_runtime/runner.py": "2886e8c1dc17dba6fe7ae4cf9786934cf1f3dbd075adb2caa0c9afe56ae8d4af",
+    "scripts/run_grounded_probe.py": "89d794639579284045ab190298c499296b600cc2ded639569d6dcff16f8a48a3",
+    "configs/grounded_probe_v1.json": "10d1646637fab9386edd626e7497324285872263176e370f930bc73ce649c434",
+    "configs/grounded_requests_v2.json": "b654efa92581589d49c0cf9813ca87e0339d7d9413fc45aecc13d84b8897070c",
+    "configs/grounded_partition_v1.json": "7498b4930dd384ad44ac92aafa509fb0d8ecbaeedc179c84aa18d35da79f8bd7",
+    "scripts/policy_json_adapter.py": "5c99ac5fde4e1b3d94d4fafafe8e211cefa56b59e28dba7d1fdd6f08c07259bd",
+    "scripts/grounded_groups.py": "2e3f446eab9a942f32b5146d78d9808b7f2f24e1a9d200f294004ea0b5fc63ea",
+    "scripts/grounded_suite.py": "748fcf3e4e86e8261c4afbe564e7b8800343bde5042f4cc8fb94e81efcd47e1c",
+    "uv.lock": "652a4632139b264a3373a0bdf183b3771712fcbef7238760d7092c50112f7670",
+    "src/__init__.py": "1d0fbe4caa25c8e468b57553e9ced9bcac17eea6a6dcd6e6ec1284f01a36682c",
+    "src/audit.py": "90f1c100688d8810bb0bdee71c181ffffd8fc3f1d768fec17f6a0a12367911f0",
+    "src/benchmark.py": "f5803293c8d92382b3ea44c978fce66cf2df4ebd9358c4cbc2a570d35c655200",
+    "src/data_manager.py": "f0c63b80a30340730f274ca467120b83ad2d996d33a38793549d1064590aa329",
+    "src/final_evaluation.py": "bb914df4ac0aff68eafb1c29bbe4ced6b7648ba08bdf99eb71f40aa04b45949e",
+    "src/llm/__init__.py": "4740dfebc785d281e1529d47cf93748bb608a814dc60e1ef7b69d1c4bde225e5",
+    "src/llm/client.py": "49e90fed4015adda800759417a6f876cbbbfdfed085ca17fb40220f77227c40b",
+    "src/llm/integrity.py": "726c945145388454941dff7778886ae80960cde6b04bb7393b34742758ffefb6",
+    "src/llm/memory.py": "5a689bfd1fb86765177001f7118ea58d8f30ec949c8509a450f185f7339cfa54",
+    "src/llm/parsing.py": "a0198fcd1de18366c7b2e4f08b20e87b3ec9fac10191ee29edd389c7cafbf99c",
+    "src/llm/payload.py": "84897a58cc6f8dd4781ce7cdec320b567855e14a51db1ceab018b3c58ba3ff56",
+    "src/llm/prompts.py": "f19175417a733118cd45b4a4c1340ac3fe5d6008acf6d7a80878eb6fd6165e98",
+    "src/pipeline_builder.py": "1a9ee7487e2139e57f0f82511d7694436d6263ca50fb6ef33fe82789a253055c",
+    "src/proposer.py": "eea369d33db1143ef01eda2835a9e37c56cf2da8f68eff655c420d23dbaa83d0",
+    "src/proposers/__init__.py": "ba1563c3163097b156b85adf6039da5b36c1dba004916385168df08b831186ee",
+    "src/proposers/llm_agent.py": "9b046556519ff2fa488edcb85a4e77c22c800f189b62bf858e9aa6bbbbe6248a",
+    "src/proposers/no_feedback.py": "d8bf77824771d31952002ea87512b8b5e63f4368b28830381aaa1b67adea32b9",
+    "src/proposers/optuna_search.py": "d08aeeb8324cf21e9c993fb96f0239dd06e6c33475bcf79684fac2de92896505",
+    "src/proposers/random_search.py": "2f5237e783729335a9adcbbe8f8d367d6380dfae1fcfab67d274724822806cc2",
+    "src/proposers/replay.py": "bd1121949e120c4fef067ae6ed45ba57c05728d294c6de34750b0e3000d5ea29",
+    "src/proposers/rule_based.py": "ba9b3c1cf12dc8734ea5d00c542ff9bf99c6ac976e8c32a78082ee09ac924ed7",
+    "src/registry.py": "e5a1d4a7dd8b7a9406afffb1c3f83349d6f7b6b8bbf08caaa0fb2be7ec69b68c",
+    "src/runner.py": "65912893b052116decc33d13bc42acaf46b293aea30c62b3d68de2e1b755a4e2",
+    "src/schemas.py": "9a082631833262e79968402372d0e4eaa2c6ea5b9cdef7552880b42d71f8443f",
+    "src/session.py": "5a2c296f99d55163a211f4df831861250d5be8c8ffab684b5047805e398428a6",
+    "src/storage.py": "a325d83c1cdfa2d3ac0540270e12eb0ddb53e326e7cdee33089dad850cde923d",
+    "src/validator.py": "80017d404ef87fa9dfcd44eeb6741f0c147f1313affc735639eae05908f79db5",
+    "src/versioning.py": "3a144216a4f78546088d281f8f6af835e34f0eea490450b991050f5419fc997f",
+    "scripts/grounded_runtime_v2/__init__.py": "e818d9234474dd7c34f8940e0e550ce2cfca96507e3b6ef4eb8c5fd79acbd24a",
+    "scripts/grounded_runtime_v2/runtime.py": "f2753a645fc187e02f8901113edac507d0240b7a6461fa8941fbfcc3b7bf4fa5",
+    "scripts/run_grounded_stage.py": "898259bdb3e123a66f95901066cec45315e21a589c4de1db574722a8b427126e",
+    "configs/grounded_stage1_v2.json": "ed9c2a2fd8d6f36e812b16ee348fef03377b5c63fc5378443056b64e0c0ff8ea",
+    "scripts/run_budget_calibration.py": "4c79682b314551021998d5940654d3b345d89a7e179be4d9b5f058a77cebe8f4",
+    "configs/experiment_space.json": "ac17e845d8a7d5011f4cc5eeb1ceabd4a9f6e12ff7d03e0534eaccfc6cfb09d6",
+    "scripts/attainable_target_gate.py": "50214f636fdd89b1d3354f86a8dcf62771c75971bd35caa3d04da4da02a53785",
+    "scripts/verify_published_targets.py": "2b1ae43b9cd1bbc983ebd75abb957eaba1b965069dbe0cdd51383c962ccb511e",
+    "scripts/grounded_runtime_v3/__init__.py": "3084f7b6a855d65f4f273cb45c6d9e65b21a1b32dea732ea96471487d4b3471f",
+    "scripts/grounded_runtime_v3/decision.py": "810fa0cd4217aa41a11fe63f1d3124fd9a0c640efeeba08d2dc0869e2fb009fe",
+    "scripts/grounded_runtime_v3/runtime.py": "6a49d9dea09b1871c0c18bcba6273d774a6e6a773a09a20b3de6b08de8992abd",
+    "scripts/run_grounded_stage2.py": "36ebb74d0a158a407f79777cdbd2c1c9408703e974d70679e996cb46b8045a50",
+    "configs/grounded_stage2_v3.json": "246e88327a8d5c0ec3134d34d613393202ebdedf30d63763d87819a43dbce01a",
+    "scripts/grounded_runtime_v4/__init__.py": "ece4ae75cb7d726dfc356ad81ef723729ff8b78b5cc6215df306e02e9f080811",
+    "scripts/grounded_runtime_v4/decision.py": "518052586e3181ec7101e506230e955324c5f75f95aad0e1b521edd592e60cd6",
+    "scripts/grounded_runtime_v4/runtime.py": "f19fc9459896c4ebce8c16252c82c6c9e2b8b9f8c8445d947522a2dd4f5c22a6",
+    "scripts/run_grounded_stage3.py": "1fa9d1d4fecc41f1f447189177938524eed1c57042cc5a168560f0be7059e1ed",
+    "configs/grounded_stage3_v4.json": "50f148b24a2f8952f7fce01809e9ddfc0cc37e2396d11d2b09d2b584d2325b5e",
+    "scripts/planning_v5/__init__.py": "a10cc73c4530169e36407a2e80c38ce48b3aac05d01cbfe23176bf25bcc9dff6",
+    "scripts/planning_v5/runtime.py": "e56630f66fdbe7c604b4bf219937134e7eeaa542e1b21f03e0d4745daaa4d7f5",
+    "scripts/run_planning_v5.py": "6e735072952c37b4be013ebfca4e9884f8f0576e88401db8c2ef823833a57a8d"
+  },
+  "evaluation": "Exploratory paired historical comparison; five cases fixed before new API; same ML/folds/seed/caps; no selection based on test. Test was previously seen, not independent validation.",
+  "primary": "CV change and family coverage; report all five test outcomes after all terminal searches, including failures."
+}

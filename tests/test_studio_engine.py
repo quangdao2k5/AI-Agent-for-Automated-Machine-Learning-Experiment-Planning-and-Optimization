@@ -14,6 +14,22 @@ from scripts.studio_engine import METRICS, POLICY, choose_point, goal, group_key
 
 
 class WebObjectives(unittest.TestCase):
+    def test_upload_rejects_shifted_or_incomplete_records(self):
+        for raw, message in [(b'x,y\n10,2,0\n20,4,1\n', 'Dòng 2'),
+                             (b'x,y\n10,0\n20\n', 'Dòng 3'),
+                             (b'x,y\n\xff,0', 'UTF-8')]:
+            with self.subTest(raw=raw), self.assertRaisesRegex(ValueError, message):
+                studio_web.upload_frame(raw)
+
+    def test_upload_reports_feature_issues_and_keeps_all_label_candidates(self):
+        raw = ('\ufeffname,flag,x,target,empty,inf\r\n"first, sample",1,4,yes,?,0\r\n'
+               '"second\nsample",0,,no,NA,inf\r\n"third",1,9,no,,1\r\n').encode()
+        frame = studio_web.upload_frame(raw)
+        info = studio_web.upload_info(frame)
+        self.assertEqual(frame['name'].tolist(), ['first, sample', 'second\nsample', 'third'])
+        self.assertEqual(info['binary'], {'flag': ['1','0'], 'target':['yes','no']})
+        self.assertEqual(set(info['feature_issues']), {'name','target','empty','inf'})
+
     def test_metric_definitions(self):
         y = np.array([1, 0, 1, 1, 0, 0, 0])
         p = np.array([.9, .2, .4, .1, .1, .6, .8])

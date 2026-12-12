@@ -1,0 +1,87 @@
+{
+  "experiment_id": "turn_12",
+  "config": {
+    "model_id": "svc",
+    "hyperparameters": {
+      "C": 10,
+      "gamma": "scale"
+    },
+    "preprocessing": {
+      "numeric_imputation": "median",
+      "numeric_scaling": "standard"
+    },
+    "class_weight": "balanced",
+    "dataset": "uci_raisin_850",
+    "seed": 42,
+    "experiment_id": "turn_12"
+  },
+  "status": "success",
+  "elapsed_seconds": 1.2000016670208424,
+  "cv_scores": {
+    "macro_f1": [
+      0.85,
+      0.8623829299230248,
+      0.8742928975487115
+    ],
+    "balanced_accuracy": [
+      0.85,
+      0.8625,
+      0.875
+    ]
+  },
+  "train_scores": {
+    "macro_f1": [
+      0.8874296435272044,
+      0.883234001146809,
+      0.8769631801889867
+    ],
+    "balanced_accuracy": [
+      0.8875,
+      0.8833333333333333,
+      0.8770833333333333
+    ]
+  },
+  "mean_cv_macro_f1": 0.8622252758239121,
+  "std_cv_macro_f1": 0.009918160412068167,
+  "mean_train_macro_f1": 0.8825422749543334,
+  "mean_cv_balanced_accuracy": 0.8624999999999999,
+  "confusion_matrices": [
+    [
+      [
+        102,
+        18
+      ],
+      [
+        18,
+        102
+      ]
+    ],
+    [
+      [
+        100,
+        20
+      ],
+      [
+        13,
+        107
+      ]
+    ],
+    [
+      [
+        96,
+        24
+      ],
+      [
+        6,
+        114
+      ]
+    ]
+  ],
+  "error_message": null,
+  "failure_stage": null,
+  "execution_seconds": 0.0831763330497779,
+  "proposal_seconds": 0.0,
+  "turn_elapsed_seconds": null,
+  "proposal_attempts": [],
+  "timestamp": "2026-11-29T06:30:27.870029+00:00"
+}

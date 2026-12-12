@@ -1,0 +1,318 @@
+{
+  "method": "calibration-only caps; fresh rerun replaces interrupted trajectory by predetermined ID, old costs retained",
+  "status": "six empirical caps; retrospective quality checks, not new full live benchmark",
+  "groups": [
+    {
+      "group": "maximize__numeric",
+      "frontier": [
+        {
+          "cap_usd": 0.0,
+          "hits": 0,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.01283425,
+          "hits": 1,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.01725925,
+          "hits": 2,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.04075525,
+          "hits": 3,
+          "n": 3
+        }
+      ],
+      "candidate_cap_usd": 0.041,
+      "candidate_rule": "smallest millidollar cap retaining all observed calibration quality milestones; no additive margin",
+      "quality_complete": true,
+      "retrospective_validation": [
+        {
+          "case_id": "case_1046_42_maximize",
+          "no_observed_gain": false,
+          "trajectory_status": "completed",
+          "quality_milestone_evaluable": true,
+          "quality_milestone_reachable": true,
+          "required_cap_usd": 0.0349265,
+          "original_full_trajectory_best_cv": 0.9444461179381692
+        },
+        {
+          "case_id": "case_1063_137_maximize",
+          "no_observed_gain": false,
+          "trajectory_status": "completed",
+          "quality_milestone_evaluable": true,
+          "quality_milestone_reachable": false,
+          "required_cap_usd": 0.0634965,
+          "original_full_trajectory_best_cv": 0.7728989303013973
+        },
+        {
+          "case_id": "case_1462_2026_maximize",
+          "no_observed_gain": false,
+          "trajectory_status": "completed",
+          "quality_milestone_evaluable": true,
+          "quality_milestone_reachable": false,
+          "required_cap_usd": 0.08822975,
+          "original_full_trajectory_best_cv": 0.9981544502237671
+        },
+        {
+          "case_id": "case_1464_42_maximize",
+          "no_observed_gain": false,
+          "trajectory_status": "completed",
+          "quality_milestone_evaluable": true,
+          "quality_milestone_reachable": false,
+          "required_cap_usd": 0.043756,
+          "original_full_trajectory_best_cv": 0.679315444646388
+        }
+      ]
+    },
+    {
+      "group": "maximize__structured",
+      "frontier": [
+        {
+          "cap_usd": 0.0,
+          "hits": 0,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.044956,
+          "hits": 1,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.061208,
+          "hits": 2,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.07935400000000001,
+          "hits": 3,
+          "n": 3
+        }
+      ],
+      "candidate_cap_usd": 0.08,
+      "candidate_rule": "smallest millidollar cap retaining all observed calibration quality milestones; no additive margin",
+      "quality_complete": true,
+      "retrospective_validation": [
+        {
+          "case_id": "case_1494_42_maximize",
+          "no_observed_gain": false,
+          "trajectory_status": "completed",
+          "quality_milestone_evaluable": true,
+          "quality_milestone_reachable": false,
+          "required_cap_usd": 0.1039235,
+          "original_full_trajectory_best_cv": 0.8630320176960421
+        },
+        {
+          "case_id": "case_41138_137_maximize",
+          "no_observed_gain": false,
+          "trajectory_status": "budget_exhausted",
+          "quality_milestone_evaluable": false,
+          "quality_milestone_reachable": null,
+          "required_cap_usd": null,
+          "original_full_trajectory_best_cv": 0.906783401238395
+        }
+      ]
+    },
+    {
+      "group": "target_higher_gap__numeric",
+      "frontier": [
+        {
+          "cap_usd": 0.0,
+          "hits": 0,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.03229525,
+          "hits": 1,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.045692250000000004,
+          "hits": 2,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.070146,
+          "hits": 3,
+          "n": 3
+        }
+      ],
+      "candidate_cap_usd": 0.071,
+      "candidate_rule": "smallest millidollar cap retaining all observed calibration quality milestones; no additive margin",
+      "quality_complete": true,
+      "retrospective_validation": [
+        {
+          "case_id": "case_1046_137_target_1",
+          "no_observed_gain": false,
+          "trajectory_status": "target_met",
+          "quality_milestone_evaluable": true,
+          "quality_milestone_reachable": true,
+          "required_cap_usd": 0.015865,
+          "original_full_trajectory_best_cv": 0.9345172909048137
+        },
+        {
+          "case_id": "case_1046_42_target_1",
+          "no_observed_gain": false,
+          "trajectory_status": "target_met",
+          "quality_milestone_evaluable": true,
+          "quality_milestone_reachable": true,
+          "required_cap_usd": 0.0333065,
+          "original_full_trajectory_best_cv": 0.9399488542179381
+        }
+      ]
+    },
+    {
+      "group": "target_higher_gap__structured",
+      "frontier": [
+        {
+          "cap_usd": 0.0,
+          "hits": 0,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.00970775,
+          "hits": 1,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.01360625,
+          "hits": 2,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.021268250000000002,
+          "hits": 3,
+          "n": 3
+        }
+      ],
+      "candidate_cap_usd": 0.022,
+      "candidate_rule": "smallest millidollar cap retaining all observed calibration quality milestones; no additive margin",
+      "quality_complete": true,
+      "retrospective_validation": [
+        {
+          "case_id": "case_41138_2026_target_1",
+          "no_observed_gain": false,
+          "trajectory_status": "target_met",
+          "quality_milestone_evaluable": true,
+          "quality_milestone_reachable": true,
+          "required_cap_usd": 0.017611,
+          "original_full_trajectory_best_cv": 0.899094589624066
+        },
+        {
+          "case_id": "case_41138_42_target_1",
+          "no_observed_gain": false,
+          "trajectory_status": "budget_exhausted",
+          "quality_milestone_evaluable": true,
+          "quality_milestone_reachable": false,
+          "required_cap_usd": null,
+          "original_full_trajectory_best_cv": 0.8800847078665136
+        }
+      ]
+    },
+    {
+      "group": "target_lower_gap__numeric",
+      "frontier": [
+        {
+          "cap_usd": 0.0,
+          "hits": 0,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.009348,
+          "hits": 1,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.019311250000000002,
+          "hits": 2,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.02007225,
+          "hits": 3,
+          "n": 3
+        }
+      ],
+      "candidate_cap_usd": 0.021,
+      "candidate_rule": "smallest millidollar cap retaining all observed calibration quality milestones; no additive margin",
+      "quality_complete": true,
+      "retrospective_validation": [
+        {
+          "case_id": "case_1462_2026_target_1",
+          "no_observed_gain": false,
+          "trajectory_status": "target_met",
+          "quality_milestone_evaluable": true,
+          "quality_milestone_reachable": true,
+          "required_cap_usd": 0.01303475,
+          "original_full_trajectory_best_cv": 0.9806974143392263
+        },
+        {
+          "case_id": "case_1464_42_target_2",
+          "no_observed_gain": false,
+          "trajectory_status": "target_met",
+          "quality_milestone_evaluable": true,
+          "quality_milestone_reachable": true,
+          "required_cap_usd": 0.013117750000000001,
+          "original_full_trajectory_best_cv": 0.656232714528672
+        }
+      ]
+    },
+    {
+      "group": "target_lower_gap__structured",
+      "frontier": [
+        {
+          "cap_usd": 0.0,
+          "hits": 0,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.00934275,
+          "hits": 1,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.02422725,
+          "hits": 2,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.04063425,
+          "hits": 3,
+          "n": 3
+        }
+      ],
+      "candidate_cap_usd": 0.041,
+      "candidate_rule": "smallest millidollar cap retaining all observed calibration quality milestones; no additive margin",
+      "quality_complete": true,
+      "retrospective_validation": [
+        {
+          "case_id": "case_41138_137_target_1",
+          "no_observed_gain": false,
+          "trajectory_status": "target_met",
+          "quality_milestone_evaluable": true,
+          "quality_milestone_reachable": true,
+          "required_cap_usd": 0.01347675,
+          "original_full_trajectory_best_cv": 0.8949247708069134
+        }
+      ]
+    }
+  ],
+  "recovery_known_usd": 0.1903899,
+  "recovery_upper_usd": 0.2120295,
+  "retained_unknown_reservation_usd": 0.019998,
+  "study_upper_usd": 3.8118493,
+  "no_observed_gain_policy": "Keep baseline result; do not label infrastructure failure or rerun to force improvement",
+  "replacements": {
+    "case_1120_42_maximize": {
+      "new_folder": "artifacts/week7/budget_recovery_v2/live/case_1120_42_maximize",
+      "reason": "old APITimeoutError; completed fresh recovery"
+    },
+    "case_1494_42_maximize": {
+      "new_folder": "artifacts/week7/budget_recovery_v2/continuation_02/live/case_1494_42_maximize",
+      "reason": "old APITimeoutError; completed fresh recovery"
+    }
+  }
+}

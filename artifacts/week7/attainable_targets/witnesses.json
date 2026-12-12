@@ -1,0 +1,587 @@
+{
+  "status": "verified_local_witnesses_not_a_budget_policy",
+  "date": "2026-11-03",
+  "api_calls": 0,
+  "test_evaluated": false,
+  "data_equal_to_openml": true,
+  "successful_ml_experiments": 12,
+  "sklearn_version": "1.9.1",
+  "external_source_sha256": {
+    "task_43.json": "eb29ca42acabb51347282de8b0cd12a914e6c22f1f2d85454d1111cb0e8624ce",
+    "schmitz_spambase.html": "6bdc97c3724ff3e3fab8f06bf2951f06cff8393944e18190290dcf7c4713eb80",
+    "run_10592043.json": "4fa41cf23cdb84f2d890e35105751398c15ae8cd32edbfa819d8d5d43580a2e0",
+    "run_10592022.json": "f7e3fc7a8bc86d44ccfd9a4bccdd72c1104ea39a79779ed5199836f7f4cab6c9",
+    "flow_19362.json": "367345969d964a9e3318b36fcb1763ebf399e6b0f530b36be073a47f800f2a5a",
+    "spambase_openml.arff": "f0f6ccd8e8c6b1feeb09c0565ac691d7906cca5373959981512b9934ab4112a6",
+    "flow_19353.json": "3d1aa2162d5a07942f8c00ea3b3df185a56d6f87a973b96e85f5d56e3f89628a"
+  },
+  "local_result_sha256": {
+    "artifacts/week7/attainable_targets/baseline_seed_137.json": "14e3e8048473bdbe992dad628a6336890cf3ae0609281868fb3eebdc2ec694ab",
+    "artifacts/week7/attainable_targets/baseline_seed_2026.json": "7cedd2ccc319a60870df5f4db11aba9bcce9efe563a17493ba0a27f7e36e020a",
+    "artifacts/week7/attainable_targets/baseline_seed_42.json": "2809c448bbde2f8bda70340429914094b9acfde5b48d6a4f4a2346dfbb1120b8",
+    "artifacts/week7/attainable_targets/witness_10592022_seed_137.json": "c74e13df18216087e7bdfe952436df0abf6374b02d0f17f870aa43fb6118771c",
+    "artifacts/week7/attainable_targets/witness_10592022_seed_2026.json": "1fa8bd9247775626df8c7d0625cf783772c0def1d8f2456622c3d93f76fe33fb",
+    "artifacts/week7/attainable_targets/witness_10592022_seed_42.json": "3209461ca4d391e1027793907a5cc0c2f96a72cead9a31f650011c346d2db740",
+    "artifacts/week7/attainable_targets/witness_10592043_seed_137.json": "d8e1d8602243cdab6374d1b70ea823884dabd25257379d8fdf1fc30c79cc7b42",
+    "artifacts/week7/attainable_targets/witness_10592043_seed_2026.json": "5db47c22c180f2ecba339918c4f5f8b1fb799a110127e5009d8b4f15d40e5085",
+    "artifacts/week7/attainable_targets/witness_10592043_seed_42.json": "e99a97d828b1229f81e04e72ee5ddf5d5a8a0b17a371c5c0a9afa59ceeb5ba27",
+    "artifacts/week7/attainable_targets/witness_schmitz_rf_no_smote_seed_137.json": "bac579c81feb13aecad3a6092d8f6aec82e9b0b10f1847c9be1d63039e493d51",
+    "artifacts/week7/attainable_targets/witness_schmitz_rf_no_smote_seed_2026.json": "023561d6bb8de4232d71b23ecaf3583aebca3a6e5d22fd55b85c723cf8cece61",
+    "artifacts/week7/attainable_targets/witness_schmitz_rf_no_smote_seed_42.json": "6c584ed0ce641ab87f61c0691e5334b5db7d9c2fe56b12a5b76139b6e8f32d7b"
+  },
+  "runtime_source_sha256": {
+    "src/__init__.py": "1d0fbe4caa25c8e468b57553e9ced9bcac17eea6a6dcd6e6ec1284f01a36682c",
+    "src/audit.py": "90f1c100688d8810bb0bdee71c181ffffd8fc3f1d768fec17f6a0a12367911f0",
+    "src/benchmark.py": "f5803293c8d92382b3ea44c978fce66cf2df4ebd9358c4cbc2a570d35c655200",
+    "src/data_manager.py": "f0c63b80a30340730f274ca467120b83ad2d996d33a38793549d1064590aa329",
+    "src/final_evaluation.py": "bb914df4ac0aff68eafb1c29bbe4ced6b7648ba08bdf99eb71f40aa04b45949e",
+    "src/llm/__init__.py": "4740dfebc785d281e1529d47cf93748bb608a814dc60e1ef7b69d1c4bde225e5",
+    "src/llm/client.py": "49e90fed4015adda800759417a6f876cbbbfdfed085ca17fb40220f77227c40b",
+    "src/llm/integrity.py": "726c945145388454941dff7778886ae80960cde6b04bb7393b34742758ffefb6",
+    "src/llm/memory.py": "5a689bfd1fb86765177001f7118ea58d8f30ec949c8509a450f185f7339cfa54",
+    "src/llm/parsing.py": "a0198fcd1de18366c7b2e4f08b20e87b3ec9fac10191ee29edd389c7cafbf99c",
+    "src/llm/payload.py": "84897a58cc6f8dd4781ce7cdec320b567855e14a51db1ceab018b3c58ba3ff56",
+    "src/llm/prompts.py": "f19175417a733118cd45b4a4c1340ac3fe5d6008acf6d7a80878eb6fd6165e98",
+    "src/pipeline_builder.py": "1a9ee7487e2139e57f0f82511d7694436d6263ca50fb6ef33fe82789a253055c",
+    "src/proposer.py": "eea369d33db1143ef01eda2835a9e37c56cf2da8f68eff655c420d23dbaa83d0",
+    "src/proposers/__init__.py": "ba1563c3163097b156b85adf6039da5b36c1dba004916385168df08b831186ee",
+    "src/proposers/llm_agent.py": "9b046556519ff2fa488edcb85a4e77c22c800f189b62bf858e9aa6bbbbe6248a",
+    "src/proposers/no_feedback.py": "d8bf77824771d31952002ea87512b8b5e63f4368b28830381aaa1b67adea32b9",
+    "src/proposers/optuna_search.py": "d08aeeb8324cf21e9c993fb96f0239dd06e6c33475bcf79684fac2de92896505",
+    "src/proposers/random_search.py": "2f5237e783729335a9adcbbe8f8d367d6380dfae1fcfab67d274724822806cc2",
+    "src/proposers/replay.py": "bd1121949e120c4fef067ae6ed45ba57c05728d294c6de34750b0e3000d5ea29",
+    "src/proposers/rule_based.py": "ba9b3c1cf12dc8734ea5d00c542ff9bf99c6ac976e8c32a78082ee09ac924ed7",
+    "src/registry.py": "e5a1d4a7dd8b7a9406afffb1c3f83349d6f7b6b8bbf08caaa0fb2be7ec69b68c",
+    "src/runner.py": "65912893b052116decc33d13bc42acaf46b293aea30c62b3d68de2e1b755a4e2",
+    "src/schemas.py": "9a082631833262e79968402372d0e4eaa2c6ea5b9cdef7552880b42d71f8443f",
+    "src/session.py": "5a2c296f99d55163a211f4df831861250d5be8c8ffab684b5047805e398428a6",
+    "src/storage.py": "a325d83c1cdfa2d3ac0540270e12eb0ddb53e326e7cdee33089dad850cde923d",
+    "src/validator.py": "80017d404ef87fa9dfcd44eeb6741f0c147f1313affc735639eae05908f79db5",
+    "src/versioning.py": "3a144216a4f78546088d281f8f6af835e34f0eea490450b991050f5419fc997f",
+    "configs/experiment_space.json": "ac17e845d8a7d5011f4cc5eeb1ceabd4a9f6e12ff7d03e0534eaccfc6cfb09d6",
+    "uv.lock": "652a4632139b264a3373a0bdf183b3771712fcbef7238760d7092c50112f7670",
+    "scripts/verify_published_targets.py": "2b1ae43b9cd1bbc983ebd75abb957eaba1b965069dbe0cdd51383c962ccb511e"
+  },
+  "rows": [
+    {
+      "dataset": "spambase",
+      "seed": 42,
+      "source": {
+        "run_id": 10592022,
+        "run_url": "https://www.openml.org/search?type=run&id=10592022",
+        "flow_id": "19353",
+        "uploader": "Takeaki Sakabe",
+        "published_metric": "predictive_accuracy",
+        "published_score": 0.9241469245816127,
+        "published_protocol": "OpenML task 43, 10-fold CV",
+        "published_dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": {
+          "random_state": {
+            "published": 61485,
+            "project": 42
+          },
+          "n_jobs": {
+            "published": null,
+            "project": null
+          },
+          "imputer_keep_empty_features": "false -> true; no missing data, verified no effect",
+          "evaluation": "project development only, 3 grouped folds; different from publication"
+        }
+      },
+      "witness_config": {
+        "model_id": "decision_tree",
+        "hyperparameters": {
+          "max_depth": null,
+          "min_samples_leaf": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "spambase",
+        "seed": 42,
+        "experiment_id": "9b9a4ac4f6f1"
+      },
+      "target_cv": 0.8899846742646087,
+      "baseline_cv": 0.9083134794300346,
+      "above_initial_baseline": false,
+      "target_basis": "exact measured witness macro-F1, not an invented improvement",
+      "fold_scores": [
+        0.9125514966132905,
+        0.885445503539782,
+        0.8719570226407534
+      ],
+      "result_file": "artifacts/week7/attainable_targets/witness_10592022_seed_42.json",
+      "result_sha256": "3209461ca4d391e1027793907a5cc0c2f96a72cead9a31f650011c346d2db740",
+      "data_sha256": "913198dc260892a152e5444fc060527eaaca48bfeed3483f01c06f8d42d72eb5",
+      "split_sha256": "af5eba929143f4494edb8998a0cb2b59f2debc3019daecedb1c756b60d98e464",
+      "test_evaluated": false
+    },
+    {
+      "dataset": "spambase",
+      "seed": 42,
+      "source": {
+        "run_id": 10592043,
+        "run_url": "https://www.openml.org/search?type=run&id=10592043",
+        "flow_id": "19362",
+        "uploader": "Takeaki Sakabe",
+        "published_metric": "predictive_accuracy",
+        "published_score": 0.80569441425777,
+        "published_protocol": "OpenML task 43, 10-fold CV",
+        "published_dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": {
+          "random_state": {
+            "published": null,
+            "project": 42
+          },
+          "n_jobs": {
+            "published": null,
+            "project": 1
+          },
+          "imputer_keep_empty_features": "false -> true; no missing data, verified no effect",
+          "evaluation": "project development only, 3 grouped folds; different from publication"
+        }
+      },
+      "witness_config": {
+        "model_id": "knn",
+        "hyperparameters": {
+          "n_neighbors": 5,
+          "weights": "uniform",
+          "p": 2
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "spambase",
+        "seed": 42,
+        "experiment_id": "ce0f4d9fcf43"
+      },
+      "target_cv": 0.7552738221816987,
+      "baseline_cv": 0.9083134794300346,
+      "above_initial_baseline": false,
+      "target_basis": "exact measured witness macro-F1, not an invented improvement",
+      "fold_scores": [
+        0.762567956552391,
+        0.7595311680474641,
+        0.743722341945241
+      ],
+      "result_file": "artifacts/week7/attainable_targets/witness_10592043_seed_42.json",
+      "result_sha256": "e99a97d828b1229f81e04e72ee5ddf5d5a8a0b17a371c5c0a9afa59ceeb5ba27",
+      "data_sha256": "913198dc260892a152e5444fc060527eaaca48bfeed3483f01c06f8d42d72eb5",
+      "split_sha256": "af5eba929143f4494edb8998a0cb2b59f2debc3019daecedb1c756b60d98e464",
+      "test_evaluated": false
+    },
+    {
+      "dataset": "spambase",
+      "seed": 42,
+      "source": {
+        "source_id": "schmitz_rf_no_smote",
+        "uploader": "Matheus Schmitz",
+        "run_url": "https://matheus-schmitz.github.io/Algorithm_Optimization_Spam/",
+        "source_kind": "Public author notebook; not a peer-reviewed paper",
+        "section": "3.1 K-Fold Cross-Validation for the Best Model, no SMOTE",
+        "published_metric": "mean validation classification error",
+        "published_score": 0.048098,
+        "published_protocol": "5 shuffled folds on 80% training data; random split indices unavailable",
+        "published_dependencies": "sklearn 0.24.1",
+        "adaptations": {
+          "max_features": "auto -> sqrt, equivalent for classifier in sklearn 0.24",
+          "parameter_derivation": "round(2.2)=2 for min_samples_split; round(1.0)=1 for min_samples_leaf",
+          "random_state": {
+            "published": null,
+            "project": 42
+          },
+          "n_jobs": {
+            "published": -1,
+            "project": 1
+          },
+          "imputer": "Added mean imputer; verified no missing cells so identity",
+          "evaluation": "project 3 grouped development folds; not original 5-fold accuracy"
+        }
+      },
+      "witness_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "spambase",
+        "seed": 42,
+        "experiment_id": "caf7d6dbe822"
+      },
+      "target_cv": 0.9384718976362585,
+      "baseline_cv": 0.9083134794300346,
+      "above_initial_baseline": true,
+      "target_basis": "exact measured witness macro-F1, not an invented improvement",
+      "fold_scores": [
+        0.9502425316214771,
+        0.9383110535106781,
+        0.9268621077766206
+      ],
+      "result_file": "artifacts/week7/attainable_targets/witness_schmitz_rf_no_smote_seed_42.json",
+      "result_sha256": "6c584ed0ce641ab87f61c0691e5334b5db7d9c2fe56b12a5b76139b6e8f32d7b",
+      "data_sha256": "913198dc260892a152e5444fc060527eaaca48bfeed3483f01c06f8d42d72eb5",
+      "split_sha256": "af5eba929143f4494edb8998a0cb2b59f2debc3019daecedb1c756b60d98e464",
+      "test_evaluated": false
+    },
+    {
+      "dataset": "spambase",
+      "seed": 137,
+      "source": {
+        "run_id": 10592022,
+        "run_url": "https://www.openml.org/search?type=run&id=10592022",
+        "flow_id": "19353",
+        "uploader": "Takeaki Sakabe",
+        "published_metric": "predictive_accuracy",
+        "published_score": 0.9241469245816127,
+        "published_protocol": "OpenML task 43, 10-fold CV",
+        "published_dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": {
+          "random_state": {
+            "published": 61485,
+            "project": 137
+          },
+          "n_jobs": {
+            "published": null,
+            "project": null
+          },
+          "imputer_keep_empty_features": "false -> true; no missing data, verified no effect",
+          "evaluation": "project development only, 3 grouped folds; different from publication"
+        }
+      },
+      "witness_config": {
+        "model_id": "decision_tree",
+        "hyperparameters": {
+          "max_depth": null,
+          "min_samples_leaf": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "spambase",
+        "seed": 137,
+        "experiment_id": "99534a29bda0"
+      },
+      "target_cv": 0.8902706103827348,
+      "baseline_cv": 0.904374391751933,
+      "above_initial_baseline": false,
+      "target_basis": "exact measured witness macro-F1, not an invented improvement",
+      "fold_scores": [
+        0.8822986619479491,
+        0.9028623275454366,
+        0.8856508416548188
+      ],
+      "result_file": "artifacts/week7/attainable_targets/witness_10592022_seed_137.json",
+      "result_sha256": "c74e13df18216087e7bdfe952436df0abf6374b02d0f17f870aa43fb6118771c",
+      "data_sha256": "913198dc260892a152e5444fc060527eaaca48bfeed3483f01c06f8d42d72eb5",
+      "split_sha256": "a9c3bc84380bcfb054b6cf9a5edd6b3de7f576756b0c277f3f5fd8ad30c490d0",
+      "test_evaluated": false
+    },
+    {
+      "dataset": "spambase",
+      "seed": 137,
+      "source": {
+        "run_id": 10592043,
+        "run_url": "https://www.openml.org/search?type=run&id=10592043",
+        "flow_id": "19362",
+        "uploader": "Takeaki Sakabe",
+        "published_metric": "predictive_accuracy",
+        "published_score": 0.80569441425777,
+        "published_protocol": "OpenML task 43, 10-fold CV",
+        "published_dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": {
+          "random_state": {
+            "published": null,
+            "project": 137
+          },
+          "n_jobs": {
+            "published": null,
+            "project": 1
+          },
+          "imputer_keep_empty_features": "false -> true; no missing data, verified no effect",
+          "evaluation": "project development only, 3 grouped folds; different from publication"
+        }
+      },
+      "witness_config": {
+        "model_id": "knn",
+        "hyperparameters": {
+          "n_neighbors": 5,
+          "weights": "uniform",
+          "p": 2
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "spambase",
+        "seed": 137,
+        "experiment_id": "ba056544fe15"
+      },
+      "target_cv": 0.7636157125482942,
+      "baseline_cv": 0.904374391751933,
+      "above_initial_baseline": false,
+      "target_basis": "exact measured witness macro-F1, not an invented improvement",
+      "fold_scores": [
+        0.7619710694371087,
+        0.7825581853266648,
+        0.746317882881109
+      ],
+      "result_file": "artifacts/week7/attainable_targets/witness_10592043_seed_137.json",
+      "result_sha256": "d8e1d8602243cdab6374d1b70ea823884dabd25257379d8fdf1fc30c79cc7b42",
+      "data_sha256": "913198dc260892a152e5444fc060527eaaca48bfeed3483f01c06f8d42d72eb5",
+      "split_sha256": "a9c3bc84380bcfb054b6cf9a5edd6b3de7f576756b0c277f3f5fd8ad30c490d0",
+      "test_evaluated": false
+    },
+    {
+      "dataset": "spambase",
+      "seed": 137,
+      "source": {
+        "source_id": "schmitz_rf_no_smote",
+        "uploader": "Matheus Schmitz",
+        "run_url": "https://matheus-schmitz.github.io/Algorithm_Optimization_Spam/",
+        "source_kind": "Public author notebook; not a peer-reviewed paper",
+        "section": "3.1 K-Fold Cross-Validation for the Best Model, no SMOTE",
+        "published_metric": "mean validation classification error",
+        "published_score": 0.048098,
+        "published_protocol": "5 shuffled folds on 80% training data; random split indices unavailable",
+        "published_dependencies": "sklearn 0.24.1",
+        "adaptations": {
+          "max_features": "auto -> sqrt, equivalent for classifier in sklearn 0.24",
+          "parameter_derivation": "round(2.2)=2 for min_samples_split; round(1.0)=1 for min_samples_leaf",
+          "random_state": {
+            "published": null,
+            "project": 137
+          },
+          "n_jobs": {
+            "published": -1,
+            "project": 1
+          },
+          "imputer": "Added mean imputer; verified no missing cells so identity",
+          "evaluation": "project 3 grouped development folds; not original 5-fold accuracy"
+        }
+      },
+      "witness_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "spambase",
+        "seed": 137,
+        "experiment_id": "23422e5fb60b"
+      },
+      "target_cv": 0.9431929661150797,
+      "baseline_cv": 0.904374391751933,
+      "above_initial_baseline": true,
+      "target_basis": "exact measured witness macro-F1, not an invented improvement",
+      "fold_scores": [
+        0.9554236681359497,
+        0.9419114985101229,
+        0.9322437316991669
+      ],
+      "result_file": "artifacts/week7/attainable_targets/witness_schmitz_rf_no_smote_seed_137.json",
+      "result_sha256": "bac579c81feb13aecad3a6092d8f6aec82e9b0b10f1847c9be1d63039e493d51",
+      "data_sha256": "913198dc260892a152e5444fc060527eaaca48bfeed3483f01c06f8d42d72eb5",
+      "split_sha256": "a9c3bc84380bcfb054b6cf9a5edd6b3de7f576756b0c277f3f5fd8ad30c490d0",
+      "test_evaluated": false
+    },
+    {
+      "dataset": "spambase",
+      "seed": 2026,
+      "source": {
+        "run_id": 10592022,
+        "run_url": "https://www.openml.org/search?type=run&id=10592022",
+        "flow_id": "19353",
+        "uploader": "Takeaki Sakabe",
+        "published_metric": "predictive_accuracy",
+        "published_score": 0.9241469245816127,
+        "published_protocol": "OpenML task 43, 10-fold CV",
+        "published_dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": {
+          "random_state": {
+            "published": 61485,
+            "project": 2026
+          },
+          "n_jobs": {
+            "published": null,
+            "project": null
+          },
+          "imputer_keep_empty_features": "false -> true; no missing data, verified no effect",
+          "evaluation": "project development only, 3 grouped folds; different from publication"
+        }
+      },
+      "witness_config": {
+        "model_id": "decision_tree",
+        "hyperparameters": {
+          "max_depth": null,
+          "min_samples_leaf": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "spambase",
+        "seed": 2026,
+        "experiment_id": "866a94e6eee7"
+      },
+      "target_cv": 0.8977747995642206,
+      "baseline_cv": 0.9025517876430603,
+      "above_initial_baseline": false,
+      "target_basis": "exact measured witness macro-F1, not an invented improvement",
+      "fold_scores": [
+        0.8981393341007704,
+        0.9174768835764967,
+        0.8777081810153942
+      ],
+      "result_file": "artifacts/week7/attainable_targets/witness_10592022_seed_2026.json",
+      "result_sha256": "1fa8bd9247775626df8c7d0625cf783772c0def1d8f2456622c3d93f76fe33fb",
+      "data_sha256": "913198dc260892a152e5444fc060527eaaca48bfeed3483f01c06f8d42d72eb5",
+      "split_sha256": "7a574a7ad67077ccce77cc4c0a57fe66d0faa8fdc2bb988d5192e3779976f6b6",
+      "test_evaluated": false
+    },
+    {
+      "dataset": "spambase",
+      "seed": 2026,
+      "source": {
+        "run_id": 10592043,
+        "run_url": "https://www.openml.org/search?type=run&id=10592043",
+        "flow_id": "19362",
+        "uploader": "Takeaki Sakabe",
+        "published_metric": "predictive_accuracy",
+        "published_score": 0.80569441425777,
+        "published_protocol": "OpenML task 43, 10-fold CV",
+        "published_dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": {
+          "random_state": {
+            "published": null,
+            "project": 2026
+          },
+          "n_jobs": {
+            "published": null,
+            "project": 1
+          },
+          "imputer_keep_empty_features": "false -> true; no missing data, verified no effect",
+          "evaluation": "project development only, 3 grouped folds; different from publication"
+        }
+      },
+      "witness_config": {
+        "model_id": "knn",
+        "hyperparameters": {
+          "n_neighbors": 5,
+          "weights": "uniform",
+          "p": 2
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "spambase",
+        "seed": 2026,
+        "experiment_id": "4a0b3aed0c02"
+      },
+      "target_cv": 0.7570105731508135,
+      "baseline_cv": 0.9025517876430603,
+      "above_initial_baseline": false,
+      "target_basis": "exact measured witness macro-F1, not an invented improvement",
+      "fold_scores": [
+        0.7606932509074011,
+        0.7603328865058088,
+        0.7500055820392306
+      ],
+      "result_file": "artifacts/week7/attainable_targets/witness_10592043_seed_2026.json",
+      "result_sha256": "5db47c22c180f2ecba339918c4f5f8b1fb799a110127e5009d8b4f15d40e5085",
+      "data_sha256": "913198dc260892a152e5444fc060527eaaca48bfeed3483f01c06f8d42d72eb5",
+      "split_sha256": "7a574a7ad67077ccce77cc4c0a57fe66d0faa8fdc2bb988d5192e3779976f6b6",
+      "test_evaluated": false
+    },
+    {
+      "dataset": "spambase",
+      "seed": 2026,
+      "source": {
+        "source_id": "schmitz_rf_no_smote",
+        "uploader": "Matheus Schmitz",
+        "run_url": "https://matheus-schmitz.github.io/Algorithm_Optimization_Spam/",
+        "source_kind": "Public author notebook; not a peer-reviewed paper",
+        "section": "3.1 K-Fold Cross-Validation for the Best Model, no SMOTE",
+        "published_metric": "mean validation classification error",
+        "published_score": 0.048098,
+        "published_protocol": "5 shuffled folds on 80% training data; random split indices unavailable",
+        "published_dependencies": "sklearn 0.24.1",
+        "adaptations": {
+          "max_features": "auto -> sqrt, equivalent for classifier in sklearn 0.24",
+          "parameter_derivation": "round(2.2)=2 for min_samples_split; round(1.0)=1 for min_samples_leaf",
+          "random_state": {
+            "published": null,
+            "project": 2026
+          },
+          "n_jobs": {
+            "published": -1,
+            "project": 1
+          },
+          "imputer": "Added mean imputer; verified no missing cells so identity",
+          "evaluation": "project 3 grouped development folds; not original 5-fold accuracy"
+        }
+      },
+      "witness_config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "spambase",
+        "seed": 2026,
+        "experiment_id": "f9d2a7239993"
+      },
+      "target_cv": 0.9388105967370031,
+      "baseline_cv": 0.9025517876430603,
+      "above_initial_baseline": true,
+      "target_basis": "exact measured witness macro-F1, not an invented improvement",
+      "fold_scores": [
+        0.9398866181410974,
+        0.9484076218691085,
+        0.9281375502008031
+      ],
+      "result_file": "artifacts/week7/attainable_targets/witness_schmitz_rf_no_smote_seed_2026.json",
+      "result_sha256": "023561d6bb8de4232d71b23ecaf3583aebca3a6e5d22fd55b85c723cf8cece61",
+      "data_sha256": "913198dc260892a152e5444fc060527eaaca48bfeed3483f01c06f8d42d72eb5",
+      "split_sha256": "7a574a7ad67077ccce77cc4c0a57fe66d0faa8fdc2bb988d5192e3779976f6b6",
+      "test_evaluated": false
+    }
+  ],
+  "limitations": [
+    "One dataset, three source configurations; not a full benchmark.",
+    "Local scores are not reproductions of the published scores/protocols.",
+    "Witnesses prove attainability on fixed CV, not an optimum or test generalization.",
+    "Spambase now has reference CV observed; do not use it for prompt tuning.",
+    "No new group caps have been calibrated."
+  ]
+}

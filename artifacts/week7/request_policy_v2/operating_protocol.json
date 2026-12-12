@@ -1,0 +1,9 @@
+{
+  "date": "2026-10-31",
+  "rule": "operating-caps-quality-first-v1",
+  "script_sha256": "bf58e9874609bb197aaa1c3d26c4ef9fff048b56e965425504d3ca64e5e4b01c",
+  "registered_validation_sessions": 0,
+  "reason": "User requires an operating ceiling for all six groups; separate spend allocation from quality certification, preserve original 80% gates.",
+  "selection": "If training has a passing cap, use it. Otherwise choose most target/reference successes, then highest mean best CV, then lowest cap on exact ties. Training only; do not change after validation.",
+  "validation": "Same held-out tasks and selected cap when strict policy exists; evaluate previously skipped groups separately. Never relabel failed gates as passed."
+}

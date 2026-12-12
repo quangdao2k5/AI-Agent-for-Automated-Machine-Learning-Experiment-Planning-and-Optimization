@@ -1,0 +1,169 @@
+{
+  "api_calls": 0,
+  "test_evaluated": false,
+  "datasets": 11,
+  "dataset_roles": {
+    "calibration": 5,
+    "validation": 6
+  },
+  "planned_ml_experiments": 78,
+  "observed_ml_experiments": 78,
+  "statuses": {
+    "success": 78
+  },
+  "request_counts": {
+    "maximize": 33,
+    "reach_target": 28
+  },
+  "datasets_with_improvement_targets": 7,
+  "evidence_sha256": "df98479d2af19ba4b12c36f605827b50c117781f8886a225453b166527f7ebb5",
+  "request_sha256": "3ba6833fdedf717716ab19d198a21f290598733a1c65a19bf8cf6ab5c06fc3ca",
+  "audit_source_sha256": {
+    "scripts/report_grounded_suite.py": "d20cfcf2c6a989baf4af2275ffcecf7f5d4a2c7f1caa7ab46267bc46150a3866",
+    "scripts/request_policy_core.py": "6ab7675a5bf1e4ad3b014e8c46e04dcdaa1d8c66df7a3d7c33174f1f195670b8",
+    "tests/test_grounded_suite.py": "cc20c4df6fe9f830d87fb9f2096c11a7009d27b3c5f5a8d81809c99889ef7d11",
+    "tests/test_attainable_targets.py": "369f5e25ba4fe15192cccd7de7d17f60031278d5e462ba56cd40210e5949454b"
+  },
+  "coverage_analysis_only": [
+    {
+      "role": "calibration",
+      "group": "maximize__numeric",
+      "request_count": 9,
+      "unique_datasets": 3,
+      "datasets": [
+        "MagicTelescope",
+        "diabetes",
+        "phoneme"
+      ]
+    },
+    {
+      "role": "calibration",
+      "group": "maximize__structured",
+      "request_count": 6,
+      "unique_datasets": 2,
+      "datasets": [
+        "breast-w",
+        "madelon"
+      ]
+    },
+    {
+      "role": "calibration",
+      "group": "outside_old_pressure_range",
+      "request_count": 9,
+      "unique_datasets": 2,
+      "datasets": [
+        "MagicTelescope",
+        "phoneme"
+      ]
+    },
+    {
+      "role": "calibration",
+      "group": "target_modest__numeric",
+      "request_count": 0,
+      "unique_datasets": 0,
+      "datasets": []
+    },
+    {
+      "role": "calibration",
+      "group": "target_modest__structured",
+      "request_count": 0,
+      "unique_datasets": 0,
+      "datasets": []
+    },
+    {
+      "role": "calibration",
+      "group": "target_stretch__numeric",
+      "request_count": 3,
+      "unique_datasets": 1,
+      "datasets": [
+        "MagicTelescope"
+      ]
+    },
+    {
+      "role": "calibration",
+      "group": "target_stretch__structured",
+      "request_count": 3,
+      "unique_datasets": 1,
+      "datasets": [
+        "madelon"
+      ]
+    },
+    {
+      "role": "validation",
+      "group": "maximize__numeric",
+      "request_count": 12,
+      "unique_datasets": 4,
+      "datasets": [
+        "banknote-authentication",
+        "blood-transfusion-service-center",
+        "kc2",
+        "mozilla4"
+      ]
+    },
+    {
+      "role": "validation",
+      "group": "maximize__structured",
+      "request_count": 6,
+      "unique_datasets": 2,
+      "datasets": [
+        "APSFailure",
+        "qsar-biodeg"
+      ]
+    },
+    {
+      "role": "validation",
+      "group": "outside_old_pressure_range",
+      "request_count": 3,
+      "unique_datasets": 1,
+      "datasets": [
+        "mozilla4"
+      ]
+    },
+    {
+      "role": "validation",
+      "group": "target_modest__numeric",
+      "request_count": 2,
+      "unique_datasets": 2,
+      "datasets": [
+        "banknote-authentication",
+        "blood-transfusion-service-center"
+      ]
+    },
+    {
+      "role": "validation",
+      "group": "target_modest__structured",
+      "request_count": 0,
+      "unique_datasets": 0,
+      "datasets": []
+    },
+    {
+      "role": "validation",
+      "group": "target_stretch__numeric",
+      "request_count": 5,
+      "unique_datasets": 1,
+      "datasets": [
+        "blood-transfusion-service-center"
+      ]
+    },
+    {
+      "role": "validation",
+      "group": "target_stretch__structured",
+      "request_count": 3,
+      "unique_datasets": 1,
+      "datasets": [
+        "APSFailure"
+      ]
+    }
+  ],
+  "all_six_groups_present_in_both_partitions": false,
+  "new_budget_policy_validated": false,
+  "limitations": [
+    "Numeric features only; no categorical coverage",
+    "Repeated seeds are not independent datasets",
+    "OpenML community runs are not automatically peer-reviewed results",
+    "Madelon is a published synthetic benchmark",
+    "MAGIC is Monte Carlo simulated data",
+    "APS original train/test are pooled and repartitioned; not the official challenge test protocol",
+    "Dataset roles are a proposal; no Agent validation has happened"
+  ]
+}

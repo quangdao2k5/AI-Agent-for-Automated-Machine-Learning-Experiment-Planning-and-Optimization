@@ -1,0 +1,62 @@
+{
+  "dataset": "breast_cancer",
+  "seed": 42,
+  "budget": 20,
+  "run_id": "review_20260929",
+  "timeout_seconds": 120,
+  "methods": {
+    "random_search": {
+      "method": "random_search",
+      "n_experiments": 20,
+      "total_time_s": 29.98383220541291,
+      "mean_time_s": 1.4991916102706455,
+      "max_time_s": 3.1933357079979032,
+      "best_at_5": 0.9737629389821821,
+      "best_at_10": 0.9737629389821821,
+      "best_at_20": 0.9737629389821821,
+      "model_counts": {
+        "decision_tree": 5,
+        "extra_trees": 3,
+        "hist_gradient_boosting": 2,
+        "knn": 4,
+        "logistic_regression": 3,
+        "random_forest": 1,
+        "svc": 2
+      },
+      "wall_time_s": 30.03300229110755,
+      "n_success": 20,
+      "milestones": {
+        "5": 0.9737629389821821,
+        "10": 0.9737629389821821,
+        "20": 0.9737629389821821
+      }
+    },
+    "optuna_tpe": {
+      "method": "optuna_tpe",
+      "n_experiments": 20,
+      "total_time_s": 29.199155668262392,
+      "mean_time_s": 1.4599577834131197,
+      "max_time_s": 3.1090598329901695,
+      "best_at_5": 0.9737629389821821,
+      "best_at_10": 0.9737629389821821,
+      "best_at_20": 0.9737629389821821,
+      "model_counts": {
+        "decision_tree": 2,
+        "extra_trees": 1,
+        "gaussian_nb": 2,
+        "hist_gradient_boosting": 2,
+        "knn": 2,
+        "logistic_regression": 7,
+        "random_forest": 2,
+        "svc": 2
+      },
+      "wall_time_s": 29.27917004097253,
+      "n_success": 20,
+      "milestones": {
+        "5": 0.9737629389821821,
+        "10": 0.9737629389821821,
+        "20": 0.9737629389821821
+      }
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-26",
+  "scope": "development_threshold_feasibility_only",
+  "profiles": {
+    "numeric": {
+      "datasets": [
+        {
+          "data_id": 1120,
+          "dataset": "MagicTelescope",
+          "seeds_with_pair": 3,
+          "expected_seeds": 3,
+          "intersection_lower_inclusive": 0.1539539625605283,
+          "intersection_upper_exclusive": 0.4075091658440227,
+          "feasible_for_all_seeds": true,
+          "reason": "feasible"
+        },
+        {
+          "data_id": 1464,
+          "dataset": "blood-transfusion-service-center",
+          "seeds_with_pair": 3,
+          "expected_seeds": 3,
+          "intersection_lower_inclusive": 0.10134321144947372,
+          "intersection_upper_exclusive": 0.11227292255145428,
+          "feasible_for_all_seeds": true,
+          "reason": "feasible"
+        },
+        {
+          "data_id": 1489,
+          "dataset": "phoneme",
+          "seeds_with_pair": 3,
+          "expected_seeds": 3,
+          "intersection_lower_inclusive": 0.4634038568025615,
+          "intersection_upper_exclusive": 0.6127617257118785,
+          "feasible_for_all_seeds": true,
+          "reason": "feasible"
+        }
+      ],
+      "expected_case_count": 9,
+      "cases_with_pair": 9,
+      "old_boundary": {
+        "cut": 0.40963828987535333,
+        "matched_case_count": 2,
+        "matched_datasets_all_seeds": []
+      },
+      "maximum_matched_datasets_all_seeds": 1,
+      "maximum_matched_cases": 5,
+      "minimum_three_matched_datasets_possible": false,
+      "sweep": [
+        {
+          "cut": 0.010245069332206204,
+          "matched_case_count": 1,
+          "matched_datasets_all_seeds": []
+        },
+        {
+          "cut": 0.06478086967183332,
+          "matched_case_count": 2,
+          "matched_datasets_all_seeds": []
+        },
+        {
+          "cut": 0.10134321144947372,
+          "matched_case_count": 3,
+          "matched_datasets_all_seeds": [
+            1464
+          ]
+        },
+        {
+          "cut": 0.13917052498025334,
+          "matched_case_count": 3,
+          "matched_datasets_all_seeds": []
+        },
+        {
+          "cut": 0.1497112873429713,
+          "matched_case_count": 4,
+          "matched_datasets_all_seeds": []
+        },
+        {
+          "cut": 0.1539539625605283,
+          "matched_case_count": 5,
+          "matched_datasets_all_seeds": [
+            1120
+          ]
+        },
+        {
+          "cut": 0.40963828987535333,
+          "matched_case_count": 2,
+          "matched_datasets_all_seeds": []
+        },
+        {
+          "cut": 0.44541413727907603,
+          "matched_case_count": 1,
+          "matched_datasets_all_seeds": []
+        },
+        {
+          "cut": 0.45195169311340627,
+          "matched_case_count": 2,
+          "matched_datasets_all_seeds": []
+        },
+        {
+          "cut": 0.4634038568025615,
+          "matched_case_count": 3,
+          "matched_datasets_all_seeds": [
+            1489
+          ]
+        }
+      ],
+      "policy_activated": false
+    },
+    "structured": {
+      "datasets": [
+        {
+          "data_id": 15,
+          "dataset": "breast-w",
+          "seeds_with_pair": 3,
+          "expected_seeds": 3,
+          "intersection_lower_inclusive": 0.14088539021944887,
+          "intersection_upper_exclusive": 0.049088466061942,
+          "feasible_for_all_seeds": false,
+          "reason": "empty_intersection"
+        },
+        {
+          "data_id": 1485,
+          "dataset": "madelon",
+          "seeds_with_pair": 0,
+          "expected_seeds": 3,
+          "intersection_lower_inclusive": null,
+          "intersection_upper_exclusive": null,
+          "feasible_for_all_seeds": false,
+          "reason": "missing_pair"
+        },
+        {
+          "data_id": 1494,
+          "dataset": "qsar-biodeg",
+          "seeds_with_pair": 0,
+          "expected_seeds": 3,
+          "intersection_lower_inclusive": null,
+          "intersection_upper_exclusive": null,
+          "feasible_for_all_seeds": false,
+          "reason": "missing_pair"
+        }
+      ],
+      "expected_case_count": 9,
+      "cases_with_pair": 3,
+      "old_boundary": {
+        "cut": 0.24869281414083166,
+        "matched_case_count": 1,
+        "matched_datasets_all_seeds": []
+      },
+      "maximum_matched_datasets_all_seeds": 0,
+      "maximum_matched_cases": 1,
+      "minimum_three_matched_datasets_possible": false,
+      "sweep": [
+        {
+          "cut": 0.02342998444914974,
+          "matched_case_count": 1,
+          "matched_datasets_all_seeds": []
+        },
+        {
+          "cut": 0.09756499495309169,
+          "matched_case_count": 1,
+          "matched_datasets_all_seeds": []
+        },
+        {
+          "cut": 0.14088539021944887,
+          "matched_case_count": 1,
+          "matched_datasets_all_seeds": []
+        },
+        {
+          "cut": 0.24869281414083166,
+          "matched_case_count": 1,
+          "matched_datasets_all_seeds": []
+        }
+      ],
+      "policy_activated": false
+    }
+  },
+  "new_api_calls": 0,
+  "new_ml_fits": 0,
+  "policy_activated": false,
+  "conclusion": "Changing the p cut alone cannot supply three fully paired datasets per profile in this panel",
+  "inputs_sha256": {
+    "artifacts/budget_witness_v3/contract.json": "62415cb9287100d60adb495cd8f54ff0311cea2f7e37e18a9412c7187018fb26",
+    "artifacts/budget_witness_v3/evidence.json": "1b25f9e2cdb9ef0bf1a2d98f896de606aff1a7cda177c335841275eb3ac15662",
+    "artifacts/budget_witness_v3/verification.json": "72b8cafdae02f817680c8791d56d72497668a741e4c4e7d81941b39e1d2c6016",
+    "configs/grounded_partition_v1.json": "7498b4930dd384ad44ac92aafa509fb0d8ecbaeedc179c84aa18d35da79f8bd7",
+    "scripts/audit_budget_partition_v3.py": "5f24f5d5f6fc89c9f6861bad143dbeb479bbba93350ec393dcb9a72909bc6738"
+  }
+}

@@ -1,6 +1,10 @@
 # Thiết kế Agent và không gian hành động
 
+[Bản 079 trong sản phẩm](RELEASE.md) · [Chấm quyết định sau lượt 16](REASONING_RUBRIC_079.md) · [Đánh giá và giới hạn](../reports/088-project-handoff.md)
+
 ## Agent trong ML Studio hiện nay
+
+Từ 12/12/2026, [máy chủ Studio](../scripts/studio_web.py) nạp GPT‑5.4 nano low cùng hồ sơ đếm token tương ứng cho các phiên mới. Thuật toán 079 và sáu trần v4 được giữ nguyên. Phiên bản nghiên cứu cho GPT chọn bốn họ để kết hợp bằng stacking sau lượt 16 đã được chạy riêng. [Báo cáo 085 và điều kiện triển khai](../reports/085-feedback-and-stacking.md)
 
 Python đo các cấu hình ML và ghi kết quả trên tập phát triển. Trong một phiên đủ 24 cấu hình, GPT chọn cấu hình làm mốc sau lượt 8 và 16 dựa trên các số đo đã có. Python phân bổ lượt thử biến thể. Ở cuối phiên, GPT chọn ngưỡng phân loại trong danh sách do Python lọc. Hệ thống lưu đề xuất và số đo đi kèm, khóa cấu hình cùng ngưỡng rồi mới đánh giá trên tập test. Phiên đạt mục tiêu sớm có thể kết thúc ngay sau Logistic Regression. [Bộ chạy Studio](../scripts/studio_engine.py) · [Kết quả kiểm tra web](../reports/073-interactive-ml-studio.md)
 

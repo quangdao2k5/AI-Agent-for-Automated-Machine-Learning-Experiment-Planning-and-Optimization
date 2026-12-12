@@ -1,0 +1,159 @@
+{
+  "method": "rule",
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "extra_trees_1",
+    "hist_gradient_boosting_1",
+    "svc_1",
+    "logistic_regression_1",
+    "extra_trees_2",
+    "hist_gradient_boosting_2",
+    "svc_2",
+    "logistic_regression_2",
+    "svc_3",
+    "extra_trees_3",
+    "hist_gradient_boosting_3",
+    "logistic_regression_3",
+    "svc_4",
+    "extra_trees_4",
+    "hist_gradient_boosting_4",
+    "logistic_regression_4"
+  ],
+  "scores": {
+    "initial_lr": 0.9369843173593743,
+    "decision_tree_0": 0.8663623347998817,
+    "random_forest_0": 0.9351278221891709,
+    "extra_trees_0": 0.950872729533209,
+    "hist_gradient_boosting_0": 0.9446208973902621,
+    "svc_0": 0.9444883830175588,
+    "knn_0": 0.9358879335633071,
+    "gaussian_nb_0": 0.6664282442262148,
+    "extra_trees_1": 0.9316891664643557,
+    "hist_gradient_boosting_1": 0.9418422701652744,
+    "svc_1": 0.9779741764338196,
+    "logistic_regression_1": 0.8898948711336191,
+    "extra_trees_2": 0.9392634985756999,
+    "hist_gradient_boosting_2": 0.942970269084172,
+    "svc_2": 0.9222437688139444,
+    "logistic_regression_2": 0.9178882556944775,
+    "svc_3": 0.9821018174128864,
+    "extra_trees_3": 0.9514228876514635,
+    "hist_gradient_boosting_3": 0.9366488715813572,
+    "logistic_regression_3": 0.9579534615319562,
+    "svc_4": 0.9395743249314271,
+    "extra_trees_4": 0.9027893249403028,
+    "hist_gradient_boosting_4": 0.9448245128663547,
+    "logistic_regression_4": 0.8807583888331963
+  },
+  "winner": "svc_3",
+  "cutoff": 0.5,
+  "product_cutoff": 0.5,
+  "stop": "complete",
+  "decisions": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "extra_trees_0"
+      },
+      "planned_ids": [
+        "extra_trees_1",
+        "hist_gradient_boosting_1",
+        "svc_1",
+        "logistic_regression_1",
+        "extra_trees_2",
+        "hist_gradient_boosting_2",
+        "svc_2",
+        "logistic_regression_2"
+      ]
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "svc_1"
+      },
+      "planned_ids": [
+        "svc_3",
+        "extra_trees_3",
+        "hist_gradient_boosting_3",
+        "logistic_regression_3",
+        "svc_4",
+        "extra_trees_4",
+        "hist_gradient_boosting_4",
+        "logistic_regression_4"
+      ]
+    }
+  ],
+  "requests": 0,
+  "usage_usd": 0.0,
+  "budget_usd": 0.0,
+  "selected": {
+    "members": [
+      "svc_3"
+    ],
+    "cutoff": 0.5
+  },
+  "usage": 0.0,
+  "charged": 0.0,
+  "automatic": {
+    "members": [
+      "initial_lr",
+      "extra_trees_0",
+      "hist_gradient_boosting_0",
+      "svc_0",
+      "extra_trees_1",
+      "hist_gradient_boosting_1",
+      "svc_1",
+      "logistic_regression_1",
+      "extra_trees_2",
+      "hist_gradient_boosting_2",
+      "svc_2",
+      "logistic_regression_2",
+      "svc_3",
+      "extra_trees_3",
+      "hist_gradient_boosting_3",
+      "logistic_regression_3",
+      "svc_4",
+      "extra_trees_4",
+      "hist_gradient_boosting_4",
+      "logistic_regression_4"
+    ],
+    "coef": [
+      -0.3379064870585341,
+      1.787758612766379,
+      0.8398219466377416,
+      -0.4237459144609192,
+      -0.941812046477326,
+      -2.233412767994843,
+      3.774165641334503,
+      -1.3325956696822565,
+      1.267300453064844,
+      0.3274586518434361,
+      -0.7050936887332595,
+      0.7981170747444989,
+      7.4467292889741445,
+      -0.2520540021770104,
+      -0.48932334628535146,
+      4.6456186201526135,
+      0.47258751001817834,
+      0.22129868234102096,
+      1.4665011352499473,
+      -1.9360304926588634
+    ],
+    "intercept": -7.5073516644144895,
+    "prevalence": 0.092,
+    "cutoff": 0.24145337057843386
+  },
+  "single": {
+    "members": [
+      "svc_3"
+    ],
+    "cutoff": 0.5
+  }
+}

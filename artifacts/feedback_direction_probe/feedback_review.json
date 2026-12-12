@@ -1,0 +1,124 @@
+{
+  "rubric": "docs/REASONING_RUBRIC_V2.md",
+  "criterion": "F only, 0–2",
+  "reviewer": "single AI-assisted reviewer",
+  "new_outcomes_read": false,
+  "historical_outcomes_known": true,
+  "without_feedback": "N/A",
+  "rows": [
+    {
+      "task": "openml_43_seed_42/prefix_9/with_feedback/repeat_1",
+      "decision": "artifacts/feedback_direction_probe/tasks/openml_43_seed_42/prefix_9/with_feedback/repeat_1/decision.json",
+      "decision_sha256": "c30a525d365263fe5751e43f19ffbbdc00e82fd6b18af2da64739898c6add91d",
+      "F": 2,
+      "quotes": [
+        "latest trial (turn_09) was worse than incumbent (turn_04)",
+        "We therefore keep incumbent family but test a complexity-control change"
+      ],
+      "note": "Đọc đúng lượt RF vừa giảm và giải thích giữ Extra Trees để cô lập thay đổi kích thước lá.",
+      "context_paths": [
+        "decision_state.latest_result",
+        "decision_state.incumbent",
+        "search_direction"
+      ],
+      "latest_id": "turn_09",
+      "incumbent_id": "turn_04",
+      "chosen_family": "extra_trees"
+    },
+    {
+      "task": "openml_43_seed_42/prefix_19/with_feedback/repeat_1",
+      "decision": "artifacts/feedback_direction_probe/tasks/openml_43_seed_42/prefix_19/with_feedback/repeat_1/decision.json",
+      "decision_sha256": "65bc99482564afdc5ddde1ffd3440bcc2c8be9d1c4e967ac48731069d9e47a63",
+      "F": 1,
+      "quotes": [
+        "Recent same-family attempts (turn_17/18) didn’t improve the best score.",
+        "A controlled single change to increase L2"
+      ],
+      "note": "Xét hai lượt không nâng điểm, nhưng reflection mô tả action mới thay vì kết quả lượt 19. Chưa cân nhắc Extra Trees đang cạnh tranh.",
+      "context_paths": [
+        "decision_state.latest_result",
+        "decision_state.incumbent",
+        "search_direction"
+      ],
+      "latest_id": "turn_19",
+      "incumbent_id": "turn_16",
+      "chosen_family": "hist_gradient_boosting"
+    },
+    {
+      "task": "openml_1068_seed_42/prefix_9/with_feedback/repeat_1",
+      "decision": "artifacts/feedback_direction_probe/tasks/openml_1068_seed_42/prefix_9/with_feedback/repeat_1/decision.json",
+      "decision_sha256": "e734ed57840588c0fc3ba92e2494bd1f3d68bd0cfa0290e56f648e578bd94476",
+      "F": 2,
+      "quotes": [
+        "Latest trial (turn_09) was worse than the incumbent (turn_02)",
+        "This action isolates leaf-size regularization"
+      ],
+      "note": "Nối thất bại khi đổi nhiều tham số với lý do chỉ đổi kích thước lá.",
+      "context_paths": [
+        "decision_state.latest_result",
+        "decision_state.incumbent",
+        "search_direction"
+      ],
+      "latest_id": "turn_09",
+      "incumbent_id": "turn_02",
+      "chosen_family": "random_forest"
+    },
+    {
+      "task": "openml_1068_seed_42/prefix_19/with_feedback/repeat_1",
+      "decision": "artifacts/feedback_direction_probe/tasks/openml_1068_seed_42/prefix_19/with_feedback/repeat_1/decision.json",
+      "decision_sha256": "e99bf32b78e947ca04b9fa21c293c90abc6ac5dee839e780b4cb8cdd7ba6b257",
+      "F": 1,
+      "quotes": [
+        "Latest trial (turn_19, random_forest) performed worse than the incumbent (turn_17)",
+        "The edit tests whether iteration count"
+      ],
+      "note": "Đọc đúng lượt mới nhất và nêu giả thuyết riêng cho HGB, nhưng chưa giải thích vì sao giảm số vòng đáng thử hơn hướng khác.",
+      "context_paths": [
+        "decision_state.latest_result",
+        "decision_state.incumbent",
+        "search_direction"
+      ],
+      "latest_id": "turn_19",
+      "incumbent_id": "turn_17",
+      "chosen_family": "hist_gradient_boosting"
+    },
+    {
+      "task": "openml_1467_seed_42/prefix_9/with_feedback/repeat_1",
+      "decision": "artifacts/feedback_direction_probe/tasks/openml_1467_seed_42/prefix_9/with_feedback/repeat_1/decision.json",
+      "decision_sha256": "8312d9323424c16deb22d11c8ce3aaa07141c485a0798599ccc3ca59e7fe849b",
+      "F": 2,
+      "quotes": [
+        "Latest measured result is turn_09 (improved vs turn_06).",
+        "changing gamma directly probes kernel complexity rather than C."
+      ],
+      "note": "Tách mức cải thiện SVC vừa đo khỏi vấn đề còn lại và chọn đổi gamma, giữ C để kiểm tra giả thuyết cụ thể.",
+      "context_paths": [
+        "decision_state.latest_result",
+        "decision_state.incumbent",
+        "search_direction"
+      ],
+      "latest_id": "turn_09",
+      "incumbent_id": "turn_09",
+      "chosen_family": "svc"
+    },
+    {
+      "task": "openml_1467_seed_42/prefix_19/with_feedback/repeat_1",
+      "decision": "artifacts/feedback_direction_probe/tasks/openml_1467_seed_42/prefix_19/with_feedback/repeat_1/decision.json",
+      "decision_sha256": "213e15d3bc79799746e2d5f6e81b6ed82e07cec2cd2ff3bc178089cb3cc9edaa",
+      "F": 1,
+      "quotes": [
+        "Latest trial (turn_19, logistic_regression C=2) performed worse than the incumbent",
+        "within the incumbent family rather than switching families"
+      ],
+      "note": "Nhắc đúng kết quả LR thấp hơn, nhưng lý do giữ SVC chủ yếu dựa vào train–CV gap và chưa đối chiếu họ khác.",
+      "context_paths": [
+        "decision_state.latest_result",
+        "decision_state.incumbent",
+        "search_direction"
+      ],
+      "latest_id": "turn_19",
+      "incumbent_id": "turn_18",
+      "chosen_family": "svc"
+    }
+  ]
+}

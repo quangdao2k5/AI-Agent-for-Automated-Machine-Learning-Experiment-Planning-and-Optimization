@@ -1,0 +1,903 @@
+{
+  "caps_sha256": "051dfcc000cb40ba192114cbcdeb877915b97a48f0662422129d76e9df2d90a4",
+  "groups": {
+    "target_lower_gap__numeric": {
+      "cap_usd": 0.009,
+      "requests": 2,
+      "rate": 0.5,
+      "by_dataset": {
+        "1488": 0.5
+      },
+      "status": "not_confirmed"
+    },
+    "target_higher_gap__numeric": {
+      "cap_usd": 0.051,
+      "requests": 6,
+      "rate": 1.0,
+      "by_dataset": {
+        "1460": 1.0,
+        "1496": 1.0
+      },
+      "status": "pilot_pass"
+    },
+    "maximize__numeric": {
+      "cap_usd": 0.034,
+      "requests": 12,
+      "rate": 0.6666666666666666,
+      "by_dataset": {
+        "1460": 1.0,
+        "1524": 0.6666666666666666,
+        "1496": 1.0,
+        "1488": 0.0
+      },
+      "status": "not_confirmed"
+    },
+    "target_lower_gap__structured": {
+      "cap_usd": 0.012,
+      "requests": 3,
+      "rate": 1.0,
+      "by_dataset": {
+        "59": 1.0,
+        "1067": 1.0
+      },
+      "status": "pilot_pass"
+    },
+    "target_higher_gap__structured": {
+      "cap_usd": 0.027,
+      "requests": 3,
+      "rate": 1.0,
+      "by_dataset": {
+        "1570": 1.0
+      },
+      "status": "pilot_pass"
+    },
+    "maximize__structured": {
+      "cap_usd": 0.038,
+      "requests": 9,
+      "rate": 0.7777777777777777,
+      "by_dataset": {
+        "59": 0.6666666666666666,
+        "1570": 1.0,
+        "1067": 0.6666666666666666
+      },
+      "status": "not_confirmed"
+    }
+  },
+  "rows": [
+    {
+      "id": "59_42_0",
+      "session": "59_42",
+      "data_id": 59,
+      "seed": 42,
+      "role": "confirmation",
+      "group": "maximize__structured",
+      "target": 0.9354668665422866,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.03065975,
+      "first_hit": {
+        "calls": 11,
+        "best_cv": 0.9383851174826137,
+        "upper_usd": 0.02375825,
+        "known_usd": 0.022577450000000002,
+        "admission_cap_usd": 0.03065975
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9383851174826137
+    },
+    {
+      "id": "59_137_0",
+      "session": "59_137",
+      "data_id": 59,
+      "seed": 137,
+      "role": "confirmation",
+      "target": 0.8696620504099448,
+      "p": 0.13889752065645716,
+      "group": "target_lower_gap__structured",
+      "witness_files": [
+        "artifacts/budget_repair_v4/additional_references/59/137/ref_1836071.json"
+      ],
+      "required_cap_usd": 0.0085705,
+      "first_hit": {
+        "calls": 1,
+        "best_cv": 0.91976283189908,
+        "upper_usd": 0.001666,
+        "known_usd": 0.001666,
+        "admission_cap_usd": 0.0085705
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9281245281370045
+    },
+    {
+      "id": "59_137_1",
+      "session": "59_137",
+      "data_id": 59,
+      "seed": 137,
+      "role": "confirmation",
+      "group": "maximize__structured",
+      "target": 0.9241502158915549,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.01470575,
+      "first_hit": {
+        "calls": 4,
+        "best_cv": 0.9269158081240391,
+        "upper_usd": 0.00799225,
+        "known_usd": 0.00799225,
+        "admission_cap_usd": 0.01470575
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9281245281370045
+    },
+    {
+      "id": "59_2026_0",
+      "session": "59_2026",
+      "data_id": 59,
+      "seed": 2026,
+      "role": "confirmation",
+      "group": "maximize__structured",
+      "target": 0.9314666682219973,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.0653545,
+      "first_hit": {
+        "calls": 22,
+        "best_cv": 0.9356981978914578,
+        "upper_usd": 0.058942499999999995,
+        "known_usd": 0.057617699999999994,
+        "admission_cap_usd": 0.0653545
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9356981978914578
+    },
+    {
+      "id": "1460_42_0",
+      "session": "1460_42",
+      "data_id": 1460,
+      "seed": 42,
+      "role": "confirmation",
+      "target": 0.8705386644745929,
+      "p": 0.7602900689621878,
+      "group": "target_higher_gap__numeric",
+      "witness_files": [
+        "artifacts/budget_repair_v4/additional_references/1460/42/ref_1836604.json"
+      ],
+      "required_cap_usd": 0.01021925,
+      "first_hit": {
+        "calls": 2,
+        "best_cv": 0.8960686170926075,
+        "upper_usd": 0.003253,
+        "known_usd": 0.003253,
+        "admission_cap_usd": 0.01021925
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9038924728954709
+    },
+    {
+      "id": "1460_42_1",
+      "session": "1460_42",
+      "data_id": 1460,
+      "seed": 42,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.881694100393712,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.01021925,
+      "first_hit": {
+        "calls": 2,
+        "best_cv": 0.8960686170926075,
+        "upper_usd": 0.003253,
+        "known_usd": 0.003253,
+        "admission_cap_usd": 0.01021925
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9038924728954709
+    },
+    {
+      "id": "1460_137_0",
+      "session": "1460_137",
+      "data_id": 1460,
+      "seed": 137,
+      "role": "confirmation",
+      "target": 0.8713887125019601,
+      "p": 0.7740089046215879,
+      "group": "target_higher_gap__numeric",
+      "witness_files": [
+        "artifacts/budget_repair_v4/additional_references/1460/137/ref_1836604.json"
+      ],
+      "required_cap_usd": 0.00854775,
+      "first_hit": {
+        "calls": 1,
+        "best_cv": 0.8923724045629223,
+        "upper_usd": 0.00166525,
+        "known_usd": 0.00166525,
+        "admission_cap_usd": 0.00854775
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9024457292710122
+    },
+    {
+      "id": "1460_137_1",
+      "session": "1460_137",
+      "data_id": 1460,
+      "seed": 137,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.8788684969869889,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.00854775,
+      "first_hit": {
+        "calls": 1,
+        "best_cv": 0.8923724045629223,
+        "upper_usd": 0.00166525,
+        "known_usd": 0.00166525,
+        "admission_cap_usd": 0.00854775
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9024457292710122
+    },
+    {
+      "id": "1460_2026_0",
+      "session": "1460_2026",
+      "data_id": 1460,
+      "seed": 2026,
+      "role": "confirmation",
+      "target": 0.8710766374430071,
+      "p": 0.7693272000021091,
+      "group": "target_higher_gap__numeric",
+      "witness_files": [
+        "artifacts/budget_repair_v4/additional_references/1460/2026/ref_1836604.json"
+      ],
+      "required_cap_usd": 0.01013575,
+      "first_hit": {
+        "calls": 2,
+        "best_cv": 0.8944536577029515,
+        "upper_usd": 0.0032635,
+        "known_usd": 0.0032635,
+        "admission_cap_usd": 0.01013575
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9056289500354732
+    },
+    {
+      "id": "1460_2026_1",
+      "session": "1460_2026",
+      "data_id": 1460,
+      "seed": 2026,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.8824024299984523,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.01013575,
+      "first_hit": {
+        "calls": 2,
+        "best_cv": 0.8944536577029515,
+        "upper_usd": 0.0032635,
+        "known_usd": 0.0032635,
+        "admission_cap_usd": 0.01013575
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9056289500354732
+    },
+    {
+      "id": "1524_42_0",
+      "session": "1524_42",
+      "data_id": 1524,
+      "seed": 42,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.8299404585445589,
+      "reference_complete": true,
+      "flat_baseline": true,
+      "required_cap_usd": 0.0,
+      "first_hit": {
+        "calls": 0,
+        "best_cv": 0.8299404585445589,
+        "upper_usd": 0.0,
+        "known_usd": 0.0,
+        "admission_cap_usd": 0.0
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.8299404585445589
+    },
+    {
+      "id": "1524_137_0",
+      "session": "1524_137",
+      "data_id": 1524,
+      "seed": 137,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.8154609864383716,
+      "reference_complete": true,
+      "flat_baseline": true,
+      "required_cap_usd": 0.0,
+      "first_hit": {
+        "calls": 0,
+        "best_cv": 0.8154609864383716,
+        "upper_usd": 0.0,
+        "known_usd": 0.0,
+        "admission_cap_usd": 0.0
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.8154609864383716
+    },
+    {
+      "id": "1524_2026_0",
+      "session": "1524_2026",
+      "data_id": 1524,
+      "seed": 2026,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.8037154172789198,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.03923175,
+      "first_hit": {
+        "calls": 14,
+        "best_cv": 0.8039059276590709,
+        "upper_usd": 0.032872000000000005,
+        "known_usd": 0.032008,
+        "admission_cap_usd": 0.03923175
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.8039059276590709
+    },
+    {
+      "id": "1570_42_0",
+      "session": "1570_42",
+      "data_id": 1570,
+      "seed": 42,
+      "role": "confirmation",
+      "target": 0.8904636517116893,
+      "p": 0.6932388671517841,
+      "group": "target_higher_gap__structured",
+      "witness_files": [
+        "artifacts/budget_repair_v4/additional_references/1570/42/1570_42_run10591991.json"
+      ],
+      "required_cap_usd": 0.01040325,
+      "first_hit": {
+        "calls": 2,
+        "best_cv": 0.9173022821886067,
+        "upper_usd": 0.0034395,
+        "known_usd": 0.0034395,
+        "admission_cap_usd": 0.01040325
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9322779154695328
+    },
+    {
+      "id": "1570_42_1",
+      "session": "1570_42",
+      "data_id": 1570,
+      "seed": 42,
+      "role": "confirmation",
+      "group": "maximize__structured",
+      "target": 0.9178103321589017,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.0121605,
+      "first_hit": {
+        "calls": 3,
+        "best_cv": 0.9286506968539376,
+        "upper_usd": 0.0057634999999999995,
+        "known_usd": 0.0057634999999999995,
+        "admission_cap_usd": 0.0121605
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9322779154695328
+    },
+    {
+      "id": "1570_137_0",
+      "session": "1570_137",
+      "data_id": 1570,
+      "seed": 137,
+      "role": "confirmation",
+      "target": 0.8867298086052933,
+      "p": 0.6624284943163432,
+      "group": "target_higher_gap__structured",
+      "witness_files": [
+        "artifacts/budget_repair_v4/additional_references/1570/137/1570_137_run10591991.json"
+      ],
+      "required_cap_usd": 0.00854975,
+      "first_hit": {
+        "calls": 1,
+        "best_cv": 0.9127719963426552,
+        "upper_usd": 0.00186325,
+        "known_usd": 0.00186325,
+        "admission_cap_usd": 0.00854975
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9263693947945152
+    },
+    {
+      "id": "1570_137_1",
+      "session": "1570_137",
+      "data_id": 1570,
+      "seed": 137,
+      "role": "confirmation",
+      "group": "maximize__structured",
+      "target": 0.9132737105257802,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.010502250000000001,
+      "first_hit": {
+        "calls": 2,
+        "best_cv": 0.9191527937498797,
+        "upper_usd": 0.00402025,
+        "known_usd": 0.00402025,
+        "admission_cap_usd": 0.010502250000000001
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9263693947945152
+    },
+    {
+      "id": "1570_2026_0",
+      "session": "1570_2026",
+      "data_id": 1570,
+      "seed": 2026,
+      "role": "confirmation",
+      "target": 0.8784294888061882,
+      "p": 0.6587197175057151,
+      "group": "target_higher_gap__structured",
+      "witness_files": [
+        "artifacts/budget_repair_v4/additional_references/1570/2026/1570_2026_run10591991.json"
+      ],
+      "required_cap_usd": 0.00854975,
+      "first_hit": {
+        "calls": 1,
+        "best_cv": 0.9267389044424846,
+        "upper_usd": 0.00156725,
+        "known_usd": 0.00156725,
+        "admission_cap_usd": 0.00854975
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9352101226963252
+    },
+    {
+      "id": "1570_2026_1",
+      "session": "1570_2026",
+      "data_id": 1570,
+      "seed": 2026,
+      "role": "confirmation",
+      "group": "maximize__structured",
+      "target": 0.9206386679908356,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.00854975,
+      "first_hit": {
+        "calls": 1,
+        "best_cv": 0.9267389044424846,
+        "upper_usd": 0.00156725,
+        "known_usd": 0.00156725,
+        "admission_cap_usd": 0.00854975
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9352101226963252
+    },
+    {
+      "id": "1496_42_0",
+      "session": "1496_42",
+      "data_id": 1496,
+      "seed": 42,
+      "role": "confirmation",
+      "target": 0.8695371412411516,
+      "p": 0.4602028182708191,
+      "group": "target_higher_gap__numeric",
+      "witness_files": [
+        "artifacts/budget_repair_v4/coverage_extension/additional_references/1496/42/ref_1836581.json"
+      ],
+      "required_cap_usd": 0.00856125,
+      "first_hit": {
+        "calls": 1,
+        "best_cv": 0.9460965307942186,
+        "upper_usd": 0.00183475,
+        "known_usd": 0.00183475,
+        "admission_cap_usd": 0.00856125
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9807370909660603
+    },
+    {
+      "id": "1496_42_1",
+      "session": "1496_42",
+      "data_id": 1496,
+      "seed": 42,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.9696158033033675,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.0124075,
+      "first_hit": {
+        "calls": 3,
+        "best_cv": 0.9744228299625858,
+        "upper_usd": 0.0055115,
+        "known_usd": 0.0055115,
+        "admission_cap_usd": 0.0124075
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9807370909660603
+    },
+    {
+      "id": "1496_137_0",
+      "session": "1496_137",
+      "data_id": 1496,
+      "seed": 137,
+      "role": "confirmation",
+      "target": 0.8689197362783248,
+      "p": 0.4558733243340441,
+      "group": "target_higher_gap__numeric",
+      "witness_files": [
+        "artifacts/budget_repair_v4/coverage_extension/additional_references/1496/137/ref_1836581.json"
+      ],
+      "required_cap_usd": 0.010307249999999999,
+      "first_hit": {
+        "calls": 2,
+        "best_cv": 0.9679567184787908,
+        "upper_usd": 0.003695,
+        "known_usd": 0.003695,
+        "admission_cap_usd": 0.010307249999999999
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9807371197609925
+    },
+    {
+      "id": "1496_137_1",
+      "session": "1496_137",
+      "data_id": 1496,
+      "seed": 137,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.969655250214175,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.01439775,
+      "first_hit": {
+        "calls": 4,
+        "best_cv": 0.9719370282357439,
+        "upper_usd": 0.007664,
+        "known_usd": 0.007664,
+        "admission_cap_usd": 0.01439775
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9807371197609925
+    },
+    {
+      "id": "1496_2026_0",
+      "session": "1496_2026",
+      "data_id": 1496,
+      "seed": 2026,
+      "role": "confirmation",
+      "target": 0.8665088086319184,
+      "p": 0.45286215145794445,
+      "group": "target_higher_gap__numeric",
+      "witness_files": [
+        "artifacts/budget_repair_v4/coverage_extension/additional_references/1496/2026/ref_1836581.json"
+      ],
+      "required_cap_usd": 0.00856125,
+      "first_hit": {
+        "calls": 1,
+        "best_cv": 0.9450221315206134,
+        "upper_usd": 0.00192075,
+        "known_usd": 0.00192075,
+        "admission_cap_usd": 0.00856125
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9789338143795381
+    },
+    {
+      "id": "1496_2026_1",
+      "session": "1496_2026",
+      "data_id": 1496,
+      "seed": 2026,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.9677880780522385,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.010574,
+      "first_hit": {
+        "calls": 2,
+        "best_cv": 0.9703107627233817,
+        "upper_usd": 0.004142,
+        "known_usd": 0.004142,
+        "admission_cap_usd": 0.010574
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9789338143795381
+    },
+    {
+      "id": "1067_42_0",
+      "session": "1067_42",
+      "data_id": 1067,
+      "seed": 42,
+      "role": "confirmation",
+      "target": 0.6252876190130733,
+      "p": 0.05381752062544552,
+      "group": "target_lower_gap__structured",
+      "witness_files": [
+        "artifacts/budget_repair_v4/coverage_extension/additional_references/1067/42/ref_1836412.json"
+      ],
+      "required_cap_usd": 0.010131250000000001,
+      "first_hit": {
+        "calls": 2,
+        "best_cv": 0.6543114802698694,
+        "upper_usd": 0.00346825,
+        "known_usd": 0.00346825,
+        "admission_cap_usd": 0.010131250000000001
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.6630699120016789
+    },
+    {
+      "id": "1067_42_1",
+      "session": "1067_42",
+      "data_id": 1067,
+      "seed": 42,
+      "role": "confirmation",
+      "group": "maximize__structured",
+      "target": 0.6601151418506954,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.0143415,
+      "first_hit": {
+        "calls": 4,
+        "best_cv": 0.6630699120016789,
+        "upper_usd": 0.00754225,
+        "known_usd": 0.00754225,
+        "admission_cap_usd": 0.0143415
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.6630699120016789
+    },
+    {
+      "id": "1067_137_0",
+      "session": "1067_137",
+      "data_id": 1067,
+      "seed": 137,
+      "role": "confirmation",
+      "group": "maximize__structured",
+      "target": 0.6615890248401312,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.010286,
+      "first_hit": {
+        "calls": 2,
+        "best_cv": 0.6630624696032733,
+        "upper_usd": 0.003375,
+        "known_usd": 0.003375,
+        "admission_cap_usd": 0.010286
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.6635758177759931
+    },
+    {
+      "id": "1067_2026_0",
+      "session": "1067_2026",
+      "data_id": 1067,
+      "seed": 2026,
+      "role": "confirmation",
+      "target": 0.6194143591775862,
+      "p": 0.008265294385944645,
+      "group": "target_lower_gap__structured",
+      "witness_files": [
+        "artifacts/budget_repair_v4/coverage_extension/additional_references/1067/2026/ref_1836412.json"
+      ],
+      "required_cap_usd": 0.00856375,
+      "first_hit": {
+        "calls": 1,
+        "best_cv": 0.6497736982749616,
+        "upper_usd": 0.0017045,
+        "known_usd": 0.0017045,
+        "admission_cap_usd": 0.00856375
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.6646165113638163
+    },
+    {
+      "id": "1067_2026_1",
+      "session": "1067_2026",
+      "data_id": 1067,
+      "seed": 2026,
+      "role": "confirmation",
+      "group": "maximize__structured",
+      "target": 0.6621978103150167,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.06843274999999999,
+      "first_hit": {
+        "calls": 22,
+        "best_cv": 0.6646165113638163,
+        "upper_usd": 0.06228224999999999,
+        "known_usd": 0.061187849999999995,
+        "admission_cap_usd": 0.06843274999999999
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.6646165113638163
+    },
+    {
+      "id": "1488_42_0",
+      "session": "1488_42",
+      "data_id": 1488,
+      "seed": 42,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.8652557443588818,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.035366,
+      "first_hit": {
+        "calls": 12,
+        "best_cv": 0.8691440671469207,
+        "upper_usd": 0.0295375,
+        "known_usd": 0.0295375,
+        "admission_cap_usd": 0.035366
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.8691926621699706
+    },
+    {
+      "id": "1488_137_0",
+      "session": "1488_137",
+      "data_id": 1488,
+      "seed": 137,
+      "role": "confirmation",
+      "target": 0.8223928029632428,
+      "p": 0.2827923423638438,
+      "group": "target_lower_gap__numeric",
+      "witness_files": [
+        "artifacts/budget_repair_v4/parkinsons_reference/additional_references/1488/137/ref_1836571.json"
+      ],
+      "required_cap_usd": 0.010121,
+      "first_hit": {
+        "calls": 2,
+        "best_cv": 0.850502724043066,
+        "upper_usd": 0.00317075,
+        "known_usd": 0.00317075,
+        "admission_cap_usd": 0.010121
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9050417736437942
+    },
+    {
+      "id": "1488_137_1",
+      "session": "1488_137",
+      "data_id": 1488,
+      "seed": 137,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.8974078318716547,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.034542500000000004,
+      "first_hit": {
+        "calls": 12,
+        "best_cv": 0.9050417736437942,
+        "upper_usd": 0.02824125,
+        "known_usd": 0.02824125,
+        "admission_cap_usd": 0.034542500000000004
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.9050417736437942
+    },
+    {
+      "id": "1488_2026_0",
+      "session": "1488_2026",
+      "data_id": 1488,
+      "seed": 2026,
+      "role": "confirmation",
+      "target": 0.8002818171544154,
+      "p": 0.13372993613632111,
+      "group": "target_lower_gap__numeric",
+      "witness_files": [
+        "artifacts/budget_repair_v4/parkinsons_reference/additional_references/1488/2026/ref_1836571.json"
+      ],
+      "required_cap_usd": 0.008562,
+      "first_hit": {
+        "calls": 1,
+        "best_cv": 0.848669187003881,
+        "upper_usd": 0.0018635,
+        "known_usd": 0.0018635,
+        "admission_cap_usd": 0.008562
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.8844890814971724
+    },
+    {
+      "id": "1488_2026_1",
+      "session": "1488_2026",
+      "data_id": 1488,
+      "seed": 2026,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.8787371493772562,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.04852775,
+      "first_hit": {
+        "calls": 17,
+        "best_cv": 0.8844890814971724,
+        "upper_usd": 0.0427395,
+        "known_usd": 0.0410115,
+        "admission_cap_usd": 0.04852775
+      },
+      "terminal_status": "completed",
+      "collected_best_cv": 0.8844890814971724
+    }
+  ],
+  "source_sha256": {
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/59_42/state.json": "c4682bdd3b7836b52f3423a2178c10d43b1ae98fcf795a7bd4a6e880385806ba",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/59_42/ledger.jsonl": "122edd4c93b9ef318c0c0501654617263f6d93fb6e0f544660784584f303fc7d",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/59_42/complete.json": "a803538da07ccdaee6f1cb5d5c30314f38fb6821b1da627fad65e7d77cffdeeb",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/59_137/state.json": "af6b6547a04b944cc74ceebe83bc985a7f3e71088abaa311e992cec9a6134790",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/59_137/ledger.jsonl": "1db87ba573a0c9fa126e946ce3777e63ec3d74c1cdeed23b82f294aad64acdce",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/59_137/complete.json": "b5af73945740947710a4ec92412dbfb5518e0dee451deb2ebc735cbcaa9b5c93",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/59_2026/state.json": "2f9ad858c2a012cd0f048ccdb30754fdccfe02afe439bfc2a6bcb018d844bced",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/59_2026/ledger.jsonl": "9dbfe9eac5a9a35c36736d8944208e647d139cc7819d2e97a1dffee2a416579e",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/59_2026/complete.json": "c9e0d01666e8be85fc8037563bd7c27b411740f5106a6a84d494df73cf176ec9",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1460_42/state.json": "07f0ea4adbe12f1b4897259bd94b26f43fe5dd67e790ac8891ad03626297d511",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1460_42/ledger.jsonl": "cf8413703c147c0cd3b88e21049ec00718bf4ee7cb2db6a48e81bff524c1b7c7",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1460_42/complete.json": "8cde4ed3e2ea78c5a492cb800a707f35b30caa5e4d3de4e707be01c404cf0061",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1460_137/state.json": "8f93b883451ad53056aaed7e830d3539ce041dc83e74b99c04dea7994ed5fcbe",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1460_137/ledger.jsonl": "a476eef33185b94cf3e69473219ebfdb21bf8323d498c3820d736447e77b7f19",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1460_137/complete.json": "23807fc1f9a9263c73caed0188761a3430c65cb1544e2564a38f4244c17c8d63",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1460_2026/state.json": "9a42a5ea9e72d209bddf5632323c722dbbddea2ec696d5a4f150853e94b81662",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1460_2026/ledger.jsonl": "aeeaaede3add7b26856e01e7d06ae963674ecc692d779a242f2057093c22c4a1",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1460_2026/complete.json": "23d01242014bb0e16e11022202abae58b9972b60540610e644a03993aea9375e",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1524_42/state.json": "02f562c3e54eb37f29d107d754d85488fa0553bb0032871f9ed501e9eb4aaf7a",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1524_42/ledger.jsonl": "44911a1032034123da16612e0890a416849826ace9d5a7c8179f565f039411df",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1524_42/complete.json": "96e8afe7c24d5c34842ec9a294e524971b107f6ecf0c1cd710914267cc6a17cf",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1524_137/state.json": "78d0f13d0263a2fb26f80539decaf388229ce291aceff2ac05625200345b732b",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1524_137/ledger.jsonl": "b7a71c610bfa0fa777559da63b4b14e2928a76a1af6ec827eb1081ea16d15f90",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1524_137/complete.json": "89032a8b76a282f0316be1b480d842c4bf8f39f34ee8c82ba37d5d31bdd39144",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1524_2026/state.json": "f280ab7bbb2e2a71f05a97beda05e1db0f59e20e86b32077045eeeb0c4d665b6",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1524_2026/ledger.jsonl": "bb5243dea624b44242bf27b8bd73dec3cdd469e6bd56889722e58e4ca831bd05",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1524_2026/complete.json": "774d7f0fe437ce2f17d480d611bb47a0d71a53274deb10e8697cc7494c27224a",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1570_42/state.json": "1a09cef07d86bc4bab8ac68fe89a85b6aacb3ec5a52c889f45e275b26411c212",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1570_42/ledger.jsonl": "4421b9276fc13101e665c75ea98f6ba3aba99bb4523fcdf9e29fdd365ef1d917",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1570_42/complete.json": "d4d4f2dafe41e03425c47cd457444d40d5f263ba00899e1e5d320bd1b27b03ff",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1570_137/state.json": "8e9a11149016364c4759d0df87455a4d8791d962cd696a23a1de3c3ece250896",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1570_137/ledger.jsonl": "5f35ca858e233d547a7ec95049698984bc5907051a096fe4d2cdc625e2a477bd",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1570_137/complete.json": "b06eecae84f00fa9f64653a87c082e28edf5fddebb00b1ca225f3fd344b4b259",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1570_2026/state.json": "57d20e798f17ce896b198fbd8580332af692a7928d6ee58e6e4c76e1c295c62f",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1570_2026/ledger.jsonl": "24d0139a5da8e9a2f4d9995f8c8102c8436418b044793b66d08e67279c95744b",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1570_2026/complete.json": "13b7ed3d27c5ceb17819c5ce6d3998abecbdeb17dd3abbfc7449888e2f870f06",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1496_42/state.json": "b39d80d3237e6ef0c056b8f8a96ab3d46795276483d065e33472c416917d2cad",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1496_42/ledger.jsonl": "0a98718c0d9ca2dd1f8cdae81eb846180c90163195a3e747604cc68383f6f583",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1496_42/complete.json": "7369998f9688e6d1415a0e9f6a3150424238e076a57f79d0198ebf8203ba4778",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1496_137/state.json": "12b018a192b99d604f60397c005dd283bd2425df73b5a2809607deb45a095877",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1496_137/ledger.jsonl": "7b2fac0f9bc109b7c7a665c8a0129a012cae093184325097545cdedb05a89c57",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1496_137/complete.json": "9544d0922dc8c67d1fb3ae8edffdc1855d92fb794b557ca6156218307d8427cd",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1496_2026/state.json": "0d3a605e39eb9aa608bf4b292a4c45066e04aad401d123d337a06eeafcfc5817",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1496_2026/ledger.jsonl": "aa1e04f3c5c559e835555079c89f0cf4bf49e35a0e0ff649706099de7af1b51b",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1496_2026/complete.json": "b74c2c27c3c8b480a657ed6981cbc591529cbe0d5bcd5fbb64eb1678b02033ed",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1067_42/state.json": "8c41e792b531aced86dcf41e478144593a8c6bb8445d37a6de065e3be2d49478",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1067_42/ledger.jsonl": "7cd4e16c85409dc8483b34ee36b74f93da2101a71b6c1fa3e7d0736e2427f15b",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1067_42/complete.json": "0fe6f23ad8aee8a7b7e5b5e516f42b66f75a9b1316d091a3607201e4564dde27",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1067_137/state.json": "ecec1e683d0949637b6898f3171c33e2a03674c83f0e9b2371f55a92319bbb0c",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1067_137/ledger.jsonl": "3536cdb726bc6b42cf00c16db401a57f8ba529e77bdf35cfae12f93689e45804",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1067_137/complete.json": "4db366da73ad2ea44dbc9b8bbe824309df61e28756b4f23efe97827c5b30530c",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1067_2026/state.json": "b5867a01219974c98627bd23f071c9596ef1456671cbb25f27c6118055715829",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1067_2026/ledger.jsonl": "2891700faace8e38d1ca4c2a682cb4f38af9fc24a0334f7d3004ff124c5f8657",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1067_2026/complete.json": "64ec1503e96801be8579e7332333a88fbfa7aac362ff5647c542d95f0c1a7a2c",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1488_42/state.json": "785621345fe61daaee0503d5912b8972681fb3c097603e73ef9a0fb7c5e8342a",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1488_42/ledger.jsonl": "4ec0d6083cda3e09e8103a8f7eb3894318d25c03e86255672b5c81191305614c",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1488_42/complete.json": "1c4c770943e322825af2ebd6950ad80181e28461304b47e86735315c5db2fe37",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1488_137/state.json": "5793729bc08e00fc9272bd4007ab3ce131107ea2cc966088d7e996dd989e5f36",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1488_137/ledger.jsonl": "90a4e2e3c56b2c47fb7de2a8726e22c719ba146481161dc6297459670bc46373",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1488_137/complete.json": "ff31feb1c5017709232cae268816607972f6ab454faececb23a71c079c1c359f",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1488_2026/state.json": "8fedee352ae187e1b707c11f2b17e85b70af03e25f37e9c7fdaaa7db2cdc4094",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1488_2026/ledger.jsonl": "a4944324372716c8f684ae971f5ca0a9d2e5f40650aa9af01e331c2472409d3b",
+    "artifacts/budget_repair_v4/study/cap_completion/sessions/1488_2026/complete.json": "5f8523c10807c969ef7d7a3d1cd65278fa4792542c6341b05b257c8267b6b137"
+  },
+  "totals": {
+    "usage_usd": 1.5358902,
+    "budget_usd": 1.6299509999999997,
+    "calls": 567,
+    "ml_slots": 504
+  },
+  "new_policy_activated": false
+}

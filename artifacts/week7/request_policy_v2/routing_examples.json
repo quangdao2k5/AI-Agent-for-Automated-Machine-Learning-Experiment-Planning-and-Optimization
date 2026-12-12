@@ -1,0 +1,518 @@
+[
+  {
+    "task": "validation_linear_maximize",
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.9666412380646232
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 16,
+      "has_categorical": false,
+      "minority_fraction": 0.4947916666666667,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "maximize__numeric",
+      "session_cap_usd": 0.16,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": true,
+      "validation_successes": 3,
+      "validation_n": 3,
+      "mode": "pilot_quality_passed",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_linear_0p1",
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.9666412380646232,
+      "target_cv": 0.9699771142581609
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 16,
+      "has_categorical": false,
+      "minority_fraction": 0.4947916666666667,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "target_modest__numeric",
+      "session_cap_usd": 0.16,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": false,
+      "validation_successes": 1,
+      "validation_n": 3,
+      "mode": "best_effort",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_linear_0p4",
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.9666412380646232,
+      "target_cv": 0.9799847428387739
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 16,
+      "has_categorical": false,
+      "minority_fraction": 0.4947916666666667,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "target_stretch__numeric",
+      "session_cap_usd": 0.24,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": false,
+      "validation_successes": 1,
+      "validation_n": 3,
+      "mode": "best_effort",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_moons_maximize",
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8593259974480895
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 2,
+      "has_categorical": false,
+      "minority_fraction": 0.5,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "maximize__numeric",
+      "session_cap_usd": 0.16,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": true,
+      "validation_successes": 3,
+      "validation_n": 3,
+      "mode": "pilot_quality_passed",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_moons_0p1",
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8593259974480895,
+      "target_cv": 0.8733933977032805
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 2,
+      "has_categorical": false,
+      "minority_fraction": 0.5,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "target_modest__numeric",
+      "session_cap_usd": 0.16,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": false,
+      "validation_successes": 1,
+      "validation_n": 3,
+      "mode": "best_effort",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_moons_0p4",
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8593259974480895,
+      "target_cv": 0.9155955984688536
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 2,
+      "has_categorical": false,
+      "minority_fraction": 0.5,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "target_stretch__numeric",
+      "session_cap_usd": 0.24,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": false,
+      "validation_successes": 1,
+      "validation_n": 3,
+      "mode": "best_effort",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_noisy_maximize",
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8311045957547837
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 16,
+      "has_categorical": false,
+      "minority_fraction": 0.49166666666666664,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "maximize__numeric",
+      "session_cap_usd": 0.16,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": true,
+      "validation_successes": 3,
+      "validation_n": 3,
+      "mode": "pilot_quality_passed",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_noisy_0p1",
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8311045957547837,
+      "target_cv": 0.8479941361793053
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 16,
+      "has_categorical": false,
+      "minority_fraction": 0.49166666666666664,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "target_modest__numeric",
+      "session_cap_usd": 0.16,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": false,
+      "validation_successes": 1,
+      "validation_n": 3,
+      "mode": "best_effort",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_noisy_0p4",
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8311045957547837,
+      "target_cv": 0.8986627574528702
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 16,
+      "has_categorical": false,
+      "minority_fraction": 0.49166666666666664,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "target_stretch__numeric",
+      "session_cap_usd": 0.24,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": false,
+      "validation_successes": 1,
+      "validation_n": 3,
+      "mode": "best_effort",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_mixed_maximize",
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8905272946344187
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 16,
+      "has_categorical": true,
+      "minority_fraction": 0.4947916666666667,
+      "missing_fraction": 0.1216796875
+    },
+    "assigned": {
+      "group": "maximize__structured",
+      "session_cap_usd": 0.16,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": true,
+      "validation_successes": 3,
+      "validation_n": 3,
+      "mode": "pilot_quality_passed",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_mixed_0p1",
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8905272946344187,
+      "target_cv": 0.9014745651709768
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 16,
+      "has_categorical": true,
+      "minority_fraction": 0.4947916666666667,
+      "missing_fraction": 0.1216796875
+    },
+    "assigned": {
+      "group": "target_modest__structured",
+      "session_cap_usd": 0.16,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": false,
+      "validation_successes": 2,
+      "validation_n": 3,
+      "mode": "best_effort",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_mixed_0p4",
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8905272946344187,
+      "target_cv": 0.9343163767806513
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 16,
+      "has_categorical": true,
+      "minority_fraction": 0.4947916666666667,
+      "missing_fraction": 0.1216796875
+    },
+    "assigned": {
+      "group": "target_stretch__structured",
+      "session_cap_usd": 0.24,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": false,
+      "validation_successes": 0,
+      "validation_n": 3,
+      "mode": "best_effort",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_imbalanced_maximize",
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8858291203265404
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 16,
+      "has_categorical": false,
+      "minority_fraction": 0.12708333333333333,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "maximize__structured",
+      "session_cap_usd": 0.16,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": true,
+      "validation_successes": 3,
+      "validation_n": 3,
+      "mode": "pilot_quality_passed",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_imbalanced_0p1",
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8858291203265404,
+      "target_cv": 0.8972462082938863
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 16,
+      "has_categorical": false,
+      "minority_fraction": 0.12708333333333333,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "target_modest__structured",
+      "session_cap_usd": 0.16,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": false,
+      "validation_successes": 2,
+      "validation_n": 3,
+      "mode": "best_effort",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_imbalanced_0p4",
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8858291203265404,
+      "target_cv": 0.9314974721959243
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 16,
+      "has_categorical": false,
+      "minority_fraction": 0.12708333333333333,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "target_stretch__structured",
+      "session_cap_usd": 0.24,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": false,
+      "validation_successes": 0,
+      "validation_n": 3,
+      "mode": "best_effort",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_high_dim_maximize",
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.882231457350071
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 80,
+      "has_categorical": false,
+      "minority_fraction": 0.49895833333333334,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "maximize__structured",
+      "session_cap_usd": 0.16,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": true,
+      "validation_successes": 3,
+      "validation_n": 3,
+      "mode": "pilot_quality_passed",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_high_dim_0p1",
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.882231457350071,
+      "target_cv": 0.8940083116150639
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 80,
+      "has_categorical": false,
+      "minority_fraction": 0.49895833333333334,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "target_modest__structured",
+      "session_cap_usd": 0.16,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": false,
+      "validation_successes": 2,
+      "validation_n": 3,
+      "mode": "best_effort",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  },
+  {
+    "task": "validation_high_dim_0p4",
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.882231457350071,
+      "target_cv": 0.9293388744100426
+    },
+    "metadata": {
+      "n_samples": 960,
+      "n_features": 80,
+      "has_categorical": false,
+      "minority_fraction": 0.49895833333333334,
+      "missing_fraction": 0.0
+    },
+    "assigned": {
+      "group": "target_stretch__structured",
+      "session_cap_usd": 0.24,
+      "model": "gpt-5-mini-2025-08-07",
+      "max_ml_slots": 24,
+      "policy_version": "operating-caps-quality-first-v1",
+      "quality_gate_passed": false,
+      "validation_successes": 0,
+      "validation_n": 3,
+      "mode": "best_effort",
+      "scope": "Synthetic pilot scope; spend ceiling only, no promise to reach target."
+    }
+  }
+]

@@ -1,0 +1,896 @@
+{
+  "audited_at_utc": "2026-09-26T14:27:43.314547+00:00",
+  "python": "3.11.15",
+  "pandas": "2.3.3",
+  "datasets": {
+    "breast_cancer": {
+      "rows": 569,
+      "features": 30,
+      "numeric_columns": [
+        "radius_mean",
+        "texture_mean",
+        "perimeter_mean",
+        "area_mean",
+        "smoothness_mean",
+        "compactness_mean",
+        "concavity_mean",
+        "concave_points_mean",
+        "symmetry_mean",
+        "fractal_dimension_mean",
+        "radius_se",
+        "texture_se",
+        "perimeter_se",
+        "area_se",
+        "smoothness_se",
+        "compactness_se",
+        "concavity_se",
+        "concave_points_se",
+        "symmetry_se",
+        "fractal_dimension_se",
+        "radius_worst",
+        "texture_worst",
+        "perimeter_worst",
+        "area_worst",
+        "smoothness_worst",
+        "compactness_worst",
+        "concavity_worst",
+        "concave_points_worst",
+        "symmetry_worst",
+        "fractal_dimension_worst"
+      ],
+      "categorical_columns": [],
+      "class_counts": {
+        "0": 357,
+        "1": 212
+      },
+      "class_percent": {
+        "0": 62.7417,
+        "1": 37.2583
+      },
+      "missing_cells": 0,
+      "rows_with_missing": 0,
+      "missing_by_column": {},
+      "duplicate_xy_rows_beyond_first": 0,
+      "duplicate_x_rows_beyond_first": 0,
+      "unique_feature_groups": 569,
+      "conflicting_label_feature_groups": 0,
+      "duplicate_source_ids": 0,
+      "categorical_values": {},
+      "numeric_ranges": {
+        "radius_mean": {
+          "min": 6.981,
+          "max": 28.11
+        },
+        "texture_mean": {
+          "min": 9.71,
+          "max": 39.28
+        },
+        "perimeter_mean": {
+          "min": 43.79,
+          "max": 188.5
+        },
+        "area_mean": {
+          "min": 143.5,
+          "max": 2501.0
+        },
+        "smoothness_mean": {
+          "min": 0.05263,
+          "max": 0.1634
+        },
+        "compactness_mean": {
+          "min": 0.01938,
+          "max": 0.3454
+        },
+        "concavity_mean": {
+          "min": 0.0,
+          "max": 0.4268
+        },
+        "concave_points_mean": {
+          "min": 0.0,
+          "max": 0.2012
+        },
+        "symmetry_mean": {
+          "min": 0.106,
+          "max": 0.304
+        },
+        "fractal_dimension_mean": {
+          "min": 0.04996,
+          "max": 0.09744
+        },
+        "radius_se": {
+          "min": 0.1115,
+          "max": 2.873
+        },
+        "texture_se": {
+          "min": 0.3602,
+          "max": 4.885
+        },
+        "perimeter_se": {
+          "min": 0.757,
+          "max": 21.98
+        },
+        "area_se": {
+          "min": 6.802,
+          "max": 542.2
+        },
+        "smoothness_se": {
+          "min": 0.001713,
+          "max": 0.03113
+        },
+        "compactness_se": {
+          "min": 0.002252,
+          "max": 0.1354
+        },
+        "concavity_se": {
+          "min": 0.0,
+          "max": 0.396
+        },
+        "concave_points_se": {
+          "min": 0.0,
+          "max": 0.05279
+        },
+        "symmetry_se": {
+          "min": 0.007882,
+          "max": 0.07895
+        },
+        "fractal_dimension_se": {
+          "min": 0.0008948,
+          "max": 0.02984
+        },
+        "radius_worst": {
+          "min": 7.93,
+          "max": 36.04
+        },
+        "texture_worst": {
+          "min": 12.02,
+          "max": 49.54
+        },
+        "perimeter_worst": {
+          "min": 50.41,
+          "max": 251.2
+        },
+        "area_worst": {
+          "min": 185.2,
+          "max": 4254.0
+        },
+        "smoothness_worst": {
+          "min": 0.07117,
+          "max": 0.2226
+        },
+        "compactness_worst": {
+          "min": 0.02729,
+          "max": 1.058
+        },
+        "concavity_worst": {
+          "min": 0.0,
+          "max": 1.252
+        },
+        "concave_points_worst": {
+          "min": 0.0,
+          "max": 0.291
+        },
+        "symmetry_worst": {
+          "min": 0.1565,
+          "max": 0.6638
+        },
+        "fractal_dimension_worst": {
+          "min": 0.05504,
+          "max": 0.2075
+        }
+      },
+      "row_policy": "keep_all_rows; split identical-feature groups together; no learned preprocessing",
+      "uci_id": 17,
+      "source_url": "https://archive.ics.uci.edu/static/public/17/breast%2Bcancer%2Bwisconsin%2Bdiagnostic.zip",
+      "downloaded_at_utc": "2026-09-26T14:22:20.575995+00:00",
+      "archive_sha256": "bc154869ef13f753f9e2b5a17e248cfe1ba4b6721db7c4da9f4880e40b05d3af",
+      "archive_bytes": 51284,
+      "member_sha256": {
+        "wdbc.data": "d606af411f3e5be8a317a5a8b652b425aaf0ff38ca683d5327ffff94c3695f4a",
+        "wdbc.names": "840e04e3f20f8a5b326892f3b9cbc01c4cd6f7e6c597630b701ef6c0ac79f5ef"
+      },
+      "target_mapping": {
+        "B": 0,
+        "M": 1
+      },
+      "prepared_path": "data/prepared/breast_cancer.csv",
+      "prepared_sha256": "7c5d3e2e5df6a503655ed53333f584e0e21ec7091423afe7a0aa2063d4033a55"
+    },
+    "adult": {
+      "rows": 48842,
+      "features": 14,
+      "numeric_columns": [
+        "age",
+        "fnlwgt",
+        "education_num",
+        "capital_gain",
+        "capital_loss",
+        "hours_per_week"
+      ],
+      "categorical_columns": [
+        "workclass",
+        "education",
+        "marital_status",
+        "occupation",
+        "relationship",
+        "race",
+        "sex",
+        "native_country"
+      ],
+      "class_counts": {
+        "0": 37155,
+        "1": 11687
+      },
+      "class_percent": {
+        "0": 76.0718,
+        "1": 23.9282
+      },
+      "missing_cells": 6465,
+      "rows_with_missing": 3620,
+      "missing_by_column": {
+        "workclass": 2799,
+        "occupation": 2809,
+        "native_country": 857
+      },
+      "duplicate_xy_rows_beyond_first": 52,
+      "duplicate_x_rows_beyond_first": 57,
+      "unique_feature_groups": 48785,
+      "conflicting_label_feature_groups": 5,
+      "duplicate_source_ids": null,
+      "categorical_values": {
+        "workclass": [
+          "Federal-gov",
+          "Local-gov",
+          "Never-worked",
+          "Private",
+          "Self-emp-inc",
+          "Self-emp-not-inc",
+          "State-gov",
+          "Without-pay"
+        ],
+        "education": [
+          "10th",
+          "11th",
+          "12th",
+          "1st-4th",
+          "5th-6th",
+          "7th-8th",
+          "9th",
+          "Assoc-acdm",
+          "Assoc-voc",
+          "Bachelors",
+          "Doctorate",
+          "HS-grad",
+          "Masters",
+          "Preschool",
+          "Prof-school",
+          "Some-college"
+        ],
+        "marital_status": [
+          "Divorced",
+          "Married-AF-spouse",
+          "Married-civ-spouse",
+          "Married-spouse-absent",
+          "Never-married",
+          "Separated",
+          "Widowed"
+        ],
+        "occupation": [
+          "Adm-clerical",
+          "Armed-Forces",
+          "Craft-repair",
+          "Exec-managerial",
+          "Farming-fishing",
+          "Handlers-cleaners",
+          "Machine-op-inspct",
+          "Other-service",
+          "Priv-house-serv",
+          "Prof-specialty",
+          "Protective-serv",
+          "Sales",
+          "Tech-support",
+          "Transport-moving"
+        ],
+        "relationship": [
+          "Husband",
+          "Not-in-family",
+          "Other-relative",
+          "Own-child",
+          "Unmarried",
+          "Wife"
+        ],
+        "race": [
+          "Amer-Indian-Eskimo",
+          "Asian-Pac-Islander",
+          "Black",
+          "Other",
+          "White"
+        ],
+        "sex": [
+          "Female",
+          "Male"
+        ],
+        "native_country": [
+          "Cambodia",
+          "Canada",
+          "China",
+          "Columbia",
+          "Cuba",
+          "Dominican-Republic",
+          "Ecuador",
+          "El-Salvador",
+          "England",
+          "France",
+          "Germany",
+          "Greece",
+          "Guatemala",
+          "Haiti",
+          "Holand-Netherlands",
+          "Honduras",
+          "Hong",
+          "Hungary",
+          "India",
+          "Iran",
+          "Ireland",
+          "Italy",
+          "Jamaica",
+          "Japan",
+          "Laos",
+          "Mexico",
+          "Nicaragua",
+          "Outlying-US(Guam-USVI-etc)",
+          "Peru",
+          "Philippines",
+          "Poland",
+          "Portugal",
+          "Puerto-Rico",
+          "Scotland",
+          "South",
+          "Taiwan",
+          "Thailand",
+          "Trinadad&Tobago",
+          "United-States",
+          "Vietnam",
+          "Yugoslavia"
+        ]
+      },
+      "numeric_ranges": {
+        "age": {
+          "min": 17.0,
+          "max": 90.0
+        },
+        "fnlwgt": {
+          "min": 12285.0,
+          "max": 1490400.0
+        },
+        "education_num": {
+          "min": 1.0,
+          "max": 16.0
+        },
+        "capital_gain": {
+          "min": 0.0,
+          "max": 99999.0
+        },
+        "capital_loss": {
+          "min": 0.0,
+          "max": 4356.0
+        },
+        "hours_per_week": {
+          "min": 1.0,
+          "max": 99.0
+        }
+      },
+      "row_policy": "keep_all_rows; split identical-feature groups together; no learned preprocessing",
+      "uci_id": 2,
+      "source_url": "https://archive.ics.uci.edu/static/public/2/adult.zip",
+      "downloaded_at_utc": "2026-09-26T14:22:22.320772+00:00",
+      "archive_sha256": "7537312dd56c2b98035880805ce99e68183a30ee468aa5329d6df0fbb3cc21bb",
+      "archive_bytes": 620237,
+      "member_sha256": {
+        "Index": "c53c35ce8a0eb10c12dd4b73830f3c94ae212bb388389d3763bce63e8d6bc684",
+        "adult.data": "5b00264637dbfec36bdeaab5676b0b309ff9eb788d63554ca0a249491c86603d",
+        "adult.names": "c248284c0b5de30c9e1958d6cdd168a34a654758b620e68f46aefa83fc0a576a",
+        "adult.test": "a2a9044bc167a35b2361efbabec64e89d69ce82d9790d2980119aac5fd7e9c05",
+        "old.adult.names": "43cca99f2bdbff47fc2f7e29a27a5c85e7f69dbcf56b99db8cf4f5b68d639408"
+      },
+      "target_mapping": {
+        "<=50K": 0,
+        ">50K": 1
+      },
+      "prepared_path": "data/prepared/adult.csv",
+      "prepared_sha256": "2db320001a5ba0aae2d3be051377c99fbd1010e41a06be15fae9c5836712198e"
+    },
+    "credit_default": {
+      "rows": 30000,
+      "features": 23,
+      "numeric_columns": [
+        "LIMIT_BAL",
+        "AGE",
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6"
+      ],
+      "categorical_columns": [
+        "SEX",
+        "EDUCATION",
+        "MARRIAGE"
+      ],
+      "class_counts": {
+        "0": 23364,
+        "1": 6636
+      },
+      "class_percent": {
+        "0": 77.88,
+        "1": 22.12
+      },
+      "missing_cells": 0,
+      "rows_with_missing": 0,
+      "missing_by_column": {},
+      "duplicate_xy_rows_beyond_first": 35,
+      "duplicate_x_rows_beyond_first": 56,
+      "unique_feature_groups": 29944,
+      "conflicting_label_feature_groups": 21,
+      "duplicate_source_ids": 0,
+      "categorical_values": {
+        "SEX": [
+          "1",
+          "2"
+        ],
+        "EDUCATION": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "MARRIAGE": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "numeric_ranges": {
+        "LIMIT_BAL": {
+          "min": 10000.0,
+          "max": 1000000.0
+        },
+        "AGE": {
+          "min": 21.0,
+          "max": 79.0
+        },
+        "PAY_0": {
+          "min": -2.0,
+          "max": 8.0
+        },
+        "PAY_2": {
+          "min": -2.0,
+          "max": 8.0
+        },
+        "PAY_3": {
+          "min": -2.0,
+          "max": 8.0
+        },
+        "PAY_4": {
+          "min": -2.0,
+          "max": 8.0
+        },
+        "PAY_5": {
+          "min": -2.0,
+          "max": 8.0
+        },
+        "PAY_6": {
+          "min": -2.0,
+          "max": 8.0
+        },
+        "BILL_AMT1": {
+          "min": -165580.0,
+          "max": 964511.0
+        },
+        "BILL_AMT2": {
+          "min": -69777.0,
+          "max": 983931.0
+        },
+        "BILL_AMT3": {
+          "min": -157264.0,
+          "max": 1664089.0
+        },
+        "BILL_AMT4": {
+          "min": -170000.0,
+          "max": 891586.0
+        },
+        "BILL_AMT5": {
+          "min": -81334.0,
+          "max": 927171.0
+        },
+        "BILL_AMT6": {
+          "min": -339603.0,
+          "max": 961664.0
+        },
+        "PAY_AMT1": {
+          "min": 0.0,
+          "max": 873552.0
+        },
+        "PAY_AMT2": {
+          "min": 0.0,
+          "max": 1684259.0
+        },
+        "PAY_AMT3": {
+          "min": 0.0,
+          "max": 896040.0
+        },
+        "PAY_AMT4": {
+          "min": 0.0,
+          "max": 621000.0
+        },
+        "PAY_AMT5": {
+          "min": 0.0,
+          "max": 426529.0
+        },
+        "PAY_AMT6": {
+          "min": 0.0,
+          "max": 528666.0
+        }
+      },
+      "row_policy": "keep_all_rows; split identical-feature groups together; no learned preprocessing",
+      "uci_id": 350,
+      "source_url": "https://archive.ics.uci.edu/static/public/350/default%2Bof%2Bcredit%2Bcard%2Bclients.zip",
+      "downloaded_at_utc": "2026-09-26T14:22:25.339635+00:00",
+      "archive_sha256": "56c885f84457f6680f8438f02bfcdac9579323d8a94465ee5f26e32baa727602",
+      "archive_bytes": 5539494,
+      "member_sha256": {
+        "default of credit card clients.xls": "30c6be3abd8dcfd3e6096c828bad8c2f011238620f5369220bd60cfc82700933"
+      },
+      "target_mapping": {
+        "no_default": 0,
+        "default": 1
+      },
+      "prepared_path": "data/prepared/credit_default.csv",
+      "prepared_sha256": "6d6935d34852035a1cbc01019f583816d8db829113284653f5f6f4e2879eb0bd"
+    },
+    "spambase": {
+      "rows": 4601,
+      "features": 57,
+      "numeric_columns": [
+        "word_freq_make",
+        "word_freq_address",
+        "word_freq_all",
+        "word_freq_3d",
+        "word_freq_our",
+        "word_freq_over",
+        "word_freq_remove",
+        "word_freq_internet",
+        "word_freq_order",
+        "word_freq_mail",
+        "word_freq_receive",
+        "word_freq_will",
+        "word_freq_people",
+        "word_freq_report",
+        "word_freq_addresses",
+        "word_freq_free",
+        "word_freq_business",
+        "word_freq_email",
+        "word_freq_you",
+        "word_freq_credit",
+        "word_freq_your",
+        "word_freq_font",
+        "word_freq_000",
+        "word_freq_money",
+        "word_freq_hp",
+        "word_freq_hpl",
+        "word_freq_george",
+        "word_freq_650",
+        "word_freq_lab",
+        "word_freq_labs",
+        "word_freq_telnet",
+        "word_freq_857",
+        "word_freq_data",
+        "word_freq_415",
+        "word_freq_85",
+        "word_freq_technology",
+        "word_freq_1999",
+        "word_freq_parts",
+        "word_freq_pm",
+        "word_freq_direct",
+        "word_freq_cs",
+        "word_freq_meeting",
+        "word_freq_original",
+        "word_freq_project",
+        "word_freq_re",
+        "word_freq_edu",
+        "word_freq_table",
+        "word_freq_conference",
+        "char_freq_;",
+        "char_freq_(",
+        "char_freq_[",
+        "char_freq_!",
+        "char_freq_$",
+        "char_freq_#",
+        "capital_run_length_average",
+        "capital_run_length_longest",
+        "capital_run_length_total"
+      ],
+      "categorical_columns": [],
+      "class_counts": {
+        "0": 2788,
+        "1": 1813
+      },
+      "class_percent": {
+        "0": 60.5955,
+        "1": 39.4045
+      },
+      "missing_cells": 0,
+      "rows_with_missing": 0,
+      "missing_by_column": {},
+      "duplicate_xy_rows_beyond_first": 391,
+      "duplicate_x_rows_beyond_first": 394,
+      "unique_feature_groups": 4207,
+      "conflicting_label_feature_groups": 3,
+      "duplicate_source_ids": null,
+      "categorical_values": {},
+      "numeric_ranges": {
+        "word_freq_make": {
+          "min": 0.0,
+          "max": 4.54
+        },
+        "word_freq_address": {
+          "min": 0.0,
+          "max": 14.28
+        },
+        "word_freq_all": {
+          "min": 0.0,
+          "max": 5.1
+        },
+        "word_freq_3d": {
+          "min": 0.0,
+          "max": 42.81
+        },
+        "word_freq_our": {
+          "min": 0.0,
+          "max": 10.0
+        },
+        "word_freq_over": {
+          "min": 0.0,
+          "max": 5.88
+        },
+        "word_freq_remove": {
+          "min": 0.0,
+          "max": 7.27
+        },
+        "word_freq_internet": {
+          "min": 0.0,
+          "max": 11.11
+        },
+        "word_freq_order": {
+          "min": 0.0,
+          "max": 5.26
+        },
+        "word_freq_mail": {
+          "min": 0.0,
+          "max": 18.18
+        },
+        "word_freq_receive": {
+          "min": 0.0,
+          "max": 2.61
+        },
+        "word_freq_will": {
+          "min": 0.0,
+          "max": 9.67
+        },
+        "word_freq_people": {
+          "min": 0.0,
+          "max": 5.55
+        },
+        "word_freq_report": {
+          "min": 0.0,
+          "max": 10.0
+        },
+        "word_freq_addresses": {
+          "min": 0.0,
+          "max": 4.41
+        },
+        "word_freq_free": {
+          "min": 0.0,
+          "max": 20.0
+        },
+        "word_freq_business": {
+          "min": 0.0,
+          "max": 7.14
+        },
+        "word_freq_email": {
+          "min": 0.0,
+          "max": 9.09
+        },
+        "word_freq_you": {
+          "min": 0.0,
+          "max": 18.75
+        },
+        "word_freq_credit": {
+          "min": 0.0,
+          "max": 18.18
+        },
+        "word_freq_your": {
+          "min": 0.0,
+          "max": 11.11
+        },
+        "word_freq_font": {
+          "min": 0.0,
+          "max": 17.1
+        },
+        "word_freq_000": {
+          "min": 0.0,
+          "max": 5.45
+        },
+        "word_freq_money": {
+          "min": 0.0,
+          "max": 12.5
+        },
+        "word_freq_hp": {
+          "min": 0.0,
+          "max": 20.83
+        },
+        "word_freq_hpl": {
+          "min": 0.0,
+          "max": 16.66
+        },
+        "word_freq_george": {
+          "min": 0.0,
+          "max": 33.33
+        },
+        "word_freq_650": {
+          "min": 0.0,
+          "max": 9.09
+        },
+        "word_freq_lab": {
+          "min": 0.0,
+          "max": 14.28
+        },
+        "word_freq_labs": {
+          "min": 0.0,
+          "max": 5.88
+        },
+        "word_freq_telnet": {
+          "min": 0.0,
+          "max": 12.5
+        },
+        "word_freq_857": {
+          "min": 0.0,
+          "max": 4.76
+        },
+        "word_freq_data": {
+          "min": 0.0,
+          "max": 18.18
+        },
+        "word_freq_415": {
+          "min": 0.0,
+          "max": 4.76
+        },
+        "word_freq_85": {
+          "min": 0.0,
+          "max": 20.0
+        },
+        "word_freq_technology": {
+          "min": 0.0,
+          "max": 7.69
+        },
+        "word_freq_1999": {
+          "min": 0.0,
+          "max": 6.89
+        },
+        "word_freq_parts": {
+          "min": 0.0,
+          "max": 8.33
+        },
+        "word_freq_pm": {
+          "min": 0.0,
+          "max": 11.11
+        },
+        "word_freq_direct": {
+          "min": 0.0,
+          "max": 4.76
+        },
+        "word_freq_cs": {
+          "min": 0.0,
+          "max": 7.14
+        },
+        "word_freq_meeting": {
+          "min": 0.0,
+          "max": 14.28
+        },
+        "word_freq_original": {
+          "min": 0.0,
+          "max": 3.57
+        },
+        "word_freq_project": {
+          "min": 0.0,
+          "max": 20.0
+        },
+        "word_freq_re": {
+          "min": 0.0,
+          "max": 21.42
+        },
+        "word_freq_edu": {
+          "min": 0.0,
+          "max": 22.05
+        },
+        "word_freq_table": {
+          "min": 0.0,
+          "max": 2.17
+        },
+        "word_freq_conference": {
+          "min": 0.0,
+          "max": 10.0
+        },
+        "char_freq_;": {
+          "min": 0.0,
+          "max": 4.385
+        },
+        "char_freq_(": {
+          "min": 0.0,
+          "max": 9.752
+        },
+        "char_freq_[": {
+          "min": 0.0,
+          "max": 4.081
+        },
+        "char_freq_!": {
+          "min": 0.0,
+          "max": 32.478
+        },
+        "char_freq_$": {
+          "min": 0.0,
+          "max": 6.003
+        },
+        "char_freq_#": {
+          "min": 0.0,
+          "max": 19.829
+        },
+        "capital_run_length_average": {
+          "min": 1.0,
+          "max": 1102.5
+        },
+        "capital_run_length_longest": {
+          "min": 1.0,
+          "max": 9989.0
+        },
+        "capital_run_length_total": {
+          "min": 1.0,
+          "max": 15841.0
+        }
+      },
+      "row_policy": "keep_all_rows; split identical-feature groups together; no learned preprocessing",
+      "uci_id": 94,
+      "source_url": "https://archive.ics.uci.edu/static/public/94/spambase.zip",
+      "downloaded_at_utc": "2026-09-26T14:22:27.253343+00:00",
+      "archive_sha256": "813ac1df8effac70463c09c9c4b11e8803eefcab54771af66150852bcdcd1636",
+      "archive_bytes": 125537,
+      "member_sha256": {
+        "spambase.DOCUMENTATION": "462e4ffba1241a5962d528364708d188dc75931d56a25a8e9b6c8bb25e094cfd",
+        "spambase.data": "b1ef93de71f97714d3d7d4f58fc9f718da7bbc8ac8a150eff2778616a8097b12",
+        "spambase.names": "df418fab7923f929237b81efa0987ddfaf2d68cf61291243625aadc684d5ab6a"
+      },
+      "target_mapping": {
+        "non_spam": 0,
+        "spam": 1
+      },
+      "prepared_path": "data/prepared/spambase.csv",
+      "prepared_sha256": "913198dc260892a152e5444fc060527eaaca48bfeed3483f01c06f8d42d72eb5"
+    }
+  }
+}

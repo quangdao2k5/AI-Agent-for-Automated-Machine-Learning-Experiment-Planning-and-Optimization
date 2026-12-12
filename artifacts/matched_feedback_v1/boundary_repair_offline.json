@@ -1,0 +1,22 @@
+{
+  "version": "matched-v2-boundary-candidate",
+  "status": "offline_tests_passed_not_live",
+  "tests_passed": 3,
+  "source_sha256": "5d7302d3ea1b7945062da79cea5bec656ad5e60c37f371e149df85a2b16c2592",
+  "test_sha256": "e1559423b78babaedca7c73b4b4527c134017041e90d9f547d956135768853c3",
+  "fixes": [
+    "Constrain reflection ID to latest known experiment ID in both arms; this field does not contain outcomes",
+    "Remove max_features aliases with identical effective feature counts while retaining every distinct count"
+  ],
+  "v1_observed_rejections_addressed_by_type": {
+    "wrong_reflection_id": 30,
+    "with_feedback_feature_count_aliases": 12,
+    "without_feedback_feature_count_aliases": 2
+  },
+  "not_claimed": [
+    "No measured reduction in future invalid responses",
+    "No measured macro-F1 improvement",
+    "No replacement of v1 results"
+  ],
+  "api_calls": 0
+}

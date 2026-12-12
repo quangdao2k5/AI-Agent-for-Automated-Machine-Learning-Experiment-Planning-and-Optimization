@@ -1,0 +1,140 @@
+{
+  "config": {
+    "version": "request-calibration-v2",
+    "purpose": "Development calibration, not main benchmark",
+    "seeds": [
+      42,
+      137
+    ],
+    "total_cap_usd": 0.78,
+    "session_cap_usd": 0.25,
+    "max_api_attempts": 14,
+    "max_output_tokens": 4000,
+    "timeout_seconds": 60,
+    "pricing_date": "2026-10-25",
+    "pricing_source": "https://developers.openai.com/api/docs/pricing",
+    "models": [
+      {
+        "id": "gpt-4o-mini-2024-07-18",
+        "input": 0.15,
+        "cached": 0.075,
+        "output": 0.6,
+        "context": 128000
+      },
+      {
+        "id": "gpt-5-nano-2025-08-07",
+        "input": 0.05,
+        "cached": 0.005,
+        "output": 0.4,
+        "context": 400000,
+        "reasoning_effort": "low"
+      },
+      {
+        "id": "gpt-5.4-nano-2026-03-17",
+        "input": 0.2,
+        "cached": 0.02,
+        "output": 1.25,
+        "context": 400000,
+        "reasoning_effort": "low"
+      }
+    ],
+    "cases": [
+      {
+        "id": "bootstrap",
+        "profile": "linear",
+        "slots": 4,
+        "goal": "valid",
+        "request": "Establish a valid starting pipeline; then try alternatives and report the best CV macro-F1. No required improvement."
+      },
+      {
+        "id": "nonlinear_search",
+        "profile": "moons",
+        "slots": 10,
+        "goal": "search",
+        "request": "Search the full eight-model registry for the best CV macro-F1 on nonlinear tabular data."
+      },
+      {
+        "id": "mixed_search",
+        "profile": "mixed",
+        "slots": 10,
+        "goal": "search",
+        "request": "Optimize CV macro-F1 on mixed numeric/categorical data with missing cells; consider preprocessing as well as model selection."
+      },
+      {
+        "id": "imbalanced_target",
+        "profile": "imbalanced",
+        "slots": 10,
+        "goal": "target",
+        "target": 0.8,
+        "request": "Seek CV macro-F1 at least 0.80 on imbalanced data. Preserve the best configuration and report unmet target honestly."
+      },
+      {
+        "id": "weak_baseline",
+        "profile": "moons",
+        "slots": 10,
+        "goal": "improve",
+        "delta": 0.01,
+        "request": "Improve the supplied initial logistic regression CV macro-F1 by at least 0.01; model switching is allowed."
+      },
+      {
+        "id": "strong_baseline",
+        "profile": "breast_cancer",
+        "slots": 10,
+        "goal": "improve",
+        "delta": 0.005,
+        "request": "Improve the supplied initial logistic regression CV macro-F1 by at least 0.005; a feasible improvement is not guaranteed."
+      },
+      {
+        "id": "high_dim_target",
+        "profile": "high_dim",
+        "slots": 10,
+        "goal": "target",
+        "target": 0.85,
+        "request": "Seek CV macro-F1 at least 0.85 with many noisy numeric features, within the registry; no feature generation/selection."
+      },
+      {
+        "id": "ambitious_target",
+        "profile": "noisy",
+        "slots": 10,
+        "goal": "target",
+        "target": 0.99,
+        "request": "Seek CV macro-F1 at least 0.99 on noisy data; do not claim success unless measured, and retain the best configuration if the target is unmet."
+      }
+    ],
+    "prior_attempt_reserve_usd": 0.2127152
+  },
+  "sources": {
+    "src/__init__.py": "1d0fbe4caa25c8e468b57553e9ced9bcac17eea6a6dcd6e6ec1284f01a36682c",
+    "src/audit.py": "90f1c100688d8810bb0bdee71c181ffffd8fc3f1d768fec17f6a0a12367911f0",
+    "src/benchmark.py": "f5803293c8d92382b3ea44c978fce66cf2df4ebd9358c4cbc2a570d35c655200",
+    "src/data_manager.py": "f0c63b80a30340730f274ca467120b83ad2d996d33a38793549d1064590aa329",
+    "src/final_evaluation.py": "bb914df4ac0aff68eafb1c29bbe4ced6b7648ba08bdf99eb71f40aa04b45949e",
+    "src/llm/__init__.py": "4740dfebc785d281e1529d47cf93748bb608a814dc60e1ef7b69d1c4bde225e5",
+    "src/llm/client.py": "49e90fed4015adda800759417a6f876cbbbfdfed085ca17fb40220f77227c40b",
+    "src/llm/integrity.py": "726c945145388454941dff7778886ae80960cde6b04bb7393b34742758ffefb6",
+    "src/llm/memory.py": "5a689bfd1fb86765177001f7118ea58d8f30ec949c8509a450f185f7339cfa54",
+    "src/llm/parsing.py": "a0198fcd1de18366c7b2e4f08b20e87b3ec9fac10191ee29edd389c7cafbf99c",
+    "src/llm/payload.py": "84897a58cc6f8dd4781ce7cdec320b567855e14a51db1ceab018b3c58ba3ff56",
+    "src/llm/prompts.py": "f19175417a733118cd45b4a4c1340ac3fe5d6008acf6d7a80878eb6fd6165e98",
+    "src/pipeline_builder.py": "1a9ee7487e2139e57f0f82511d7694436d6263ca50fb6ef33fe82789a253055c",
+    "src/proposer.py": "eea369d33db1143ef01eda2835a9e37c56cf2da8f68eff655c420d23dbaa83d0",
+    "src/proposers/__init__.py": "ba1563c3163097b156b85adf6039da5b36c1dba004916385168df08b831186ee",
+    "src/proposers/llm_agent.py": "9b046556519ff2fa488edcb85a4e77c22c800f189b62bf858e9aa6bbbbe6248a",
+    "src/proposers/no_feedback.py": "d8bf77824771d31952002ea87512b8b5e63f4368b28830381aaa1b67adea32b9",
+    "src/proposers/optuna_search.py": "d08aeeb8324cf21e9c993fb96f0239dd06e6c33475bcf79684fac2de92896505",
+    "src/proposers/random_search.py": "2f5237e783729335a9adcbbe8f8d367d6380dfae1fcfab67d274724822806cc2",
+    "src/proposers/replay.py": "bd1121949e120c4fef067ae6ed45ba57c05728d294c6de34750b0e3000d5ea29",
+    "src/proposers/rule_based.py": "ba9b3c1cf12dc8734ea5d00c542ff9bf99c6ac976e8c32a78082ee09ac924ed7",
+    "src/registry.py": "e5a1d4a7dd8b7a9406afffb1c3f83349d6f7b6b8bbf08caaa0fb2be7ec69b68c",
+    "src/runner.py": "65912893b052116decc33d13bc42acaf46b293aea30c62b3d68de2e1b755a4e2",
+    "src/schemas.py": "9a082631833262e79968402372d0e4eaa2c6ea5b9cdef7552880b42d71f8443f",
+    "src/session.py": "5a2c296f99d55163a211f4df831861250d5be8c8ffab684b5047805e398428a6",
+    "src/storage.py": "a325d83c1cdfa2d3ac0540270e12eb0ddb53e326e7cdee33089dad850cde923d",
+    "src/validator.py": "80017d404ef87fa9dfcd44eeb6741f0c147f1313affc735639eae05908f79db5",
+    "src/versioning.py": "3a144216a4f78546088d281f8f6af835e34f0eea490450b991050f5419fc997f",
+    "scripts/run_budget_calibration.py": "4c79682b314551021998d5940654d3b345d89a7e179be4d9b5f058a77cebe8f4",
+    "configs/experiment_space.json": "ac17e845d8a7d5011f4cc5eeb1ceabd4a9f6e12ff7d03e0534eaccfc6cfb09d6",
+    "configs/budget_calibration.json": "b49dddf013e6b4d1eadeeaed9411dc36609e2280bde5914eb0ecaa2b820262c7",
+    "uv.lock": "652a4632139b264a3373a0bdf183b3771712fcbef7238760d7092c50112f7670"
+  }
+}

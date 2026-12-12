@@ -1,0 +1,205 @@
+{
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "random_forest_1",
+    "extra_trees_1",
+    "svc_1",
+    "knn_1",
+    "random_forest_2",
+    "extra_trees_2",
+    "svc_2",
+    "knn_2",
+    "random_forest_3",
+    "extra_trees_3",
+    "svc_3",
+    "knn_3",
+    "random_forest_4",
+    "extra_trees_4",
+    "svc_4",
+    "knn_4"
+  ],
+  "trace": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "CDFG",
+        "basis": "svc_0",
+        "reason": "Chọn SVC (F), k-NN (G), Random Forest (C) và Extra Trees (D) vì các mô hình nền này đã cho macro-F1 cao và bổ sung sai sót có tính bù trừ, đồng thời sẽ thử mỗi họ thêm 2 biến thể pending để tìm cấu hình tối ưu cho binary macro-F1."
+      },
+      "families": [
+        "random_forest",
+        "extra_trees",
+        "svc",
+        "knn"
+      ],
+      "batch": [
+        "random_forest_1",
+        "extra_trees_1",
+        "svc_1",
+        "knn_1",
+        "random_forest_2",
+        "extra_trees_2",
+        "svc_2",
+        "knn_2"
+      ],
+      "prior_best": 0.9265976737565328,
+      "batch_best": 0.9259546441622962
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "CDFG",
+        "basis": "svc_0",
+        "reason": "Chọn C-D-F-G (Random Forest, Extra Trees, SVC, k-NN) vì SVC đã cho macro-F1 cao (svc_0=0.9266) và các họ cây/ k-NN có xu hướng bù lỗi bổ sung, đồng thời sẽ dùng đúng 2 biến thể pending của mỗi họ (3 & 4) để tối ưu binary macro-F1."
+      },
+      "families": [
+        "random_forest",
+        "extra_trees",
+        "svc",
+        "knn"
+      ],
+      "batch": [
+        "random_forest_3",
+        "extra_trees_3",
+        "svc_3",
+        "knn_3",
+        "random_forest_4",
+        "extra_trees_4",
+        "svc_4",
+        "knn_4"
+      ],
+      "prior_best": 0.9265976737565328,
+      "batch_best": 0.9249995196625383
+    }
+  ],
+  "usage": 0.0016449499999999998,
+  "charged": 0.0016449499999999998,
+  "automatic": {
+    "members": [
+      "extra_trees_0",
+      "svc_0",
+      "knn_0",
+      "gaussian_nb_0",
+      "extra_trees_1",
+      "svc_1",
+      "knn_1",
+      "extra_trees_2",
+      "svc_2",
+      "knn_2",
+      "extra_trees_3",
+      "svc_3",
+      "knn_3",
+      "extra_trees_4",
+      "svc_4",
+      "knn_4"
+    ],
+    "coef": [
+      2.330374901334749,
+      3.2321653147167564,
+      0.366525549618112,
+      3.501922457100289,
+      1.8904231337077257,
+      -0.3053496505676853,
+      -0.30221576809534245,
+      1.1530729595472469,
+      3.4735843726516533,
+      3.1482126193718587,
+      -3.755659160484742,
+      -0.30739591260809757,
+      -0.5172747656878343,
+      0.5877463405023354,
+      -0.9025736402785478,
+      0.7286766874064322
+    ],
+    "intercept": -6.951049102804692,
+    "prevalence": 0.5,
+    "cutoff": 0.5
+  },
+  "single": {
+    "members": [
+      "svc_0"
+    ],
+    "cutoff": 0.55
+  },
+  "selected": {
+    "members": [
+      "random_forest_0",
+      "extra_trees_0",
+      "svc_0",
+      "knn_0",
+      "random_forest_1",
+      "extra_trees_1",
+      "svc_1",
+      "knn_1",
+      "random_forest_2",
+      "extra_trees_2",
+      "svc_2",
+      "knn_2",
+      "random_forest_3",
+      "extra_trees_3",
+      "svc_3",
+      "knn_3",
+      "random_forest_4",
+      "extra_trees_4",
+      "svc_4",
+      "knn_4"
+    ],
+    "coef": [
+      0.5182720478293701,
+      2.458757951963252,
+      3.770147860509834,
+      0.2626859247337555,
+      1.6402110362804265,
+      2.121027277082811,
+      -0.21073436477020366,
+      -0.30717180733571603,
+      -2.6157978319070136,
+      1.9915087322997855,
+      3.8631810470152033,
+      2.9050795870803685,
+      -0.3490572514308341,
+      -3.0098195655075104,
+      -0.21148885168135448,
+      -0.5475484855461717,
+      -0.20199430578723315,
+      0.743247237490117,
+      -0.5456662847520066,
+      1.2959711303228252
+    ],
+    "intercept": -6.750867537224728,
+    "prevalence": 0.5,
+    "cutoff": 0.5
+  },
+  "crossed": {
+    "members": [
+      "decision_tree_0",
+      "hist_gradient_boosting_0",
+      "knn_0",
+      "gaussian_nb_0",
+      "knn_1",
+      "knn_2",
+      "knn_3",
+      "knn_4"
+    ],
+    "coef": [
+      -0.7330195448161693,
+      -1.10976235346598,
+      0.39356422764221166,
+      6.4457794473509935,
+      0.3479969855710674,
+      4.039094717657169,
+      -0.06512804627243793,
+      3.171475634763924
+    ],
+    "intercept": -6.141041737913953,
+    "prevalence": 0.5,
+    "cutoff": 0.5
+  }
+}

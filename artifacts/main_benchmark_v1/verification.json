@@ -1,0 +1,83 @@
+{
+  "complete": true,
+  "test_evaluations_verified": 45,
+  "accounted_sessions": 45,
+  "normally_terminated_sessions": 42,
+  "claims_verified": 682,
+  "llm_executions_verified": 353,
+  "cached_tpe_feedback_verified": 22,
+  "local_results_verified": 648,
+  "blind_requests_checked": 165,
+  "api_responses": 356,
+  "unknown_reserved_attempts": 3,
+  "infrastructure_closed_sessions": [
+    "case_1063_137_maximize:llm_no_feedback",
+    "case_1464_2026_maximize:llm_agent",
+    "case_1464_2026_maximize:llm_no_feedback"
+  ],
+  "all_case_caps_respected": true,
+  "source_archive_verified": true,
+  "full_free_text_reasoning_verified": false,
+  "rejected_outputs": [
+    {
+      "case_id": "case_1063_137_maximize",
+      "method": "llm_agent",
+      "decision_id": "6a33fe77cbad",
+      "status": "invalid_output",
+      "reason": "Action type does not match actual configuration changes"
+    },
+    {
+      "case_id": "case_1063_137_maximize",
+      "method": "llm_agent",
+      "decision_id": "4a0f5ac3f0c2",
+      "status": "invalid_output",
+      "reason": "Action type does not match actual configuration changes"
+    },
+    {
+      "case_id": "case_1063_137_maximize",
+      "method": "llm_agent",
+      "decision_id": "f87ec8983f9f",
+      "status": "invalid_output",
+      "reason": "Action type does not match actual configuration changes"
+    }
+  ],
+  "sample_count": 64,
+  "missing_fixed_samples": [
+    {
+      "case_id": "case_1063_137_maximize",
+      "method": "llm_no_feedback",
+      "slot": 10,
+      "reason": "interrupted"
+    },
+    {
+      "case_id": "case_1063_137_maximize",
+      "method": "llm_no_feedback",
+      "slot": 20,
+      "reason": "interrupted"
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "llm_agent",
+      "slot": 20,
+      "reason": "interrupted"
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "llm_no_feedback",
+      "slot": 2,
+      "reason": "interrupted"
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "llm_no_feedback",
+      "slot": 10,
+      "reason": "interrupted"
+    },
+    {
+      "case_id": "case_1464_2026_maximize",
+      "method": "llm_no_feedback",
+      "slot": 20,
+      "reason": "interrupted"
+    }
+  ]
+}

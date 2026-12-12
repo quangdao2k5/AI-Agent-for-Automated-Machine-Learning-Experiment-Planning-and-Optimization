@@ -1,0 +1,213 @@
+{
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "logistic_regression_1",
+    "random_forest_1",
+    "extra_trees_1",
+    "svc_1",
+    "logistic_regression_2",
+    "random_forest_2",
+    "extra_trees_2",
+    "svc_2",
+    "decision_tree_1",
+    "random_forest_3",
+    "hist_gradient_boosting_1",
+    "svc_3",
+    "decision_tree_2",
+    "random_forest_4",
+    "hist_gradient_boosting_2",
+    "svc_4"
+  ],
+  "trace": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "ACDF",
+        "basis": "initial_lr",
+        "reason": "Chọn A (logistic regression) để cung cấp decision linearly ổn định, C/D (random_forest/extra_trees) để bắt quan hệ phi tuyến mạnh và F (SVC) để tận dụng biên phân tách trong không gian đặc trưng nhằm tối ưu macro-F1 theo các ưu tiên mô hình thường hiệu quả cho dữ liệu dạng bảng."
+      },
+      "families": [
+        "logistic_regression",
+        "random_forest",
+        "extra_trees",
+        "svc"
+      ],
+      "batch": [
+        "logistic_regression_1",
+        "random_forest_1",
+        "extra_trees_1",
+        "svc_1",
+        "logistic_regression_2",
+        "random_forest_2",
+        "extra_trees_2",
+        "svc_2"
+      ],
+      "prior_best": 0.8736859224360917,
+      "batch_best": 0.8673429384970123
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "BCEF",
+        "basis": "initial_lr",
+        "reason": "Mình chọn B (decision_tree), C (random_forest), E (hist_gradient_boosting) và F (svc) vì các họ mô hình này thường bổ sung hiệu quả cho nhau trên dữ liệu dạng bảng và có khả năng cải thiện macro-F1 so với chỉ dùng một đường phân tách tuyến tính như logistic regression. "
+      },
+      "families": [
+        "decision_tree",
+        "random_forest",
+        "hist_gradient_boosting",
+        "svc"
+      ],
+      "batch": [
+        "decision_tree_1",
+        "random_forest_3",
+        "hist_gradient_boosting_1",
+        "svc_3",
+        "decision_tree_2",
+        "random_forest_4",
+        "hist_gradient_boosting_2",
+        "svc_4"
+      ],
+      "prior_best": 0.8736859224360917,
+      "batch_best": 0.8628489060355512
+    }
+  ],
+  "usage": 0.0013263499999999998,
+  "charged": 0.0013263499999999998,
+  "automatic": {
+    "members": [
+      "random_forest_0",
+      "extra_trees_0",
+      "hist_gradient_boosting_0",
+      "svc_0",
+      "random_forest_1",
+      "extra_trees_1",
+      "svc_1",
+      "random_forest_2",
+      "extra_trees_2",
+      "svc_2",
+      "random_forest_3",
+      "hist_gradient_boosting_1",
+      "svc_3",
+      "random_forest_4",
+      "hist_gradient_boosting_2",
+      "svc_4"
+    ],
+    "coef": [
+      2.3653895059636922,
+      4.031093613954289,
+      1.4607688193670967,
+      1.0477440844160122,
+      0.5548228143865621,
+      -2.473503737068304,
+      0.798436934120237,
+      2.347869630690919,
+      2.938675334814568,
+      -2.9495798608791755,
+      -1.8776779986446805,
+      -0.10397833491682908,
+      0.6832456701875576,
+      -2.7529987238670723,
+      1.6728108633913321,
+      -1.0085174322211112
+    ],
+    "intercept": -3.194467559476671,
+    "prevalence": 0.32,
+    "cutoff": 0.40687819885451126
+  },
+  "single": {
+    "members": [
+      "extra_trees_0"
+    ],
+    "cutoff": 0.4
+  },
+  "selected": {
+    "members": [
+      "decision_tree_0",
+      "random_forest_0",
+      "hist_gradient_boosting_0",
+      "svc_0",
+      "random_forest_1",
+      "svc_1",
+      "random_forest_2",
+      "svc_2",
+      "decision_tree_1",
+      "random_forest_3",
+      "hist_gradient_boosting_1",
+      "svc_3",
+      "decision_tree_2",
+      "random_forest_4",
+      "hist_gradient_boosting_2",
+      "svc_4"
+    ],
+    "coef": [
+      0.907877519967412,
+      2.7861121615635964,
+      1.5681755732538745,
+      0.9682880701662129,
+      2.2438590855752127,
+      0.6664806754302749,
+      2.6831300595921523,
+      -1.81483825221241,
+      -1.981698942231723,
+      -0.11552310958314936,
+      0.5518067277455132,
+      0.7195254387369633,
+      -1.4334234921246467,
+      -1.9981617690845725,
+      1.9569410322990808,
+      -0.9063815956007816
+    ],
+    "intercept": -3.169448524702026,
+    "prevalence": 0.32,
+    "cutoff": 0.40687819885451126
+  },
+  "crossed": {
+    "members": [
+      "random_forest_0",
+      "extra_trees_0",
+      "hist_gradient_boosting_0",
+      "svc_0",
+      "random_forest_1",
+      "extra_trees_1",
+      "svc_1",
+      "random_forest_2",
+      "extra_trees_2",
+      "svc_2",
+      "random_forest_3",
+      "hist_gradient_boosting_1",
+      "svc_3",
+      "random_forest_4",
+      "hist_gradient_boosting_2",
+      "svc_4"
+    ],
+    "coef": [
+      2.3653895059636922,
+      4.031093613954289,
+      1.4607688193670967,
+      1.0477440844160122,
+      0.5548228143865621,
+      -2.473503737068304,
+      0.798436934120237,
+      2.347869630690919,
+      2.938675334814568,
+      -2.9495798608791755,
+      -1.8776779986446805,
+      -0.10397833491682908,
+      0.6832456701875576,
+      -2.7529987238670723,
+      1.6728108633913321,
+      -1.0085174322211112
+    ],
+    "intercept": -3.194467559476671,
+    "prevalence": 0.32,
+    "cutoff": 0.40687819885451126
+  }
+}

@@ -1,5 +1,7 @@
 # Benchmark lựa chọn LLM — Agent v7, trần v4
 
+**Studio ngày 12/12/2026 dùng GPT‑5.4 nano low cho phiên mới.** Bảng dưới giữ kết quả tại thời điểm lựa chọn. [Quyết định sau khi GPT‑5 mini ngừng phục vụ](../reports/085-feedback-and-stacking.md) · [Phiên thật trên Studio](../reports/087-studio-release.md)
+
 **Lựa chọn sau kiểm chứng trên Raisin.** Chọn **GPT‑5 mini low** với macro-F1 test trung bình **0,860781**. Chênh lệch so với GPT‑5.4 nano low là **0,005 điểm phần trăm**. [Báo cáo 061](../reports/061-llm-selection-holdout-raisin.md).
 
 **Cập nhật 29/11/2026.** Đã đánh giá ba LLM trên cùng 8 dataset × 3 seed. Dùng lại 24 phiên GPT-5 mini và bổ sung 48 phiên cho hai đối chứng.

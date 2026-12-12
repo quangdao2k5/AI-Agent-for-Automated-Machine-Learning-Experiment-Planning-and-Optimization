@@ -1,0 +1,980 @@
+{
+  "version": "budget-witness-v3",
+  "date": "2026-11-25",
+  "stage": "offline_witness_screen",
+  "selection": "Existing six datasets plus explicitly listed public runs; no selection on new local scores",
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "candidates": [
+    {
+      "data_id": 15,
+      "run_id": 10592083,
+      "config": {
+        "model_id": "decision_tree",
+        "hyperparameters": {
+          "max_depth": null,
+          "min_samples_leaf": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_15",
+        "seed": 42,
+        "experiment_id": "15_42_run10592083"
+      },
+      "source": {
+        "run_id": 10592083,
+        "task_id": 15,
+        "flow_id": 19353,
+        "url": "https://www.openml.org/search?type=run&id=10592083",
+        "uploader": "Takeaki Sakabe",
+        "published_metric": "predictive_accuracy",
+        "published_value": 0.9484978540772532,
+        "source_kind": "community_published_run_not_automatically_peer_reviewed",
+        "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": [
+          "System-owned seed and n_jobs",
+          "Different development folds/metric/library version",
+          "keep_empty_features=True only admitted when no training fold has an all-missing column"
+        ]
+      }
+    },
+    {
+      "data_id": 15,
+      "run_id": 10592483,
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_15",
+        "seed": 42,
+        "experiment_id": "extension_15_42_10592483"
+      },
+      "source": {
+        "run_id": 10592483,
+        "task_id": 15,
+        "flow_id": 19377,
+        "url": "https://www.openml.org/search?type=run&id=10592483",
+        "published_metric": "predictive_accuracy",
+        "published_value": 0.9685264663805436,
+        "source_kind": "community_published_run",
+        "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": [
+          "System-owned seed/n_jobs",
+          "Project development split/metric and current sklearn",
+          "SVC probability=deprecated means False in pinned sklearn 1.9.1",
+          "keep_empty_features difference allowed only without all-missing training columns"
+        ]
+      }
+    },
+    {
+      "data_id": 15,
+      "run_id": 10592523,
+      "config": {
+        "model_id": "knn",
+        "hyperparameters": {
+          "n_neighbors": 5,
+          "weights": "uniform",
+          "p": 2
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_15",
+        "seed": 42,
+        "experiment_id": "extension_15_42_10592523"
+      },
+      "source": {
+        "run_id": 10592523,
+        "task_id": 15,
+        "flow_id": 19383,
+        "url": "https://www.openml.org/search?type=run&id=10592523",
+        "published_metric": "predictive_accuracy",
+        "published_value": 0.9728183118741058,
+        "source_kind": "community_published_run",
+        "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": [
+          "System-owned seed/n_jobs",
+          "Project development split/metric and current sklearn",
+          "SVC probability=deprecated means False in pinned sklearn 1.9.1",
+          "keep_empty_features difference allowed only without all-missing training columns"
+        ]
+      }
+    },
+    {
+      "data_id": 1485,
+      "run_id": 10592144,
+      "config": {
+        "model_id": "decision_tree",
+        "hyperparameters": {
+          "max_depth": null,
+          "min_samples_leaf": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1485",
+        "seed": 42,
+        "experiment_id": "1485_42_run10592144"
+      },
+      "source": {
+        "run_id": 10592144,
+        "task_id": 9976,
+        "flow_id": 19353,
+        "url": "https://www.openml.org/search?type=run&id=10592144",
+        "uploader": "Takeaki Sakabe",
+        "published_metric": "predictive_accuracy",
+        "published_value": 0.7596153846153847,
+        "source_kind": "community_published_run_not_automatically_peer_reviewed",
+        "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": [
+          "System-owned seed and n_jobs",
+          "Different development folds/metric/library version",
+          "keep_empty_features=True only admitted when no training fold has an all-missing column"
+        ]
+      }
+    },
+    {
+      "data_id": 1494,
+      "run_id": 10592139,
+      "config": {
+        "model_id": "decision_tree",
+        "hyperparameters": {
+          "max_depth": null,
+          "min_samples_leaf": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1494",
+        "seed": 42,
+        "experiment_id": "1494_42_run10592139"
+      },
+      "source": {
+        "run_id": 10592139,
+        "task_id": 9957,
+        "flow_id": 19353,
+        "url": "https://www.openml.org/search?type=run&id=10592139",
+        "uploader": "Takeaki Sakabe",
+        "published_metric": "predictive_accuracy",
+        "published_value": 0.8180094786729858,
+        "source_kind": "community_published_run_not_automatically_peer_reviewed",
+        "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": [
+          "System-owned seed and n_jobs",
+          "Different development folds/metric/library version",
+          "keep_empty_features=True only admitted when no training fold has an all-missing column"
+        ]
+      }
+    },
+    {
+      "data_id": 1120,
+      "run_id": 10588922,
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1120",
+        "seed": 42,
+        "experiment_id": "1120_42_run10588922"
+      },
+      "source": {
+        "run_id": 10588922,
+        "task_id": 3954,
+        "flow_id": 19167,
+        "url": "https://www.openml.org/search?type=run&id=10588922",
+        "uploader": "VAIBHAV JAISWAL",
+        "published_metric": "predictive_accuracy",
+        "published_value": 0.8815983175604627,
+        "source_kind": "community_published_run_not_automatically_peer_reviewed",
+        "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+        "adaptations": [
+          "System-owned seed and n_jobs",
+          "Different development folds/metric/library version",
+          "keep_empty_features=True only admitted when no training fold has an all-missing column",
+          "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+        ]
+      }
+    },
+    {
+      "data_id": 1120,
+      "run_id": 10592132,
+      "config": {
+        "model_id": "decision_tree",
+        "hyperparameters": {
+          "max_depth": null,
+          "min_samples_leaf": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1120",
+        "seed": 42,
+        "experiment_id": "1120_42_run10592132"
+      },
+      "source": {
+        "run_id": 10592132,
+        "task_id": 3954,
+        "flow_id": 19353,
+        "url": "https://www.openml.org/search?type=run&id=10592132",
+        "uploader": "Takeaki Sakabe",
+        "published_metric": "predictive_accuracy",
+        "published_value": 0.8145110410094637,
+        "source_kind": "community_published_run_not_automatically_peer_reviewed",
+        "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": [
+          "System-owned seed and n_jobs",
+          "Different development folds/metric/library version",
+          "keep_empty_features=True only admitted when no training fold has an all-missing column"
+        ]
+      }
+    },
+    {
+      "data_id": 1489,
+      "run_id": 10591999,
+      "config": {
+        "model_id": "decision_tree",
+        "hyperparameters": {
+          "max_depth": null,
+          "min_samples_leaf": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1489",
+        "seed": 42,
+        "experiment_id": "1489_42_run10591999"
+      },
+      "source": {
+        "run_id": 10591999,
+        "task_id": 9952,
+        "flow_id": 19353,
+        "url": "https://www.openml.org/search?type=run&id=10591999",
+        "uploader": "Takeaki Sakabe",
+        "published_metric": "predictive_accuracy",
+        "published_value": 0.8737971872686898,
+        "source_kind": "community_published_run_not_automatically_peer_reviewed",
+        "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": [
+          "System-owned seed and n_jobs",
+          "Different development folds/metric/library version",
+          "keep_empty_features=True only admitted when no training fold has an all-missing column"
+        ]
+      }
+    },
+    {
+      "data_id": 1489,
+      "run_id": 10592311,
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1489",
+        "seed": 42,
+        "experiment_id": "1489_42_run10592311"
+      },
+      "source": {
+        "run_id": 10592311,
+        "task_id": 167190,
+        "flow_id": 19366,
+        "url": "https://www.openml.org/search?type=run&id=10592311",
+        "uploader": "Yinuo Guo",
+        "published_metric": "predictive_accuracy",
+        "published_value": 0.9018508132361189,
+        "source_kind": "community_published_run_not_automatically_peer_reviewed",
+        "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": [
+          "System-owned seed and n_jobs",
+          "Different development folds/metric/library version",
+          "keep_empty_features=True only admitted when no training fold has an all-missing column"
+        ]
+      }
+    },
+    {
+      "data_id": 1489,
+      "run_id": 10593664,
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1489",
+        "seed": 42,
+        "experiment_id": "extension_1489_42_10593664"
+      },
+      "source": {
+        "run_id": 10593664,
+        "task_id": 361444,
+        "flow_id": 19377,
+        "url": "https://www.openml.org/search?type=run&id=10593664",
+        "published_metric": "predictive_accuracy",
+        "published_value": 0.8944115470022206,
+        "source_kind": "community_published_run",
+        "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": [
+          "System-owned seed/n_jobs",
+          "Project development split/metric and current sklearn",
+          "SVC probability=deprecated means False in pinned sklearn 1.9.1",
+          "keep_empty_features difference allowed only without all-missing training columns"
+        ]
+      }
+    },
+    {
+      "data_id": 1464,
+      "run_id": 10587952,
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 42,
+        "experiment_id": "1464_42_run10587952"
+      },
+      "source": {
+        "run_id": 10587952,
+        "task_id": 10101,
+        "flow_id": 19155,
+        "url": "https://www.openml.org/search?type=run&id=10587952",
+        "uploader": "VAIBHAV JAISWAL",
+        "published_metric": "predictive_accuracy",
+        "published_value": 0.75,
+        "source_kind": "community_published_run_not_automatically_peer_reviewed",
+        "dependencies": "sklearn==1.0.2\nnumpy>=1.14.6\nscipy>=1.1.0\njoblib>=0.11\nthreadpoolctl>=2.0.0",
+        "adaptations": [
+          "System-owned seed and n_jobs",
+          "Different development folds/metric/library version",
+          "keep_empty_features=True only admitted when no training fold has an all-missing column",
+          "RF max_features auto -> sqrt, equivalent in sklearn 1.0.2"
+        ]
+      }
+    },
+    {
+      "data_id": 1464,
+      "run_id": 10592154,
+      "config": {
+        "model_id": "decision_tree",
+        "hyperparameters": {
+          "max_depth": null,
+          "min_samples_leaf": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1464",
+        "seed": 42,
+        "experiment_id": "1464_42_run10592154"
+      },
+      "source": {
+        "run_id": 10592154,
+        "task_id": 10101,
+        "flow_id": 19353,
+        "url": "https://www.openml.org/search?type=run&id=10592154",
+        "uploader": "Takeaki Sakabe",
+        "published_metric": "predictive_accuracy",
+        "published_value": 0.7112299465240642,
+        "source_kind": "community_published_run_not_automatically_peer_reviewed",
+        "dependencies": "sklearn==1.2.2\nnumpy>=1.17.3\nscipy>=1.3.2\njoblib>=1.1.1\nthreadpoolctl>=2.0.0",
+        "adaptations": [
+          "System-owned seed and n_jobs",
+          "Different development folds/metric/library version",
+          "keep_empty_features=True only admitted when no training fold has an all-missing column"
+        ]
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "data_id": 15,
+      "run_id": 10439035,
+      "reason": "Unsupported estimator implementation",
+      "url": "https://www.openml.org/search?type=run&id=10439035"
+    },
+    {
+      "data_id": 15,
+      "run_id": 10592102,
+      "reason": "Equivalent after project seed/n_jobs",
+      "same_config_as": 10592083
+    },
+    {
+      "data_id": 15,
+      "run_id": 10592172,
+      "reason": "Equivalent after project seed/n_jobs",
+      "same_config_as": 10592083
+    },
+    {
+      "data_id": 15,
+      "run_id": 10592360,
+      "reason": "Equivalent after project seed/n_jobs",
+      "same_config_as": 10592083
+    },
+    {
+      "data_id": 15,
+      "run_id": 10592381,
+      "reason": "Equivalent after project seed/n_jobs",
+      "same_config_as": 10592083
+    },
+    {
+      "data_id": 1485,
+      "run_id": 2088400,
+      "reason": "Expecting value: line 1 column 1 (char 0)",
+      "url": "https://www.openml.org/search?type=run&id=2088400"
+    },
+    {
+      "data_id": 1485,
+      "run_id": 2088499,
+      "reason": "Expecting value: line 1 column 1 (char 0)",
+      "url": "https://www.openml.org/search?type=run&id=2088499"
+    },
+    {
+      "data_id": 1485,
+      "run_id": 10450578,
+      "reason": "Unsupported estimator implementation",
+      "url": "https://www.openml.org/search?type=run&id=10450578"
+    },
+    {
+      "data_id": 1485,
+      "run_id": 10592242,
+      "reason": "Equivalent after project seed/n_jobs",
+      "same_config_as": 10592144
+    },
+    {
+      "data_id": 1489,
+      "run_id": 10593676,
+      "reason": "Equivalent after project seed/n_jobs",
+      "same_config_as": 10592311
+    }
+  ],
+  "cases": [
+    {
+      "data_id": 15,
+      "name": "breast-w",
+      "seed": 42,
+      "role": "development",
+      "data_sha256": "cb44e7f62f4a962881147264e5f985eacc13256712e7a4b9d1731ced05f3ee9b",
+      "split_sha256": "a1dfd9def930efd9207b8eae624ac6720a68c71fb0414ad7242a9be4aefe225e",
+      "foldsets_sha256": "59d3c23fa43f140e809d4d6c16a042233961241501e472920ac2117e303039b2",
+      "metadata": {
+        "n_samples": 559,
+        "n_features": 9,
+        "minority_fraction": 0.3434704830053667,
+        "missing_fraction": 0.002583979328165375,
+        "has_categorical": false
+      },
+      "profile": "structured",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 15,
+      "name": "breast-w",
+      "seed": 137,
+      "role": "development",
+      "data_sha256": "cb44e7f62f4a962881147264e5f985eacc13256712e7a4b9d1731ced05f3ee9b",
+      "split_sha256": "0785210b7b8f701cbfbe82f0afafa5e5fa5bcb9bf7a6a264e78bfb11391f2794",
+      "foldsets_sha256": "1cfd5eb99ff562ff3d7d0f1835f33d178d607c81df45dace013eac9fee7615f2",
+      "metadata": {
+        "n_samples": 559,
+        "n_features": 9,
+        "minority_fraction": 0.34525939177101966,
+        "missing_fraction": 0.0019876764062810573,
+        "has_categorical": false
+      },
+      "profile": "structured",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 15,
+      "name": "breast-w",
+      "seed": 2026,
+      "role": "development",
+      "data_sha256": "cb44e7f62f4a962881147264e5f985eacc13256712e7a4b9d1731ced05f3ee9b",
+      "split_sha256": "912079537b1f091c968f6fb8bcaf45097fc98252ce1c393a143f394b31086f90",
+      "foldsets_sha256": "ecf1e76197599d68014c63fa7fa242a4626b9bf23dc3a0b3c25f0aa3a3a10714",
+      "metadata": {
+        "n_samples": 559,
+        "n_features": 9,
+        "minority_fraction": 0.34525939177101966,
+        "missing_fraction": 0.0019876764062810573,
+        "has_categorical": false
+      },
+      "profile": "structured",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1485,
+      "name": "madelon",
+      "seed": 42,
+      "role": "development",
+      "data_sha256": "ac33b79e8849b0e2e0417c62c50a421237b3dd522c2b344f8da3c0f72a80ad7c",
+      "split_sha256": "d63368b20bfc539edab3888ff9c74448dc461557c6cf85c45c5c80614611e87f",
+      "foldsets_sha256": "26a078a753fd23658709965e7a2357ac306e900395ff388cf524171a727ad3b2",
+      "metadata": {
+        "n_samples": 2080,
+        "n_features": 500,
+        "minority_fraction": 0.5,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "structured",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1485,
+      "name": "madelon",
+      "seed": 137,
+      "role": "development",
+      "data_sha256": "ac33b79e8849b0e2e0417c62c50a421237b3dd522c2b344f8da3c0f72a80ad7c",
+      "split_sha256": "84bc11fbaf4ef46f24950c5c3757388b8bcb2e1038f941e0f980d03f656c3b02",
+      "foldsets_sha256": "5eed962295d0ed3a8f0a3d59ca6e88be9ab79258a96e11049609035c12cb0fd7",
+      "metadata": {
+        "n_samples": 2080,
+        "n_features": 500,
+        "minority_fraction": 0.5,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "structured",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1485,
+      "name": "madelon",
+      "seed": 2026,
+      "role": "development",
+      "data_sha256": "ac33b79e8849b0e2e0417c62c50a421237b3dd522c2b344f8da3c0f72a80ad7c",
+      "split_sha256": "c1c653e0e5a7e1c6b6a406b42fafd5205230164c4332c85e79149d281630955e",
+      "foldsets_sha256": "f24cb2c5cf3c0b111c34612282c9561ade98e0b7b483697ed927be4b82ed63d1",
+      "metadata": {
+        "n_samples": 2080,
+        "n_features": 500,
+        "minority_fraction": 0.5,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "structured",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1494,
+      "name": "qsar-biodeg",
+      "seed": 42,
+      "role": "development",
+      "data_sha256": "959bdf9d436405525d63b01c85d8d5f6f9d5f8ff90f9b1d163ef8b5d7255722c",
+      "split_sha256": "85f48270d06a1c98ff5c01b4c246ad039d261fb951598fd051621d8b7bfc80da",
+      "foldsets_sha256": "40c3535dc25fee0291d2a468c202d2571020082b2151d02b598f8fe11e8b9527",
+      "metadata": {
+        "n_samples": 844,
+        "n_features": 41,
+        "minority_fraction": 0.33767772511848343,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "structured",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1494,
+      "name": "qsar-biodeg",
+      "seed": 137,
+      "role": "development",
+      "data_sha256": "959bdf9d436405525d63b01c85d8d5f6f9d5f8ff90f9b1d163ef8b5d7255722c",
+      "split_sha256": "1067671b4919f0e90bc1a0a2fc41e2573ce5f4b00a5b6680be6fb6571f87e0a8",
+      "foldsets_sha256": "db9ff51c5f48d10dae4180017e101758e8df2931580d68f194ee0e6b37e570a5",
+      "metadata": {
+        "n_samples": 844,
+        "n_features": 41,
+        "minority_fraction": 0.33767772511848343,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "structured",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1494,
+      "name": "qsar-biodeg",
+      "seed": 2026,
+      "role": "development",
+      "data_sha256": "959bdf9d436405525d63b01c85d8d5f6f9d5f8ff90f9b1d163ef8b5d7255722c",
+      "split_sha256": "5fd314c32d45cb3ff34288ad4d08d7bfe7aa6dda655a2c55308d3dd2c9e8aaac",
+      "foldsets_sha256": "cc6de8e6191dc262864306570b569b8192458ee8e1dc082415b5d6dc174dcb23",
+      "metadata": {
+        "n_samples": 844,
+        "n_features": 41,
+        "minority_fraction": 0.33767772511848343,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "structured",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1120,
+      "name": "MagicTelescope",
+      "seed": 42,
+      "role": "development",
+      "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+      "split_sha256": "4a76fa2a8ee2f8607d5b015c90f87d719258142f2d21f6151b1235557a8f8d5d",
+      "foldsets_sha256": "3b35698c308e1b71c5570a9e42b1a7d7de9ad13faf90812bc6f80cba880152c6",
+      "metadata": {
+        "n_samples": 15216,
+        "n_features": 10,
+        "minority_fraction": 0.3516692954784437,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "numeric",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1120,
+      "name": "MagicTelescope",
+      "seed": 137,
+      "role": "development",
+      "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+      "split_sha256": "8c4ba4d39c04430e4d127fae1f64a63ac11411c6e4330241d98b0f0035b6e0cc",
+      "foldsets_sha256": "158070aee051a1d4592770de7941411269b86a0364f94cc251e0836bb7dfe4f5",
+      "metadata": {
+        "n_samples": 15216,
+        "n_features": 10,
+        "minority_fraction": 0.3516035751840168,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "numeric",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1120,
+      "name": "MagicTelescope",
+      "seed": 2026,
+      "role": "development",
+      "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+      "split_sha256": "79e3fab8589f7590d5a3d515d6e123d91b0207bc1b114409a750a8ec421d064e",
+      "foldsets_sha256": "eb8492a5401570a0442737e50f9bce7e51b208ecd24987ad1a02eb36223b8d49",
+      "metadata": {
+        "n_samples": 15216,
+        "n_features": 10,
+        "minority_fraction": 0.3516035751840168,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "numeric",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1489,
+      "name": "phoneme",
+      "seed": 42,
+      "role": "development",
+      "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+      "split_sha256": "5a2a02a032b0fe77335b8dd79476afbd1ff2b08342169be4422df338f71dc1a4",
+      "foldsets_sha256": "647c951d94f0bebe9bcb53a911d57474f5914a252c4cc94a7caa0addb41c0cfa",
+      "metadata": {
+        "n_samples": 4323,
+        "n_features": 5,
+        "minority_fraction": 0.29354614850798055,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "numeric",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1489,
+      "name": "phoneme",
+      "seed": 137,
+      "role": "development",
+      "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+      "split_sha256": "8a6b480525b9f9732f1e4c582c4442ac858ebff827b698b9464c2b5ae4d49530",
+      "foldsets_sha256": "e526a7255a7dd63559647f6952bc5abb4c6e29e179679d037a81f29530b667bc",
+      "metadata": {
+        "n_samples": 4323,
+        "n_features": 5,
+        "minority_fraction": 0.29354614850798055,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "numeric",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1489,
+      "name": "phoneme",
+      "seed": 2026,
+      "role": "development",
+      "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+      "split_sha256": "4949b1c6bae42f0a32f1fe059e7a9fe6cc3bd714ea79b163f80748c3217477cc",
+      "foldsets_sha256": "2c0cfb580e1fe78545c9df9289e3d99d55f83c4a30d6a93aa6fab99ed54f16e2",
+      "metadata": {
+        "n_samples": 4323,
+        "n_features": 5,
+        "minority_fraction": 0.29354614850798055,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "numeric",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1464,
+      "name": "blood-transfusion-service-center",
+      "seed": 42,
+      "role": "development",
+      "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+      "split_sha256": "f54afbc3032f68530fdb5584f1bc59f450598daf0dc39a579eff99abed174da8",
+      "foldsets_sha256": "c75f62ede34e87584f8711874f77036796fbb7e77636983847094b3f59edf50a",
+      "metadata": {
+        "n_samples": 599,
+        "n_features": 4,
+        "minority_fraction": 0.2387312186978297,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "numeric",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1464,
+      "name": "blood-transfusion-service-center",
+      "seed": 137,
+      "role": "development",
+      "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+      "split_sha256": "bd84aada0a34ed8af5d2b7e6b712b8907e74019d23a06417b022bc3848d3ee3b",
+      "foldsets_sha256": "a9567ac9e3e77a81889d1e0e862e3b955378c696597ede6d8a0cd703088df3a5",
+      "metadata": {
+        "n_samples": 599,
+        "n_features": 4,
+        "minority_fraction": 0.2387312186978297,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "numeric",
+      "test_evaluated": false
+    },
+    {
+      "data_id": 1464,
+      "name": "blood-transfusion-service-center",
+      "seed": 2026,
+      "role": "development",
+      "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+      "split_sha256": "c17b0ac0e649ff814b90d24fb85413f9974971633c52e92c09eed6d11a42644d",
+      "foldsets_sha256": "d7504af4c0431fde6f03197aff99d5f042ead66c3ceaca09bfb80e62f101fa16",
+      "metadata": {
+        "n_samples": 599,
+        "n_features": 4,
+        "minority_fraction": 0.2387312186978297,
+        "missing_fraction": 0.0,
+        "has_categorical": false
+      },
+      "profile": "numeric",
+      "test_evaluated": false
+    }
+  ],
+  "score_protocol": "9 dev folds: primary split plus grouped repeats 731/991; same as quality study v7",
+  "old_partition_diagnostic_only": true,
+  "test_access": false,
+  "llm_api_calls": 0,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1"
+  },
+  "files": {
+    "scripts/prepare_budget_witness_v3.py": "f25539dd3e1be8ebc30cbc74194ab46d2af261133ef6b4e12f5b2eb9e440801d",
+    "configs/experiment_space.json": "ac17e845d8a7d5011f4cc5eeb1ceabd4a9f6e12ff7d03e0534eaccfc6cfb09d6",
+    "uv.lock": "652a4632139b264a3373a0bdf183b3771712fcbef7238760d7092c50112f7670",
+    "scripts/grounded_suite.py": "748fcf3e4e86e8261c4afbe564e7b8800343bde5042f4cc8fb94e81efcd47e1c",
+    "scripts/grounded_extension.py": "70dd93c9a4575a9be75b08e63eb799a91462ebbbdeca444f36ff28c888ef6437",
+    "scripts/quality_study_v1/repeated.py": "967cb979d12f98948cc73b4bd7d992db70d9f38f9761617c5ad7ab8895cd4167",
+    "scripts/verify_published_targets.py": "2b1ae43b9cd1bbc983ebd75abb957eaba1b965069dbe0cdd51383c962ccb511e",
+    "scripts/attainable_target_gate.py": "50214f636fdd89b1d3354f86a8dcf62771c75971bd35caa3d04da4da02a53785",
+    "src/__init__.py": "1d0fbe4caa25c8e468b57553e9ced9bcac17eea6a6dcd6e6ec1284f01a36682c",
+    "src/audit.py": "90f1c100688d8810bb0bdee71c181ffffd8fc3f1d768fec17f6a0a12367911f0",
+    "src/benchmark.py": "f5803293c8d92382b3ea44c978fce66cf2df4ebd9358c4cbc2a570d35c655200",
+    "src/data_manager.py": "f0c63b80a30340730f274ca467120b83ad2d996d33a38793549d1064590aa329",
+    "src/final_evaluation.py": "bb914df4ac0aff68eafb1c29bbe4ced6b7648ba08bdf99eb71f40aa04b45949e",
+    "src/llm/__init__.py": "4740dfebc785d281e1529d47cf93748bb608a814dc60e1ef7b69d1c4bde225e5",
+    "src/llm/client.py": "49e90fed4015adda800759417a6f876cbbbfdfed085ca17fb40220f77227c40b",
+    "src/llm/integrity.py": "726c945145388454941dff7778886ae80960cde6b04bb7393b34742758ffefb6",
+    "src/llm/memory.py": "5a689bfd1fb86765177001f7118ea58d8f30ec949c8509a450f185f7339cfa54",
+    "src/llm/parsing.py": "a0198fcd1de18366c7b2e4f08b20e87b3ec9fac10191ee29edd389c7cafbf99c",
+    "src/llm/payload.py": "84897a58cc6f8dd4781ce7cdec320b567855e14a51db1ceab018b3c58ba3ff56",
+    "src/llm/prompts.py": "f19175417a733118cd45b4a4c1340ac3fe5d6008acf6d7a80878eb6fd6165e98",
+    "src/pipeline_builder.py": "1a9ee7487e2139e57f0f82511d7694436d6263ca50fb6ef33fe82789a253055c",
+    "src/proposer.py": "eea369d33db1143ef01eda2835a9e37c56cf2da8f68eff655c420d23dbaa83d0",
+    "src/proposers/__init__.py": "ba1563c3163097b156b85adf6039da5b36c1dba004916385168df08b831186ee",
+    "src/proposers/llm_agent.py": "9b046556519ff2fa488edcb85a4e77c22c800f189b62bf858e9aa6bbbbe6248a",
+    "src/proposers/no_feedback.py": "d8bf77824771d31952002ea87512b8b5e63f4368b28830381aaa1b67adea32b9",
+    "src/proposers/optuna_search.py": "d08aeeb8324cf21e9c993fb96f0239dd06e6c33475bcf79684fac2de92896505",
+    "src/proposers/random_search.py": "2f5237e783729335a9adcbbe8f8d367d6380dfae1fcfab67d274724822806cc2",
+    "src/proposers/replay.py": "bd1121949e120c4fef067ae6ed45ba57c05728d294c6de34750b0e3000d5ea29",
+    "src/proposers/rule_based.py": "ba9b3c1cf12dc8734ea5d00c542ff9bf99c6ac976e8c32a78082ee09ac924ed7",
+    "src/registry.py": "e5a1d4a7dd8b7a9406afffb1c3f83349d6f7b6b8bbf08caaa0fb2be7ec69b68c",
+    "src/runner.py": "65912893b052116decc33d13bc42acaf46b293aea30c62b3d68de2e1b755a4e2",
+    "src/schemas.py": "9a082631833262e79968402372d0e4eaa2c6ea5b9cdef7552880b42d71f8443f",
+    "src/session.py": "5a2c296f99d55163a211f4df831861250d5be8c8ffab684b5047805e398428a6",
+    "src/storage.py": "a325d83c1cdfa2d3ac0540270e12eb0ddb53e326e7cdee33089dad850cde923d",
+    "src/validator.py": "80017d404ef87fa9dfcd44eeb6741f0c147f1313affc735639eae05908f79db5",
+    "src/versioning.py": "3a144216a4f78546088d281f8f6af835e34f0eea490450b991050f5419fc997f",
+    "artifacts/budget_witness_v3/sources/evaluations_9976.json": "a611e9d93655426aed6b5c134d6b5b18f9fb60df284acefb7d58218fc66060fb",
+    "artifacts/budget_witness_v3/sources/evaluations_9976_desc.json": "433e31ddb04dd818f904927a7e509ac6af675207854d3d2a62472672cadd8d00",
+    "artifacts/budget_witness_v3/sources/evaluations_flow_19353.json": "65d9d84c62554d6d951d46ef8c1f4fd873b122ff7a9d1c2384918bde1811b66c",
+    "artifacts/budget_witness_v3/sources/evaluations_flow_19366.json": "0d96542f507d8e7e378e04837713a36dd3dee56b8f5fa6b70c8cfdc3dff9ef5b",
+    "artifacts/budget_witness_v3/sources/evaluations_flow_19377.json": "a00ee007a34d859823d8ca3389679c86a77b98459448a3253c26f1c7556d61ef",
+    "artifacts/budget_witness_v3/sources/evaluations_flow_19414.json": "d691c1042f3cb2cdbf5ed503eafdc35ca7e23a060530807962589bff8edf7086",
+    "artifacts/budget_witness_v3/sources/flow_17652.json": "341394cbceeaf1e07e52f2867fc3f97acb2af409491266db68830452b74abe40",
+    "artifacts/budget_witness_v3/sources/flow_19155.json": "60e0618bf42aeda30bcefcb8983a8326409d6f170d6e2a7cd27420d78145e1eb",
+    "artifacts/budget_witness_v3/sources/flow_19167.json": "006c39073b62412149c0fa3b3c50fb17215710d32a4291f6f2ef26fa99f30e97",
+    "artifacts/budget_witness_v3/sources/flow_19353.json": "3d1aa2162d5a07942f8c00ea3b3df185a56d6f87a973b96e85f5d56e3f89628a",
+    "artifacts/budget_witness_v3/sources/flow_19366.json": "5055fc285afe67ba7e427a2bd3e7419a606e1050d4d82006f62ea664e61fe26f",
+    "artifacts/budget_witness_v3/sources/flow_19370.json": "9babc02bc1ae1b0d26d144f3a8fa2a1ec93d644a7b08cf3119ff97f1f188a1d1",
+    "artifacts/budget_witness_v3/sources/flow_19373.json": "d14c675661cfbc4900be9576132cd3fc9683c53e3baea72abd6133faedfd31a8",
+    "artifacts/budget_witness_v3/sources/flow_19377.json": "aa94db7459a03d5684bcfab3d85d1f3953df381e8e20981050c8ffbf4850825e",
+    "artifacts/budget_witness_v3/sources/flow_19383.json": "7dc8988f509a93b3db093234adfabd140320fc64f136df5ef80e6c72fcebdf70",
+    "artifacts/budget_witness_v3/sources/flow_19414.json": "348617620cf0e112dd19ddcd6d852d6f8cc8779a1bd644c0bbc4cc0826c3ca4d",
+    "artifacts/budget_witness_v3/sources/flow_5500.json": "8790c4fb1df5613012baf47bd448e78b287d72a9fbc3d4cc31153a361696cb4c",
+    "artifacts/budget_witness_v3/sources/run_10439035.json": "31e7ddef4741db60a454947fb25e23e87d567bc00ed597b5a6581a231a08132d",
+    "artifacts/budget_witness_v3/sources/run_10450578.json": "ba040b905ef5bddf2ee549684836ac34f1da78428d07e7e187674ae6817a9e45",
+    "artifacts/budget_witness_v3/sources/run_10587952.json": "3862cc2e2d3fb08ed3828886083c3217e69f5b107fda9f662bc0e95da3747f13",
+    "artifacts/budget_witness_v3/sources/run_10588922.json": "fb8fdefe8379b162578bd5cadc06a36a42617e44cb76e7f72016cc22126e105e",
+    "artifacts/budget_witness_v3/sources/run_10591999.json": "b147a3f02324af129abb79afa0a51600e123904138050011e11ee59941513d7a",
+    "artifacts/budget_witness_v3/sources/run_10592083.json": "53b3ea1744ce74abc734452f26e1e528936c14bf68b1e4c59e50d18b764f131e",
+    "artifacts/budget_witness_v3/sources/run_10592102.json": "49526607595b904ddf71d58930dc24b112534625065f192c58cbe1a2301ab701",
+    "artifacts/budget_witness_v3/sources/run_10592132.json": "5a8eda97e256fb7e247fe31c9d712c0d3062cd2baf53d41149367937a74671b2",
+    "artifacts/budget_witness_v3/sources/run_10592139.json": "0349660aa55ab30eeeccbeff198c6bd6a3c738bade55ec8a47a6ebe527717313",
+    "artifacts/budget_witness_v3/sources/run_10592144.json": "e8e720d95ae90ab732b323aee7c129019017e83cd22826d6580a4c43bec026cf",
+    "artifacts/budget_witness_v3/sources/run_10592154.json": "d68bb307a8ec356564f41858f034ad9f4cae3c2f940a7d5e4abce59a114652a8",
+    "artifacts/budget_witness_v3/sources/run_10592172.json": "33a209179682de83edb7cc5c4cc06ff2196d1cca4a31a6051153ae0c13349ab1",
+    "artifacts/budget_witness_v3/sources/run_10592242.json": "f3c97e90353226889afd30edaee1020d11edcfa785a117742146e3b1c871a3fe",
+    "artifacts/budget_witness_v3/sources/run_10592311.json": "5fb5e74a5aa9fcefd5f509ab95a2b5710ba2f240f3ab1330722df287445c486f",
+    "artifacts/budget_witness_v3/sources/run_10592345.json": "200dc58935521562d5098e24e19e9b6e769e910fd32f19af50b380d39e37c107",
+    "artifacts/budget_witness_v3/sources/run_10592360.json": "b2d7999dbdded5b2865f0fe98bd35ba41424ee4b4008706a89755336dd60ae22",
+    "artifacts/budget_witness_v3/sources/run_10592381.json": "d27b4666661b55f0b97eb6ffec4be48d82bc7604d8d9b71919ac5e6dc1d78401",
+    "artifacts/budget_witness_v3/sources/run_10592483.json": "128f4d0b40d8b6e0b4b6c25565d2430b856e7dd40e1a3c6a71722e3f9f9018bb",
+    "artifacts/budget_witness_v3/sources/run_10592523.json": "d09cafd74665836562d53e6ebe532ce9997d59d4bae935ed843aca81001b9481",
+    "artifacts/budget_witness_v3/sources/run_10593664.json": "ab27f28313ce69c0f4f5c15aea81d2e863513ff4413aa1310905d893428af2ee",
+    "artifacts/budget_witness_v3/sources/run_10593676.json": "1f6d691f463c10436aac7a65f669f6af381c575e644a78d1818414ac28614536",
+    "artifacts/budget_witness_v3/sources/run_2088400.json": "df9d1dd2b608c62eb8e04c2b0609a341a142e7310dfdbcaa5d5a9dc12c8f101d",
+    "artifacts/budget_witness_v3/sources/run_2088499.json": "ff46fd9252e88392fb7cb9c7fe5000bc8028b06abaecd944489bc2885d626f8f",
+    "artifacts/budget_witness_v3/sources/task_15_flow_19366.json": "e15fb1d12375e8da0dce2aae3ee14c8baccb449481647998baf0448773d3f353",
+    "artifacts/budget_witness_v3/sources/task_9957_flow_19366.json": "e15fb1d12375e8da0dce2aae3ee14c8baccb449481647998baf0448773d3f353",
+    "artifacts/budget_witness_v3/sources/task_9976_all.json": "d6f103bad954100225cd28c8b22c0b7ed2d6032051812cc0abe915ff3d9c130c",
+    "artifacts/budget_witness_v3/sources/task_9976_flow_19366.json": "e15fb1d12375e8da0dce2aae3ee14c8baccb449481647998baf0448773d3f353",
+    "artifacts/budget_witness_v3/sources/task_9976_flow_19377.json": "e15fb1d12375e8da0dce2aae3ee14c8baccb449481647998baf0448773d3f353",
+    "artifacts/budget_witness_v3/sources/task_9976_sakabe.json": "22a7ffccd522f206c6bd5e3ccddb20c5f08b7470898df6a71c0e3179f8c45b15",
+    "artifacts/week7/grounded_suite_v1/sources/data_15.arff": "cb44e7f62f4a962881147264e5f985eacc13256712e7a4b9d1731ced05f3ee9b",
+    "artifacts/week7/grounded_suite_v1/sources/data_15.json": "27baffae3b11d330604b06a9c975f31cf9e6e417a4640dcf1941729945dc5620",
+    "artifacts/week7/grounded_suite_v1/sources/data_1485.arff": "ac33b79e8849b0e2e0417c62c50a421237b3dd522c2b344f8da3c0f72a80ad7c",
+    "artifacts/week7/grounded_suite_v1/sources/data_1485.json": "18246f3d44b7dcd1b13125d9eac73a03c2ec757d0bd70c9d250b76ff9b6ff929",
+    "artifacts/week7/grounded_suite_v1/sources/data_1494.arff": "959bdf9d436405525d63b01c85d8d5f6f9d5f8ff90f9b1d163ef8b5d7255722c",
+    "artifacts/week7/grounded_suite_v1/sources/data_1494.json": "50d767149786e8575498ad27888274e402004a8767a8f14b8dcee8fdd03dd7c6",
+    "artifacts/week7/grounded_suite_v1/sources/data_1120.arff": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+    "artifacts/week7/grounded_suite_v1/sources/data_1120.json": "a4f98c9591cac0ae8db03e6e7d98152fec3bd7d925afb40c00a6023983c79634",
+    "artifacts/week7/grounded_suite_v1/sources/data_1489.arff": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+    "artifacts/week7/grounded_suite_v1/sources/data_1489.json": "676e2a47193feddb703956ecd9f8b4b040eed058e7fbc9361125dd0166a95b66",
+    "artifacts/week7/grounded_suite_v1/sources/data_1464.arff": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+    "artifacts/week7/grounded_suite_v1/sources/data_1464.json": "55bfb45d33ff652636d5ea705ccbc07fc3d5dfa377d119e0c78c81cd54531137",
+    "artifacts/budget_witness_v3/cases/1494/seed_42/foldsets.json": "02e3e649580ea128d93c04e5fe8f3ecd47ab455bda40412fd09fe14acb12eea0",
+    "artifacts/budget_witness_v3/cases/1494/seed_42/split.json": "010be3d6e05c28af90be5e4ab87abaa98064c0dd1efa01bcccd13f40d61c489a",
+    "artifacts/budget_witness_v3/cases/1494/seed_137/foldsets.json": "ce6aa6ce407ba58a9f2a68cee42dc42c7a9defedacf6d85ab0dbc2f617aede71",
+    "artifacts/budget_witness_v3/cases/1494/seed_137/split.json": "1df86ce2976d3dc644bf8e809f0f7f8b8070b1a96ef443a56f628bee2d68fda9",
+    "artifacts/budget_witness_v3/cases/1494/seed_2026/foldsets.json": "a613cd19c9c07d7958ff04fb2e4405c136b819f6ab8f5dc0596ab5c6ac6dadb9",
+    "artifacts/budget_witness_v3/cases/1494/seed_2026/split.json": "86dd1176ab168923630bf943fa783030cc46ebd4b5e1a3aa4377e1cd75a0950b",
+    "artifacts/budget_witness_v3/cases/1489/seed_42/foldsets.json": "2494903918afb820636c30a45e9eda2807390bb31c54ca2f1eab6f6c5ebf53c3",
+    "artifacts/budget_witness_v3/cases/1489/seed_42/split.json": "6e729f92b513d019e48a7fd8569bb034ff72baa95df889a167d45c4801a15c9f",
+    "artifacts/budget_witness_v3/cases/1489/seed_137/foldsets.json": "b7b94ad2c6af4a46ac39a61ef2f4fa6b14e14c48271b06f8a9d1d796d789c9c3",
+    "artifacts/budget_witness_v3/cases/1489/seed_137/split.json": "66c49287bfcfcb671a661a1aecf3275bf371d84f13bb8ad5d7892ef850d21fff",
+    "artifacts/budget_witness_v3/cases/1489/seed_2026/foldsets.json": "3b58e6f7bc27a0fda471622d7fe3057bb0969d8ba5ffd39e6762e95b2a017f29",
+    "artifacts/budget_witness_v3/cases/1489/seed_2026/split.json": "b54c4987573e1e2c65d0cd7c1d89a7c5296fd85fb4b5a9d5e9b4f8f754bccbe5",
+    "artifacts/budget_witness_v3/cases/1464/seed_42/foldsets.json": "a6651d2ff20a1ab91f0b062f57d0277b035d64f3452653c18406d7726c265534",
+    "artifacts/budget_witness_v3/cases/1464/seed_42/split.json": "ea021e966301b85dceb8dce894b83733458a66d5cf264569af1648fed7e058b5",
+    "artifacts/budget_witness_v3/cases/1464/seed_137/foldsets.json": "08a1495e994c7ed340b02493745b5a2efaec940bc2aa849450b3f08b2d5f149f",
+    "artifacts/budget_witness_v3/cases/1464/seed_137/split.json": "73118d3d1f7fb7ab70182eed7acbb6130d51ef6160a507e0fa5b8f82bea0d9e0",
+    "artifacts/budget_witness_v3/cases/1464/seed_2026/foldsets.json": "6dc9ce0390842caab46d0019e81f56cf9253cdf8d6585c6e9fd818edcaeaefbd",
+    "artifacts/budget_witness_v3/cases/1464/seed_2026/split.json": "ebe1ea0c8fbd66d5f9a905f70c436ed7bb98bd64edd9776c204c155baea34174",
+    "artifacts/budget_witness_v3/cases/1120/seed_42/foldsets.json": "b61fa02a5eea7cc2e78357de1be7d59352e13564d504760894b14e5b007de5ca",
+    "artifacts/budget_witness_v3/cases/1120/seed_42/split.json": "82b55830db4e223da2b28c1caf54877d8f287450e93e79ffbc61418be8c787bb",
+    "artifacts/budget_witness_v3/cases/1120/seed_137/foldsets.json": "5a4e8a4cc1d0e5b551c8b4ac35e31181f4d7b2d573661a65095c68f12cd83846",
+    "artifacts/budget_witness_v3/cases/1120/seed_137/split.json": "66c796d12ad0f269e1a7c9ff60bdc3617083d1bf06a688ed0df715479d0acfd9",
+    "artifacts/budget_witness_v3/cases/1120/seed_2026/foldsets.json": "143f578334ed95c7b4d0ea6c37c3ff71f8a2f9a013fc44421df5351e00163d2b",
+    "artifacts/budget_witness_v3/cases/1120/seed_2026/split.json": "808b6381d67cb7c3d9beb7608747f1dc76ffda2a8c506539904ec740966681ae",
+    "artifacts/budget_witness_v3/cases/15/seed_42/foldsets.json": "4c9e74e9563f8f3f5999e10ee368389fcb1096fb220dc80ce83f74e58d5a1e85",
+    "artifacts/budget_witness_v3/cases/15/seed_42/split.json": "ded492656bd07db327df30fad1614a9d09f5b6474243aeb48a64d2a90fb715e4",
+    "artifacts/budget_witness_v3/cases/15/seed_137/foldsets.json": "5bb9c884fa5bbee591110803601a12580021dd1abce8a071486d1e564a9ce409",
+    "artifacts/budget_witness_v3/cases/15/seed_137/split.json": "09b4ef2649e66e9613b2acca865b45efe1422b40741446e35c792677fa0b6dde",
+    "artifacts/budget_witness_v3/cases/15/seed_2026/foldsets.json": "cb6dd07ba8f9ce99a506ab9fff74e2e9cc9322e7603893892af25ec374b6b923",
+    "artifacts/budget_witness_v3/cases/15/seed_2026/split.json": "11ba2363e148384e51efb171e19be83baae25bc84b9de5bdb522f4ba40665a9f",
+    "artifacts/budget_witness_v3/cases/1485/seed_42/foldsets.json": "8f50d6ff9f2a030d0b3d76aaa3d73054873cae34e276b44c9f39a96f5e77f57f",
+    "artifacts/budget_witness_v3/cases/1485/seed_42/split.json": "26e9482c05b6b8d5250de8b23be7762279933438a9c4950095ad0e36a0a10861",
+    "artifacts/budget_witness_v3/cases/1485/seed_137/foldsets.json": "48c22a08d0dd6c016b46b8a3fa8a965cda9e5350c27e59b4d958e82e345943b3",
+    "artifacts/budget_witness_v3/cases/1485/seed_137/split.json": "c50ea94cd54972a058961573ca42dd13625f062a7cfdb3732cd9b53814a40953",
+    "artifacts/budget_witness_v3/cases/1485/seed_2026/foldsets.json": "486806b8758e8f7c4189d20df51d3934b07a05a8157b7e3807d79a3658d00f19",
+    "artifacts/budget_witness_v3/cases/1485/seed_2026/split.json": "3f854dbdbca8fe1d5892f25581c1a531ac25e7e3561916da808811ecfc5217f4",
+    "artifacts/week7/grounded_suite_v1/evidence.json": "df98479d2af19ba4b12c36f605827b50c117781f8886a225453b166527f7ebb5",
+    "artifacts/week7/grounded_suite_v1/contract.json": "c35bdfbc003497fd5dc51134128e77c7c022b58597df98339efee4c5e9a4d609",
+    "artifacts/week7/grounded_extension_v1/evidence.json": "0ba2c0a057d35ececdc185db5d98e28e244b2467b0452ea381335abf49a73a90",
+    "artifacts/week7/grounded_extension_v1/contract.json": "c0abba92bb320058fa6bf2b05c83a1caa8d4a7a23e9e2d7bf199670c5fe39c79"
+  }
+}

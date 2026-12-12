@@ -1,0 +1,200 @@
+{
+  "status": "pilot_scope_only",
+  "groups": {
+    "maximize__numeric": {
+      "candidate_cap_usd": 0.16,
+      "validation_n": 3,
+      "success_rate": 1.0,
+      "validated_cap_usd": 0.16
+    },
+    "maximize__structured": {
+      "candidate_cap_usd": 0.16,
+      "validation_n": 3,
+      "success_rate": 1.0,
+      "validated_cap_usd": 0.16
+    },
+    "target_modest__numeric": {
+      "candidate_cap_usd": 0.16,
+      "validation_n": 3,
+      "success_rate": 0.3333333333333333,
+      "validated_cap_usd": null
+    },
+    "target_modest__structured": {
+      "candidate_cap_usd": 0.16,
+      "validation_n": 3,
+      "success_rate": 0.6666666666666666,
+      "validated_cap_usd": null
+    },
+    "target_stretch__numeric": {
+      "candidate_cap_usd": null,
+      "validation_n": 3,
+      "success_rate": 0.0,
+      "validated_cap_usd": null
+    },
+    "target_stretch__structured": {
+      "candidate_cap_usd": null,
+      "validation_n": 3,
+      "success_rate": 0.0,
+      "validated_cap_usd": null
+    }
+  },
+  "outcomes": [
+    {
+      "group": "maximize__numeric",
+      "task": "validation_linear_maximize",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "status": "Session USD reservation limit",
+      "cost_usd": 0.052943000000000004,
+      "best_cv": 0.9760363036394004,
+      "quality_met": true
+    },
+    {
+      "group": "target_modest__numeric",
+      "task": "validation_linear_0p1",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "status": "Session USD reservation limit",
+      "cost_usd": 0.053789500000000004,
+      "best_cv": 0.9697809484786593,
+      "quality_met": false
+    },
+    {
+      "group": "target_stretch__numeric",
+      "task": "validation_linear_0p4",
+      "status": "no_training_cap",
+      "quality_met": false
+    },
+    {
+      "group": "maximize__numeric",
+      "task": "validation_moons_maximize",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "status": "Session USD reservation limit",
+      "cost_usd": 0.053731999999999995,
+      "best_cv": 0.9468656487265991,
+      "quality_met": true
+    },
+    {
+      "group": "target_modest__numeric",
+      "task": "validation_moons_0p1",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "status": "Session USD reservation limit",
+      "cost_usd": 0.05116765000000001,
+      "best_cv": 0.9458207566056048,
+      "quality_met": true
+    },
+    {
+      "group": "target_stretch__numeric",
+      "task": "validation_moons_0p4",
+      "status": "no_training_cap",
+      "quality_met": false
+    },
+    {
+      "group": "maximize__numeric",
+      "task": "validation_noisy_maximize",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "status": "Session USD reservation limit",
+      "cost_usd": 0.05348375,
+      "best_cv": 0.8572594314729312,
+      "quality_met": true
+    },
+    {
+      "group": "target_modest__numeric",
+      "task": "validation_noisy_0p1",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "status": "infrastructure_interrupted",
+      "cost_usd": 0.0345245,
+      "best_cv": 0.8447632823574324,
+      "quality_met": false
+    },
+    {
+      "group": "target_stretch__numeric",
+      "task": "validation_noisy_0p4",
+      "status": "no_training_cap",
+      "quality_met": false
+    },
+    {
+      "group": "maximize__structured",
+      "task": "validation_mixed_maximize",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "status": "Session USD reservation limit",
+      "cost_usd": 0.0542915,
+      "best_cv": 0.9145649746133669,
+      "quality_met": true
+    },
+    {
+      "group": "target_modest__structured",
+      "task": "validation_mixed_0p1",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "status": "Session USD reservation limit",
+      "cost_usd": 0.054734,
+      "best_cv": 0.9145649746133669,
+      "quality_met": true
+    },
+    {
+      "group": "target_stretch__structured",
+      "task": "validation_mixed_0p4",
+      "status": "no_training_cap",
+      "quality_met": false
+    },
+    {
+      "group": "maximize__structured",
+      "task": "validation_imbalanced_maximize",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "status": "Session USD reservation limit",
+      "cost_usd": 0.053862499999999994,
+      "best_cv": 0.8959302758326878,
+      "quality_met": true
+    },
+    {
+      "group": "target_modest__structured",
+      "task": "validation_imbalanced_0p1",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "status": "infrastructure_interrupted",
+      "cost_usd": 0.0065214999999999995,
+      "best_cv": 0.8858291203265404,
+      "quality_met": false
+    },
+    {
+      "group": "target_stretch__structured",
+      "task": "validation_imbalanced_0p4",
+      "status": "no_training_cap",
+      "quality_met": false
+    },
+    {
+      "group": "maximize__structured",
+      "task": "validation_high_dim_maximize",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "status": "Session USD reservation limit",
+      "cost_usd": 0.05450425,
+      "best_cv": 0.9249508429155915,
+      "quality_met": true
+    },
+    {
+      "group": "target_modest__structured",
+      "task": "validation_high_dim_0p1",
+      "seed": 901,
+      "cap_usd": 0.16,
+      "status": "Requested target reached",
+      "cost_usd": 0.006579,
+      "best_cv": 0.8947367931542969,
+      "quality_met": true
+    },
+    {
+      "group": "target_stretch__structured",
+      "task": "validation_high_dim_0p4",
+      "status": "no_training_cap",
+      "quality_met": false
+    }
+  ],
+  "note": "No cap for failed groups; no automatic escalation or main benchmark. Small synthetic validation sample."
+}

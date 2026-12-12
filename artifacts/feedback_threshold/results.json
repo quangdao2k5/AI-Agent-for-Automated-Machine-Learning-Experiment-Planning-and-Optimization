@@ -1,0 +1,97 @@
+{
+  "pairs": [
+    {
+      "case": "bankruptcy_42",
+      "dataset": "bankruptcy",
+      "seed": 42,
+      "thresholds": {
+        "feedback": "0.05",
+        "blind": "0.05"
+      },
+      "default_f1": 0.6348699224098585,
+      "feedback": 0.726978523095028,
+      "blind": 0.726978523095028,
+      "delta": 0.0
+    },
+    {
+      "case": "bankruptcy_137",
+      "dataset": "bankruptcy",
+      "seed": 137,
+      "thresholds": {
+        "feedback": "0.03",
+        "blind": "0.05"
+      },
+      "default_f1": 0.6495720735898645,
+      "feedback": 0.762425895577382,
+      "blind": 0.7458075904677846,
+      "delta": 0.016618305109597498
+    },
+    {
+      "case": "dropout_42",
+      "dataset": "dropout",
+      "seed": 42,
+      "thresholds": {
+        "feedback": "0.36",
+        "blind": "0.32"
+      },
+      "default_f1": 0.5779559539968644,
+      "feedback": 0.6023944733914877,
+      "blind": 0.5998744516074426,
+      "delta": 0.00252002178404509
+    },
+    {
+      "case": "dropout_137",
+      "dataset": "dropout",
+      "seed": 137,
+      "thresholds": {
+        "feedback": "0.40",
+        "blind": "0.32"
+      },
+      "default_f1": 0.6329855800854076,
+      "feedback": 0.6489973262032085,
+      "blind": 0.6270674237413347,
+      "delta": 0.021929902461873763
+    },
+    {
+      "case": "news_42",
+      "dataset": "news",
+      "seed": 42,
+      "thresholds": {
+        "feedback": "0.03",
+        "blind": "0.05"
+      },
+      "default_f1": 0.5045161290322581,
+      "feedback": 0.5284735355771842,
+      "blind": 0.5116296616389214,
+      "delta": 0.01684387393826281
+    },
+    {
+      "case": "news_137",
+      "dataset": "news",
+      "seed": 137,
+      "thresholds": {
+        "feedback": "0.03",
+        "blind": "0.05"
+      },
+      "default_f1": 0.5037911872302181,
+      "feedback": 0.539095622885675,
+      "blind": 0.538235046144068,
+      "delta": 0.0008605767416069998
+    }
+  ],
+  "by_dataset": {
+    "bankruptcy": 0.008309152554798749,
+    "dropout": 0.012224962122959426,
+    "news": 0.008852225339934905
+  },
+  "mean_delta": 0.00979544667256436,
+  "score_gate": true,
+  "trace_gate": true,
+  "changed_thresholds": 5,
+  "valid": 12,
+  "responses": 12,
+  "holds": 0,
+  "usage_usd": 0.007027750000000001,
+  "budget_usd": 0.007027750000000001,
+  "test_lock_sha256": "d0968346f280156927b93b3034b8b5ac5b7658f5a06cdb9ef29341ed928e886e"
+}

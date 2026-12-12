@@ -1,5 +1,9 @@
 # Kết quả so sánh năm phương pháp
 
+[Tổng kết hiện hành](../reports/088-project-handoff.md) · [Đối chiếu 108 quyết định](../reports/086-review-studio-079.md) · [Phiên web thật và mô hình tải về](../reports/087-studio-release.md)
+
+**12/12/2026 · 36 ca, thêm 079 làm mốc so trực tiếp.** Stacking có feedback 0,95074, 079 và theo luật 0,95016, Optuna TPE 0,94984, stacking ẩn feedback 0,94808, Random Search 0,94770. Điểm là macro-F1 test trung bình trên 12 bài toán mới, cả ba nhánh GPT dùng GPT‑5.4 nano low. Tách riêng tám bộ PMLB, 079 đạt 0,96381 và stacking có feedback đạt 0,96062. Giữ 079 làm mặc định. [Báo cáo 085](../reports/085-feedback-and-stacking.md) · [Kết quả từng bộ](../artifacts/feedback_stack_validation/study_summary.json)
+
 **09/12/2026.** Trên ba bộ dữ liệu mới, 45 phiên dùng cùng quy tắc chọn ngưỡng CV. GPT có feedback đạt macro-F1 test 0,7912, bằng phương pháp theo luật và thấp hơn nhánh ẩn feedback 0,00535. [Bảng mới và phân tích từng ca](../reports/079-five-methods-studio-holdout.md) · [Giao thức đã khóa](STUDIO_FIVE_METHODS.md)
 
 **Thử sửa sau benchmark.** Trên ba bộ phát triển khác, cho hai nhánh cùng quyền chọn trực tiếp tám cấu hình mỗi nhóm. GPT có feedback tăng 0,00043 macro-F1 so với GPT ẩn feedback và vượt ở 1/3 bộ. Bản thử dừng trước bước xác nhận độc lập theo tiêu chí đã khóa. [Đối chứng và chẩn đoán 080](../reports/080-direct-feedback-development.md)
@@ -7,6 +11,8 @@
 **10/12/2026.** Khi chia sẻ 16 lượt đầu và cho mỗi nhánh sửa tối đa hai lượt cuối, GPT có feedback đưa vào cấu hình tốt hơn cấu hình bị thay ở 10/15 lần. Chênh lệch điểm cuối trên validation là −0,00106 so với nhánh ẩn. [Kết quả và nguyên nhân 081](../reports/081-matched-feedback-plan-revision.md)
 
 **Đối chứng hai nhánh mới, 10/12/2026.** Phiên bản 082 đạt 0,79565 có feedback và 0,79043 ẩn feedback trên ba bộ UCI khác. Cả hai nhánh được đề cử một cấu hình vào vòng cuối. Đây là phép so sánh hai nhánh, bảng năm phương pháp thuộc phiên bản 079. [Bảng điểm và lý do](../reports/082-feedback-nominated-finalist.md)
+
+**Quyết định giữ 079 trong Studio.** Khi cả hai bản đều có feedback và dùng cùng chín tập test, 079 đạt 0,81854 macro-F1, 082 đạt 0,79565. [Đối chứng trực tiếp](../reports/083-studio-079-vs-082.md)
 
 ## Các đợt đánh giá trước
 

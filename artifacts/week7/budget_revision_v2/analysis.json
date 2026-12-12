@@ -1,0 +1,534 @@
+{
+  "status": "offline_calibration_diagnostic_not_validated_policy",
+  "source_sha256": "3770ac28777652996f6be10f43ef5d79e2fbd4f8055accc806ebf9a712113d40",
+  "policy_sha256": "ea7610cea3fc51c466efefbe771c8dc4911a07651d894fbd8081199ab962d198",
+  "quality_fraction_for_complete_maximize": 0.95,
+  "validation_used_to_select_caps": false,
+  "warning": "Observed prefix cost is retrospective, not an online request-admission guarantee. Censored maximize quality is unknown and remains in denominator.",
+  "groups": [
+    {
+      "group": "maximize__numeric",
+      "old_cap": 0.14,
+      "reserve": 0.022548,
+      "calibration_cases": [
+        {
+          "case_id": "case_37_42_maximize",
+          "dataset": "openml_37",
+          "status": "completed",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.01109325,
+            "current_guard_required_cap": 0.030040999999999998,
+            "calls": 3
+          }
+        },
+        {
+          "case_id": "case_1120_42_maximize",
+          "dataset": "openml_1120",
+          "status": "interrupted",
+          "censored": true,
+          "required": null
+        },
+        {
+          "case_id": "case_1489_137_maximize",
+          "dataset": "openml_1489",
+          "status": "completed",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.0348755,
+            "current_guard_required_cap": 0.05336025,
+            "calls": 9
+          }
+        }
+      ],
+      "curve": [
+        {
+          "cap_usd": 0.0,
+          "observed_cost_covered": 0,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.01109325,
+          "observed_cost_covered": 1,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.030040999999999998,
+          "observed_cost_covered": 1,
+          "current_guard_admits_prefix": 1,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.0348755,
+          "observed_cost_covered": 2,
+          "current_guard_admits_prefix": 1,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.05336025,
+          "observed_cost_covered": 2,
+          "current_guard_admits_prefix": 2,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.14,
+          "observed_cost_covered": 2,
+          "current_guard_admits_prefix": 2,
+          "denominator": 3
+        }
+      ]
+    },
+    {
+      "group": "maximize__structured",
+      "old_cap": 0.1,
+      "reserve": 0.022548,
+      "calibration_cases": [
+        {
+          "case_id": "case_15_42_maximize",
+          "dataset": "openml_15",
+          "status": "completed",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.07347925,
+            "current_guard_required_cap": 0.09183275,
+            "calls": 18
+          }
+        },
+        {
+          "case_id": "case_1485_42_maximize",
+          "dataset": "openml_1485",
+          "status": "completed",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.057654,
+            "current_guard_required_cap": 0.07338525,
+            "calls": 13
+          }
+        },
+        {
+          "case_id": "case_15_137_maximize",
+          "dataset": "openml_15",
+          "status": "completed",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.03915275,
+            "current_guard_required_cap": 0.05740175,
+            "calls": 10
+          }
+        }
+      ],
+      "curve": [
+        {
+          "cap_usd": 0.0,
+          "observed_cost_covered": 0,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.03915275,
+          "observed_cost_covered": 1,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.05740175,
+          "observed_cost_covered": 1,
+          "current_guard_admits_prefix": 1,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.057654,
+          "observed_cost_covered": 2,
+          "current_guard_admits_prefix": 1,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.07338525,
+          "observed_cost_covered": 2,
+          "current_guard_admits_prefix": 2,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.07347925,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 2,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.09183275,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 3,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.1,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 3,
+          "denominator": 3
+        }
+      ]
+    },
+    {
+      "group": "target_higher_gap__numeric",
+      "old_cap": 0.09,
+      "reserve": 0.022548,
+      "calibration_cases": [
+        {
+          "case_id": "case_1489_42_target_2",
+          "dataset": "openml_1489",
+          "status": "target_met",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.03970475,
+            "current_guard_required_cap": 0.05813025,
+            "calls": 10
+          }
+        },
+        {
+          "case_id": "case_1120_42_target_1",
+          "dataset": "openml_1120",
+          "status": "target_met",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.026727,
+            "current_guard_required_cap": 0.044936000000000004,
+            "calls": 7
+          }
+        },
+        {
+          "case_id": "case_1489_137_target_2",
+          "dataset": "openml_1489",
+          "status": "target_met",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.06424625,
+            "current_guard_required_cap": 0.08249925,
+            "calls": 16
+          }
+        }
+      ],
+      "curve": [
+        {
+          "cap_usd": 0.0,
+          "observed_cost_covered": 0,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.026727,
+          "observed_cost_covered": 1,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.03970475,
+          "observed_cost_covered": 2,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.044936000000000004,
+          "observed_cost_covered": 2,
+          "current_guard_admits_prefix": 1,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.05813025,
+          "observed_cost_covered": 2,
+          "current_guard_admits_prefix": 2,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.06424625,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 2,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.08249925,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 3,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.09,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 3,
+          "denominator": 3
+        }
+      ]
+    },
+    {
+      "group": "target_higher_gap__structured",
+      "old_cap": 0.04,
+      "reserve": 0.022548,
+      "calibration_cases": [
+        {
+          "case_id": "case_1485_42_target_1",
+          "dataset": "openml_1485",
+          "status": "target_met",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.0082285,
+            "current_guard_required_cap": 0.026209499999999997,
+            "calls": 2
+          }
+        },
+        {
+          "case_id": "case_1485_137_target_1",
+          "dataset": "openml_1485",
+          "status": "target_met",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.003852,
+            "current_guard_required_cap": 0.022548,
+            "calls": 1
+          }
+        },
+        {
+          "case_id": "case_1485_2026_target_1",
+          "dataset": "openml_1485",
+          "status": "target_met",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.01514625,
+            "current_guard_required_cap": 0.03363,
+            "calls": 4
+          }
+        }
+      ],
+      "curve": [
+        {
+          "cap_usd": 0.0,
+          "observed_cost_covered": 0,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.003852,
+          "observed_cost_covered": 1,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.0082285,
+          "observed_cost_covered": 2,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.01514625,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.022548,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 1,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.026209499999999997,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 2,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.03363,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 3,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.04,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 3,
+          "denominator": 3
+        }
+      ]
+    },
+    {
+      "group": "target_lower_gap__numeric",
+      "old_cap": 0.04,
+      "reserve": 0.022548,
+      "calibration_cases": [
+        {
+          "case_id": "case_1120_42_target_2",
+          "dataset": "openml_1120",
+          "status": "target_met",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.004036,
+            "current_guard_required_cap": 0.022548,
+            "calls": 1
+          }
+        },
+        {
+          "case_id": "case_1120_137_target_2",
+          "dataset": "openml_1120",
+          "status": "target_met",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.01383725,
+            "current_guard_required_cap": 0.032783,
+            "calls": 4
+          }
+        },
+        {
+          "case_id": "case_1120_2026_target_2",
+          "dataset": "openml_1120",
+          "status": "target_met",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.01341275,
+            "current_guard_required_cap": 0.03203325,
+            "calls": 4
+          }
+        }
+      ],
+      "curve": [
+        {
+          "cap_usd": 0.0,
+          "observed_cost_covered": 0,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.004036,
+          "observed_cost_covered": 1,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.01341275,
+          "observed_cost_covered": 2,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.01383725,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.022548,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 1,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.03203325,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 2,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.032783,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 3,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.04,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 3,
+          "denominator": 3
+        }
+      ]
+    },
+    {
+      "group": "target_lower_gap__structured",
+      "old_cap": 0.06,
+      "reserve": 0.022548,
+      "calibration_cases": [
+        {
+          "case_id": "case_15_42_target_1",
+          "dataset": "openml_15",
+          "status": "target_met",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.0346565,
+            "current_guard_required_cap": 0.05311375,
+            "calls": 9
+          }
+        },
+        {
+          "case_id": "case_15_137_target_1",
+          "dataset": "openml_15",
+          "status": "target_met",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.003123,
+            "current_guard_required_cap": 0.022548,
+            "calls": 1
+          }
+        },
+        {
+          "case_id": "case_15_42_target_2",
+          "dataset": "openml_15",
+          "status": "target_met",
+          "censored": false,
+          "required": {
+            "observed_spend": 0.01816775,
+            "current_guard_required_cap": 0.0367925,
+            "calls": 5
+          }
+        }
+      ],
+      "curve": [
+        {
+          "cap_usd": 0.0,
+          "observed_cost_covered": 0,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.003123,
+          "observed_cost_covered": 1,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.01816775,
+          "observed_cost_covered": 2,
+          "current_guard_admits_prefix": 0,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.022548,
+          "observed_cost_covered": 2,
+          "current_guard_admits_prefix": 1,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.0346565,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 1,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.0367925,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 2,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.05311375,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 3,
+          "denominator": 3
+        },
+        {
+          "cap_usd": 0.06,
+          "observed_cost_covered": 3,
+          "current_guard_admits_prefix": 3,
+          "denominator": 3
+        }
+      ]
+    }
+  ]
+}

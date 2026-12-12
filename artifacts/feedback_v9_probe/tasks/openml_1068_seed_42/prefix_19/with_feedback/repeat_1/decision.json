@@ -1,0 +1,4480 @@
+{
+  "task": {
+    "id": "openml_1068_seed_42/prefix_19/with_feedback/repeat_1",
+    "case_id": "openml_1068_seed_42",
+    "prefix": 19,
+    "arm": "with_feedback",
+    "source": "artifacts/quality_study_v1/sessions/openml_1068_seed_42/with_feedback/repeat_1/state.json",
+    "repeat": 1
+  },
+  "status": "accepted",
+  "attempts": [
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Select one executable action to maximize development repeated-CV macro-F1.\nThe action pool is built from tried configurations only, identically for both arms;\nit contains one-setting edits of all prior configs and other-family default templates.\nEach action has a reference_id and a precise diff; Python compiles it to a full config.\nScores for these proposed actions are NOT supplied. Never claim an unrun action works.\nIf experiment_feedback is null, measured outcomes are unknown; observation.outcome\nmust be unknown and observation.previous_incumbent_id null. Use metadata and configs.\nWith feedback, compare supplied repeated scores and class precision/recall. Distinguish\nlatest_result from incumbent, reflect on the actual latest trial, and use measurements\nto choose a testable change. Prefer a controlled comparison that addresses a concrete\nobserved weakness; do not assume more capacity or stronger regularization always helps.\nA train-CV gap does not prove underfitting. Follow parameter_semantics. Treat small\ndifferences and fold variability as uncertain, not significance. Compare weight effects\nwithin a family. Remain willing to try a different competitive family.\nReturn action_id, 1-3 basis_ids, observation and one brief sentence in each text field:\nhypothesis, rationale, expected_outcome, reflection, next_plan. State the actual field\nchange shown by the chosen action. Cite the reference configuration in basis_ids when\nthe action has one. Do not fabricate metric values or rewrite execution configs.\nKeep conditional next plans; no test labels or changes to folds/seed. Numeric evidence\nand configuration diffs are bound by Python; causal interpretations are hypotheses.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"dataset\":{\"name\":\"openml_1068\",\"scope\":\"development_only\",\"n_samples\":887,\"n_features\":21,\"n_numeric\":21,\"n_categorical\":0,\"numeric_columns\":[\"loc\",\"v(g)\",\"ev(g)\",\"iv(G)\",\"N\",\"V\",\"L\",\"D\",\"I\",\"E\",\"B\",\"T\",\"lOCode\",\"lOComment\",\"locCodeAndComment\",\"lOBlank\",\"uniq_Op\",\"uniq_Opnd\",\"total_Op\",\"total_Opnd\",\"branchCount\"],\"categorical_columns\":[],\"class_distribution\":{\"0\":826,\"1\":61},\"missing_values\":{}},\"budget_remaining\":5,\"tried\":[{\"experiment_id\":\"initial_lr\",\"config\":{\"model_id\":\"logistic_regression\",\"hyperparameters\":{\"C\":1.0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null}},{\"experiment_id\":\"turn_02\",\"config\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":400,\"max_depth\":10,\"min_samples_leaf\":2,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"none\"},\"class_weight\":\"balanced\"}},{\"experiment_id\":\"turn_03\",\"config\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":400,\"max_depth\":10,\"min_samples_leaf\":2,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"none\"},\"class_weight\":\"balanced\"}},{\"experiment_id\":\"turn_04\",\"config\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.1,\"max_iter\":200,\"max_leaf_nodes\":31,\"l2_regularization\":1},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"}},{\"experiment_id\":\"turn_05\",\"config\":{\"model_id\":\"svc\",\"hyperparameters\":{\"C\":1.0,\"gamma\":\"scale\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"}},{\"experiment_id\":\"turn_06\",\"config\":{\"model_id\":\"decision_tree\",\"hyperparameters\":{\"max_depth\":5,\"min_samples_leaf\":5},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"none\"},\"class_weight\":\"balanced\"}},{\"experiment_id\":\"turn_07\",\"config\":{\"model_id\":\"knn\",\"hyperparameters\":{\"n_neighbors\":11,\"weights\":\"distance\",\"p\":2},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null}},{\"experiment_id\":\"turn_08\",\"config\":{\"model_id\":\"gaussian_nb\",\"hyperparameters\":{\"var_smoothing\":1e-09},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"none\"},\"class_weight\":null}},{\"experiment_id\":\"turn_09\",\"config\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":400,\"max_depth\":5,\"min_samples_leaf\":5,\"max_features\":1.0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"none\"},\"class_weight\":\"balanced\"}},{\"experiment_id\":\"turn_10\",\"config\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":200,\"max_depth\":10,\"min_samples_leaf\":10,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"none\"},\"class_weight\":\"balanced\"}},{\"experiment_id\":\"turn_11\",\"config\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.02,\"max_iter\":400,\"max_leaf_nodes\":15,\"l2_regularization\":10},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"}},{\"experiment_id\":\"turn_12\",\"config\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.01,\"max_iter\":400,\"max_leaf_nodes\":31,\"l2_regularization\":10},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"}},{\"experiment_id\":\"turn_13\",\"config\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":400,\"max_depth\":20,\"min_samples_leaf\":2,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"none\"},\"class_weight\":\"balanced\"}},{\"experiment_id\":\"turn_14\",\"config\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":400,\"max_depth\":null,\"min_samples_leaf\":5,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"none\"},\"class_weight\":null}},{\"experiment_id\":\"turn_15\",\"config\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":400,\"max_depth\":5,\"min_samples_leaf\":5,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"none\"},\"class_weight\":\"balanced\"}},{\"experiment_id\":\"turn_16\",\"config\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":200,\"max_depth\":3,\"min_samples_leaf\":10,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"none\"},\"class_weight\":\"balanced\"}},{\"experiment_id\":\"turn_17\",\"config\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.05,\"max_iter\":400,\"max_leaf_nodes\":31,\"l2_regularization\":10},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"}},{\"experiment_id\":\"turn_18\",\"config\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.02,\"max_iter\":400,\"max_leaf_nodes\":63,\"l2_regularization\":1},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"}},{\"experiment_id\":\"turn_19\",\"config\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":400,\"max_depth\":null,\"min_samples_leaf\":2,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"none\"},\"class_weight\":null}}],\"untried_models\":[],\"experiment_feedback\":[{\"experiment_id\":\"initial_lr\",\"status\":\"success\",\"mean_cv_macro_f1\":0.584909,\"std_cv_macro_f1\":0.047156,\"mean_train_macro_f1\":0.641878,\"cv_scores\":{\"macro_f1\":[0.597779,0.631274,0.512583,0.61383,0.565665,0.58757,0.527972,0.55742,0.670087],\"balanced_accuracy\":[0.567805,0.594545,0.512273,0.58618,0.546364,0.565909,0.52381,0.542727,0.621364]},\"repeat_means\":[0.580545,0.589022,0.58516]},{\"experiment_id\":\"turn_02\",\"status\":\"success\",\"mean_cv_macro_f1\":0.645231,\"std_cv_macro_f1\":0.053419,\"mean_train_macro_f1\":0.922547,\"cv_scores\":{\"macro_f1\":[0.758755,0.602932,0.615485,0.688983,0.603058,0.61051,0.698717,0.629345,0.599299],\"balanced_accuracy\":[0.747412,0.631364,0.620909,0.727484,0.615455,0.635,0.694358,0.626364,0.629545]},\"repeat_means\":[0.659057,0.634184,0.642454]},{\"experiment_id\":\"turn_03\",\"status\":\"success\",\"mean_cv_macro_f1\":0.632418,\"std_cv_macro_f1\":0.039033,\"mean_train_macro_f1\":0.941434,\"cv_scores\":{\"macro_f1\":[0.695187,0.631618,0.629345,0.690742,0.566672,0.632766,0.64264,0.603495,0.599299],\"balanced_accuracy\":[0.657609,0.644091,0.626364,0.674172,0.556818,0.661818,0.60999,0.585455,0.629545]},\"repeat_means\":[0.65205,0.63006,0.615145]},{\"experiment_id\":\"turn_04\",\"status\":\"success\",\"mean_cv_macro_f1\":0.627661,\"std_cv_macro_f1\":0.064294,\"mean_train_macro_f1\":0.968817,\"cv_scores\":{\"macro_f1\":[0.690742,0.641119,0.531845,0.724915,0.514835,0.627115,0.650856,0.610723,0.656801],\"balanced_accuracy\":[0.674172,0.647727,0.528182,0.719979,0.514091,0.642273,0.628364,0.603182,0.653182]},\"repeat_means\":[0.621235,0.622288,0.63946]},{\"experiment_id\":\"turn_05\",\"status\":\"success\",\"mean_cv_macro_f1\":0.555181,\"std_cv_macro_f1\":0.048147,\"mean_train_macro_f1\":0.64579,\"cv_scores\":{\"macro_f1\":[0.572843,0.518367,0.543497,0.656074,0.503296,0.528497,0.608714,0.504413,0.560928],\"balanced_accuracy\":[0.669513,0.622727,0.642727,0.768116,0.521818,0.665455,0.742754,0.578182,0.655455]},\"repeat_means\":[0.544903,0.562622,0.558018]},{\"experiment_id\":\"turn_06\",\"status\":\"success\",\"mean_cv_macro_f1\":0.531787,\"std_cv_macro_f1\":0.026129,\"mean_train_macro_f1\":0.66768,\"cv_scores\":{\"macro_f1\":[0.573888,0.542052,0.527244,0.486264,0.528134,0.532987,0.515178,0.510651,0.569688],\"balanced_accuracy\":[0.737578,0.658636,0.63,0.617236,0.647727,0.686818,0.675725,0.583636,0.678636]},\"repeat_means\":[0.547728,0.515795,0.531839]},{\"experiment_id\":\"turn_07\",\"status\":\"success\",\"mean_cv_macro_f1\":0.517608,\"std_cv_macro_f1\":0.03507,\"mean_train_macro_f1\":0.977123,\"cv_scores\":{\"macro_f1\":[0.570319,0.481547,0.530923,0.481675,0.482456,0.570202,0.527972,0.530923,0.482456],\"balanced_accuracy\":[0.547619,0.498182,0.525,0.5,0.5,0.548182,0.52381,0.525,0.5]},\"repeat_means\":[0.527596,0.511444,0.513784]},{\"experiment_id\":\"turn_08\",\"status\":\"success\",\"mean_cv_macro_f1\":0.598606,\"std_cv_macro_f1\":0.030979,\"mean_train_macro_f1\":0.60299,\"cv_scores\":{\"macro_f1\":[0.565466,0.624545,0.582501,0.579645,0.631618,0.589851,0.618772,0.549195,0.645858],\"balanced_accuracy\":[0.618012,0.624545,0.590455,0.612319,0.644091,0.594091,0.632246,0.558182,0.685]},\"repeat_means\":[0.590837,0.600371,0.604608]},{\"experiment_id\":\"turn_09\",\"status\":\"success\",\"mean_cv_macro_f1\":0.576305,\"std_cv_macro_f1\":0.032536,\"mean_train_macro_f1\":0.692394,\"cv_scores\":{\"macro_f1\":[0.627701,0.551741,0.566176,0.591174,0.529506,0.549582,0.624416,0.554237,0.592208],\"balanced_accuracy\":[0.753623,0.665909,0.659091,0.766822,0.631818,0.699545,0.751812,0.634091,0.693182]},\"repeat_means\":[0.581873,0.556754,0.590287]},{\"experiment_id\":\"turn_10\",\"status\":\"success\",\"mean_cv_macro_f1\":0.564561,\"std_cv_macro_f1\":0.031295,\"mean_train_macro_f1\":0.709288,\"cv_scores\":{\"macro_f1\":[0.504241,0.560928,0.58149,0.580234,0.59478,0.589251,0.540205,0.529506,0.600413],\"balanced_accuracy\":[0.666667,0.655455,0.652273,0.724638,0.677273,0.691364,0.695652,0.584091,0.734091]},\"repeat_means\":[0.548886,0.588088,0.556708]},{\"experiment_id\":\"turn_11\",\"status\":\"success\",\"mean_cv_macro_f1\":0.627099,\"std_cv_macro_f1\":0.03709,\"mean_train_macro_f1\":0.839477,\"cv_scores\":{\"macro_f1\":[0.6798,0.621309,0.602932,0.632252,0.595104,0.5937,0.688983,0.57821,0.651601],\"balanced_accuracy\":[0.742236,0.674091,0.631364,0.703934,0.643636,0.659545,0.727484,0.602727,0.724091]},\"repeat_means\":[0.634681,0.607019,0.639598]},{\"experiment_id\":\"turn_12\",\"status\":\"success\",\"mean_cv_macro_f1\":0.600602,\"std_cv_macro_f1\":0.031845,\"mean_train_macro_f1\":0.75712,\"cv_scores\":{\"macro_f1\":[0.624081,0.598261,0.588614,0.617359,0.567358,0.56466,0.666292,0.565078,0.613713],\"balanced_accuracy\":[0.716874,0.696818,0.64,0.713251,0.643182,0.641364,0.736801,0.625455,0.723636]},\"repeat_means\":[0.603652,0.583126,0.615028]},{\"experiment_id\":\"turn_13\",\"status\":\"success\",\"mean_cv_macro_f1\":0.640805,\"std_cv_macro_f1\":0.064814,\"mean_train_macro_f1\":0.955355,\"cv_scores\":{\"macro_f1\":[0.669706,0.669579,0.574413,0.75501,0.52496,0.687897,0.6556,0.58757,0.642507],\"balanced_accuracy\":[0.633799,0.639091,0.560455,0.727226,0.521364,0.662273,0.613613,0.565909,0.614091]},\"repeat_means\":[0.637899,0.655955,0.628559]},{\"experiment_id\":\"turn_14\",\"status\":\"success\",\"mean_cv_macro_f1\":0.482196,\"std_cv_macro_f1\":0.000368,\"mean_train_macro_f1\":0.482195,\"cv_scores\":{\"macro_f1\":[0.481675,0.482456,0.482456,0.481675,0.482456,0.482456,0.481675,0.482456,0.482456],\"balanced_accuracy\":[0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5]},\"repeat_means\":[0.482196,0.482196,0.482196]},{\"experiment_id\":\"turn_15\",\"status\":\"success\",\"mean_cv_macro_f1\":0.593649,\"std_cv_macro_f1\":0.040405,\"mean_train_macro_f1\":0.723146,\"cv_scores\":{\"macro_f1\":[0.635478,0.563535,0.57641,0.617997,0.555807,0.564415,0.680248,0.556791,0.592156],\"balanced_accuracy\":[0.775621,0.657273,0.632727,0.748188,0.651818,0.675,0.79736,0.635909,0.710909]},\"repeat_means\":[0.591808,0.579406,0.609732]},{\"experiment_id\":\"turn_16\",\"status\":\"success\",\"mean_cv_macro_f1\":0.531998,\"std_cv_macro_f1\":0.034362,\"mean_train_macro_f1\":0.610816,\"cv_scores\":{\"macro_f1\":[0.471649,0.563972,0.572381,0.472485,0.550803,0.534795,0.537168,0.5327,0.552026],\"balanced_accuracy\":[0.674431,0.728182,0.715909,0.639493,0.648182,0.706364,0.763716,0.651364,0.701364]},\"repeat_means\":[0.536,0.519361,0.540631]},{\"experiment_id\":\"turn_17\",\"status\":\"success\",\"mean_cv_macro_f1\":0.649963,\"std_cv_macro_f1\":0.05012,\"mean_train_macro_f1\":0.917587,\"cv_scores\":{\"macro_f1\":[0.73,0.641668,0.556258,0.677476,0.615485,0.632766,0.690742,0.611199,0.694074],\"balanced_accuracy\":[0.740166,0.665455,0.551364,0.705487,0.620909,0.661818,0.674172,0.619091,0.740455]},\"repeat_means\":[0.642642,0.641909,0.665338]},{\"experiment_id\":\"turn_18\",\"status\":\"success\",\"mean_cv_macro_f1\":0.641635,\"std_cv_macro_f1\":0.068571,\"mean_train_macro_f1\":0.934943,\"cv_scores\":{\"macro_f1\":[0.711191,0.628519,0.529215,0.693669,0.553052,0.592316,0.739293,0.639558,0.687904],\"balanced_accuracy\":[0.734731,0.66,0.526364,0.710921,0.549545,0.625909,0.723602,0.63,0.719091]},\"repeat_means\":[0.622975,0.613012,0.688918]},{\"experiment_id\":\"turn_19\",\"status\":\"success\",\"mean_cv_macro_f1\":0.579118,\"std_cv_macro_f1\":0.051696,\"mean_train_macro_f1\":0.902305,\"cv_scores\":{\"macro_f1\":[0.557557,0.637889,0.480634,0.592593,0.575064,0.637889,0.638001,0.522232,0.570202],\"balanced_accuracy\":[0.542184,0.596364,0.496364,0.565994,0.55,0.596364,0.593427,0.519545,0.548182]},\"repeat_means\":[0.558693,0.601848,0.576812]}],\"previous_plans\":[],\"validation_errors\":[],\"continuous_bounds\":{\"logistic_regression\":{\"C\":{\"low\":0.001,\"high\":100,\"log\":true}},\"decision_tree\":{},\"random_forest\":{},\"extra_trees\":{},\"hist_gradient_boosting\":{\"learning_rate\":{\"low\":0.01,\"high\":0.3,\"log\":true}},\"svc\":{\"C\":{\"low\":0.01,\"high\":100,\"log\":true}},\"knn\":{},\"gaussian_nb\":{\"var_smoothing\":{\"low\":1e-12,\"high\":1e-06,\"log\":true}}},\"latest_experiment_id\":\"turn_19\",\"score_protocol\":\"mean of 3 repeated 3-fold CV partitions; context metrics rounded to 6 decimals\",\"feedback_summary\":{\"incumbent\":\"turn_17\",\"models\":[{\"model\":\"hist_gradient_boosting\",\"best_id\":\"turn_17\",\"best_mean\":0.649963,\"train_cv_gap\":0.267623,\"class_recall\":[0.941889,0.387978],\"trials\":5,\"distinct_fold_score_vectors\":5},{\"model\":\"random_forest\",\"best_id\":\"turn_02\",\"best_mean\":0.645231,\"train_cv_gap\":0.277315,\"class_recall\":[0.936642,0.382514],\"trials\":6,\"distinct_fold_score_vectors\":6},{\"model\":\"extra_trees\",\"best_id\":\"turn_13\",\"best_mean\":0.640805,\"train_cv_gap\":0.31455,\"class_recall\":[0.98063,0.251366],\"trials\":3,\"distinct_fold_score_vectors\":3},{\"model\":\"gaussian_nb\",\"best_id\":\"turn_08\",\"best_mean\":0.598606,\"train_cv_gap\":0.004384,\"class_recall\":[0.918886,0.31694],\"trials\":1,\"distinct_fold_score_vectors\":1},{\"model\":\"logistic_regression\",\"best_id\":\"initial_lr\",\"best_mean\":0.584909,\"train_cv_gap\":0.056969,\"class_recall\":[0.987893,0.136612],\"trials\":1,\"distinct_fold_score_vectors\":1},{\"model\":\"svc\",\"best_id\":\"turn_05\",\"best_mean\":0.555181,\"train_cv_gap\":0.090609,\"class_recall\":[0.797417,0.508197],\"trials\":1,\"distinct_fold_score_vectors\":1},{\"model\":\"decision_tree\",\"best_id\":\"turn_06\",\"best_mean\":0.531787,\"train_cv_gap\":0.135893,\"class_recall\":[0.742131,0.57377],\"trials\":1,\"distinct_fold_score_vectors\":1},{\"model\":\"knn\",\"best_id\":\"turn_07\",\"best_mean\":0.517608,\"train_cv_gap\":0.459515,\"class_recall\":[0.999193,0.038251],\"trials\":1,\"distinct_fold_score_vectors\":1}],\"slots_since_best\":2},\"decision_state\":{\"latest_result\":{\"experiment_id\":\"turn_19\",\"status\":\"success\",\"config\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":400,\"max_depth\":null,\"min_samples_leaf\":2,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"none\"},\"class_weight\":null},\"cv_macro_f1\":0.579118,\"train_cv_gap\":0.323188,\"repeat_means\":[0.558693,0.601848,0.576812],\"pooled_repeated_confusion\":{\"tn\":2461,\"fp\":17,\"fn\":161,\"tp\":22},\"confusion_scope\":\"sum of CV validation predictions; each row occurs once per repetition, not independent new samples\",\"class_precision\":[0.938596,0.564103],\"class_recall\":[0.99314,0.120219]},\"incumbent\":{\"experiment_id\":\"turn_17\",\"status\":\"success\",\"config\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.05,\"max_iter\":400,\"max_leaf_nodes\":31,\"l2_regularization\":10},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"},\"cv_macro_f1\":0.649963,\"train_cv_gap\":0.267623,\"repeat_means\":[0.642642,0.641909,0.665338],\"pooled_repeated_confusion\":{\"tn\":2334,\"fp\":144,\"fn\":112,\"tp\":71},\"confusion_scope\":\"sum of CV validation predictions; each row occurs once per repetition, not independent new samples\",\"class_precision\":[0.954211,0.330233],\"class_recall\":[0.941889,0.387978]},\"previous_incumbent\":{\"experiment_id\":\"turn_17\",\"status\":\"success\",\"config\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.05,\"max_iter\":400,\"max_leaf_nodes\":31,\"l2_regularization\":10},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"},\"cv_macro_f1\":0.649963,\"train_cv_gap\":0.267623,\"repeat_means\":[0.642642,0.641909,0.665338],\"pooled_repeated_confusion\":{\"tn\":2334,\"fp\":144,\"fn\":112,\"tp\":71},\"confusion_scope\":\"sum of CV validation predictions; each row occurs once per repetition, not independent new samples\",\"class_precision\":[0.954211,0.330233],\"class_recall\":[0.941889,0.387978]},\"latest_vs_previous_incumbent\":{\"latest_id\":\"turn_19\",\"previous_incumbent_id\":\"turn_17\",\"outcome\":\"worse\"},\"paired_repeat_deltas\":[-0.083949,-0.040061,-0.088527],\"repeat_delta_note\":\"descriptive paired differences on shared partitions; not independent samples or a significance test\"},\"parameter_semantics\":{\"logistic_regression.C / svc.C\":\"Larger C means weaker regularization, not stronger.\",\"hist_gradient_boosting.l2_regularization\":\"Larger value increases L2 regularization.\",\"tree depth / leaf size\":\"Greater max_depth permits more complexity; larger min_samples_leaf constrains leaves. None is unlimited depth.\",\"n_estimators\":\"More trees alone does not establish a remedy for a train-CV gap.\",\"diagnosis\":\"A positive train-CV gap does not establish underfitting. Recall alone omits false-positive costs in macro-F1.\"},\"actions\":[{\"action_id\":\"a001\",\"kind\":\"single_setting\",\"reference_id\":\"initial_lr\",\"changes\":[{\"field\":\"hyperparameters.C\",\"before\":1.0,\"after\":0.5}]},{\"action_id\":\"a002\",\"kind\":\"single_setting\",\"reference_id\":\"initial_lr\",\"changes\":[{\"field\":\"hyperparameters.C\",\"before\":1.0,\"after\":2.0}]},{\"action_id\":\"a003\",\"kind\":\"single_setting\",\"reference_id\":\"initial_lr\",\"changes\":[{\"field\":\"class_weight\",\"before\":null,\"after\":\"balanced\"}]},{\"action_id\":\"a004\",\"kind\":\"single_setting\",\"reference_id\":\"initial_lr\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"none\"}]},{\"action_id\":\"a005\",\"kind\":\"single_setting\",\"reference_id\":\"initial_lr\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"robust\"}]},{\"action_id\":\"a006\",\"kind\":\"single_setting\",\"reference_id\":\"turn_02\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":400,\"after\":100}]},{\"action_id\":\"a007\",\"kind\":\"single_setting\",\"reference_id\":\"turn_02\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":400,\"after\":200}]},{\"action_id\":\"a008\",\"kind\":\"single_setting\",\"reference_id\":\"turn_02\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":10,\"after\":3}]},{\"action_id\":\"a009\",\"kind\":\"single_setting\",\"reference_id\":\"turn_02\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":10,\"after\":5}]},{\"action_id\":\"a010\",\"kind\":\"single_setting\",\"reference_id\":\"turn_02\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":10,\"after\":20}]},{\"action_id\":\"a011\",\"kind\":\"single_setting\",\"reference_id\":\"turn_02\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":10,\"after\":null}]},{\"action_id\":\"a012\",\"kind\":\"single_setting\",\"reference_id\":\"turn_02\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":1}]},{\"action_id\":\"a013\",\"kind\":\"single_setting\",\"reference_id\":\"turn_02\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":5}]},{\"action_id\":\"a014\",\"kind\":\"single_setting\",\"reference_id\":\"turn_02\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":10}]},{\"action_id\":\"a015\",\"kind\":\"single_setting\",\"reference_id\":\"turn_02\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":20}]},{\"action_id\":\"a016\",\"kind\":\"single_setting\",\"reference_id\":\"turn_02\",\"changes\":[{\"field\":\"hyperparameters.max_features\",\"before\":\"sqrt\",\"after\":1.0}]},{\"action_id\":\"a017\",\"kind\":\"single_setting\",\"reference_id\":\"turn_02\",\"changes\":[{\"field\":\"class_weight\",\"before\":\"balanced\",\"after\":null}]},{\"action_id\":\"a018\",\"kind\":\"single_setting\",\"reference_id\":\"turn_02\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"standard\"}]},{\"action_id\":\"a019\",\"kind\":\"single_setting\",\"reference_id\":\"turn_02\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"robust\"}]},{\"action_id\":\"a020\",\"kind\":\"single_setting\",\"reference_id\":\"turn_03\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":400,\"after\":100}]},{\"action_id\":\"a021\",\"kind\":\"single_setting\",\"reference_id\":\"turn_03\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":400,\"after\":200}]},{\"action_id\":\"a022\",\"kind\":\"single_setting\",\"reference_id\":\"turn_03\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":10,\"after\":3}]},{\"action_id\":\"a023\",\"kind\":\"single_setting\",\"reference_id\":\"turn_03\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":10,\"after\":5}]},{\"action_id\":\"a024\",\"kind\":\"single_setting\",\"reference_id\":\"turn_03\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":10,\"after\":null}]},{\"action_id\":\"a025\",\"kind\":\"single_setting\",\"reference_id\":\"turn_03\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":1}]},{\"action_id\":\"a026\",\"kind\":\"single_setting\",\"reference_id\":\"turn_03\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":5}]},{\"action_id\":\"a027\",\"kind\":\"single_setting\",\"reference_id\":\"turn_03\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":10}]},{\"action_id\":\"a028\",\"kind\":\"single_setting\",\"reference_id\":\"turn_03\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":20}]},{\"action_id\":\"a029\",\"kind\":\"single_setting\",\"reference_id\":\"turn_03\",\"changes\":[{\"field\":\"hyperparameters.max_features\",\"before\":\"sqrt\",\"after\":1.0}]},{\"action_id\":\"a030\",\"kind\":\"single_setting\",\"reference_id\":\"turn_03\",\"changes\":[{\"field\":\"class_weight\",\"before\":\"balanced\",\"after\":null}]},{\"action_id\":\"a031\",\"kind\":\"single_setting\",\"reference_id\":\"turn_03\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"standard\"}]},{\"action_id\":\"a032\",\"kind\":\"single_setting\",\"reference_id\":\"turn_03\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"robust\"}]},{\"action_id\":\"a033\",\"kind\":\"single_setting\",\"reference_id\":\"turn_04\",\"changes\":[{\"field\":\"hyperparameters.learning_rate\",\"before\":0.1,\"after\":0.05}]},{\"action_id\":\"a034\",\"kind\":\"single_setting\",\"reference_id\":\"turn_04\",\"changes\":[{\"field\":\"hyperparameters.learning_rate\",\"before\":0.1,\"after\":0.2}]},{\"action_id\":\"a035\",\"kind\":\"single_setting\",\"reference_id\":\"turn_04\",\"changes\":[{\"field\":\"hyperparameters.max_iter\",\"before\":200,\"after\":100}]},{\"action_id\":\"a036\",\"kind\":\"single_setting\",\"reference_id\":\"turn_04\",\"changes\":[{\"field\":\"hyperparameters.max_iter\",\"before\":200,\"after\":400}]},{\"action_id\":\"a037\",\"kind\":\"single_setting\",\"reference_id\":\"turn_04\",\"changes\":[{\"field\":\"hyperparameters.max_leaf_nodes\",\"before\":31,\"after\":7}]},{\"action_id\":\"a038\",\"kind\":\"single_setting\",\"reference_id\":\"turn_04\",\"changes\":[{\"field\":\"hyperparameters.max_leaf_nodes\",\"before\":31,\"after\":15}]},{\"action_id\":\"a039\",\"kind\":\"single_setting\",\"reference_id\":\"turn_04\",\"changes\":[{\"field\":\"hyperparameters.max_leaf_nodes\",\"before\":31,\"after\":63}]},{\"action_id\":\"a040\",\"kind\":\"single_setting\",\"reference_id\":\"turn_04\",\"changes\":[{\"field\":\"hyperparameters.l2_regularization\",\"before\":1,\"after\":0}]},{\"action_id\":\"a041\",\"kind\":\"single_setting\",\"reference_id\":\"turn_04\",\"changes\":[{\"field\":\"hyperparameters.l2_regularization\",\"before\":1,\"after\":0.1}]},{\"action_id\":\"a042\",\"kind\":\"single_setting\",\"reference_id\":\"turn_04\",\"changes\":[{\"field\":\"hyperparameters.l2_regularization\",\"before\":1,\"after\":10}]},{\"action_id\":\"a043\",\"kind\":\"single_setting\",\"reference_id\":\"turn_04\",\"changes\":[{\"field\":\"class_weight\",\"before\":\"balanced\",\"after\":null}]},{\"action_id\":\"a044\",\"kind\":\"single_setting\",\"reference_id\":\"turn_04\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"none\"}]},{\"action_id\":\"a045\",\"kind\":\"single_setting\",\"reference_id\":\"turn_04\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"robust\"}]},{\"action_id\":\"a046\",\"kind\":\"single_setting\",\"reference_id\":\"turn_05\",\"changes\":[{\"field\":\"hyperparameters.C\",\"before\":1.0,\"after\":0.5}]},{\"action_id\":\"a047\",\"kind\":\"single_setting\",\"reference_id\":\"turn_05\",\"changes\":[{\"field\":\"hyperparameters.C\",\"before\":1.0,\"after\":2.0}]},{\"action_id\":\"a048\",\"kind\":\"single_setting\",\"reference_id\":\"turn_05\",\"changes\":[{\"field\":\"hyperparameters.gamma\",\"before\":\"scale\",\"after\":\"auto\"}]},{\"action_id\":\"a049\",\"kind\":\"single_setting\",\"reference_id\":\"turn_05\",\"changes\":[{\"field\":\"hyperparameters.gamma\",\"before\":\"scale\",\"after\":0.001}]},{\"action_id\":\"a050\",\"kind\":\"single_setting\",\"reference_id\":\"turn_05\",\"changes\":[{\"field\":\"hyperparameters.gamma\",\"before\":\"scale\",\"after\":0.01}]},{\"action_id\":\"a051\",\"kind\":\"single_setting\",\"reference_id\":\"turn_05\",\"changes\":[{\"field\":\"hyperparameters.gamma\",\"before\":\"scale\",\"after\":0.1}]},{\"action_id\":\"a052\",\"kind\":\"single_setting\",\"reference_id\":\"turn_05\",\"changes\":[{\"field\":\"hyperparameters.gamma\",\"before\":\"scale\",\"after\":1}]},{\"action_id\":\"a053\",\"kind\":\"single_setting\",\"reference_id\":\"turn_05\",\"changes\":[{\"field\":\"class_weight\",\"before\":\"balanced\",\"after\":null}]},{\"action_id\":\"a054\",\"kind\":\"single_setting\",\"reference_id\":\"turn_05\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"none\"}]},{\"action_id\":\"a055\",\"kind\":\"single_setting\",\"reference_id\":\"turn_05\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"robust\"}]},{\"action_id\":\"a056\",\"kind\":\"single_setting\",\"reference_id\":\"turn_06\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":5,\"after\":3}]},{\"action_id\":\"a057\",\"kind\":\"single_setting\",\"reference_id\":\"turn_06\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":5,\"after\":10}]},{\"action_id\":\"a058\",\"kind\":\"single_setting\",\"reference_id\":\"turn_06\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":5,\"after\":20}]},{\"action_id\":\"a059\",\"kind\":\"single_setting\",\"reference_id\":\"turn_06\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":5,\"after\":null}]},{\"action_id\":\"a060\",\"kind\":\"single_setting\",\"reference_id\":\"turn_06\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":1}]},{\"action_id\":\"a061\",\"kind\":\"single_setting\",\"reference_id\":\"turn_06\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":2}]},{\"action_id\":\"a062\",\"kind\":\"single_setting\",\"reference_id\":\"turn_06\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":10}]},{\"action_id\":\"a063\",\"kind\":\"single_setting\",\"reference_id\":\"turn_06\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":20}]},{\"action_id\":\"a064\",\"kind\":\"single_setting\",\"reference_id\":\"turn_06\",\"changes\":[{\"field\":\"class_weight\",\"before\":\"balanced\",\"after\":null}]},{\"action_id\":\"a065\",\"kind\":\"single_setting\",\"reference_id\":\"turn_06\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"standard\"}]},{\"action_id\":\"a066\",\"kind\":\"single_setting\",\"reference_id\":\"turn_06\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"robust\"}]},{\"action_id\":\"a067\",\"kind\":\"single_setting\",\"reference_id\":\"turn_07\",\"changes\":[{\"field\":\"hyperparameters.n_neighbors\",\"before\":11,\"after\":3}]},{\"action_id\":\"a068\",\"kind\":\"single_setting\",\"reference_id\":\"turn_07\",\"changes\":[{\"field\":\"hyperparameters.n_neighbors\",\"before\":11,\"after\":5}]},{\"action_id\":\"a069\",\"kind\":\"single_setting\",\"reference_id\":\"turn_07\",\"changes\":[{\"field\":\"hyperparameters.n_neighbors\",\"before\":11,\"after\":21}]},{\"action_id\":\"a070\",\"kind\":\"single_setting\",\"reference_id\":\"turn_07\",\"changes\":[{\"field\":\"hyperparameters.n_neighbors\",\"before\":11,\"after\":31}]},{\"action_id\":\"a071\",\"kind\":\"single_setting\",\"reference_id\":\"turn_07\",\"changes\":[{\"field\":\"hyperparameters.weights\",\"before\":\"distance\",\"after\":\"uniform\"}]},{\"action_id\":\"a072\",\"kind\":\"single_setting\",\"reference_id\":\"turn_07\",\"changes\":[{\"field\":\"hyperparameters.p\",\"before\":2,\"after\":1}]},{\"action_id\":\"a073\",\"kind\":\"single_setting\",\"reference_id\":\"turn_07\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"none\"}]},{\"action_id\":\"a074\",\"kind\":\"single_setting\",\"reference_id\":\"turn_07\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"robust\"}]},{\"action_id\":\"a075\",\"kind\":\"single_setting\",\"reference_id\":\"turn_08\",\"changes\":[{\"field\":\"hyperparameters.var_smoothing\",\"before\":1e-09,\"after\":5e-10}]},{\"action_id\":\"a076\",\"kind\":\"single_setting\",\"reference_id\":\"turn_08\",\"changes\":[{\"field\":\"hyperparameters.var_smoothing\",\"before\":1e-09,\"after\":2e-09}]},{\"action_id\":\"a077\",\"kind\":\"single_setting\",\"reference_id\":\"turn_08\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"standard\"}]},{\"action_id\":\"a078\",\"kind\":\"single_setting\",\"reference_id\":\"turn_08\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"robust\"}]},{\"action_id\":\"a079\",\"kind\":\"single_setting\",\"reference_id\":\"turn_09\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":400,\"after\":100}]},{\"action_id\":\"a080\",\"kind\":\"single_setting\",\"reference_id\":\"turn_09\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":400,\"after\":200}]},{\"action_id\":\"a081\",\"kind\":\"single_setting\",\"reference_id\":\"turn_09\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":5,\"after\":3}]},{\"action_id\":\"a082\",\"kind\":\"single_setting\",\"reference_id\":\"turn_09\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":5,\"after\":10}]},{\"action_id\":\"a083\",\"kind\":\"single_setting\",\"reference_id\":\"turn_09\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":5,\"after\":20}]},{\"action_id\":\"a084\",\"kind\":\"single_setting\",\"reference_id\":\"turn_09\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":5,\"after\":null}]},{\"action_id\":\"a085\",\"kind\":\"single_setting\",\"reference_id\":\"turn_09\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":1}]},{\"action_id\":\"a086\",\"kind\":\"single_setting\",\"reference_id\":\"turn_09\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":2}]},{\"action_id\":\"a087\",\"kind\":\"single_setting\",\"reference_id\":\"turn_09\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":10}]},{\"action_id\":\"a088\",\"kind\":\"single_setting\",\"reference_id\":\"turn_09\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":20}]},{\"action_id\":\"a089\",\"kind\":\"single_setting\",\"reference_id\":\"turn_09\",\"changes\":[{\"field\":\"class_weight\",\"before\":\"balanced\",\"after\":null}]},{\"action_id\":\"a090\",\"kind\":\"single_setting\",\"reference_id\":\"turn_09\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"standard\"}]},{\"action_id\":\"a091\",\"kind\":\"single_setting\",\"reference_id\":\"turn_09\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"robust\"}]},{\"action_id\":\"a092\",\"kind\":\"single_setting\",\"reference_id\":\"turn_10\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":200,\"after\":100}]},{\"action_id\":\"a093\",\"kind\":\"single_setting\",\"reference_id\":\"turn_10\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":10,\"after\":5}]},{\"action_id\":\"a094\",\"kind\":\"single_setting\",\"reference_id\":\"turn_10\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":10,\"after\":20}]},{\"action_id\":\"a095\",\"kind\":\"single_setting\",\"reference_id\":\"turn_10\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":10,\"after\":null}]},{\"action_id\":\"a096\",\"kind\":\"single_setting\",\"reference_id\":\"turn_10\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":10,\"after\":1}]},{\"action_id\":\"a097\",\"kind\":\"single_setting\",\"reference_id\":\"turn_10\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":10,\"after\":5}]},{\"action_id\":\"a098\",\"kind\":\"single_setting\",\"reference_id\":\"turn_10\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":10,\"after\":20}]},{\"action_id\":\"a099\",\"kind\":\"single_setting\",\"reference_id\":\"turn_10\",\"changes\":[{\"field\":\"hyperparameters.max_features\",\"before\":\"sqrt\",\"after\":1.0}]},{\"action_id\":\"a100\",\"kind\":\"single_setting\",\"reference_id\":\"turn_10\",\"changes\":[{\"field\":\"class_weight\",\"before\":\"balanced\",\"after\":null}]},{\"action_id\":\"a101\",\"kind\":\"single_setting\",\"reference_id\":\"turn_10\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"standard\"}]},{\"action_id\":\"a102\",\"kind\":\"single_setting\",\"reference_id\":\"turn_10\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"robust\"}]},{\"action_id\":\"a103\",\"kind\":\"single_setting\",\"reference_id\":\"turn_11\",\"changes\":[{\"field\":\"hyperparameters.learning_rate\",\"before\":0.02,\"after\":0.01}]},{\"action_id\":\"a104\",\"kind\":\"single_setting\",\"reference_id\":\"turn_11\",\"changes\":[{\"field\":\"hyperparameters.learning_rate\",\"before\":0.02,\"after\":0.04}]},{\"action_id\":\"a105\",\"kind\":\"single_setting\",\"reference_id\":\"turn_11\",\"changes\":[{\"field\":\"hyperparameters.max_iter\",\"before\":400,\"after\":100}]},{\"action_id\":\"a106\",\"kind\":\"single_setting\",\"reference_id\":\"turn_11\",\"changes\":[{\"field\":\"hyperparameters.max_iter\",\"before\":400,\"after\":200}]},{\"action_id\":\"a107\",\"kind\":\"single_setting\",\"reference_id\":\"turn_11\",\"changes\":[{\"field\":\"hyperparameters.max_leaf_nodes\",\"before\":15,\"after\":7}]},{\"action_id\":\"a108\",\"kind\":\"single_setting\",\"reference_id\":\"turn_11\",\"changes\":[{\"field\":\"hyperparameters.max_leaf_nodes\",\"before\":15,\"after\":31}]},{\"action_id\":\"a109\",\"kind\":\"single_setting\",\"reference_id\":\"turn_11\",\"changes\":[{\"field\":\"hyperparameters.max_leaf_nodes\",\"before\":15,\"after\":63}]},{\"action_id\":\"a110\",\"kind\":\"single_setting\",\"reference_id\":\"turn_11\",\"changes\":[{\"field\":\"hyperparameters.l2_regularization\",\"before\":10,\"after\":0}]},{\"action_id\":\"a111\",\"kind\":\"single_setting\",\"reference_id\":\"turn_11\",\"changes\":[{\"field\":\"hyperparameters.l2_regularization\",\"before\":10,\"after\":0.1}]},{\"action_id\":\"a112\",\"kind\":\"single_setting\",\"reference_id\":\"turn_11\",\"changes\":[{\"field\":\"hyperparameters.l2_regularization\",\"before\":10,\"after\":1}]},{\"action_id\":\"a113\",\"kind\":\"single_setting\",\"reference_id\":\"turn_11\",\"changes\":[{\"field\":\"class_weight\",\"before\":\"balanced\",\"after\":null}]},{\"action_id\":\"a114\",\"kind\":\"single_setting\",\"reference_id\":\"turn_11\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"none\"}]},{\"action_id\":\"a115\",\"kind\":\"single_setting\",\"reference_id\":\"turn_11\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"robust\"}]},{\"action_id\":\"a116\",\"kind\":\"single_setting\",\"reference_id\":\"turn_12\",\"changes\":[{\"field\":\"hyperparameters.max_iter\",\"before\":400,\"after\":100}]},{\"action_id\":\"a117\",\"kind\":\"single_setting\",\"reference_id\":\"turn_12\",\"changes\":[{\"field\":\"hyperparameters.max_iter\",\"before\":400,\"after\":200}]},{\"action_id\":\"a118\",\"kind\":\"single_setting\",\"reference_id\":\"turn_12\",\"changes\":[{\"field\":\"hyperparameters.max_leaf_nodes\",\"before\":31,\"after\":7}]},{\"action_id\":\"a119\",\"kind\":\"single_setting\",\"reference_id\":\"turn_12\",\"changes\":[{\"field\":\"hyperparameters.max_leaf_nodes\",\"before\":31,\"after\":63}]},{\"action_id\":\"a120\",\"kind\":\"single_setting\",\"reference_id\":\"turn_12\",\"changes\":[{\"field\":\"hyperparameters.l2_regularization\",\"before\":10,\"after\":0}]},{\"action_id\":\"a121\",\"kind\":\"single_setting\",\"reference_id\":\"turn_12\",\"changes\":[{\"field\":\"hyperparameters.l2_regularization\",\"before\":10,\"after\":0.1}]},{\"action_id\":\"a122\",\"kind\":\"single_setting\",\"reference_id\":\"turn_12\",\"changes\":[{\"field\":\"hyperparameters.l2_regularization\",\"before\":10,\"after\":1}]},{\"action_id\":\"a123\",\"kind\":\"single_setting\",\"reference_id\":\"turn_12\",\"changes\":[{\"field\":\"class_weight\",\"before\":\"balanced\",\"after\":null}]},{\"action_id\":\"a124\",\"kind\":\"single_setting\",\"reference_id\":\"turn_12\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"none\"}]},{\"action_id\":\"a125\",\"kind\":\"single_setting\",\"reference_id\":\"turn_12\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"robust\"}]},{\"action_id\":\"a126\",\"kind\":\"single_setting\",\"reference_id\":\"turn_13\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":400,\"after\":100}]},{\"action_id\":\"a127\",\"kind\":\"single_setting\",\"reference_id\":\"turn_13\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":400,\"after\":200}]},{\"action_id\":\"a128\",\"kind\":\"single_setting\",\"reference_id\":\"turn_13\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":1}]},{\"action_id\":\"a129\",\"kind\":\"single_setting\",\"reference_id\":\"turn_13\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":5}]},{\"action_id\":\"a130\",\"kind\":\"single_setting\",\"reference_id\":\"turn_13\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":10}]},{\"action_id\":\"a131\",\"kind\":\"single_setting\",\"reference_id\":\"turn_13\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":20}]},{\"action_id\":\"a132\",\"kind\":\"single_setting\",\"reference_id\":\"turn_13\",\"changes\":[{\"field\":\"hyperparameters.max_features\",\"before\":\"sqrt\",\"after\":1.0}]},{\"action_id\":\"a133\",\"kind\":\"single_setting\",\"reference_id\":\"turn_13\",\"changes\":[{\"field\":\"class_weight\",\"before\":\"balanced\",\"after\":null}]},{\"action_id\":\"a134\",\"kind\":\"single_setting\",\"reference_id\":\"turn_13\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"standard\"}]},{\"action_id\":\"a135\",\"kind\":\"single_setting\",\"reference_id\":\"turn_13\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"robust\"}]},{\"action_id\":\"a136\",\"kind\":\"single_setting\",\"reference_id\":\"turn_14\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":400,\"after\":100}]},{\"action_id\":\"a137\",\"kind\":\"single_setting\",\"reference_id\":\"turn_14\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":400,\"after\":200}]},{\"action_id\":\"a138\",\"kind\":\"single_setting\",\"reference_id\":\"turn_14\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":null,\"after\":3}]},{\"action_id\":\"a139\",\"kind\":\"single_setting\",\"reference_id\":\"turn_14\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":null,\"after\":5}]},{\"action_id\":\"a140\",\"kind\":\"single_setting\",\"reference_id\":\"turn_14\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":null,\"after\":10}]},{\"action_id\":\"a141\",\"kind\":\"single_setting\",\"reference_id\":\"turn_14\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":null,\"after\":20}]},{\"action_id\":\"a142\",\"kind\":\"single_setting\",\"reference_id\":\"turn_14\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":1}]},{\"action_id\":\"a143\",\"kind\":\"single_setting\",\"reference_id\":\"turn_14\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":2}]},{\"action_id\":\"a144\",\"kind\":\"single_setting\",\"reference_id\":\"turn_14\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":10}]},{\"action_id\":\"a145\",\"kind\":\"single_setting\",\"reference_id\":\"turn_14\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":20}]},{\"action_id\":\"a146\",\"kind\":\"single_setting\",\"reference_id\":\"turn_14\",\"changes\":[{\"field\":\"hyperparameters.max_features\",\"before\":\"sqrt\",\"after\":1.0}]},{\"action_id\":\"a147\",\"kind\":\"single_setting\",\"reference_id\":\"turn_14\",\"changes\":[{\"field\":\"class_weight\",\"before\":null,\"after\":\"balanced\"}]},{\"action_id\":\"a148\",\"kind\":\"single_setting\",\"reference_id\":\"turn_14\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"standard\"}]},{\"action_id\":\"a149\",\"kind\":\"single_setting\",\"reference_id\":\"turn_14\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"robust\"}]},{\"action_id\":\"a150\",\"kind\":\"single_setting\",\"reference_id\":\"turn_15\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":400,\"after\":100}]},{\"action_id\":\"a151\",\"kind\":\"single_setting\",\"reference_id\":\"turn_15\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":400,\"after\":200}]},{\"action_id\":\"a152\",\"kind\":\"single_setting\",\"reference_id\":\"turn_15\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":5,\"after\":3}]},{\"action_id\":\"a153\",\"kind\":\"single_setting\",\"reference_id\":\"turn_15\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":5,\"after\":20}]},{\"action_id\":\"a154\",\"kind\":\"single_setting\",\"reference_id\":\"turn_15\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":5,\"after\":null}]},{\"action_id\":\"a155\",\"kind\":\"single_setting\",\"reference_id\":\"turn_15\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":1}]},{\"action_id\":\"a156\",\"kind\":\"single_setting\",\"reference_id\":\"turn_15\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":10}]},{\"action_id\":\"a157\",\"kind\":\"single_setting\",\"reference_id\":\"turn_15\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":5,\"after\":20}]},{\"action_id\":\"a158\",\"kind\":\"single_setting\",\"reference_id\":\"turn_15\",\"changes\":[{\"field\":\"class_weight\",\"before\":\"balanced\",\"after\":null}]},{\"action_id\":\"a159\",\"kind\":\"single_setting\",\"reference_id\":\"turn_15\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"standard\"}]},{\"action_id\":\"a160\",\"kind\":\"single_setting\",\"reference_id\":\"turn_15\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"robust\"}]},{\"action_id\":\"a161\",\"kind\":\"single_setting\",\"reference_id\":\"turn_16\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":200,\"after\":100}]},{\"action_id\":\"a162\",\"kind\":\"single_setting\",\"reference_id\":\"turn_16\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":200,\"after\":400}]},{\"action_id\":\"a163\",\"kind\":\"single_setting\",\"reference_id\":\"turn_16\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":10,\"after\":1}]},{\"action_id\":\"a164\",\"kind\":\"single_setting\",\"reference_id\":\"turn_16\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":10,\"after\":2}]},{\"action_id\":\"a165\",\"kind\":\"single_setting\",\"reference_id\":\"turn_16\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":10,\"after\":5}]},{\"action_id\":\"a166\",\"kind\":\"single_setting\",\"reference_id\":\"turn_16\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":10,\"after\":20}]},{\"action_id\":\"a167\",\"kind\":\"single_setting\",\"reference_id\":\"turn_16\",\"changes\":[{\"field\":\"hyperparameters.max_features\",\"before\":\"sqrt\",\"after\":1.0}]},{\"action_id\":\"a168\",\"kind\":\"single_setting\",\"reference_id\":\"turn_16\",\"changes\":[{\"field\":\"class_weight\",\"before\":\"balanced\",\"after\":null}]},{\"action_id\":\"a169\",\"kind\":\"single_setting\",\"reference_id\":\"turn_16\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"standard\"}]},{\"action_id\":\"a170\",\"kind\":\"single_setting\",\"reference_id\":\"turn_16\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"robust\"}]},{\"action_id\":\"a171\",\"kind\":\"single_setting\",\"reference_id\":\"turn_17\",\"changes\":[{\"field\":\"hyperparameters.learning_rate\",\"before\":0.05,\"after\":0.025}]},{\"action_id\":\"a172\",\"kind\":\"single_setting\",\"reference_id\":\"turn_17\",\"changes\":[{\"field\":\"hyperparameters.learning_rate\",\"before\":0.05,\"after\":0.1}]},{\"action_id\":\"a173\",\"kind\":\"single_setting\",\"reference_id\":\"turn_17\",\"changes\":[{\"field\":\"hyperparameters.max_iter\",\"before\":400,\"after\":100}]},{\"action_id\":\"a174\",\"kind\":\"single_setting\",\"reference_id\":\"turn_17\",\"changes\":[{\"field\":\"hyperparameters.max_iter\",\"before\":400,\"after\":200}]},{\"action_id\":\"a175\",\"kind\":\"single_setting\",\"reference_id\":\"turn_17\",\"changes\":[{\"field\":\"hyperparameters.max_leaf_nodes\",\"before\":31,\"after\":7}]},{\"action_id\":\"a176\",\"kind\":\"single_setting\",\"reference_id\":\"turn_17\",\"changes\":[{\"field\":\"hyperparameters.max_leaf_nodes\",\"before\":31,\"after\":15}]},{\"action_id\":\"a177\",\"kind\":\"single_setting\",\"reference_id\":\"turn_17\",\"changes\":[{\"field\":\"hyperparameters.max_leaf_nodes\",\"before\":31,\"after\":63}]},{\"action_id\":\"a178\",\"kind\":\"single_setting\",\"reference_id\":\"turn_17\",\"changes\":[{\"field\":\"hyperparameters.l2_regularization\",\"before\":10,\"after\":0}]},{\"action_id\":\"a179\",\"kind\":\"single_setting\",\"reference_id\":\"turn_17\",\"changes\":[{\"field\":\"hyperparameters.l2_regularization\",\"before\":10,\"after\":0.1}]},{\"action_id\":\"a180\",\"kind\":\"single_setting\",\"reference_id\":\"turn_17\",\"changes\":[{\"field\":\"hyperparameters.l2_regularization\",\"before\":10,\"after\":1}]},{\"action_id\":\"a181\",\"kind\":\"single_setting\",\"reference_id\":\"turn_17\",\"changes\":[{\"field\":\"class_weight\",\"before\":\"balanced\",\"after\":null}]},{\"action_id\":\"a182\",\"kind\":\"single_setting\",\"reference_id\":\"turn_17\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"none\"}]},{\"action_id\":\"a183\",\"kind\":\"single_setting\",\"reference_id\":\"turn_17\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"robust\"}]},{\"action_id\":\"a184\",\"kind\":\"single_setting\",\"reference_id\":\"turn_18\",\"changes\":[{\"field\":\"hyperparameters.learning_rate\",\"before\":0.02,\"after\":0.01}]},{\"action_id\":\"a185\",\"kind\":\"single_setting\",\"reference_id\":\"turn_18\",\"changes\":[{\"field\":\"hyperparameters.learning_rate\",\"before\":0.02,\"after\":0.04}]},{\"action_id\":\"a186\",\"kind\":\"single_setting\",\"reference_id\":\"turn_18\",\"changes\":[{\"field\":\"hyperparameters.max_iter\",\"before\":400,\"after\":100}]},{\"action_id\":\"a187\",\"kind\":\"single_setting\",\"reference_id\":\"turn_18\",\"changes\":[{\"field\":\"hyperparameters.max_iter\",\"before\":400,\"after\":200}]},{\"action_id\":\"a188\",\"kind\":\"single_setting\",\"reference_id\":\"turn_18\",\"changes\":[{\"field\":\"hyperparameters.max_leaf_nodes\",\"before\":63,\"after\":7}]},{\"action_id\":\"a189\",\"kind\":\"single_setting\",\"reference_id\":\"turn_18\",\"changes\":[{\"field\":\"hyperparameters.max_leaf_nodes\",\"before\":63,\"after\":31}]},{\"action_id\":\"a190\",\"kind\":\"single_setting\",\"reference_id\":\"turn_18\",\"changes\":[{\"field\":\"hyperparameters.l2_regularization\",\"before\":1,\"after\":0}]},{\"action_id\":\"a191\",\"kind\":\"single_setting\",\"reference_id\":\"turn_18\",\"changes\":[{\"field\":\"hyperparameters.l2_regularization\",\"before\":1,\"after\":0.1}]},{\"action_id\":\"a192\",\"kind\":\"single_setting\",\"reference_id\":\"turn_18\",\"changes\":[{\"field\":\"class_weight\",\"before\":\"balanced\",\"after\":null}]},{\"action_id\":\"a193\",\"kind\":\"single_setting\",\"reference_id\":\"turn_18\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"none\"}]},{\"action_id\":\"a194\",\"kind\":\"single_setting\",\"reference_id\":\"turn_18\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"standard\",\"after\":\"robust\"}]},{\"action_id\":\"a195\",\"kind\":\"single_setting\",\"reference_id\":\"turn_19\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":400,\"after\":100}]},{\"action_id\":\"a196\",\"kind\":\"single_setting\",\"reference_id\":\"turn_19\",\"changes\":[{\"field\":\"hyperparameters.n_estimators\",\"before\":400,\"after\":200}]},{\"action_id\":\"a197\",\"kind\":\"single_setting\",\"reference_id\":\"turn_19\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":null,\"after\":3}]},{\"action_id\":\"a198\",\"kind\":\"single_setting\",\"reference_id\":\"turn_19\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":null,\"after\":5}]},{\"action_id\":\"a199\",\"kind\":\"single_setting\",\"reference_id\":\"turn_19\",\"changes\":[{\"field\":\"hyperparameters.max_depth\",\"before\":null,\"after\":20}]},{\"action_id\":\"a200\",\"kind\":\"single_setting\",\"reference_id\":\"turn_19\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":1}]},{\"action_id\":\"a201\",\"kind\":\"single_setting\",\"reference_id\":\"turn_19\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":5}]},{\"action_id\":\"a202\",\"kind\":\"single_setting\",\"reference_id\":\"turn_19\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":10}]},{\"action_id\":\"a203\",\"kind\":\"single_setting\",\"reference_id\":\"turn_19\",\"changes\":[{\"field\":\"hyperparameters.min_samples_leaf\",\"before\":2,\"after\":20}]},{\"action_id\":\"a204\",\"kind\":\"single_setting\",\"reference_id\":\"turn_19\",\"changes\":[{\"field\":\"hyperparameters.max_features\",\"before\":\"sqrt\",\"after\":1.0}]},{\"action_id\":\"a205\",\"kind\":\"single_setting\",\"reference_id\":\"turn_19\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"standard\"}]},{\"action_id\":\"a206\",\"kind\":\"single_setting\",\"reference_id\":\"turn_19\",\"changes\":[{\"field\":\"preprocessing.numeric_scaling\",\"before\":\"none\",\"after\":\"robust\"}]},{\"action_id\":\"a207\",\"kind\":\"family_default\",\"reference_id\":null,\"changes\":[],\"template\":{\"model_id\":\"decision_tree\",\"hyperparameters\":{\"max_depth\":null,\"min_samples_leaf\":1},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null}},{\"action_id\":\"a208\",\"kind\":\"family_default\",\"reference_id\":null,\"changes\":[],\"template\":{\"model_id\":\"decision_tree\",\"hyperparameters\":{\"max_depth\":null,\"min_samples_leaf\":1},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"}},{\"action_id\":\"a209\",\"kind\":\"family_default\",\"reference_id\":null,\"changes\":[],\"template\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":1,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null}},{\"action_id\":\"a210\",\"kind\":\"family_default\",\"reference_id\":null,\"changes\":[],\"template\":{\"model_id\":\"random_forest\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":1,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"}},{\"action_id\":\"a211\",\"kind\":\"family_default\",\"reference_id\":null,\"changes\":[],\"template\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":1,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null}},{\"action_id\":\"a212\",\"kind\":\"family_default\",\"reference_id\":null,\"changes\":[],\"template\":{\"model_id\":\"extra_trees\",\"hyperparameters\":{\"n_estimators\":100,\"max_depth\":null,\"min_samples_leaf\":1,\"max_features\":\"sqrt\"},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"}},{\"action_id\":\"a213\",\"kind\":\"family_default\",\"reference_id\":null,\"changes\":[],\"template\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.1,\"max_iter\":100,\"max_leaf_nodes\":31,\"l2_regularization\":0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null}},{\"action_id\":\"a214\",\"kind\":\"family_default\",\"reference_id\":null,\"changes\":[],\"template\":{\"model_id\":\"hist_gradient_boosting\",\"hyperparameters\":{\"learning_rate\":0.1,\"max_iter\":100,\"max_leaf_nodes\":31,\"l2_regularization\":0},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":\"balanced\"}},{\"action_id\":\"a215\",\"kind\":\"family_default\",\"reference_id\":null,\"changes\":[],\"template\":{\"model_id\":\"knn\",\"hyperparameters\":{\"n_neighbors\":5,\"weights\":\"uniform\",\"p\":2},\"preprocessing\":{\"numeric_imputation\":\"median\",\"numeric_scaling\":\"standard\"},\"class_weight\":null}}]}"
+        }
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "hypothesis": {
+            "type": "string"
+          },
+          "rationale": {
+            "type": "string"
+          },
+          "expected_outcome": {
+            "type": "string"
+          },
+          "reflection": {
+            "type": "string"
+          },
+          "next_plan": {
+            "type": "string"
+          },
+          "basis_ids": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 3,
+            "items": {
+              "type": "string",
+              "enum": [
+                "initial_lr",
+                "turn_02",
+                "turn_03",
+                "turn_04",
+                "turn_05",
+                "turn_06",
+                "turn_07",
+                "turn_08",
+                "turn_09",
+                "turn_10",
+                "turn_11",
+                "turn_12",
+                "turn_13",
+                "turn_14",
+                "turn_15",
+                "turn_16",
+                "turn_17",
+                "turn_18",
+                "turn_19"
+              ]
+            }
+          },
+          "observation": {
+            "type": "object",
+            "properties": {
+              "latest_id": {
+                "type": "string",
+                "enum": [
+                  "initial_lr",
+                  "turn_02",
+                  "turn_03",
+                  "turn_04",
+                  "turn_05",
+                  "turn_06",
+                  "turn_07",
+                  "turn_08",
+                  "turn_09",
+                  "turn_10",
+                  "turn_11",
+                  "turn_12",
+                  "turn_13",
+                  "turn_14",
+                  "turn_15",
+                  "turn_16",
+                  "turn_17",
+                  "turn_18",
+                  "turn_19"
+                ]
+              },
+              "previous_incumbent_id": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "initial_lr",
+                      "turn_02",
+                      "turn_03",
+                      "turn_04",
+                      "turn_05",
+                      "turn_06",
+                      "turn_07",
+                      "turn_08",
+                      "turn_09",
+                      "turn_10",
+                      "turn_11",
+                      "turn_12",
+                      "turn_13",
+                      "turn_14",
+                      "turn_15",
+                      "turn_16",
+                      "turn_17",
+                      "turn_18",
+                      "turn_19"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "outcome": {
+                "type": "string",
+                "enum": [
+                  "improved",
+                  "tied",
+                  "worse",
+                  "failed",
+                  "initial",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "latest_id",
+              "previous_incumbent_id",
+              "outcome"
+            ],
+            "additionalProperties": false
+          },
+          "action_id": {
+            "type": "string",
+            "enum": [
+              "a001",
+              "a002",
+              "a003",
+              "a004",
+              "a005",
+              "a006",
+              "a007",
+              "a008",
+              "a009",
+              "a010",
+              "a011",
+              "a012",
+              "a013",
+              "a014",
+              "a015",
+              "a016",
+              "a017",
+              "a018",
+              "a019",
+              "a020",
+              "a021",
+              "a022",
+              "a023",
+              "a024",
+              "a025",
+              "a026",
+              "a027",
+              "a028",
+              "a029",
+              "a030",
+              "a031",
+              "a032",
+              "a033",
+              "a034",
+              "a035",
+              "a036",
+              "a037",
+              "a038",
+              "a039",
+              "a040",
+              "a041",
+              "a042",
+              "a043",
+              "a044",
+              "a045",
+              "a046",
+              "a047",
+              "a048",
+              "a049",
+              "a050",
+              "a051",
+              "a052",
+              "a053",
+              "a054",
+              "a055",
+              "a056",
+              "a057",
+              "a058",
+              "a059",
+              "a060",
+              "a061",
+              "a062",
+              "a063",
+              "a064",
+              "a065",
+              "a066",
+              "a067",
+              "a068",
+              "a069",
+              "a070",
+              "a071",
+              "a072",
+              "a073",
+              "a074",
+              "a075",
+              "a076",
+              "a077",
+              "a078",
+              "a079",
+              "a080",
+              "a081",
+              "a082",
+              "a083",
+              "a084",
+              "a085",
+              "a086",
+              "a087",
+              "a088",
+              "a089",
+              "a090",
+              "a091",
+              "a092",
+              "a093",
+              "a094",
+              "a095",
+              "a096",
+              "a097",
+              "a098",
+              "a099",
+              "a100",
+              "a101",
+              "a102",
+              "a103",
+              "a104",
+              "a105",
+              "a106",
+              "a107",
+              "a108",
+              "a109",
+              "a110",
+              "a111",
+              "a112",
+              "a113",
+              "a114",
+              "a115",
+              "a116",
+              "a117",
+              "a118",
+              "a119",
+              "a120",
+              "a121",
+              "a122",
+              "a123",
+              "a124",
+              "a125",
+              "a126",
+              "a127",
+              "a128",
+              "a129",
+              "a130",
+              "a131",
+              "a132",
+              "a133",
+              "a134",
+              "a135",
+              "a136",
+              "a137",
+              "a138",
+              "a139",
+              "a140",
+              "a141",
+              "a142",
+              "a143",
+              "a144",
+              "a145",
+              "a146",
+              "a147",
+              "a148",
+              "a149",
+              "a150",
+              "a151",
+              "a152",
+              "a153",
+              "a154",
+              "a155",
+              "a156",
+              "a157",
+              "a158",
+              "a159",
+              "a160",
+              "a161",
+              "a162",
+              "a163",
+              "a164",
+              "a165",
+              "a166",
+              "a167",
+              "a168",
+              "a169",
+              "a170",
+              "a171",
+              "a172",
+              "a173",
+              "a174",
+              "a175",
+              "a176",
+              "a177",
+              "a178",
+              "a179",
+              "a180",
+              "a181",
+              "a182",
+              "a183",
+              "a184",
+              "a185",
+              "a186",
+              "a187",
+              "a188",
+              "a189",
+              "a190",
+              "a191",
+              "a192",
+              "a193",
+              "a194",
+              "a195",
+              "a196",
+              "a197",
+              "a198",
+              "a199",
+              "a200",
+              "a201",
+              "a202",
+              "a203",
+              "a204",
+              "a205",
+              "a206",
+              "a207",
+              "a208",
+              "a209",
+              "a210",
+              "a211",
+              "a212",
+              "a213",
+              "a214",
+              "a215"
+            ]
+          }
+        },
+        "required": [
+          "hypothesis",
+          "rationale",
+          "expected_outcome",
+          "reflection",
+          "next_plan",
+          "basis_ids",
+          "observation",
+          "action_id"
+        ],
+        "additionalProperties": false
+      },
+      "context": {
+        "dataset": {
+          "name": "openml_1068",
+          "scope": "development_only",
+          "n_samples": 887,
+          "n_features": 21,
+          "n_numeric": 21,
+          "n_categorical": 0,
+          "numeric_columns": [
+            "loc",
+            "v(g)",
+            "ev(g)",
+            "iv(G)",
+            "N",
+            "V",
+            "L",
+            "D",
+            "I",
+            "E",
+            "B",
+            "T",
+            "lOCode",
+            "lOComment",
+            "locCodeAndComment",
+            "lOBlank",
+            "uniq_Op",
+            "uniq_Opnd",
+            "total_Op",
+            "total_Opnd",
+            "branchCount"
+          ],
+          "categorical_columns": [],
+          "class_distribution": {
+            "0": 826,
+            "1": 61
+          },
+          "missing_values": {}
+        },
+        "budget_remaining": 5,
+        "tried": [
+          {
+            "experiment_id": "initial_lr",
+            "config": {
+              "model_id": "logistic_regression",
+              "hyperparameters": {
+                "C": 1.0
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": null
+            }
+          },
+          {
+            "experiment_id": "turn_02",
+            "config": {
+              "model_id": "random_forest",
+              "hyperparameters": {
+                "n_estimators": 400,
+                "max_depth": 10,
+                "min_samples_leaf": 2,
+                "max_features": "sqrt"
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "none"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "experiment_id": "turn_03",
+            "config": {
+              "model_id": "extra_trees",
+              "hyperparameters": {
+                "n_estimators": 400,
+                "max_depth": 10,
+                "min_samples_leaf": 2,
+                "max_features": "sqrt"
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "none"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "experiment_id": "turn_04",
+            "config": {
+              "model_id": "hist_gradient_boosting",
+              "hyperparameters": {
+                "learning_rate": 0.1,
+                "max_iter": 200,
+                "max_leaf_nodes": 31,
+                "l2_regularization": 1
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "experiment_id": "turn_05",
+            "config": {
+              "model_id": "svc",
+              "hyperparameters": {
+                "C": 1.0,
+                "gamma": "scale"
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "experiment_id": "turn_06",
+            "config": {
+              "model_id": "decision_tree",
+              "hyperparameters": {
+                "max_depth": 5,
+                "min_samples_leaf": 5
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "none"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "experiment_id": "turn_07",
+            "config": {
+              "model_id": "knn",
+              "hyperparameters": {
+                "n_neighbors": 11,
+                "weights": "distance",
+                "p": 2
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": null
+            }
+          },
+          {
+            "experiment_id": "turn_08",
+            "config": {
+              "model_id": "gaussian_nb",
+              "hyperparameters": {
+                "var_smoothing": 1e-09
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "none"
+              },
+              "class_weight": null
+            }
+          },
+          {
+            "experiment_id": "turn_09",
+            "config": {
+              "model_id": "random_forest",
+              "hyperparameters": {
+                "n_estimators": 400,
+                "max_depth": 5,
+                "min_samples_leaf": 5,
+                "max_features": 1.0
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "none"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "experiment_id": "turn_10",
+            "config": {
+              "model_id": "random_forest",
+              "hyperparameters": {
+                "n_estimators": 200,
+                "max_depth": 10,
+                "min_samples_leaf": 10,
+                "max_features": "sqrt"
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "none"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "experiment_id": "turn_11",
+            "config": {
+              "model_id": "hist_gradient_boosting",
+              "hyperparameters": {
+                "learning_rate": 0.02,
+                "max_iter": 400,
+                "max_leaf_nodes": 15,
+                "l2_regularization": 10
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "experiment_id": "turn_12",
+            "config": {
+              "model_id": "hist_gradient_boosting",
+              "hyperparameters": {
+                "learning_rate": 0.01,
+                "max_iter": 400,
+                "max_leaf_nodes": 31,
+                "l2_regularization": 10
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "experiment_id": "turn_13",
+            "config": {
+              "model_id": "extra_trees",
+              "hyperparameters": {
+                "n_estimators": 400,
+                "max_depth": 20,
+                "min_samples_leaf": 2,
+                "max_features": "sqrt"
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "none"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "experiment_id": "turn_14",
+            "config": {
+              "model_id": "extra_trees",
+              "hyperparameters": {
+                "n_estimators": 400,
+                "max_depth": null,
+                "min_samples_leaf": 5,
+                "max_features": "sqrt"
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "none"
+              },
+              "class_weight": null
+            }
+          },
+          {
+            "experiment_id": "turn_15",
+            "config": {
+              "model_id": "random_forest",
+              "hyperparameters": {
+                "n_estimators": 400,
+                "max_depth": 5,
+                "min_samples_leaf": 5,
+                "max_features": "sqrt"
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "none"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "experiment_id": "turn_16",
+            "config": {
+              "model_id": "random_forest",
+              "hyperparameters": {
+                "n_estimators": 200,
+                "max_depth": 3,
+                "min_samples_leaf": 10,
+                "max_features": "sqrt"
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "none"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "experiment_id": "turn_17",
+            "config": {
+              "model_id": "hist_gradient_boosting",
+              "hyperparameters": {
+                "learning_rate": 0.05,
+                "max_iter": 400,
+                "max_leaf_nodes": 31,
+                "l2_regularization": 10
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "experiment_id": "turn_18",
+            "config": {
+              "model_id": "hist_gradient_boosting",
+              "hyperparameters": {
+                "learning_rate": 0.02,
+                "max_iter": 400,
+                "max_leaf_nodes": 63,
+                "l2_regularization": 1
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "experiment_id": "turn_19",
+            "config": {
+              "model_id": "random_forest",
+              "hyperparameters": {
+                "n_estimators": 400,
+                "max_depth": null,
+                "min_samples_leaf": 2,
+                "max_features": "sqrt"
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "none"
+              },
+              "class_weight": null
+            }
+          }
+        ],
+        "untried_models": [],
+        "experiment_feedback": [
+          {
+            "experiment_id": "initial_lr",
+            "status": "success",
+            "mean_cv_macro_f1": 0.584909,
+            "std_cv_macro_f1": 0.047156,
+            "mean_train_macro_f1": 0.641878,
+            "cv_scores": {
+              "macro_f1": [
+                0.597779,
+                0.631274,
+                0.512583,
+                0.61383,
+                0.565665,
+                0.58757,
+                0.527972,
+                0.55742,
+                0.670087
+              ],
+              "balanced_accuracy": [
+                0.567805,
+                0.594545,
+                0.512273,
+                0.58618,
+                0.546364,
+                0.565909,
+                0.52381,
+                0.542727,
+                0.621364
+              ]
+            },
+            "repeat_means": [
+              0.580545,
+              0.589022,
+              0.58516
+            ]
+          },
+          {
+            "experiment_id": "turn_02",
+            "status": "success",
+            "mean_cv_macro_f1": 0.645231,
+            "std_cv_macro_f1": 0.053419,
+            "mean_train_macro_f1": 0.922547,
+            "cv_scores": {
+              "macro_f1": [
+                0.758755,
+                0.602932,
+                0.615485,
+                0.688983,
+                0.603058,
+                0.61051,
+                0.698717,
+                0.629345,
+                0.599299
+              ],
+              "balanced_accuracy": [
+                0.747412,
+                0.631364,
+                0.620909,
+                0.727484,
+                0.615455,
+                0.635,
+                0.694358,
+                0.626364,
+                0.629545
+              ]
+            },
+            "repeat_means": [
+              0.659057,
+              0.634184,
+              0.642454
+            ]
+          },
+          {
+            "experiment_id": "turn_03",
+            "status": "success",
+            "mean_cv_macro_f1": 0.632418,
+            "std_cv_macro_f1": 0.039033,
+            "mean_train_macro_f1": 0.941434,
+            "cv_scores": {
+              "macro_f1": [
+                0.695187,
+                0.631618,
+                0.629345,
+                0.690742,
+                0.566672,
+                0.632766,
+                0.64264,
+                0.603495,
+                0.599299
+              ],
+              "balanced_accuracy": [
+                0.657609,
+                0.644091,
+                0.626364,
+                0.674172,
+                0.556818,
+                0.661818,
+                0.60999,
+                0.585455,
+                0.629545
+              ]
+            },
+            "repeat_means": [
+              0.65205,
+              0.63006,
+              0.615145
+            ]
+          },
+          {
+            "experiment_id": "turn_04",
+            "status": "success",
+            "mean_cv_macro_f1": 0.627661,
+            "std_cv_macro_f1": 0.064294,
+            "mean_train_macro_f1": 0.968817,
+            "cv_scores": {
+              "macro_f1": [
+                0.690742,
+                0.641119,
+                0.531845,
+                0.724915,
+                0.514835,
+                0.627115,
+                0.650856,
+                0.610723,
+                0.656801
+              ],
+              "balanced_accuracy": [
+                0.674172,
+                0.647727,
+                0.528182,
+                0.719979,
+                0.514091,
+                0.642273,
+                0.628364,
+                0.603182,
+                0.653182
+              ]
+            },
+            "repeat_means": [
+              0.621235,
+              0.622288,
+              0.63946
+            ]
+          },
+          {
+            "experiment_id": "turn_05",
+            "status": "success",
+            "mean_cv_macro_f1": 0.555181,
+            "std_cv_macro_f1": 0.048147,
+            "mean_train_macro_f1": 0.64579,
+            "cv_scores": {
+              "macro_f1": [
+                0.572843,
+                0.518367,
+                0.543497,
+                0.656074,
+                0.503296,
+                0.528497,
+                0.608714,
+                0.504413,
+                0.560928
+              ],
+              "balanced_accuracy": [
+                0.669513,
+                0.622727,
+                0.642727,
+                0.768116,
+                0.521818,
+                0.665455,
+                0.742754,
+                0.578182,
+                0.655455
+              ]
+            },
+            "repeat_means": [
+              0.544903,
+              0.562622,
+              0.558018
+            ]
+          },
+          {
+            "experiment_id": "turn_06",
+            "status": "success",
+            "mean_cv_macro_f1": 0.531787,
+            "std_cv_macro_f1": 0.026129,
+            "mean_train_macro_f1": 0.66768,
+            "cv_scores": {
+              "macro_f1": [
+                0.573888,
+                0.542052,
+                0.527244,
+                0.486264,
+                0.528134,
+                0.532987,
+                0.515178,
+                0.510651,
+                0.569688
+              ],
+              "balanced_accuracy": [
+                0.737578,
+                0.658636,
+                0.63,
+                0.617236,
+                0.647727,
+                0.686818,
+                0.675725,
+                0.583636,
+                0.678636
+              ]
+            },
+            "repeat_means": [
+              0.547728,
+              0.515795,
+              0.531839
+            ]
+          },
+          {
+            "experiment_id": "turn_07",
+            "status": "success",
+            "mean_cv_macro_f1": 0.517608,
+            "std_cv_macro_f1": 0.03507,
+            "mean_train_macro_f1": 0.977123,
+            "cv_scores": {
+              "macro_f1": [
+                0.570319,
+                0.481547,
+                0.530923,
+                0.481675,
+                0.482456,
+                0.570202,
+                0.527972,
+                0.530923,
+                0.482456
+              ],
+              "balanced_accuracy": [
+                0.547619,
+                0.498182,
+                0.525,
+                0.5,
+                0.5,
+                0.548182,
+                0.52381,
+                0.525,
+                0.5
+              ]
+            },
+            "repeat_means": [
+              0.527596,
+              0.511444,
+              0.513784
+            ]
+          },
+          {
+            "experiment_id": "turn_08",
+            "status": "success",
+            "mean_cv_macro_f1": 0.598606,
+            "std_cv_macro_f1": 0.030979,
+            "mean_train_macro_f1": 0.60299,
+            "cv_scores": {
+              "macro_f1": [
+                0.565466,
+                0.624545,
+                0.582501,
+                0.579645,
+                0.631618,
+                0.589851,
+                0.618772,
+                0.549195,
+                0.645858
+              ],
+              "balanced_accuracy": [
+                0.618012,
+                0.624545,
+                0.590455,
+                0.612319,
+                0.644091,
+                0.594091,
+                0.632246,
+                0.558182,
+                0.685
+              ]
+            },
+            "repeat_means": [
+              0.590837,
+              0.600371,
+              0.604608
+            ]
+          },
+          {
+            "experiment_id": "turn_09",
+            "status": "success",
+            "mean_cv_macro_f1": 0.576305,
+            "std_cv_macro_f1": 0.032536,
+            "mean_train_macro_f1": 0.692394,
+            "cv_scores": {
+              "macro_f1": [
+                0.627701,
+                0.551741,
+                0.566176,
+                0.591174,
+                0.529506,
+                0.549582,
+                0.624416,
+                0.554237,
+                0.592208
+              ],
+              "balanced_accuracy": [
+                0.753623,
+                0.665909,
+                0.659091,
+                0.766822,
+                0.631818,
+                0.699545,
+                0.751812,
+                0.634091,
+                0.693182
+              ]
+            },
+            "repeat_means": [
+              0.581873,
+              0.556754,
+              0.590287
+            ]
+          },
+          {
+            "experiment_id": "turn_10",
+            "status": "success",
+            "mean_cv_macro_f1": 0.564561,
+            "std_cv_macro_f1": 0.031295,
+            "mean_train_macro_f1": 0.709288,
+            "cv_scores": {
+              "macro_f1": [
+                0.504241,
+                0.560928,
+                0.58149,
+                0.580234,
+                0.59478,
+                0.589251,
+                0.540205,
+                0.529506,
+                0.600413
+              ],
+              "balanced_accuracy": [
+                0.666667,
+                0.655455,
+                0.652273,
+                0.724638,
+                0.677273,
+                0.691364,
+                0.695652,
+                0.584091,
+                0.734091
+              ]
+            },
+            "repeat_means": [
+              0.548886,
+              0.588088,
+              0.556708
+            ]
+          },
+          {
+            "experiment_id": "turn_11",
+            "status": "success",
+            "mean_cv_macro_f1": 0.627099,
+            "std_cv_macro_f1": 0.03709,
+            "mean_train_macro_f1": 0.839477,
+            "cv_scores": {
+              "macro_f1": [
+                0.6798,
+                0.621309,
+                0.602932,
+                0.632252,
+                0.595104,
+                0.5937,
+                0.688983,
+                0.57821,
+                0.651601
+              ],
+              "balanced_accuracy": [
+                0.742236,
+                0.674091,
+                0.631364,
+                0.703934,
+                0.643636,
+                0.659545,
+                0.727484,
+                0.602727,
+                0.724091
+              ]
+            },
+            "repeat_means": [
+              0.634681,
+              0.607019,
+              0.639598
+            ]
+          },
+          {
+            "experiment_id": "turn_12",
+            "status": "success",
+            "mean_cv_macro_f1": 0.600602,
+            "std_cv_macro_f1": 0.031845,
+            "mean_train_macro_f1": 0.75712,
+            "cv_scores": {
+              "macro_f1": [
+                0.624081,
+                0.598261,
+                0.588614,
+                0.617359,
+                0.567358,
+                0.56466,
+                0.666292,
+                0.565078,
+                0.613713
+              ],
+              "balanced_accuracy": [
+                0.716874,
+                0.696818,
+                0.64,
+                0.713251,
+                0.643182,
+                0.641364,
+                0.736801,
+                0.625455,
+                0.723636
+              ]
+            },
+            "repeat_means": [
+              0.603652,
+              0.583126,
+              0.615028
+            ]
+          },
+          {
+            "experiment_id": "turn_13",
+            "status": "success",
+            "mean_cv_macro_f1": 0.640805,
+            "std_cv_macro_f1": 0.064814,
+            "mean_train_macro_f1": 0.955355,
+            "cv_scores": {
+              "macro_f1": [
+                0.669706,
+                0.669579,
+                0.574413,
+                0.75501,
+                0.52496,
+                0.687897,
+                0.6556,
+                0.58757,
+                0.642507
+              ],
+              "balanced_accuracy": [
+                0.633799,
+                0.639091,
+                0.560455,
+                0.727226,
+                0.521364,
+                0.662273,
+                0.613613,
+                0.565909,
+                0.614091
+              ]
+            },
+            "repeat_means": [
+              0.637899,
+              0.655955,
+              0.628559
+            ]
+          },
+          {
+            "experiment_id": "turn_14",
+            "status": "success",
+            "mean_cv_macro_f1": 0.482196,
+            "std_cv_macro_f1": 0.000368,
+            "mean_train_macro_f1": 0.482195,
+            "cv_scores": {
+              "macro_f1": [
+                0.481675,
+                0.482456,
+                0.482456,
+                0.481675,
+                0.482456,
+                0.482456,
+                0.481675,
+                0.482456,
+                0.482456
+              ],
+              "balanced_accuracy": [
+                0.5,
+                0.5,
+                0.5,
+                0.5,
+                0.5,
+                0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "repeat_means": [
+              0.482196,
+              0.482196,
+              0.482196
+            ]
+          },
+          {
+            "experiment_id": "turn_15",
+            "status": "success",
+            "mean_cv_macro_f1": 0.593649,
+            "std_cv_macro_f1": 0.040405,
+            "mean_train_macro_f1": 0.723146,
+            "cv_scores": {
+              "macro_f1": [
+                0.635478,
+                0.563535,
+                0.57641,
+                0.617997,
+                0.555807,
+                0.564415,
+                0.680248,
+                0.556791,
+                0.592156
+              ],
+              "balanced_accuracy": [
+                0.775621,
+                0.657273,
+                0.632727,
+                0.748188,
+                0.651818,
+                0.675,
+                0.79736,
+                0.635909,
+                0.710909
+              ]
+            },
+            "repeat_means": [
+              0.591808,
+              0.579406,
+              0.609732
+            ]
+          },
+          {
+            "experiment_id": "turn_16",
+            "status": "success",
+            "mean_cv_macro_f1": 0.531998,
+            "std_cv_macro_f1": 0.034362,
+            "mean_train_macro_f1": 0.610816,
+            "cv_scores": {
+              "macro_f1": [
+                0.471649,
+                0.563972,
+                0.572381,
+                0.472485,
+                0.550803,
+                0.534795,
+                0.537168,
+                0.5327,
+                0.552026
+              ],
+              "balanced_accuracy": [
+                0.674431,
+                0.728182,
+                0.715909,
+                0.639493,
+                0.648182,
+                0.706364,
+                0.763716,
+                0.651364,
+                0.701364
+              ]
+            },
+            "repeat_means": [
+              0.536,
+              0.519361,
+              0.540631
+            ]
+          },
+          {
+            "experiment_id": "turn_17",
+            "status": "success",
+            "mean_cv_macro_f1": 0.649963,
+            "std_cv_macro_f1": 0.05012,
+            "mean_train_macro_f1": 0.917587,
+            "cv_scores": {
+              "macro_f1": [
+                0.73,
+                0.641668,
+                0.556258,
+                0.677476,
+                0.615485,
+                0.632766,
+                0.690742,
+                0.611199,
+                0.694074
+              ],
+              "balanced_accuracy": [
+                0.740166,
+                0.665455,
+                0.551364,
+                0.705487,
+                0.620909,
+                0.661818,
+                0.674172,
+                0.619091,
+                0.740455
+              ]
+            },
+            "repeat_means": [
+              0.642642,
+              0.641909,
+              0.665338
+            ]
+          },
+          {
+            "experiment_id": "turn_18",
+            "status": "success",
+            "mean_cv_macro_f1": 0.641635,
+            "std_cv_macro_f1": 0.068571,
+            "mean_train_macro_f1": 0.934943,
+            "cv_scores": {
+              "macro_f1": [
+                0.711191,
+                0.628519,
+                0.529215,
+                0.693669,
+                0.553052,
+                0.592316,
+                0.739293,
+                0.639558,
+                0.687904
+              ],
+              "balanced_accuracy": [
+                0.734731,
+                0.66,
+                0.526364,
+                0.710921,
+                0.549545,
+                0.625909,
+                0.723602,
+                0.63,
+                0.719091
+              ]
+            },
+            "repeat_means": [
+              0.622975,
+              0.613012,
+              0.688918
+            ]
+          },
+          {
+            "experiment_id": "turn_19",
+            "status": "success",
+            "mean_cv_macro_f1": 0.579118,
+            "std_cv_macro_f1": 0.051696,
+            "mean_train_macro_f1": 0.902305,
+            "cv_scores": {
+              "macro_f1": [
+                0.557557,
+                0.637889,
+                0.480634,
+                0.592593,
+                0.575064,
+                0.637889,
+                0.638001,
+                0.522232,
+                0.570202
+              ],
+              "balanced_accuracy": [
+                0.542184,
+                0.596364,
+                0.496364,
+                0.565994,
+                0.55,
+                0.596364,
+                0.593427,
+                0.519545,
+                0.548182
+              ]
+            },
+            "repeat_means": [
+              0.558693,
+              0.601848,
+              0.576812
+            ]
+          }
+        ],
+        "previous_plans": [],
+        "validation_errors": [],
+        "continuous_bounds": {
+          "logistic_regression": {
+            "C": {
+              "low": 0.001,
+              "high": 100,
+              "log": true
+            }
+          },
+          "decision_tree": {},
+          "random_forest": {},
+          "extra_trees": {},
+          "hist_gradient_boosting": {
+            "learning_rate": {
+              "low": 0.01,
+              "high": 0.3,
+              "log": true
+            }
+          },
+          "svc": {
+            "C": {
+              "low": 0.01,
+              "high": 100,
+              "log": true
+            }
+          },
+          "knn": {},
+          "gaussian_nb": {
+            "var_smoothing": {
+              "low": 1e-12,
+              "high": 1e-06,
+              "log": true
+            }
+          }
+        },
+        "latest_experiment_id": "turn_19",
+        "score_protocol": "mean of 3 repeated 3-fold CV partitions; context metrics rounded to 6 decimals",
+        "feedback_summary": {
+          "incumbent": "turn_17",
+          "models": [
+            {
+              "model": "hist_gradient_boosting",
+              "best_id": "turn_17",
+              "best_mean": 0.649963,
+              "train_cv_gap": 0.267623,
+              "class_recall": [
+                0.941889,
+                0.387978
+              ],
+              "trials": 5,
+              "distinct_fold_score_vectors": 5
+            },
+            {
+              "model": "random_forest",
+              "best_id": "turn_02",
+              "best_mean": 0.645231,
+              "train_cv_gap": 0.277315,
+              "class_recall": [
+                0.936642,
+                0.382514
+              ],
+              "trials": 6,
+              "distinct_fold_score_vectors": 6
+            },
+            {
+              "model": "extra_trees",
+              "best_id": "turn_13",
+              "best_mean": 0.640805,
+              "train_cv_gap": 0.31455,
+              "class_recall": [
+                0.98063,
+                0.251366
+              ],
+              "trials": 3,
+              "distinct_fold_score_vectors": 3
+            },
+            {
+              "model": "gaussian_nb",
+              "best_id": "turn_08",
+              "best_mean": 0.598606,
+              "train_cv_gap": 0.004384,
+              "class_recall": [
+                0.918886,
+                0.31694
+              ],
+              "trials": 1,
+              "distinct_fold_score_vectors": 1
+            },
+            {
+              "model": "logistic_regression",
+              "best_id": "initial_lr",
+              "best_mean": 0.584909,
+              "train_cv_gap": 0.056969,
+              "class_recall": [
+                0.987893,
+                0.136612
+              ],
+              "trials": 1,
+              "distinct_fold_score_vectors": 1
+            },
+            {
+              "model": "svc",
+              "best_id": "turn_05",
+              "best_mean": 0.555181,
+              "train_cv_gap": 0.090609,
+              "class_recall": [
+                0.797417,
+                0.508197
+              ],
+              "trials": 1,
+              "distinct_fold_score_vectors": 1
+            },
+            {
+              "model": "decision_tree",
+              "best_id": "turn_06",
+              "best_mean": 0.531787,
+              "train_cv_gap": 0.135893,
+              "class_recall": [
+                0.742131,
+                0.57377
+              ],
+              "trials": 1,
+              "distinct_fold_score_vectors": 1
+            },
+            {
+              "model": "knn",
+              "best_id": "turn_07",
+              "best_mean": 0.517608,
+              "train_cv_gap": 0.459515,
+              "class_recall": [
+                0.999193,
+                0.038251
+              ],
+              "trials": 1,
+              "distinct_fold_score_vectors": 1
+            }
+          ],
+          "slots_since_best": 2
+        },
+        "decision_state": {
+          "latest_result": {
+            "experiment_id": "turn_19",
+            "status": "success",
+            "config": {
+              "model_id": "random_forest",
+              "hyperparameters": {
+                "n_estimators": 400,
+                "max_depth": null,
+                "min_samples_leaf": 2,
+                "max_features": "sqrt"
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "none"
+              },
+              "class_weight": null
+            },
+            "cv_macro_f1": 0.579118,
+            "train_cv_gap": 0.323188,
+            "repeat_means": [
+              0.558693,
+              0.601848,
+              0.576812
+            ],
+            "pooled_repeated_confusion": {
+              "tn": 2461,
+              "fp": 17,
+              "fn": 161,
+              "tp": 22
+            },
+            "confusion_scope": "sum of CV validation predictions; each row occurs once per repetition, not independent new samples",
+            "class_precision": [
+              0.938596,
+              0.564103
+            ],
+            "class_recall": [
+              0.99314,
+              0.120219
+            ]
+          },
+          "incumbent": {
+            "experiment_id": "turn_17",
+            "status": "success",
+            "config": {
+              "model_id": "hist_gradient_boosting",
+              "hyperparameters": {
+                "learning_rate": 0.05,
+                "max_iter": 400,
+                "max_leaf_nodes": 31,
+                "l2_regularization": 10
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": "balanced"
+            },
+            "cv_macro_f1": 0.649963,
+            "train_cv_gap": 0.267623,
+            "repeat_means": [
+              0.642642,
+              0.641909,
+              0.665338
+            ],
+            "pooled_repeated_confusion": {
+              "tn": 2334,
+              "fp": 144,
+              "fn": 112,
+              "tp": 71
+            },
+            "confusion_scope": "sum of CV validation predictions; each row occurs once per repetition, not independent new samples",
+            "class_precision": [
+              0.954211,
+              0.330233
+            ],
+            "class_recall": [
+              0.941889,
+              0.387978
+            ]
+          },
+          "previous_incumbent": {
+            "experiment_id": "turn_17",
+            "status": "success",
+            "config": {
+              "model_id": "hist_gradient_boosting",
+              "hyperparameters": {
+                "learning_rate": 0.05,
+                "max_iter": 400,
+                "max_leaf_nodes": 31,
+                "l2_regularization": 10
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": "balanced"
+            },
+            "cv_macro_f1": 0.649963,
+            "train_cv_gap": 0.267623,
+            "repeat_means": [
+              0.642642,
+              0.641909,
+              0.665338
+            ],
+            "pooled_repeated_confusion": {
+              "tn": 2334,
+              "fp": 144,
+              "fn": 112,
+              "tp": 71
+            },
+            "confusion_scope": "sum of CV validation predictions; each row occurs once per repetition, not independent new samples",
+            "class_precision": [
+              0.954211,
+              0.330233
+            ],
+            "class_recall": [
+              0.941889,
+              0.387978
+            ]
+          },
+          "latest_vs_previous_incumbent": {
+            "latest_id": "turn_19",
+            "previous_incumbent_id": "turn_17",
+            "outcome": "worse"
+          },
+          "paired_repeat_deltas": [
+            -0.083949,
+            -0.040061,
+            -0.088527
+          ],
+          "repeat_delta_note": "descriptive paired differences on shared partitions; not independent samples or a significance test"
+        },
+        "parameter_semantics": {
+          "logistic_regression.C / svc.C": "Larger C means weaker regularization, not stronger.",
+          "hist_gradient_boosting.l2_regularization": "Larger value increases L2 regularization.",
+          "tree depth / leaf size": "Greater max_depth permits more complexity; larger min_samples_leaf constrains leaves. None is unlimited depth.",
+          "n_estimators": "More trees alone does not establish a remedy for a train-CV gap.",
+          "diagnosis": "A positive train-CV gap does not establish underfitting. Recall alone omits false-positive costs in macro-F1."
+        },
+        "actions": [
+          {
+            "action_id": "a001",
+            "kind": "single_setting",
+            "reference_id": "initial_lr",
+            "changes": [
+              {
+                "field": "hyperparameters.C",
+                "before": 1.0,
+                "after": 0.5
+              }
+            ]
+          },
+          {
+            "action_id": "a002",
+            "kind": "single_setting",
+            "reference_id": "initial_lr",
+            "changes": [
+              {
+                "field": "hyperparameters.C",
+                "before": 1.0,
+                "after": 2.0
+              }
+            ]
+          },
+          {
+            "action_id": "a003",
+            "kind": "single_setting",
+            "reference_id": "initial_lr",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": null,
+                "after": "balanced"
+              }
+            ]
+          },
+          {
+            "action_id": "a004",
+            "kind": "single_setting",
+            "reference_id": "initial_lr",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "none"
+              }
+            ]
+          },
+          {
+            "action_id": "a005",
+            "kind": "single_setting",
+            "reference_id": "initial_lr",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a006",
+            "kind": "single_setting",
+            "reference_id": "turn_02",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 400,
+                "after": 100
+              }
+            ]
+          },
+          {
+            "action_id": "a007",
+            "kind": "single_setting",
+            "reference_id": "turn_02",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 400,
+                "after": 200
+              }
+            ]
+          },
+          {
+            "action_id": "a008",
+            "kind": "single_setting",
+            "reference_id": "turn_02",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 10,
+                "after": 3
+              }
+            ]
+          },
+          {
+            "action_id": "a009",
+            "kind": "single_setting",
+            "reference_id": "turn_02",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 10,
+                "after": 5
+              }
+            ]
+          },
+          {
+            "action_id": "a010",
+            "kind": "single_setting",
+            "reference_id": "turn_02",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 10,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a011",
+            "kind": "single_setting",
+            "reference_id": "turn_02",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 10,
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a012",
+            "kind": "single_setting",
+            "reference_id": "turn_02",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a013",
+            "kind": "single_setting",
+            "reference_id": "turn_02",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 5
+              }
+            ]
+          },
+          {
+            "action_id": "a014",
+            "kind": "single_setting",
+            "reference_id": "turn_02",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 10
+              }
+            ]
+          },
+          {
+            "action_id": "a015",
+            "kind": "single_setting",
+            "reference_id": "turn_02",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a016",
+            "kind": "single_setting",
+            "reference_id": "turn_02",
+            "changes": [
+              {
+                "field": "hyperparameters.max_features",
+                "before": "sqrt",
+                "after": 1.0
+              }
+            ]
+          },
+          {
+            "action_id": "a017",
+            "kind": "single_setting",
+            "reference_id": "turn_02",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": "balanced",
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a018",
+            "kind": "single_setting",
+            "reference_id": "turn_02",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "standard"
+              }
+            ]
+          },
+          {
+            "action_id": "a019",
+            "kind": "single_setting",
+            "reference_id": "turn_02",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a020",
+            "kind": "single_setting",
+            "reference_id": "turn_03",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 400,
+                "after": 100
+              }
+            ]
+          },
+          {
+            "action_id": "a021",
+            "kind": "single_setting",
+            "reference_id": "turn_03",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 400,
+                "after": 200
+              }
+            ]
+          },
+          {
+            "action_id": "a022",
+            "kind": "single_setting",
+            "reference_id": "turn_03",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 10,
+                "after": 3
+              }
+            ]
+          },
+          {
+            "action_id": "a023",
+            "kind": "single_setting",
+            "reference_id": "turn_03",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 10,
+                "after": 5
+              }
+            ]
+          },
+          {
+            "action_id": "a024",
+            "kind": "single_setting",
+            "reference_id": "turn_03",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 10,
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a025",
+            "kind": "single_setting",
+            "reference_id": "turn_03",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a026",
+            "kind": "single_setting",
+            "reference_id": "turn_03",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 5
+              }
+            ]
+          },
+          {
+            "action_id": "a027",
+            "kind": "single_setting",
+            "reference_id": "turn_03",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 10
+              }
+            ]
+          },
+          {
+            "action_id": "a028",
+            "kind": "single_setting",
+            "reference_id": "turn_03",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a029",
+            "kind": "single_setting",
+            "reference_id": "turn_03",
+            "changes": [
+              {
+                "field": "hyperparameters.max_features",
+                "before": "sqrt",
+                "after": 1.0
+              }
+            ]
+          },
+          {
+            "action_id": "a030",
+            "kind": "single_setting",
+            "reference_id": "turn_03",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": "balanced",
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a031",
+            "kind": "single_setting",
+            "reference_id": "turn_03",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "standard"
+              }
+            ]
+          },
+          {
+            "action_id": "a032",
+            "kind": "single_setting",
+            "reference_id": "turn_03",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a033",
+            "kind": "single_setting",
+            "reference_id": "turn_04",
+            "changes": [
+              {
+                "field": "hyperparameters.learning_rate",
+                "before": 0.1,
+                "after": 0.05
+              }
+            ]
+          },
+          {
+            "action_id": "a034",
+            "kind": "single_setting",
+            "reference_id": "turn_04",
+            "changes": [
+              {
+                "field": "hyperparameters.learning_rate",
+                "before": 0.1,
+                "after": 0.2
+              }
+            ]
+          },
+          {
+            "action_id": "a035",
+            "kind": "single_setting",
+            "reference_id": "turn_04",
+            "changes": [
+              {
+                "field": "hyperparameters.max_iter",
+                "before": 200,
+                "after": 100
+              }
+            ]
+          },
+          {
+            "action_id": "a036",
+            "kind": "single_setting",
+            "reference_id": "turn_04",
+            "changes": [
+              {
+                "field": "hyperparameters.max_iter",
+                "before": 200,
+                "after": 400
+              }
+            ]
+          },
+          {
+            "action_id": "a037",
+            "kind": "single_setting",
+            "reference_id": "turn_04",
+            "changes": [
+              {
+                "field": "hyperparameters.max_leaf_nodes",
+                "before": 31,
+                "after": 7
+              }
+            ]
+          },
+          {
+            "action_id": "a038",
+            "kind": "single_setting",
+            "reference_id": "turn_04",
+            "changes": [
+              {
+                "field": "hyperparameters.max_leaf_nodes",
+                "before": 31,
+                "after": 15
+              }
+            ]
+          },
+          {
+            "action_id": "a039",
+            "kind": "single_setting",
+            "reference_id": "turn_04",
+            "changes": [
+              {
+                "field": "hyperparameters.max_leaf_nodes",
+                "before": 31,
+                "after": 63
+              }
+            ]
+          },
+          {
+            "action_id": "a040",
+            "kind": "single_setting",
+            "reference_id": "turn_04",
+            "changes": [
+              {
+                "field": "hyperparameters.l2_regularization",
+                "before": 1,
+                "after": 0
+              }
+            ]
+          },
+          {
+            "action_id": "a041",
+            "kind": "single_setting",
+            "reference_id": "turn_04",
+            "changes": [
+              {
+                "field": "hyperparameters.l2_regularization",
+                "before": 1,
+                "after": 0.1
+              }
+            ]
+          },
+          {
+            "action_id": "a042",
+            "kind": "single_setting",
+            "reference_id": "turn_04",
+            "changes": [
+              {
+                "field": "hyperparameters.l2_regularization",
+                "before": 1,
+                "after": 10
+              }
+            ]
+          },
+          {
+            "action_id": "a043",
+            "kind": "single_setting",
+            "reference_id": "turn_04",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": "balanced",
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a044",
+            "kind": "single_setting",
+            "reference_id": "turn_04",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "none"
+              }
+            ]
+          },
+          {
+            "action_id": "a045",
+            "kind": "single_setting",
+            "reference_id": "turn_04",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a046",
+            "kind": "single_setting",
+            "reference_id": "turn_05",
+            "changes": [
+              {
+                "field": "hyperparameters.C",
+                "before": 1.0,
+                "after": 0.5
+              }
+            ]
+          },
+          {
+            "action_id": "a047",
+            "kind": "single_setting",
+            "reference_id": "turn_05",
+            "changes": [
+              {
+                "field": "hyperparameters.C",
+                "before": 1.0,
+                "after": 2.0
+              }
+            ]
+          },
+          {
+            "action_id": "a048",
+            "kind": "single_setting",
+            "reference_id": "turn_05",
+            "changes": [
+              {
+                "field": "hyperparameters.gamma",
+                "before": "scale",
+                "after": "auto"
+              }
+            ]
+          },
+          {
+            "action_id": "a049",
+            "kind": "single_setting",
+            "reference_id": "turn_05",
+            "changes": [
+              {
+                "field": "hyperparameters.gamma",
+                "before": "scale",
+                "after": 0.001
+              }
+            ]
+          },
+          {
+            "action_id": "a050",
+            "kind": "single_setting",
+            "reference_id": "turn_05",
+            "changes": [
+              {
+                "field": "hyperparameters.gamma",
+                "before": "scale",
+                "after": 0.01
+              }
+            ]
+          },
+          {
+            "action_id": "a051",
+            "kind": "single_setting",
+            "reference_id": "turn_05",
+            "changes": [
+              {
+                "field": "hyperparameters.gamma",
+                "before": "scale",
+                "after": 0.1
+              }
+            ]
+          },
+          {
+            "action_id": "a052",
+            "kind": "single_setting",
+            "reference_id": "turn_05",
+            "changes": [
+              {
+                "field": "hyperparameters.gamma",
+                "before": "scale",
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a053",
+            "kind": "single_setting",
+            "reference_id": "turn_05",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": "balanced",
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a054",
+            "kind": "single_setting",
+            "reference_id": "turn_05",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "none"
+              }
+            ]
+          },
+          {
+            "action_id": "a055",
+            "kind": "single_setting",
+            "reference_id": "turn_05",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a056",
+            "kind": "single_setting",
+            "reference_id": "turn_06",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 5,
+                "after": 3
+              }
+            ]
+          },
+          {
+            "action_id": "a057",
+            "kind": "single_setting",
+            "reference_id": "turn_06",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 5,
+                "after": 10
+              }
+            ]
+          },
+          {
+            "action_id": "a058",
+            "kind": "single_setting",
+            "reference_id": "turn_06",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 5,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a059",
+            "kind": "single_setting",
+            "reference_id": "turn_06",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 5,
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a060",
+            "kind": "single_setting",
+            "reference_id": "turn_06",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a061",
+            "kind": "single_setting",
+            "reference_id": "turn_06",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 2
+              }
+            ]
+          },
+          {
+            "action_id": "a062",
+            "kind": "single_setting",
+            "reference_id": "turn_06",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 10
+              }
+            ]
+          },
+          {
+            "action_id": "a063",
+            "kind": "single_setting",
+            "reference_id": "turn_06",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a064",
+            "kind": "single_setting",
+            "reference_id": "turn_06",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": "balanced",
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a065",
+            "kind": "single_setting",
+            "reference_id": "turn_06",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "standard"
+              }
+            ]
+          },
+          {
+            "action_id": "a066",
+            "kind": "single_setting",
+            "reference_id": "turn_06",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a067",
+            "kind": "single_setting",
+            "reference_id": "turn_07",
+            "changes": [
+              {
+                "field": "hyperparameters.n_neighbors",
+                "before": 11,
+                "after": 3
+              }
+            ]
+          },
+          {
+            "action_id": "a068",
+            "kind": "single_setting",
+            "reference_id": "turn_07",
+            "changes": [
+              {
+                "field": "hyperparameters.n_neighbors",
+                "before": 11,
+                "after": 5
+              }
+            ]
+          },
+          {
+            "action_id": "a069",
+            "kind": "single_setting",
+            "reference_id": "turn_07",
+            "changes": [
+              {
+                "field": "hyperparameters.n_neighbors",
+                "before": 11,
+                "after": 21
+              }
+            ]
+          },
+          {
+            "action_id": "a070",
+            "kind": "single_setting",
+            "reference_id": "turn_07",
+            "changes": [
+              {
+                "field": "hyperparameters.n_neighbors",
+                "before": 11,
+                "after": 31
+              }
+            ]
+          },
+          {
+            "action_id": "a071",
+            "kind": "single_setting",
+            "reference_id": "turn_07",
+            "changes": [
+              {
+                "field": "hyperparameters.weights",
+                "before": "distance",
+                "after": "uniform"
+              }
+            ]
+          },
+          {
+            "action_id": "a072",
+            "kind": "single_setting",
+            "reference_id": "turn_07",
+            "changes": [
+              {
+                "field": "hyperparameters.p",
+                "before": 2,
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a073",
+            "kind": "single_setting",
+            "reference_id": "turn_07",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "none"
+              }
+            ]
+          },
+          {
+            "action_id": "a074",
+            "kind": "single_setting",
+            "reference_id": "turn_07",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a075",
+            "kind": "single_setting",
+            "reference_id": "turn_08",
+            "changes": [
+              {
+                "field": "hyperparameters.var_smoothing",
+                "before": 1e-09,
+                "after": 5e-10
+              }
+            ]
+          },
+          {
+            "action_id": "a076",
+            "kind": "single_setting",
+            "reference_id": "turn_08",
+            "changes": [
+              {
+                "field": "hyperparameters.var_smoothing",
+                "before": 1e-09,
+                "after": 2e-09
+              }
+            ]
+          },
+          {
+            "action_id": "a077",
+            "kind": "single_setting",
+            "reference_id": "turn_08",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "standard"
+              }
+            ]
+          },
+          {
+            "action_id": "a078",
+            "kind": "single_setting",
+            "reference_id": "turn_08",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a079",
+            "kind": "single_setting",
+            "reference_id": "turn_09",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 400,
+                "after": 100
+              }
+            ]
+          },
+          {
+            "action_id": "a080",
+            "kind": "single_setting",
+            "reference_id": "turn_09",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 400,
+                "after": 200
+              }
+            ]
+          },
+          {
+            "action_id": "a081",
+            "kind": "single_setting",
+            "reference_id": "turn_09",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 5,
+                "after": 3
+              }
+            ]
+          },
+          {
+            "action_id": "a082",
+            "kind": "single_setting",
+            "reference_id": "turn_09",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 5,
+                "after": 10
+              }
+            ]
+          },
+          {
+            "action_id": "a083",
+            "kind": "single_setting",
+            "reference_id": "turn_09",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 5,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a084",
+            "kind": "single_setting",
+            "reference_id": "turn_09",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 5,
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a085",
+            "kind": "single_setting",
+            "reference_id": "turn_09",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a086",
+            "kind": "single_setting",
+            "reference_id": "turn_09",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 2
+              }
+            ]
+          },
+          {
+            "action_id": "a087",
+            "kind": "single_setting",
+            "reference_id": "turn_09",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 10
+              }
+            ]
+          },
+          {
+            "action_id": "a088",
+            "kind": "single_setting",
+            "reference_id": "turn_09",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a089",
+            "kind": "single_setting",
+            "reference_id": "turn_09",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": "balanced",
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a090",
+            "kind": "single_setting",
+            "reference_id": "turn_09",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "standard"
+              }
+            ]
+          },
+          {
+            "action_id": "a091",
+            "kind": "single_setting",
+            "reference_id": "turn_09",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a092",
+            "kind": "single_setting",
+            "reference_id": "turn_10",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 200,
+                "after": 100
+              }
+            ]
+          },
+          {
+            "action_id": "a093",
+            "kind": "single_setting",
+            "reference_id": "turn_10",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 10,
+                "after": 5
+              }
+            ]
+          },
+          {
+            "action_id": "a094",
+            "kind": "single_setting",
+            "reference_id": "turn_10",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 10,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a095",
+            "kind": "single_setting",
+            "reference_id": "turn_10",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 10,
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a096",
+            "kind": "single_setting",
+            "reference_id": "turn_10",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 10,
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a097",
+            "kind": "single_setting",
+            "reference_id": "turn_10",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 10,
+                "after": 5
+              }
+            ]
+          },
+          {
+            "action_id": "a098",
+            "kind": "single_setting",
+            "reference_id": "turn_10",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 10,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a099",
+            "kind": "single_setting",
+            "reference_id": "turn_10",
+            "changes": [
+              {
+                "field": "hyperparameters.max_features",
+                "before": "sqrt",
+                "after": 1.0
+              }
+            ]
+          },
+          {
+            "action_id": "a100",
+            "kind": "single_setting",
+            "reference_id": "turn_10",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": "balanced",
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a101",
+            "kind": "single_setting",
+            "reference_id": "turn_10",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "standard"
+              }
+            ]
+          },
+          {
+            "action_id": "a102",
+            "kind": "single_setting",
+            "reference_id": "turn_10",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a103",
+            "kind": "single_setting",
+            "reference_id": "turn_11",
+            "changes": [
+              {
+                "field": "hyperparameters.learning_rate",
+                "before": 0.02,
+                "after": 0.01
+              }
+            ]
+          },
+          {
+            "action_id": "a104",
+            "kind": "single_setting",
+            "reference_id": "turn_11",
+            "changes": [
+              {
+                "field": "hyperparameters.learning_rate",
+                "before": 0.02,
+                "after": 0.04
+              }
+            ]
+          },
+          {
+            "action_id": "a105",
+            "kind": "single_setting",
+            "reference_id": "turn_11",
+            "changes": [
+              {
+                "field": "hyperparameters.max_iter",
+                "before": 400,
+                "after": 100
+              }
+            ]
+          },
+          {
+            "action_id": "a106",
+            "kind": "single_setting",
+            "reference_id": "turn_11",
+            "changes": [
+              {
+                "field": "hyperparameters.max_iter",
+                "before": 400,
+                "after": 200
+              }
+            ]
+          },
+          {
+            "action_id": "a107",
+            "kind": "single_setting",
+            "reference_id": "turn_11",
+            "changes": [
+              {
+                "field": "hyperparameters.max_leaf_nodes",
+                "before": 15,
+                "after": 7
+              }
+            ]
+          },
+          {
+            "action_id": "a108",
+            "kind": "single_setting",
+            "reference_id": "turn_11",
+            "changes": [
+              {
+                "field": "hyperparameters.max_leaf_nodes",
+                "before": 15,
+                "after": 31
+              }
+            ]
+          },
+          {
+            "action_id": "a109",
+            "kind": "single_setting",
+            "reference_id": "turn_11",
+            "changes": [
+              {
+                "field": "hyperparameters.max_leaf_nodes",
+                "before": 15,
+                "after": 63
+              }
+            ]
+          },
+          {
+            "action_id": "a110",
+            "kind": "single_setting",
+            "reference_id": "turn_11",
+            "changes": [
+              {
+                "field": "hyperparameters.l2_regularization",
+                "before": 10,
+                "after": 0
+              }
+            ]
+          },
+          {
+            "action_id": "a111",
+            "kind": "single_setting",
+            "reference_id": "turn_11",
+            "changes": [
+              {
+                "field": "hyperparameters.l2_regularization",
+                "before": 10,
+                "after": 0.1
+              }
+            ]
+          },
+          {
+            "action_id": "a112",
+            "kind": "single_setting",
+            "reference_id": "turn_11",
+            "changes": [
+              {
+                "field": "hyperparameters.l2_regularization",
+                "before": 10,
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a113",
+            "kind": "single_setting",
+            "reference_id": "turn_11",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": "balanced",
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a114",
+            "kind": "single_setting",
+            "reference_id": "turn_11",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "none"
+              }
+            ]
+          },
+          {
+            "action_id": "a115",
+            "kind": "single_setting",
+            "reference_id": "turn_11",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a116",
+            "kind": "single_setting",
+            "reference_id": "turn_12",
+            "changes": [
+              {
+                "field": "hyperparameters.max_iter",
+                "before": 400,
+                "after": 100
+              }
+            ]
+          },
+          {
+            "action_id": "a117",
+            "kind": "single_setting",
+            "reference_id": "turn_12",
+            "changes": [
+              {
+                "field": "hyperparameters.max_iter",
+                "before": 400,
+                "after": 200
+              }
+            ]
+          },
+          {
+            "action_id": "a118",
+            "kind": "single_setting",
+            "reference_id": "turn_12",
+            "changes": [
+              {
+                "field": "hyperparameters.max_leaf_nodes",
+                "before": 31,
+                "after": 7
+              }
+            ]
+          },
+          {
+            "action_id": "a119",
+            "kind": "single_setting",
+            "reference_id": "turn_12",
+            "changes": [
+              {
+                "field": "hyperparameters.max_leaf_nodes",
+                "before": 31,
+                "after": 63
+              }
+            ]
+          },
+          {
+            "action_id": "a120",
+            "kind": "single_setting",
+            "reference_id": "turn_12",
+            "changes": [
+              {
+                "field": "hyperparameters.l2_regularization",
+                "before": 10,
+                "after": 0
+              }
+            ]
+          },
+          {
+            "action_id": "a121",
+            "kind": "single_setting",
+            "reference_id": "turn_12",
+            "changes": [
+              {
+                "field": "hyperparameters.l2_regularization",
+                "before": 10,
+                "after": 0.1
+              }
+            ]
+          },
+          {
+            "action_id": "a122",
+            "kind": "single_setting",
+            "reference_id": "turn_12",
+            "changes": [
+              {
+                "field": "hyperparameters.l2_regularization",
+                "before": 10,
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a123",
+            "kind": "single_setting",
+            "reference_id": "turn_12",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": "balanced",
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a124",
+            "kind": "single_setting",
+            "reference_id": "turn_12",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "none"
+              }
+            ]
+          },
+          {
+            "action_id": "a125",
+            "kind": "single_setting",
+            "reference_id": "turn_12",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a126",
+            "kind": "single_setting",
+            "reference_id": "turn_13",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 400,
+                "after": 100
+              }
+            ]
+          },
+          {
+            "action_id": "a127",
+            "kind": "single_setting",
+            "reference_id": "turn_13",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 400,
+                "after": 200
+              }
+            ]
+          },
+          {
+            "action_id": "a128",
+            "kind": "single_setting",
+            "reference_id": "turn_13",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a129",
+            "kind": "single_setting",
+            "reference_id": "turn_13",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 5
+              }
+            ]
+          },
+          {
+            "action_id": "a130",
+            "kind": "single_setting",
+            "reference_id": "turn_13",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 10
+              }
+            ]
+          },
+          {
+            "action_id": "a131",
+            "kind": "single_setting",
+            "reference_id": "turn_13",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a132",
+            "kind": "single_setting",
+            "reference_id": "turn_13",
+            "changes": [
+              {
+                "field": "hyperparameters.max_features",
+                "before": "sqrt",
+                "after": 1.0
+              }
+            ]
+          },
+          {
+            "action_id": "a133",
+            "kind": "single_setting",
+            "reference_id": "turn_13",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": "balanced",
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a134",
+            "kind": "single_setting",
+            "reference_id": "turn_13",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "standard"
+              }
+            ]
+          },
+          {
+            "action_id": "a135",
+            "kind": "single_setting",
+            "reference_id": "turn_13",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a136",
+            "kind": "single_setting",
+            "reference_id": "turn_14",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 400,
+                "after": 100
+              }
+            ]
+          },
+          {
+            "action_id": "a137",
+            "kind": "single_setting",
+            "reference_id": "turn_14",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 400,
+                "after": 200
+              }
+            ]
+          },
+          {
+            "action_id": "a138",
+            "kind": "single_setting",
+            "reference_id": "turn_14",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": null,
+                "after": 3
+              }
+            ]
+          },
+          {
+            "action_id": "a139",
+            "kind": "single_setting",
+            "reference_id": "turn_14",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": null,
+                "after": 5
+              }
+            ]
+          },
+          {
+            "action_id": "a140",
+            "kind": "single_setting",
+            "reference_id": "turn_14",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": null,
+                "after": 10
+              }
+            ]
+          },
+          {
+            "action_id": "a141",
+            "kind": "single_setting",
+            "reference_id": "turn_14",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": null,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a142",
+            "kind": "single_setting",
+            "reference_id": "turn_14",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a143",
+            "kind": "single_setting",
+            "reference_id": "turn_14",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 2
+              }
+            ]
+          },
+          {
+            "action_id": "a144",
+            "kind": "single_setting",
+            "reference_id": "turn_14",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 10
+              }
+            ]
+          },
+          {
+            "action_id": "a145",
+            "kind": "single_setting",
+            "reference_id": "turn_14",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a146",
+            "kind": "single_setting",
+            "reference_id": "turn_14",
+            "changes": [
+              {
+                "field": "hyperparameters.max_features",
+                "before": "sqrt",
+                "after": 1.0
+              }
+            ]
+          },
+          {
+            "action_id": "a147",
+            "kind": "single_setting",
+            "reference_id": "turn_14",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": null,
+                "after": "balanced"
+              }
+            ]
+          },
+          {
+            "action_id": "a148",
+            "kind": "single_setting",
+            "reference_id": "turn_14",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "standard"
+              }
+            ]
+          },
+          {
+            "action_id": "a149",
+            "kind": "single_setting",
+            "reference_id": "turn_14",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a150",
+            "kind": "single_setting",
+            "reference_id": "turn_15",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 400,
+                "after": 100
+              }
+            ]
+          },
+          {
+            "action_id": "a151",
+            "kind": "single_setting",
+            "reference_id": "turn_15",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 400,
+                "after": 200
+              }
+            ]
+          },
+          {
+            "action_id": "a152",
+            "kind": "single_setting",
+            "reference_id": "turn_15",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 5,
+                "after": 3
+              }
+            ]
+          },
+          {
+            "action_id": "a153",
+            "kind": "single_setting",
+            "reference_id": "turn_15",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 5,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a154",
+            "kind": "single_setting",
+            "reference_id": "turn_15",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": 5,
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a155",
+            "kind": "single_setting",
+            "reference_id": "turn_15",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a156",
+            "kind": "single_setting",
+            "reference_id": "turn_15",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 10
+              }
+            ]
+          },
+          {
+            "action_id": "a157",
+            "kind": "single_setting",
+            "reference_id": "turn_15",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 5,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a158",
+            "kind": "single_setting",
+            "reference_id": "turn_15",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": "balanced",
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a159",
+            "kind": "single_setting",
+            "reference_id": "turn_15",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "standard"
+              }
+            ]
+          },
+          {
+            "action_id": "a160",
+            "kind": "single_setting",
+            "reference_id": "turn_15",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a161",
+            "kind": "single_setting",
+            "reference_id": "turn_16",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 200,
+                "after": 100
+              }
+            ]
+          },
+          {
+            "action_id": "a162",
+            "kind": "single_setting",
+            "reference_id": "turn_16",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 200,
+                "after": 400
+              }
+            ]
+          },
+          {
+            "action_id": "a163",
+            "kind": "single_setting",
+            "reference_id": "turn_16",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 10,
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a164",
+            "kind": "single_setting",
+            "reference_id": "turn_16",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 10,
+                "after": 2
+              }
+            ]
+          },
+          {
+            "action_id": "a165",
+            "kind": "single_setting",
+            "reference_id": "turn_16",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 10,
+                "after": 5
+              }
+            ]
+          },
+          {
+            "action_id": "a166",
+            "kind": "single_setting",
+            "reference_id": "turn_16",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 10,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a167",
+            "kind": "single_setting",
+            "reference_id": "turn_16",
+            "changes": [
+              {
+                "field": "hyperparameters.max_features",
+                "before": "sqrt",
+                "after": 1.0
+              }
+            ]
+          },
+          {
+            "action_id": "a168",
+            "kind": "single_setting",
+            "reference_id": "turn_16",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": "balanced",
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a169",
+            "kind": "single_setting",
+            "reference_id": "turn_16",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "standard"
+              }
+            ]
+          },
+          {
+            "action_id": "a170",
+            "kind": "single_setting",
+            "reference_id": "turn_16",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a171",
+            "kind": "single_setting",
+            "reference_id": "turn_17",
+            "changes": [
+              {
+                "field": "hyperparameters.learning_rate",
+                "before": 0.05,
+                "after": 0.025
+              }
+            ]
+          },
+          {
+            "action_id": "a172",
+            "kind": "single_setting",
+            "reference_id": "turn_17",
+            "changes": [
+              {
+                "field": "hyperparameters.learning_rate",
+                "before": 0.05,
+                "after": 0.1
+              }
+            ]
+          },
+          {
+            "action_id": "a173",
+            "kind": "single_setting",
+            "reference_id": "turn_17",
+            "changes": [
+              {
+                "field": "hyperparameters.max_iter",
+                "before": 400,
+                "after": 100
+              }
+            ]
+          },
+          {
+            "action_id": "a174",
+            "kind": "single_setting",
+            "reference_id": "turn_17",
+            "changes": [
+              {
+                "field": "hyperparameters.max_iter",
+                "before": 400,
+                "after": 200
+              }
+            ]
+          },
+          {
+            "action_id": "a175",
+            "kind": "single_setting",
+            "reference_id": "turn_17",
+            "changes": [
+              {
+                "field": "hyperparameters.max_leaf_nodes",
+                "before": 31,
+                "after": 7
+              }
+            ]
+          },
+          {
+            "action_id": "a176",
+            "kind": "single_setting",
+            "reference_id": "turn_17",
+            "changes": [
+              {
+                "field": "hyperparameters.max_leaf_nodes",
+                "before": 31,
+                "after": 15
+              }
+            ]
+          },
+          {
+            "action_id": "a177",
+            "kind": "single_setting",
+            "reference_id": "turn_17",
+            "changes": [
+              {
+                "field": "hyperparameters.max_leaf_nodes",
+                "before": 31,
+                "after": 63
+              }
+            ]
+          },
+          {
+            "action_id": "a178",
+            "kind": "single_setting",
+            "reference_id": "turn_17",
+            "changes": [
+              {
+                "field": "hyperparameters.l2_regularization",
+                "before": 10,
+                "after": 0
+              }
+            ]
+          },
+          {
+            "action_id": "a179",
+            "kind": "single_setting",
+            "reference_id": "turn_17",
+            "changes": [
+              {
+                "field": "hyperparameters.l2_regularization",
+                "before": 10,
+                "after": 0.1
+              }
+            ]
+          },
+          {
+            "action_id": "a180",
+            "kind": "single_setting",
+            "reference_id": "turn_17",
+            "changes": [
+              {
+                "field": "hyperparameters.l2_regularization",
+                "before": 10,
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a181",
+            "kind": "single_setting",
+            "reference_id": "turn_17",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": "balanced",
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a182",
+            "kind": "single_setting",
+            "reference_id": "turn_17",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "none"
+              }
+            ]
+          },
+          {
+            "action_id": "a183",
+            "kind": "single_setting",
+            "reference_id": "turn_17",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a184",
+            "kind": "single_setting",
+            "reference_id": "turn_18",
+            "changes": [
+              {
+                "field": "hyperparameters.learning_rate",
+                "before": 0.02,
+                "after": 0.01
+              }
+            ]
+          },
+          {
+            "action_id": "a185",
+            "kind": "single_setting",
+            "reference_id": "turn_18",
+            "changes": [
+              {
+                "field": "hyperparameters.learning_rate",
+                "before": 0.02,
+                "after": 0.04
+              }
+            ]
+          },
+          {
+            "action_id": "a186",
+            "kind": "single_setting",
+            "reference_id": "turn_18",
+            "changes": [
+              {
+                "field": "hyperparameters.max_iter",
+                "before": 400,
+                "after": 100
+              }
+            ]
+          },
+          {
+            "action_id": "a187",
+            "kind": "single_setting",
+            "reference_id": "turn_18",
+            "changes": [
+              {
+                "field": "hyperparameters.max_iter",
+                "before": 400,
+                "after": 200
+              }
+            ]
+          },
+          {
+            "action_id": "a188",
+            "kind": "single_setting",
+            "reference_id": "turn_18",
+            "changes": [
+              {
+                "field": "hyperparameters.max_leaf_nodes",
+                "before": 63,
+                "after": 7
+              }
+            ]
+          },
+          {
+            "action_id": "a189",
+            "kind": "single_setting",
+            "reference_id": "turn_18",
+            "changes": [
+              {
+                "field": "hyperparameters.max_leaf_nodes",
+                "before": 63,
+                "after": 31
+              }
+            ]
+          },
+          {
+            "action_id": "a190",
+            "kind": "single_setting",
+            "reference_id": "turn_18",
+            "changes": [
+              {
+                "field": "hyperparameters.l2_regularization",
+                "before": 1,
+                "after": 0
+              }
+            ]
+          },
+          {
+            "action_id": "a191",
+            "kind": "single_setting",
+            "reference_id": "turn_18",
+            "changes": [
+              {
+                "field": "hyperparameters.l2_regularization",
+                "before": 1,
+                "after": 0.1
+              }
+            ]
+          },
+          {
+            "action_id": "a192",
+            "kind": "single_setting",
+            "reference_id": "turn_18",
+            "changes": [
+              {
+                "field": "class_weight",
+                "before": "balanced",
+                "after": null
+              }
+            ]
+          },
+          {
+            "action_id": "a193",
+            "kind": "single_setting",
+            "reference_id": "turn_18",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "none"
+              }
+            ]
+          },
+          {
+            "action_id": "a194",
+            "kind": "single_setting",
+            "reference_id": "turn_18",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "standard",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a195",
+            "kind": "single_setting",
+            "reference_id": "turn_19",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 400,
+                "after": 100
+              }
+            ]
+          },
+          {
+            "action_id": "a196",
+            "kind": "single_setting",
+            "reference_id": "turn_19",
+            "changes": [
+              {
+                "field": "hyperparameters.n_estimators",
+                "before": 400,
+                "after": 200
+              }
+            ]
+          },
+          {
+            "action_id": "a197",
+            "kind": "single_setting",
+            "reference_id": "turn_19",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": null,
+                "after": 3
+              }
+            ]
+          },
+          {
+            "action_id": "a198",
+            "kind": "single_setting",
+            "reference_id": "turn_19",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": null,
+                "after": 5
+              }
+            ]
+          },
+          {
+            "action_id": "a199",
+            "kind": "single_setting",
+            "reference_id": "turn_19",
+            "changes": [
+              {
+                "field": "hyperparameters.max_depth",
+                "before": null,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a200",
+            "kind": "single_setting",
+            "reference_id": "turn_19",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 1
+              }
+            ]
+          },
+          {
+            "action_id": "a201",
+            "kind": "single_setting",
+            "reference_id": "turn_19",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 5
+              }
+            ]
+          },
+          {
+            "action_id": "a202",
+            "kind": "single_setting",
+            "reference_id": "turn_19",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 10
+              }
+            ]
+          },
+          {
+            "action_id": "a203",
+            "kind": "single_setting",
+            "reference_id": "turn_19",
+            "changes": [
+              {
+                "field": "hyperparameters.min_samples_leaf",
+                "before": 2,
+                "after": 20
+              }
+            ]
+          },
+          {
+            "action_id": "a204",
+            "kind": "single_setting",
+            "reference_id": "turn_19",
+            "changes": [
+              {
+                "field": "hyperparameters.max_features",
+                "before": "sqrt",
+                "after": 1.0
+              }
+            ]
+          },
+          {
+            "action_id": "a205",
+            "kind": "single_setting",
+            "reference_id": "turn_19",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "standard"
+              }
+            ]
+          },
+          {
+            "action_id": "a206",
+            "kind": "single_setting",
+            "reference_id": "turn_19",
+            "changes": [
+              {
+                "field": "preprocessing.numeric_scaling",
+                "before": "none",
+                "after": "robust"
+              }
+            ]
+          },
+          {
+            "action_id": "a207",
+            "kind": "family_default",
+            "reference_id": null,
+            "changes": [],
+            "template": {
+              "model_id": "decision_tree",
+              "hyperparameters": {
+                "max_depth": null,
+                "min_samples_leaf": 1
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": null
+            }
+          },
+          {
+            "action_id": "a208",
+            "kind": "family_default",
+            "reference_id": null,
+            "changes": [],
+            "template": {
+              "model_id": "decision_tree",
+              "hyperparameters": {
+                "max_depth": null,
+                "min_samples_leaf": 1
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "action_id": "a209",
+            "kind": "family_default",
+            "reference_id": null,
+            "changes": [],
+            "template": {
+              "model_id": "random_forest",
+              "hyperparameters": {
+                "n_estimators": 100,
+                "max_depth": null,
+                "min_samples_leaf": 1,
+                "max_features": "sqrt"
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": null
+            }
+          },
+          {
+            "action_id": "a210",
+            "kind": "family_default",
+            "reference_id": null,
+            "changes": [],
+            "template": {
+              "model_id": "random_forest",
+              "hyperparameters": {
+                "n_estimators": 100,
+                "max_depth": null,
+                "min_samples_leaf": 1,
+                "max_features": "sqrt"
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "action_id": "a211",
+            "kind": "family_default",
+            "reference_id": null,
+            "changes": [],
+            "template": {
+              "model_id": "extra_trees",
+              "hyperparameters": {
+                "n_estimators": 100,
+                "max_depth": null,
+                "min_samples_leaf": 1,
+                "max_features": "sqrt"
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": null
+            }
+          },
+          {
+            "action_id": "a212",
+            "kind": "family_default",
+            "reference_id": null,
+            "changes": [],
+            "template": {
+              "model_id": "extra_trees",
+              "hyperparameters": {
+                "n_estimators": 100,
+                "max_depth": null,
+                "min_samples_leaf": 1,
+                "max_features": "sqrt"
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "action_id": "a213",
+            "kind": "family_default",
+            "reference_id": null,
+            "changes": [],
+            "template": {
+              "model_id": "hist_gradient_boosting",
+              "hyperparameters": {
+                "learning_rate": 0.1,
+                "max_iter": 100,
+                "max_leaf_nodes": 31,
+                "l2_regularization": 0
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": null
+            }
+          },
+          {
+            "action_id": "a214",
+            "kind": "family_default",
+            "reference_id": null,
+            "changes": [],
+            "template": {
+              "model_id": "hist_gradient_boosting",
+              "hyperparameters": {
+                "learning_rate": 0.1,
+                "max_iter": 100,
+                "max_leaf_nodes": 31,
+                "l2_regularization": 0
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": "balanced"
+            }
+          },
+          {
+            "action_id": "a215",
+            "kind": "family_default",
+            "reference_id": null,
+            "changes": [],
+            "template": {
+              "model_id": "knn",
+              "hyperparameters": {
+                "n_neighbors": 5,
+                "weights": "uniform",
+                "p": 2
+              },
+              "preprocessing": {
+                "numeric_imputation": "median",
+                "numeric_scaling": "standard"
+              },
+              "class_weight": null
+            }
+          }
+        ]
+      },
+      "status": "accepted",
+      "raw_response": "{\n  \"hypothesis\": \"Reducing hist-gradient-boosting tree size (max_leaf_nodes 31 -> 15) will reduce overfitting (smaller train–CV gap) and improve repeated CV macro-F1, especially on minority class recall.\",\n  \"rationale\": \"Incumbent (turn_17) is hist_gradient_boosting with learning_rate=0.05, max_iter=400, max_leaf_nodes=31, l2_regularization=10 and class_weight=balanced. It shows the best mean repeated CV macro-F1 but a sizable train–CV gap (0.2676) suggesting overfitting; shrinking max_leaf_nodes to 15 is a single, controlled complexity reduction (change: hyperparameters.max_leaf_nodes from 31 to 15) that directly targets model capacity without altering class weighting or learning rate.\",\n  \"expected_outcome\": \"A modest improvement or tie in repeated CV macro-F1 driven by reduced variance and better minority-class generalization (higher positive-class recall), with a smaller train–CV gap; if performance drops, complexity reduction harmed fit and we'll revert.\",\n  \"reflection\": \"Latest trial (turn_19, RF) performed worse than the incumbent (turn_17); the incumbent remains best so far but shows overfitting. A single hyperparameter change to the incumbent family allows a focused comparison.\",\n  \"next_plan\": \"Run the proposed trial (a176). If repeated CV macro-F1 improves or the train–CV gap shrinks, consider further tuning nearby (learning_rate or max_leaf_nodes=7) while keeping class_weight=balanced; if it worsens, revert max_leaf_nodes and try increasing l2_regularization or lowering learning_rate.\",\n  \"basis_ids\": [\n    \"turn_17\"\n  ],\n  \"observation\": {\n    \"latest_id\": \"turn_19\",\n    \"previous_incumbent_id\": \"turn_17\",\n    \"outcome\": \"worse\"\n  },\n  \"action_id\": \"a176\"\n}",
+      "response_id": "chatcmpl-EmJpFDp7qhvIylo1iUTcrvEiAA9DX"
+    }
+  ],
+  "config": {
+    "model_id": "hist_gradient_boosting",
+    "hyperparameters": {
+      "learning_rate": 0.05,
+      "max_iter": 400,
+      "max_leaf_nodes": 15,
+      "l2_regularization": 10
+    },
+    "preprocessing": {
+      "numeric_imputation": "median",
+      "numeric_scaling": "standard"
+    },
+    "class_weight": "balanced",
+    "dataset": "openml_1068",
+    "seed": 42,
+    "experiment_id": "chosen_action"
+  },
+  "decision": {
+    "hypothesis": "Reducing hist-gradient-boosting tree size (max_leaf_nodes 31 -> 15) will reduce overfitting (smaller train–CV gap) and improve repeated CV macro-F1, especially on minority class recall.",
+    "rationale": "Incumbent (turn_17) is hist_gradient_boosting with learning_rate=0.05, max_iter=400, max_leaf_nodes=31, l2_regularization=10 and class_weight=balanced. It shows the best mean repeated CV macro-F1 but a sizable train–CV gap (0.2676) suggesting overfitting; shrinking max_leaf_nodes to 15 is a single, controlled complexity reduction (change: hyperparameters.max_leaf_nodes from 31 to 15) that directly targets model capacity without altering class weighting or learning rate.",
+    "expected_outcome": "A modest improvement or tie in repeated CV macro-F1 driven by reduced variance and better minority-class generalization (higher positive-class recall), with a smaller train–CV gap; if performance drops, complexity reduction harmed fit and we'll revert.",
+    "reflection": "Latest trial (turn_19, RF) performed worse than the incumbent (turn_17); the incumbent remains best so far but shows overfitting. A single hyperparameter change to the incumbent family allows a focused comparison.",
+    "next_plan": "Run the proposed trial (a176). If repeated CV macro-F1 improves or the train–CV gap shrinks, consider further tuning nearby (learning_rate or max_leaf_nodes=7) while keeping class_weight=balanced; if it worsens, revert max_leaf_nodes and try increasing l2_regularization or lowering learning_rate.",
+    "basis_ids": [
+      "turn_17"
+    ],
+    "observation": {
+      "latest_id": "turn_19",
+      "previous_incumbent_id": "turn_17",
+      "outcome": "worse"
+    },
+    "action_id": "a176"
+  },
+  "audit": {
+    "verified_observation": {
+      "latest_id": "turn_19",
+      "previous_incumbent_id": "turn_17",
+      "outcome": "worse"
+    },
+    "action": {
+      "action_id": "a176",
+      "kind": "single_setting",
+      "reference_id": "turn_17",
+      "changes": [
+        {
+          "field": "hyperparameters.max_leaf_nodes",
+          "before": 31,
+          "after": 15
+        }
+      ],
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.05,
+          "max_iter": 400,
+          "max_leaf_nodes": 15,
+          "l2_regularization": 10
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced"
+      }
+    },
+    "basis": [
+      {
+        "tried": {
+          "experiment_id": "turn_17",
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.05,
+              "max_iter": 400,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 10
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced"
+          }
+        },
+        "measurement": {
+          "experiment_id": "turn_17",
+          "status": "success",
+          "mean_cv_macro_f1": 0.649963,
+          "std_cv_macro_f1": 0.05012,
+          "mean_train_macro_f1": 0.917587,
+          "cv_scores": {
+            "macro_f1": [
+              0.73,
+              0.641668,
+              0.556258,
+              0.677476,
+              0.615485,
+              0.632766,
+              0.690742,
+              0.611199,
+              0.694074
+            ],
+            "balanced_accuracy": [
+              0.740166,
+              0.665455,
+              0.551364,
+              0.705487,
+              0.620909,
+              0.661818,
+              0.674172,
+              0.619091,
+              0.740455
+            ]
+          },
+          "repeat_means": [
+            0.642642,
+            0.641909,
+            0.665338
+          ]
+        }
+      }
+    ],
+    "free_text_verified": false,
+    "scope": "action membership, actual diff, observations and references checked; prose not verified"
+  }
+}

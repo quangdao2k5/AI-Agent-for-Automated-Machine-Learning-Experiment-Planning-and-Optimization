@@ -1,0 +1,1008 @@
+{
+  "system": "Plan the next useful ML experiment within the supplied registry and budget.\nUse the common exploration policy and tried configurations. If experiment_feedback is\nnull, do not invent measured outcomes: return evidence=[] and reflection=null.\nIf measured feedback is supplied, use it to test assumptions and update the plan;\na small CV increase is not proof of generalization. Keep hypotheses distinct from facts.\nChoose only permitted configurations. Never request test data or change folds/seed.\nExplain the choice before execution, the expected observation and next plan.\n",
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "hypothesis": {
+        "type": "string"
+      },
+      "rationale": {
+        "type": "string"
+      },
+      "expected_outcome": {
+        "type": "string"
+      },
+      "config": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "model_id": {
+                "type": "string",
+                "enum": [
+                  "logistic_regression"
+                ]
+              },
+              "hyperparameters": {
+                "type": "object",
+                "properties": {
+                  "C": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "C"
+                ],
+                "additionalProperties": false
+              },
+              "preprocessing": {
+                "type": "object",
+                "properties": {
+                  "numeric_imputation": {
+                    "type": "string",
+                    "enum": [
+                      "mean",
+                      "median"
+                    ]
+                  },
+                  "numeric_scaling": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "standard",
+                      "robust"
+                    ]
+                  }
+                },
+                "required": [
+                  "numeric_imputation",
+                  "numeric_scaling"
+                ],
+                "additionalProperties": false
+              },
+              "class_weight": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "balanced"
+                    ]
+                  },
+                  {
+                    "type": "null",
+                    "enum": [
+                      null
+                    ]
+                  }
+                ]
+              }
+            },
+            "required": [
+              "model_id",
+              "hyperparameters",
+              "preprocessing",
+              "class_weight"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "model_id": {
+                "type": "string",
+                "enum": [
+                  "decision_tree"
+                ]
+              },
+              "hyperparameters": {
+                "type": "object",
+                "properties": {
+                  "max_depth": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "enum": [
+                          3,
+                          5,
+                          10,
+                          20
+                        ]
+                      },
+                      {
+                        "type": "null",
+                        "enum": [
+                          null
+                        ]
+                      }
+                    ]
+                  },
+                  "min_samples_leaf": {
+                    "type": "integer",
+                    "enum": [
+                      1,
+                      2,
+                      5,
+                      10,
+                      20
+                    ]
+                  }
+                },
+                "required": [
+                  "max_depth",
+                  "min_samples_leaf"
+                ],
+                "additionalProperties": false
+              },
+              "preprocessing": {
+                "type": "object",
+                "properties": {
+                  "numeric_imputation": {
+                    "type": "string",
+                    "enum": [
+                      "mean",
+                      "median"
+                    ]
+                  },
+                  "numeric_scaling": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "standard",
+                      "robust"
+                    ]
+                  }
+                },
+                "required": [
+                  "numeric_imputation",
+                  "numeric_scaling"
+                ],
+                "additionalProperties": false
+              },
+              "class_weight": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "balanced"
+                    ]
+                  },
+                  {
+                    "type": "null",
+                    "enum": [
+                      null
+                    ]
+                  }
+                ]
+              }
+            },
+            "required": [
+              "model_id",
+              "hyperparameters",
+              "preprocessing",
+              "class_weight"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "model_id": {
+                "type": "string",
+                "enum": [
+                  "random_forest"
+                ]
+              },
+              "hyperparameters": {
+                "type": "object",
+                "properties": {
+                  "n_estimators": {
+                    "type": "integer",
+                    "enum": [
+                      100,
+                      200,
+                      400
+                    ]
+                  },
+                  "max_depth": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "enum": [
+                          3,
+                          5,
+                          10,
+                          20
+                        ]
+                      },
+                      {
+                        "type": "null",
+                        "enum": [
+                          null
+                        ]
+                      }
+                    ]
+                  },
+                  "min_samples_leaf": {
+                    "type": "integer",
+                    "enum": [
+                      1,
+                      2,
+                      5,
+                      10,
+                      20
+                    ]
+                  },
+                  "max_features": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "enum": [
+                          "sqrt",
+                          "log2"
+                        ]
+                      },
+                      {
+                        "type": "number",
+                        "enum": [
+                          1.0
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "n_estimators",
+                  "max_depth",
+                  "min_samples_leaf",
+                  "max_features"
+                ],
+                "additionalProperties": false
+              },
+              "preprocessing": {
+                "type": "object",
+                "properties": {
+                  "numeric_imputation": {
+                    "type": "string",
+                    "enum": [
+                      "mean",
+                      "median"
+                    ]
+                  },
+                  "numeric_scaling": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "standard",
+                      "robust"
+                    ]
+                  }
+                },
+                "required": [
+                  "numeric_imputation",
+                  "numeric_scaling"
+                ],
+                "additionalProperties": false
+              },
+              "class_weight": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "balanced"
+                    ]
+                  },
+                  {
+                    "type": "null",
+                    "enum": [
+                      null
+                    ]
+                  }
+                ]
+              }
+            },
+            "required": [
+              "model_id",
+              "hyperparameters",
+              "preprocessing",
+              "class_weight"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "model_id": {
+                "type": "string",
+                "enum": [
+                  "extra_trees"
+                ]
+              },
+              "hyperparameters": {
+                "type": "object",
+                "properties": {
+                  "n_estimators": {
+                    "type": "integer",
+                    "enum": [
+                      100,
+                      200,
+                      400
+                    ]
+                  },
+                  "max_depth": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "enum": [
+                          3,
+                          5,
+                          10,
+                          20
+                        ]
+                      },
+                      {
+                        "type": "null",
+                        "enum": [
+                          null
+                        ]
+                      }
+                    ]
+                  },
+                  "min_samples_leaf": {
+                    "type": "integer",
+                    "enum": [
+                      1,
+                      2,
+                      5,
+                      10,
+                      20
+                    ]
+                  },
+                  "max_features": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "enum": [
+                          "sqrt",
+                          "log2"
+                        ]
+                      },
+                      {
+                        "type": "number",
+                        "enum": [
+                          1.0
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "n_estimators",
+                  "max_depth",
+                  "min_samples_leaf",
+                  "max_features"
+                ],
+                "additionalProperties": false
+              },
+              "preprocessing": {
+                "type": "object",
+                "properties": {
+                  "numeric_imputation": {
+                    "type": "string",
+                    "enum": [
+                      "mean",
+                      "median"
+                    ]
+                  },
+                  "numeric_scaling": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "standard",
+                      "robust"
+                    ]
+                  }
+                },
+                "required": [
+                  "numeric_imputation",
+                  "numeric_scaling"
+                ],
+                "additionalProperties": false
+              },
+              "class_weight": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "balanced"
+                    ]
+                  },
+                  {
+                    "type": "null",
+                    "enum": [
+                      null
+                    ]
+                  }
+                ]
+              }
+            },
+            "required": [
+              "model_id",
+              "hyperparameters",
+              "preprocessing",
+              "class_weight"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "model_id": {
+                "type": "string",
+                "enum": [
+                  "hist_gradient_boosting"
+                ]
+              },
+              "hyperparameters": {
+                "type": "object",
+                "properties": {
+                  "learning_rate": {
+                    "type": "number"
+                  },
+                  "max_iter": {
+                    "type": "integer",
+                    "enum": [
+                      100,
+                      200,
+                      400
+                    ]
+                  },
+                  "max_leaf_nodes": {
+                    "type": "integer",
+                    "enum": [
+                      7,
+                      15,
+                      31,
+                      63
+                    ]
+                  },
+                  "l2_regularization": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "enum": [
+                          0,
+                          1,
+                          10
+                        ]
+                      },
+                      {
+                        "type": "number",
+                        "enum": [
+                          0.1
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "learning_rate",
+                  "max_iter",
+                  "max_leaf_nodes",
+                  "l2_regularization"
+                ],
+                "additionalProperties": false
+              },
+              "preprocessing": {
+                "type": "object",
+                "properties": {
+                  "numeric_imputation": {
+                    "type": "string",
+                    "enum": [
+                      "mean",
+                      "median"
+                    ]
+                  },
+                  "numeric_scaling": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "standard",
+                      "robust"
+                    ]
+                  }
+                },
+                "required": [
+                  "numeric_imputation",
+                  "numeric_scaling"
+                ],
+                "additionalProperties": false
+              },
+              "class_weight": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "balanced"
+                    ]
+                  },
+                  {
+                    "type": "null",
+                    "enum": [
+                      null
+                    ]
+                  }
+                ]
+              }
+            },
+            "required": [
+              "model_id",
+              "hyperparameters",
+              "preprocessing",
+              "class_weight"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "model_id": {
+                "type": "string",
+                "enum": [
+                  "svc"
+                ]
+              },
+              "hyperparameters": {
+                "type": "object",
+                "properties": {
+                  "C": {
+                    "type": "number"
+                  },
+                  "gamma": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "enum": [
+                          "scale",
+                          "auto"
+                        ]
+                      },
+                      {
+                        "type": "integer",
+                        "enum": [
+                          1
+                        ]
+                      },
+                      {
+                        "type": "number",
+                        "enum": [
+                          0.001,
+                          0.01,
+                          0.1
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "C",
+                  "gamma"
+                ],
+                "additionalProperties": false
+              },
+              "preprocessing": {
+                "type": "object",
+                "properties": {
+                  "numeric_imputation": {
+                    "type": "string",
+                    "enum": [
+                      "mean",
+                      "median"
+                    ]
+                  },
+                  "numeric_scaling": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "standard",
+                      "robust"
+                    ]
+                  }
+                },
+                "required": [
+                  "numeric_imputation",
+                  "numeric_scaling"
+                ],
+                "additionalProperties": false
+              },
+              "class_weight": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "balanced"
+                    ]
+                  },
+                  {
+                    "type": "null",
+                    "enum": [
+                      null
+                    ]
+                  }
+                ]
+              }
+            },
+            "required": [
+              "model_id",
+              "hyperparameters",
+              "preprocessing",
+              "class_weight"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "model_id": {
+                "type": "string",
+                "enum": [
+                  "knn"
+                ]
+              },
+              "hyperparameters": {
+                "type": "object",
+                "properties": {
+                  "n_neighbors": {
+                    "type": "integer",
+                    "enum": [
+                      3,
+                      5,
+                      11,
+                      21,
+                      31
+                    ]
+                  },
+                  "weights": {
+                    "type": "string",
+                    "enum": [
+                      "uniform",
+                      "distance"
+                    ]
+                  },
+                  "p": {
+                    "type": "integer",
+                    "enum": [
+                      1,
+                      2
+                    ]
+                  }
+                },
+                "required": [
+                  "n_neighbors",
+                  "weights",
+                  "p"
+                ],
+                "additionalProperties": false
+              },
+              "preprocessing": {
+                "type": "object",
+                "properties": {
+                  "numeric_imputation": {
+                    "type": "string",
+                    "enum": [
+                      "mean",
+                      "median"
+                    ]
+                  },
+                  "numeric_scaling": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "standard",
+                      "robust"
+                    ]
+                  }
+                },
+                "required": [
+                  "numeric_imputation",
+                  "numeric_scaling"
+                ],
+                "additionalProperties": false
+              },
+              "class_weight": {
+                "type": "null",
+                "enum": [
+                  null
+                ]
+              }
+            },
+            "required": [
+              "model_id",
+              "hyperparameters",
+              "preprocessing",
+              "class_weight"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "model_id": {
+                "type": "string",
+                "enum": [
+                  "gaussian_nb"
+                ]
+              },
+              "hyperparameters": {
+                "type": "object",
+                "properties": {
+                  "var_smoothing": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "var_smoothing"
+                ],
+                "additionalProperties": false
+              },
+              "preprocessing": {
+                "type": "object",
+                "properties": {
+                  "numeric_imputation": {
+                    "type": "string",
+                    "enum": [
+                      "mean",
+                      "median"
+                    ]
+                  },
+                  "numeric_scaling": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "standard",
+                      "robust"
+                    ]
+                  }
+                },
+                "required": [
+                  "numeric_imputation",
+                  "numeric_scaling"
+                ],
+                "additionalProperties": false
+              },
+              "class_weight": {
+                "type": "null",
+                "enum": [
+                  null
+                ]
+              }
+            },
+            "required": [
+              "model_id",
+              "hyperparameters",
+              "preprocessing",
+              "class_weight"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "evidence": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "experiment_id": {
+              "type": "string"
+            },
+            "metric": {
+              "type": "string",
+              "enum": [
+                "mean_cv_macro_f1",
+                "std_cv_macro_f1",
+                "mean_train_macro_f1"
+              ]
+            },
+            "value": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "experiment_id",
+            "metric",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        "maxItems": 6
+      },
+      "reflection": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "experiment_id": {
+                "type": "string"
+              },
+              "assessment": {
+                "type": "string"
+              },
+              "next_plan": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "experiment_id",
+              "assessment",
+              "next_plan"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "required": [
+      "hypothesis",
+      "rationale",
+      "expected_outcome",
+      "config",
+      "evidence",
+      "reflection"
+    ],
+    "additionalProperties": false
+  },
+  "context": {
+    "dataset": {
+      "name": "openml_1464",
+      "scope": "development_only",
+      "n_samples": 599,
+      "n_features": 4,
+      "n_numeric": 4,
+      "n_categorical": 0,
+      "numeric_columns": [
+        "V1",
+        "V2",
+        "V3",
+        "V4"
+      ],
+      "categorical_columns": [],
+      "class_distribution": {
+        "0": 456,
+        "1": 143
+      },
+      "missing_values": {}
+    },
+    "budget_remaining": 16,
+    "tried": [
+      {
+        "experiment_id": "1464_42_baseline",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 1.0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null
+        }
+      },
+      {
+        "experiment_id": "9f6f0d5d98a1",
+        "config": {
+          "model_id": "decision_tree",
+          "hyperparameters": {
+            "max_depth": 5,
+            "min_samples_leaf": 2
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "none"
+          },
+          "class_weight": "balanced"
+        }
+      },
+      {
+        "experiment_id": "99936919dcc4",
+        "config": {
+          "model_id": "random_forest",
+          "hyperparameters": {
+            "n_estimators": 200,
+            "max_depth": 10,
+            "min_samples_leaf": 2,
+            "max_features": 1.0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "none"
+          },
+          "class_weight": "balanced"
+        }
+      },
+      {
+        "experiment_id": "518d7aca8ba6",
+        "config": {
+          "model_id": "extra_trees",
+          "hyperparameters": {
+            "n_estimators": 200,
+            "max_depth": 10,
+            "min_samples_leaf": 2,
+            "max_features": 1.0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "none"
+          },
+          "class_weight": "balanced"
+        }
+      },
+      {
+        "experiment_id": "aa4e806c44a3",
+        "config": {
+          "model_id": "hist_gradient_boosting",
+          "hyperparameters": {
+            "learning_rate": 0.05,
+            "max_iter": 200,
+            "max_leaf_nodes": 31,
+            "l2_regularization": 0.1
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": "balanced"
+        }
+      },
+      {
+        "experiment_id": "1157f54e7cce",
+        "config": {
+          "model_id": "svc",
+          "hyperparameters": {
+            "C": 1.0,
+            "gamma": "scale"
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": "balanced"
+        }
+      },
+      {
+        "experiment_id": "bd27f337a2b4",
+        "config": {
+          "model_id": "knn",
+          "hyperparameters": {
+            "n_neighbors": 11,
+            "weights": "distance",
+            "p": 2
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null
+        }
+      },
+      {
+        "experiment_id": "f5d4bf6c25e6",
+        "config": {
+          "model_id": "gaussian_nb",
+          "hyperparameters": {
+            "var_smoothing": 1e-09
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "none"
+          },
+          "class_weight": null
+        }
+      }
+    ],
+    "untried_models": [],
+    "experiment_feedback": null
+  }
+}

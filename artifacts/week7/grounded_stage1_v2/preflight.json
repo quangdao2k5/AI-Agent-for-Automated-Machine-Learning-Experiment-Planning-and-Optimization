@@ -1,0 +1,133 @@
+{
+  "cases": [
+    {
+      "request": {
+        "request_id": "case_1120_42_target_2",
+        "role": "calibration",
+        "dataset": "openml_1120",
+        "seed": 42,
+        "objective": "reach_target",
+        "metric": "mean_cv_macro_f1",
+        "baseline_cv": 0.7564483511741935,
+        "target_cv": 0.7959905835030529
+      },
+      "metadata": {
+        "n_samples": 15216,
+        "n_features": 10,
+        "missing_fraction": 0.0,
+        "minority_fraction": 0.3516692954784437,
+        "has_categorical": false
+      },
+      "group": "target_lower_gap__numeric"
+    },
+    {
+      "request": {
+        "request_id": "case_1489_42_target_2",
+        "role": "calibration",
+        "dataset": "openml_1489",
+        "seed": 42,
+        "objective": "reach_target",
+        "metric": "mean_cv_macro_f1",
+        "baseline_cv": 0.6839728894382958,
+        "target_cv": 0.8795552791374134
+      },
+      "metadata": {
+        "n_samples": 4323,
+        "n_features": 5,
+        "missing_fraction": 0.0,
+        "minority_fraction": 0.29354614850798055,
+        "has_categorical": false
+      },
+      "group": "target_higher_gap__numeric"
+    },
+    {
+      "request": {
+        "request_id": "case_15_42_target_1",
+        "role": "calibration",
+        "dataset": "openml_15",
+        "seed": 42,
+        "objective": "reach_target",
+        "metric": "mean_cv_macro_f1",
+        "baseline_cv": 0.9641713102651398,
+        "target_cv": 0.9723953723587155
+      },
+      "metadata": {
+        "n_samples": 559,
+        "n_features": 9,
+        "missing_fraction": 0.002583979328165375,
+        "minority_fraction": 0.3434704830053667,
+        "has_categorical": false
+      },
+      "group": "target_lower_gap__structured"
+    },
+    {
+      "request": {
+        "request_id": "case_1485_42_target_1",
+        "role": "calibration",
+        "dataset": "openml_1485",
+        "seed": 42,
+        "objective": "reach_target",
+        "metric": "mean_cv_macro_f1",
+        "baseline_cv": 0.5392367841982245,
+        "target_cv": 0.6820700428283059
+      },
+      "metadata": {
+        "n_samples": 2080,
+        "n_features": 500,
+        "missing_fraction": 0.0,
+        "minority_fraction": 0.5,
+        "has_categorical": false
+      },
+      "group": "target_higher_gap__structured"
+    },
+    {
+      "request": {
+        "request_id": "case_37_42_maximize",
+        "role": "calibration",
+        "dataset": "openml_37",
+        "seed": 42,
+        "objective": "maximize",
+        "metric": "mean_cv_macro_f1",
+        "baseline_cv": 0.7313706058635271
+      },
+      "metadata": {
+        "n_samples": 614,
+        "n_features": 8,
+        "missing_fraction": 0.0,
+        "minority_fraction": 0.3485342019543974,
+        "has_categorical": false
+      },
+      "group": "maximize__numeric"
+    },
+    {
+      "request": {
+        "request_id": "case_15_42_maximize",
+        "role": "calibration",
+        "dataset": "openml_15",
+        "seed": 42,
+        "objective": "maximize",
+        "metric": "mean_cv_macro_f1",
+        "baseline_cv": 0.9641713102651398
+      },
+      "metadata": {
+        "n_samples": 559,
+        "n_features": 9,
+        "missing_fraction": 0.002583979328165375,
+        "minority_fraction": 0.3434704830053667,
+        "has_categorical": false
+      },
+      "group": "maximize__structured"
+    }
+  ],
+  "new_api_calls": 0,
+  "new_study_cap_usd": 5.0,
+  "stage_cap_usd": 0.6,
+  "new_study_conservative_usd": 0.02088825,
+  "prior_ledgers": [
+    {
+      "path": "artifacts/week7/grounded_runner_v1/ledger.jsonl",
+      "sha256": "490aaf274846157ce39507f2b47ac47be9d5f4cc48d3417c521316ba235f9da9"
+    }
+  ],
+  "initialization_verified": true
+}

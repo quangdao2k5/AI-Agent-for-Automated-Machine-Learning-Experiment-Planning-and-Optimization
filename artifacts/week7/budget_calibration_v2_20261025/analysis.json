@@ -1,0 +1,4425 @@
+{
+  "audit": {
+    "sessions": 48,
+    "expected": 48,
+    "completed": 47,
+    "successful_ml": 437,
+    "validated_claims": 954,
+    "api_attempts": 429,
+    "known_cost_usd": 0.48683215999999957,
+    "unknown_attempts": 1,
+    "conservative_current_usd": 0.5385800000000005,
+    "prior_reserve_usd": 0.2127152,
+    "prior_calibration_conservative_usd": 0.0,
+    "combined_conservative_usd": 0.7512952000000005,
+    "main_benchmark_data_used": false,
+    "test_evaluated": false,
+    "rubric_scored": false
+  },
+  "invalid_output_categories": {
+    "Evidence mismatch": 6,
+    "Every evidence_id must have a validated metric claim": 19
+  },
+  "aggregates": [
+    {
+      "case": "ambitious_target",
+      "model": "gpt-4o-mini-2024-07-18",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 0,
+      "mean_cost_usd": 0.007776299999999999,
+      "max_known_cost_usd": 0.007805399999999999,
+      "mean_completed_cost_usd": 0.007776299999999999,
+      "mean_completed_best_cv": 0.740162748783989,
+      "mean_completed_gain": 0.06794237271701925,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.06794237271701925,
+      "mean_best_cv": 0.740162748783989,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.008438399999999999,
+      "guard_compatible_cap_usd": 0.04,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "ambitious_target",
+      "model": "gpt-5-nano-2025-08-07",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 0,
+      "mean_cost_usd": 0.006580010000000001,
+      "max_known_cost_usd": 0.007402550000000001,
+      "mean_completed_cost_usd": 0.006580010000000001,
+      "mean_completed_best_cv": 0.7559698734242468,
+      "mean_completed_gain": 0.0837494973572771,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.0837494973572771,
+      "mean_best_cv": 0.7559698734242468,
+      "invalid_outputs": 1,
+      "duplicates": 2,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.008266550000000001,
+      "guard_compatible_cap_usd": 0.03,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "ambitious_target",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 0,
+      "mean_cost_usd": 0.020084974999999998,
+      "max_known_cost_usd": 0.020226309999999997,
+      "mean_completed_cost_usd": 0.020084974999999998,
+      "mean_completed_best_cv": 0.7614464300877355,
+      "mean_completed_gain": 0.08922605402076578,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.08922605402076578,
+      "mean_best_cv": 0.7614464300877355,
+      "invalid_outputs": 3,
+      "duplicates": 1,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.02197735,
+      "guard_compatible_cap_usd": 0.11,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "bootstrap",
+      "model": "gpt-4o-mini-2024-07-18",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 2,
+      "mean_cost_usd": 0.0022530749999999998,
+      "max_known_cost_usd": 0.0023542499999999996,
+      "mean_completed_cost_usd": 0.0022530749999999998,
+      "mean_completed_best_cv": 0.9317735338111103,
+      "mean_completed_gain": 0.08247751059342873,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": 0.0005911499999999999,
+      "max_first_goal_cost_usd": 0.0007614,
+      "mean_gain": 0.08247751059342873,
+      "mean_best_cv": 0.9317735338111103,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.00250785,
+      "guard_compatible_cap_usd": 0.03,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "bootstrap",
+      "model": "gpt-5-nano-2025-08-07",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 2,
+      "mean_cost_usd": 0.0021523949999999997,
+      "max_known_cost_usd": 0.0025966699999999997,
+      "mean_completed_cost_usd": 0.0021523949999999997,
+      "mean_completed_best_cv": 0.9518795790805967,
+      "mean_completed_gain": 0.10258355586291523,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": 0.00042521000000000003,
+      "max_first_goal_cost_usd": 0.00063185,
+      "mean_gain": 0.10258355586291523,
+      "mean_best_cv": 0.9518795790805967,
+      "invalid_outputs": 1,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.0029307499999999998,
+      "guard_compatible_cap_usd": 0.03,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "bootstrap",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 2,
+      "mean_cost_usd": 0.005153825,
+      "max_known_cost_usd": 0.00526225,
+      "mean_completed_cost_usd": 0.005153825,
+      "mean_completed_best_cv": 0.9668740759341445,
+      "mean_completed_gain": 0.11757805271646299,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": 0.0014170500000000002,
+      "max_first_goal_cost_usd": 0.0016222,
+      "mean_gain": 0.11757805271646299,
+      "mean_best_cv": 0.9668740759341445,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.00526225,
+      "guard_compatible_cap_usd": 0.1,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "high_dim_target",
+      "model": "gpt-4o-mini-2024-07-18",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 0,
+      "mean_cost_usd": 0.008421975,
+      "max_known_cost_usd": 0.00862155,
+      "mean_completed_cost_usd": 0.008421975,
+      "mean_completed_best_cv": 0.8172834118551785,
+      "mean_completed_gain": 0.1598709715822504,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.1598709715822504,
+      "mean_best_cv": 0.8172834118551785,
+      "invalid_outputs": 1,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.009725550000000001,
+      "guard_compatible_cap_usd": 0.04,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "high_dim_target",
+      "model": "gpt-5-nano-2025-08-07",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 0,
+      "mean_cost_usd": 0.006134220000000001,
+      "max_known_cost_usd": 0.00645187,
+      "mean_completed_cost_usd": 0.006134220000000001,
+      "mean_completed_best_cv": 0.8204966610775442,
+      "mean_completed_gain": 0.1630842208046161,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.1630842208046161,
+      "mean_best_cv": 0.8204966610775442,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.006843550000000001,
+      "guard_compatible_cap_usd": 0.03,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "high_dim_target",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 0,
+      "mean_cost_usd": 0.017779050000000005,
+      "max_known_cost_usd": 0.017839850000000004,
+      "mean_completed_cost_usd": 0.017779050000000005,
+      "mean_completed_best_cv": 0.8273300741978099,
+      "mean_completed_gain": 0.1699176339248818,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.1699176339248818,
+      "mean_best_cv": 0.8273300741978099,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.017839850000000004,
+      "guard_compatible_cap_usd": 0.11,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "imbalanced_target",
+      "model": "gpt-4o-mini-2024-07-18",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 0,
+      "mean_cost_usd": 0.008930025,
+      "max_known_cost_usd": 0.00961275,
+      "mean_completed_cost_usd": 0.008930025,
+      "mean_completed_best_cv": 0.6810310511604367,
+      "mean_completed_gain": 0.09689896913738238,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.09689896913738238,
+      "mean_best_cv": 0.6810310511604367,
+      "invalid_outputs": 4,
+      "duplicates": 1,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.011379149999999998,
+      "guard_compatible_cap_usd": 0.04,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "imbalanced_target",
+      "model": "gpt-5-nano-2025-08-07",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 0,
+      "mean_cost_usd": 0.00694036,
+      "max_known_cost_usd": 0.00734172,
+      "mean_completed_cost_usd": 0.00694036,
+      "mean_completed_best_cv": 0.6622235721771417,
+      "mean_completed_gain": 0.07809149015408734,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.07809149015408734,
+      "mean_best_cv": 0.6622235721771417,
+      "invalid_outputs": 1,
+      "duplicates": 4,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.0083958,
+      "guard_compatible_cap_usd": 0.03,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "imbalanced_target",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 0,
+      "mean_cost_usd": 0.019269405,
+      "max_known_cost_usd": 0.02113321,
+      "mean_completed_cost_usd": 0.019269405,
+      "mean_completed_best_cv": 0.6713006244439731,
+      "mean_completed_gain": 0.08716854242091876,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.08716854242091876,
+      "mean_best_cv": 0.6713006244439731,
+      "invalid_outputs": 3,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.02357545,
+      "guard_compatible_cap_usd": 0.11,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "mixed_search",
+      "model": "gpt-4o-mini-2024-07-18",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": null,
+      "mean_cost_usd": 0.00781485,
+      "max_known_cost_usd": 0.00786015,
+      "mean_completed_cost_usd": 0.00781485,
+      "mean_completed_best_cv": 0.8218385559230563,
+      "mean_completed_gain": 0.14083273356473974,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.14083273356473974,
+      "mean_best_cv": 0.8218385559230563,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.008551350000000001,
+      "guard_compatible_cap_usd": 0.04,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "mixed_search",
+      "model": "gpt-5-nano-2025-08-07",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": null,
+      "mean_cost_usd": 0.007203475000000001,
+      "max_known_cost_usd": 0.007252980000000001,
+      "mean_completed_cost_usd": 0.007203475000000001,
+      "mean_completed_best_cv": 0.8237297172088678,
+      "mean_completed_gain": 0.1427238948505511,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.1427238948505511,
+      "mean_best_cv": 0.8237297172088678,
+      "invalid_outputs": 2,
+      "duplicates": 3,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.0081285,
+      "guard_compatible_cap_usd": 0.03,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "mixed_search",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": null,
+      "mean_cost_usd": 0.019373995,
+      "max_known_cost_usd": 0.02073659,
+      "mean_completed_cost_usd": 0.019373995,
+      "mean_completed_best_cv": 0.81932386291734,
+      "mean_completed_gain": 0.13831804055902341,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.13831804055902341,
+      "mean_best_cv": 0.81932386291734,
+      "invalid_outputs": 2,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.022671950000000003,
+      "guard_compatible_cap_usd": 0.11,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "nonlinear_search",
+      "model": "gpt-4o-mini-2024-07-18",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": null,
+      "mean_cost_usd": 0.00789585,
+      "max_known_cost_usd": 0.00796455,
+      "mean_completed_cost_usd": 0.00789585,
+      "mean_completed_best_cv": 0.956233935303584,
+      "mean_completed_gain": 0.1013549939424902,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.1013549939424902,
+      "mean_best_cv": 0.956233935303584,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.008578949999999998,
+      "guard_compatible_cap_usd": 0.04,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "nonlinear_search",
+      "model": "gpt-5-nano-2025-08-07",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": null,
+      "mean_cost_usd": 0.006748615000000001,
+      "max_known_cost_usd": 0.007166690000000001,
+      "mean_completed_cost_usd": 0.006748615000000001,
+      "mean_completed_best_cv": 0.9531024704686741,
+      "mean_completed_gain": 0.09822352910758031,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.09822352910758031,
+      "mean_best_cv": 0.9531024704686741,
+      "invalid_outputs": 3,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.00806525,
+      "guard_compatible_cap_usd": 0.03,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "nonlinear_search",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": null,
+      "mean_cost_usd": 0.017378724999999998,
+      "max_known_cost_usd": 0.01766855,
+      "mean_completed_cost_usd": 0.017378724999999998,
+      "mean_completed_best_cv": 0.9568595846155892,
+      "mean_completed_gain": 0.1019806432544953,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.1019806432544953,
+      "mean_best_cv": 0.9568595846155892,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.01766855,
+      "guard_compatible_cap_usd": 0.11,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "strong_baseline",
+      "model": "gpt-4o-mini-2024-07-18",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 0,
+      "mean_cost_usd": 0.008532075,
+      "max_known_cost_usd": 0.00856575,
+      "mean_completed_cost_usd": 0.008532075,
+      "mean_completed_best_cv": 0.9774721416502122,
+      "mean_completed_gain": 0.0,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.0,
+      "mean_best_cv": 0.9774721416502122,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.0091896,
+      "guard_compatible_cap_usd": 0.04,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "strong_baseline",
+      "model": "gpt-5-nano-2025-08-07",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 0,
+      "mean_cost_usd": 0.005905115,
+      "max_known_cost_usd": 0.00610067,
+      "mean_completed_cost_usd": 0.005905115,
+      "mean_completed_best_cv": 0.9774721416502122,
+      "mean_completed_gain": 0.0,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.0,
+      "mean_best_cv": 0.9774721416502122,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.0065499500000000006,
+      "guard_compatible_cap_usd": 0.03,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "strong_baseline",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 0,
+      "mean_cost_usd": 0.01833705,
+      "max_known_cost_usd": 0.018423350000000005,
+      "mean_completed_cost_usd": 0.01833705,
+      "mean_completed_best_cv": 0.9774721416502122,
+      "mean_completed_gain": 0.0,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": null,
+      "max_first_goal_cost_usd": null,
+      "mean_gain": 0.0,
+      "mean_best_cv": 0.9774721416502122,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.018423350000000005,
+      "guard_compatible_cap_usd": 0.11,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "weak_baseline",
+      "model": "gpt-4o-mini-2024-07-18",
+      "sessions": 2,
+      "completed": 1,
+      "goal_met": 1,
+      "mean_cost_usd": 0.00634095,
+      "max_known_cost_usd": 0.007752299999999999,
+      "mean_completed_cost_usd": 0.007752299999999999,
+      "mean_completed_best_cv": 0.9549979879626784,
+      "mean_completed_gain": 0.0950012444131646,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": 0.0005985,
+      "max_first_goal_cost_usd": 0.0005985,
+      "mean_gain": 0.09759949119203287,
+      "mean_best_cv": 0.9524784325531268,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "unknown_calls": 1,
+      "observed_completed_upper_usd": 0.0083667,
+      "guard_compatible_cap_usd": 0.03,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "weak_baseline",
+      "model": "gpt-5-nano-2025-08-07",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 2,
+      "mean_cost_usd": 0.0075692599999999995,
+      "max_known_cost_usd": 0.008551099999999999,
+      "mean_completed_cost_usd": 0.0075692599999999995,
+      "mean_completed_best_cv": 0.946230166113563,
+      "mean_completed_gain": 0.0913512247524692,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": 0.0004900500000000001,
+      "max_first_goal_cost_usd": 0.00165196,
+      "mean_gain": 0.0913512247524692,
+      "mean_best_cv": 0.946230166113563,
+      "invalid_outputs": 3,
+      "duplicates": 2,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.0094727,
+      "guard_compatible_cap_usd": 0.04,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    },
+    {
+      "case": "weak_baseline",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "sessions": 2,
+      "completed": 2,
+      "goal_met": 2,
+      "mean_cost_usd": 0.018840505,
+      "max_known_cost_usd": 0.01972551,
+      "mean_completed_cost_usd": 0.018840505,
+      "mean_completed_best_cv": 0.9549847720994753,
+      "mean_completed_gain": 0.10010583073838142,
+      "initial_goal_met": 0,
+      "min_first_goal_cost_usd": 0.0014862,
+      "max_first_goal_cost_usd": 0.00356695,
+      "mean_gain": 0.10010583073838142,
+      "mean_best_cv": 0.9549847720994753,
+      "invalid_outputs": 1,
+      "duplicates": 1,
+      "unknown_calls": 0,
+      "observed_completed_upper_usd": 0.021476549999999997,
+      "guard_compatible_cap_usd": 0.11,
+      "cap_is_provisional_observed_envelope_not_success_guarantee": true
+    }
+  ],
+  "sessions": [
+    {
+      "session": "ambitious_target/seed_137/gpt-4o-mini-2024-07-18",
+      "case": "ambitious_target",
+      "seed": 137,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.6683916724862974,
+      "best_cv": 0.7509696361821856,
+      "gain": 0.08257796369588821,
+      "cost_usd": 0.007747199999999999,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 16,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6683916724862974,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0006873,
+          "best_cv": 0.6730333033093115,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0014202,
+          "best_cv": 0.7349254051140193,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0022669499999999998,
+          "best_cv": 0.7398817215483882,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0031512,
+          "best_cv": 0.7398817215483882,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0040389,
+          "best_cv": 0.7509696361821856,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.0049269,
+          "best_cv": 0.7509696361821856,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.0058265999999999995,
+          "best_cv": 0.7509696361821856,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.006743699999999999,
+          "best_cv": 0.7509696361821856,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.007747199999999999,
+          "best_cv": 0.7509696361821856,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.008438399999999999,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0040389
+    },
+    {
+      "session": "ambitious_target/seed_137/gpt-5-nano-2025-08-07",
+      "case": "ambitious_target",
+      "seed": 137,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.6683916724862974,
+      "best_cv": 0.7509696361821856,
+      "gain": 0.08257796369588821,
+      "cost_usd": 0.007402550000000001,
+      "api_calls": 12,
+      "invalid_outputs": 1,
+      "duplicates": 2,
+      "claims_checked": 19,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6683916724862974,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00055151,
+          "best_cv": 0.6693095964604231,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00103106,
+          "best_cv": 0.6714140821667566,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0016631200000000001,
+          "best_cv": 0.6730333033093115,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.00288887,
+          "best_cv": 0.7472769338694866,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00355917,
+          "best_cv": 0.7472769338694866,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.00420012,
+          "best_cv": 0.7472769338694866,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.0060679,
+          "best_cv": 0.7509696361821856,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.0067554500000000005,
+          "best_cv": 0.7509696361821856,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.007402550000000001,
+          "best_cv": 0.7509696361821856,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.008266550000000001,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0060679
+    },
+    {
+      "session": "ambitious_target/seed_137/gpt-5.4-nano-2026-03-17",
+      "case": "ambitious_target",
+      "seed": 137,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.6683916724862974,
+      "best_cv": 0.7712415300262582,
+      "gain": 0.10284985753996079,
+      "cost_usd": 0.019943640000000002,
+      "api_calls": 11,
+      "invalid_outputs": 2,
+      "duplicates": 0,
+      "claims_checked": 28,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6683916724862974,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0015294500000000001,
+          "best_cv": 0.7661943726591803,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0032178500000000004,
+          "best_cv": 0.7661943726591803,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0050865500000000004,
+          "best_cv": 0.7661943726591803,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.007091450000000001,
+          "best_cv": 0.7661943726591803,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.009233300000000002,
+          "best_cv": 0.7711941440510947,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.011079050000000002,
+          "best_cv": 0.7711941440510947,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.013256300000000002,
+          "best_cv": 0.7711941440510947,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.016659280000000002,
+          "best_cv": 0.7711941440510947,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.019943640000000002,
+          "best_cv": 0.7712415300262582,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.021879000000000003,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.019943640000000002
+    },
+    {
+      "session": "ambitious_target/seed_42/gpt-4o-mini-2024-07-18",
+      "case": "ambitious_target",
+      "seed": 42,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.676049079647642,
+      "best_cv": 0.7293558613857923,
+      "gain": 0.05330678173815029,
+      "cost_usd": 0.007805399999999999,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 19,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.676049079647642,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0006775499999999999,
+          "best_cv": 0.676049079647642,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0014245499999999997,
+          "best_cv": 0.7279938635383433,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0023330999999999994,
+          "best_cv": 0.728090560631851,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0032026499999999996,
+          "best_cv": 0.728090560631851,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00410565,
+          "best_cv": 0.728090560631851,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.00498735,
+          "best_cv": 0.728090560631851,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.005983199999999999,
+          "best_cv": 0.7293558613857923,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.006872849999999999,
+          "best_cv": 0.7293558613857923,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.007805399999999999,
+          "best_cv": 0.7293558613857923,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.008419799999999998,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.005983199999999999
+    },
+    {
+      "session": "ambitious_target/seed_42/gpt-5-nano-2025-08-07",
+      "case": "ambitious_target",
+      "seed": 42,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.676049079647642,
+      "best_cv": 0.760970110666308,
+      "gain": 0.084921031018666,
+      "cost_usd": 0.005757470000000001,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 17,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.676049079647642,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00051086,
+          "best_cv": 0.7078371601413403,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0010380100000000002,
+          "best_cv": 0.7189904425207349,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00168087,
+          "best_cv": 0.7189904425207349,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0023119200000000003,
+          "best_cv": 0.7189904425207349,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0029592200000000003,
+          "best_cv": 0.7189904425207349,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.0037001700000000005,
+          "best_cv": 0.7218931859801967,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.004431570000000001,
+          "best_cv": 0.7304071384299924,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.005166970000000001,
+          "best_cv": 0.7507648530216438,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.005757470000000001,
+          "best_cv": 0.760970110666308,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.006091550000000001,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.005757470000000001
+    },
+    {
+      "session": "ambitious_target/seed_42/gpt-5.4-nano-2026-03-17",
+      "case": "ambitious_target",
+      "seed": 42,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.676049079647642,
+      "best_cv": 0.7516513301492128,
+      "gain": 0.07560225050157077,
+      "cost_usd": 0.020226309999999997,
+      "api_calls": 11,
+      "invalid_outputs": 1,
+      "duplicates": 1,
+      "claims_checked": 25,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.676049079647642,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00165495,
+          "best_cv": 0.7170893981387786,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0035908500000000005,
+          "best_cv": 0.7170893981387786,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0057097,
+          "best_cv": 0.7170893981387786,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.00782695,
+          "best_cv": 0.740290726609464,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.010974429999999999,
+          "best_cv": 0.740290726609464,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.01415966,
+          "best_cv": 0.740290726609464,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.015943759999999998,
+          "best_cv": 0.740290726609464,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.018151659999999997,
+          "best_cv": 0.740290726609464,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.020226309999999997,
+          "best_cv": 0.7516513301492128,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.02197735,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.020226309999999997
+    },
+    {
+      "session": "bootstrap/seed_137/gpt-4o-mini-2024-07-18",
+      "case": "bootstrap",
+      "seed": 137,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 4,
+      "successful_ml": 4,
+      "initial_cv": 0.8600032663104428,
+      "best_cv": 0.9500136391018738,
+      "gain": 0.09001037279143098,
+      "cost_usd": 0.0021519,
+      "api_calls": 3,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 3,
+      "met_goal": true,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8600032663104428,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0005911499999999999,
+          "best_cv": 0.8999418709164096,
+          "met_goal": true
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0013119,
+          "best_cv": 0.9387491136875145,
+          "met_goal": true
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0021519,
+          "best_cv": 0.9500136391018738,
+          "met_goal": true
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.0023822999999999995,
+      "first_goal_cost_usd": 0.0005911499999999999,
+      "last_improvement_cost_usd": 0.0021519
+    },
+    {
+      "session": "bootstrap/seed_137/gpt-5-nano-2025-08-07",
+      "case": "bootstrap",
+      "seed": 137,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 4,
+      "successful_ml": 4,
+      "initial_cv": 0.8600032663104428,
+      "best_cv": 0.9575056060180783,
+      "gain": 0.09750233970763555,
+      "cost_usd": 0.00170812,
+      "api_calls": 3,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 5,
+      "met_goal": true,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8600032663104428,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00042521000000000003,
+          "best_cv": 0.9575056060180783,
+          "met_goal": true
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00102566,
+          "best_cv": 0.9575056060180783,
+          "met_goal": true
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00170812,
+          "best_cv": 0.9575056060180783,
+          "met_goal": true
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.0018694000000000002,
+      "first_goal_cost_usd": 0.00042521000000000003,
+      "last_improvement_cost_usd": 0.00042521000000000003
+    },
+    {
+      "session": "bootstrap/seed_137/gpt-5.4-nano-2026-03-17",
+      "case": "bootstrap",
+      "seed": 137,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 4,
+      "successful_ml": 4,
+      "initial_cv": 0.8600032663104428,
+      "best_cv": 0.9600039505513372,
+      "gain": 0.10000068424089448,
+      "cost_usd": 0.00526225,
+      "api_calls": 3,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 11,
+      "met_goal": true,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8600032663104428,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0016222,
+          "best_cv": 0.8600032663104428,
+          "met_goal": true
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00327315,
+          "best_cv": 0.9387672069763179,
+          "met_goal": true
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00526225,
+          "best_cv": 0.9600039505513372,
+          "met_goal": true
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.00526225,
+      "first_goal_cost_usd": 0.0016222,
+      "last_improvement_cost_usd": 0.00526225
+    },
+    {
+      "session": "bootstrap/seed_42/gpt-4o-mini-2024-07-18",
+      "case": "bootstrap",
+      "seed": 42,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 4,
+      "successful_ml": 4,
+      "initial_cv": 0.8385887801249203,
+      "best_cv": 0.9135334285203468,
+      "gain": 0.07494464839542647,
+      "cost_usd": 0.0023542499999999996,
+      "api_calls": 3,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 9,
+      "met_goal": true,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8385887801249203,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0007614,
+          "best_cv": 0.8685507451906999,
+          "met_goal": true
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0015148499999999999,
+          "best_cv": 0.9123685255771838,
+          "met_goal": true
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0023542499999999996,
+          "best_cv": 0.9135334285203468,
+          "met_goal": true
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.00250785,
+      "first_goal_cost_usd": 0.0007614,
+      "last_improvement_cost_usd": 0.0023542499999999996
+    },
+    {
+      "session": "bootstrap/seed_42/gpt-5-nano-2025-08-07",
+      "case": "bootstrap",
+      "seed": 42,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 4,
+      "successful_ml": 4,
+      "initial_cv": 0.8385887801249203,
+      "best_cv": 0.9462535521431152,
+      "gain": 0.10766477201819491,
+      "cost_usd": 0.0025966699999999997,
+      "api_calls": 4,
+      "invalid_outputs": 1,
+      "duplicates": 0,
+      "claims_checked": 11,
+      "met_goal": true,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8385887801249203,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00063185,
+          "best_cv": 0.8685507451906999,
+          "met_goal": true
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0012685,
+          "best_cv": 0.9462535521431152,
+          "met_goal": true
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0025966699999999997,
+          "best_cv": 0.9462535521431152,
+          "met_goal": true
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.0029307499999999998,
+      "first_goal_cost_usd": 0.00063185,
+      "last_improvement_cost_usd": 0.0012685
+    },
+    {
+      "session": "bootstrap/seed_42/gpt-5.4-nano-2026-03-17",
+      "case": "bootstrap",
+      "seed": 42,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 4,
+      "successful_ml": 4,
+      "initial_cv": 0.8385887801249203,
+      "best_cv": 0.9737442013169518,
+      "gain": 0.1351554211920315,
+      "cost_usd": 0.0050454,
+      "api_calls": 3,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 13,
+      "met_goal": true,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8385887801249203,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0014170500000000002,
+          "best_cv": 0.9549449844339574,
+          "met_goal": true
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0031368500000000005,
+          "best_cv": 0.9587124488604152,
+          "met_goal": true
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0050454,
+          "best_cv": 0.9737442013169518,
+          "met_goal": true
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.0050454,
+      "first_goal_cost_usd": 0.0014170500000000002,
+      "last_improvement_cost_usd": 0.0050454
+    },
+    {
+      "session": "high_dim_target/seed_137/gpt-4o-mini-2024-07-18",
+      "case": "high_dim_target",
+      "seed": 137,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.6674386131211719,
+      "best_cv": 0.8398753096936816,
+      "gain": 0.1724366965725097,
+      "cost_usd": 0.00862155,
+      "api_calls": 10,
+      "invalid_outputs": 1,
+      "duplicates": 0,
+      "claims_checked": 19,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6674386131211719,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0007064999999999999,
+          "best_cv": 0.7211924256382048,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0014539499999999999,
+          "best_cv": 0.7785709753812696,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0023241,
+          "best_cv": 0.7785709753812696,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0032412,
+          "best_cv": 0.83863493950923,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00413985,
+          "best_cv": 0.8398753096936816,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.0050646,
+          "best_cv": 0.8398753096936816,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.0060273,
+          "best_cv": 0.8398753096936816,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.007566450000000001,
+          "best_cv": 0.8398753096936816,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.00862155,
+          "best_cv": 0.8398753096936816,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.009725550000000001,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.00413985
+    },
+    {
+      "session": "high_dim_target/seed_137/gpt-5-nano-2025-08-07",
+      "case": "high_dim_target",
+      "seed": 137,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.6674386131211719,
+      "best_cv": 0.833641256314277,
+      "gain": 0.16620264319310507,
+      "cost_usd": 0.00645187,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 29,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6674386131211719,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0006015,
+          "best_cv": 0.7152115099093396,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00131575,
+          "best_cv": 0.833641256314277,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0019643100000000004,
+          "best_cv": 0.833641256314277,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0025566600000000005,
+          "best_cv": 0.833641256314277,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0032799600000000006,
+          "best_cv": 0.833641256314277,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.00392142,
+          "best_cv": 0.833641256314277,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.0048140200000000005,
+          "best_cv": 0.833641256314277,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.00562447,
+          "best_cv": 0.833641256314277,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.00645187,
+          "best_cv": 0.833641256314277,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.006843550000000001,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.00131575
+    },
+    {
+      "session": "high_dim_target/seed_137/gpt-5.4-nano-2026-03-17",
+      "case": "high_dim_target",
+      "seed": 137,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.6674386131211719,
+      "best_cv": 0.8423127506525624,
+      "gain": 0.17487413753139047,
+      "cost_usd": 0.017839850000000004,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 26,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6674386131211719,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0015986,
+          "best_cv": 0.6674386131211719,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0034767,
+          "best_cv": 0.7849152319623269,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00535355,
+          "best_cv": 0.7849152319623269,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.00736175,
+          "best_cv": 0.7849152319623269,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0093795,
+          "best_cv": 0.7849152319623269,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.011565350000000002,
+          "best_cv": 0.7973728759665889,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.013637450000000002,
+          "best_cv": 0.833641256314277,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.015745150000000003,
+          "best_cv": 0.8423127506525624,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.017839850000000004,
+          "best_cv": 0.8423127506525624,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.017839850000000004,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.015745150000000003
+    },
+    {
+      "session": "high_dim_target/seed_42/gpt-4o-mini-2024-07-18",
+      "case": "high_dim_target",
+      "seed": 42,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.6473862674246843,
+      "best_cv": 0.7946915140166754,
+      "gain": 0.14730524659199107,
+      "cost_usd": 0.0082224,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 22,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6473862674246843,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0007123499999999998,
+          "best_cv": 0.7469140367399875,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.001467,
+          "best_cv": 0.7623329145428901,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0024204,
+          "best_cv": 0.7623329145428901,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0033699,
+          "best_cv": 0.7623329145428901,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0043341,
+          "best_cv": 0.7946915140166754,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.00525435,
+          "best_cv": 0.7946915140166754,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.006228,
+          "best_cv": 0.7946915140166754,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.0071949,
+          "best_cv": 0.7946915140166754,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.0082224,
+          "best_cv": 0.7946915140166754,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.008836799999999999,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0043341
+    },
+    {
+      "session": "high_dim_target/seed_42/gpt-5-nano-2025-08-07",
+      "case": "high_dim_target",
+      "seed": 42,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.6473862674246843,
+      "best_cv": 0.8073520658408114,
+      "gain": 0.15996579841612713,
+      "cost_usd": 0.005816570000000001,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 21,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6473862674246843,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0005444599999999999,
+          "best_cv": 0.8073520658408114,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00118557,
+          "best_cv": 0.8073520658408114,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00181627,
+          "best_cv": 0.8073520658408114,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0024242200000000004,
+          "best_cv": 0.8073520658408114,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0030977700000000006,
+          "best_cv": 0.8073520658408114,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.0038375700000000007,
+          "best_cv": 0.8073520658408114,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.004457020000000001,
+          "best_cv": 0.8073520658408114,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.005139370000000001,
+          "best_cv": 0.8073520658408114,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.005816570000000001,
+          "best_cv": 0.8073520658408114,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.00632345,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0005444599999999999
+    },
+    {
+      "session": "high_dim_target/seed_42/gpt-5.4-nano-2026-03-17",
+      "case": "high_dim_target",
+      "seed": 42,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.6473862674246843,
+      "best_cv": 0.8123473977430574,
+      "gain": 0.16496113031837312,
+      "cost_usd": 0.01771825,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 25,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6473862674246843,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0014357,
+          "best_cv": 0.6498876720606251,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0032077500000000005,
+          "best_cv": 0.7599242987423986,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0051771000000000005,
+          "best_cv": 0.7747080365369401,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.00709665,
+          "best_cv": 0.7821192276311293,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0090425,
+          "best_cv": 0.7821192276311293,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.0113663,
+          "best_cv": 0.8073520658408114,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.0133674,
+          "best_cv": 0.8073520658408114,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.01561795,
+          "best_cv": 0.8123473977430574,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.01771825,
+          "best_cv": 0.8123473977430574,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.01771825,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.01561795
+    },
+    {
+      "session": "imbalanced_target/seed_137/gpt-4o-mini-2024-07-18",
+      "case": "imbalanced_target",
+      "seed": 137,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.6588199588254375,
+      "best_cv": 0.7210653848316187,
+      "gain": 0.062245426006181215,
+      "cost_usd": 0.008247299999999999,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 26,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6588199588254375,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0007021499999999999,
+          "best_cv": 0.6588199588254375,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0014553,
+          "best_cv": 0.6855692725437494,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0024166500000000002,
+          "best_cv": 0.7207697104526138,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0032892000000000004,
+          "best_cv": 0.7210653848316187,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0042579,
+          "best_cv": 0.7210653848316187,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.00518145,
+          "best_cv": 0.7210653848316187,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.0061978499999999995,
+          "best_cv": 0.7210653848316187,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.00724005,
+          "best_cv": 0.7210653848316187,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.008247299999999999,
+          "best_cv": 0.7210653848316187,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.0087081,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0032892000000000004
+    },
+    {
+      "session": "imbalanced_target/seed_137/gpt-5-nano-2025-08-07",
+      "case": "imbalanced_target",
+      "seed": 137,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 9,
+      "initial_cv": 0.6588199588254375,
+      "best_cv": 0.72686793991265,
+      "gain": 0.06804798108721244,
+      "cost_usd": 0.00734172,
+      "api_calls": 12,
+      "invalid_outputs": 1,
+      "duplicates": 3,
+      "claims_checked": 16,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6588199588254375,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00042356,
+          "best_cv": 0.6588199588254375,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0009561600000000001,
+          "best_cv": 0.72686793991265,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00279304,
+          "best_cv": 0.72686793991265,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0034167900000000003,
+          "best_cv": 0.72686793991265,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00396029,
+          "best_cv": 0.72686793991265,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.00465744,
+          "best_cv": 0.72686793991265,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.00543734,
+          "best_cv": 0.72686793991265,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.00607044,
+          "best_cv": 0.72686793991265,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.00734172,
+          "best_cv": 0.72686793991265,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.0083958,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0009561600000000001
+    },
+    {
+      "session": "imbalanced_target/seed_137/gpt-5.4-nano-2026-03-17",
+      "case": "imbalanced_target",
+      "seed": 137,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.6588199588254375,
+      "best_cv": 0.6834881290947777,
+      "gain": 0.024668170269340206,
+      "cost_usd": 0.0174056,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 24,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6588199588254375,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00146125,
+          "best_cv": 0.6588199588254375,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0030394000000000003,
+          "best_cv": 0.6588199588254375,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0048381000000000006,
+          "best_cv": 0.6588199588254375,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0071203,
+          "best_cv": 0.6701642660633406,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00927235,
+          "best_cv": 0.6701642660633406,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.01140645,
+          "best_cv": 0.6701642660633406,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.0134909,
+          "best_cv": 0.6834881290947777,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.01539215,
+          "best_cv": 0.6834881290947777,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.0174056,
+          "best_cv": 0.6834881290947777,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.0174056,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0134909
+    },
+    {
+      "session": "imbalanced_target/seed_42/gpt-4o-mini-2024-07-18",
+      "case": "imbalanced_target",
+      "seed": 42,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 9,
+      "initial_cv": 0.5094442052206711,
+      "best_cv": 0.6409967174892547,
+      "gain": 0.13155251226858355,
+      "cost_usd": 0.00961275,
+      "api_calls": 13,
+      "invalid_outputs": 4,
+      "duplicates": 1,
+      "claims_checked": 13,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.5094442052206711,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00177945,
+          "best_cv": 0.5094442052206711,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0028871999999999995,
+          "best_cv": 0.5320708843596235,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0036268499999999996,
+          "best_cv": 0.533457185280335,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0044123999999999995,
+          "best_cv": 0.533457185280335,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00532035,
+          "best_cv": 0.6104466107932642,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.00620535,
+          "best_cv": 0.6116731875383006,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.0071127,
+          "best_cv": 0.6284539538626585,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.0080289,
+          "best_cv": 0.6409967174892547,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.00961275,
+          "best_cv": 0.6409967174892547,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.011379149999999998,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0080289
+    },
+    {
+      "session": "imbalanced_target/seed_42/gpt-5-nano-2025-08-07",
+      "case": "imbalanced_target",
+      "seed": 42,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.5094442052206711,
+      "best_cv": 0.5975792044416334,
+      "gain": 0.08813499922096224,
+      "cost_usd": 0.006539,
+      "api_calls": 10,
+      "invalid_outputs": 0,
+      "duplicates": 1,
+      "claims_checked": 22,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.5094442052206711,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00052536,
+          "best_cv": 0.5094442052206711,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00107546,
+          "best_cv": 0.5768422822294575,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00241894,
+          "best_cv": 0.5768422822294575,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0032393400000000003,
+          "best_cv": 0.583917021056088,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0039296900000000004,
+          "best_cv": 0.583917021056088,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.0046432900000000004,
+          "best_cv": 0.583917021056088,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.00521,
+          "best_cv": 0.5975792044416334,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.00585075,
+          "best_cv": 0.5975792044416334,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.006539,
+          "best_cv": 0.5975792044416334,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.007201399999999999,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.00521
+    },
+    {
+      "session": "imbalanced_target/seed_42/gpt-5.4-nano-2026-03-17",
+      "case": "imbalanced_target",
+      "seed": 42,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.5094442052206711,
+      "best_cv": 0.6591131197931684,
+      "gain": 0.1496689145724973,
+      "cost_usd": 0.02113321,
+      "api_calls": 12,
+      "invalid_outputs": 3,
+      "duplicates": 0,
+      "claims_checked": 28,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.5094442052206711,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0017,
+          "best_cv": 0.5656952205694988,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0042994999999999995,
+          "best_cv": 0.5661300847381273,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.006274749999999999,
+          "best_cv": 0.5670825961303245,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.008513999999999999,
+          "best_cv": 0.6402944234723359,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.010544749999999999,
+          "best_cv": 0.6402944234723359,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.01251745,
+          "best_cv": 0.6576027135739627,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.014249649999999999,
+          "best_cv": 0.6576027135739627,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.01764563,
+          "best_cv": 0.6591131197931684,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.02113321,
+          "best_cv": 0.6591131197931684,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.02357545,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.01764563
+    },
+    {
+      "session": "mixed_search/seed_137/gpt-4o-mini-2024-07-18",
+      "case": "mixed_search",
+      "seed": 137,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.7123376215025164,
+      "best_cv": 0.8374928954041266,
+      "gain": 0.1251552739016102,
+      "cost_usd": 0.00776955,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 23,
+      "met_goal": null,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.7123376215025164,
+          "met_goal": null
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0007164,
+          "best_cv": 0.7238801895085331,
+          "met_goal": null
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0014431499999999998,
+          "best_cv": 0.8272998599654765,
+          "met_goal": null
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00228795,
+          "best_cv": 0.8272998599654765,
+          "met_goal": null
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0031653,
+          "best_cv": 0.8272998599654765,
+          "met_goal": null
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.004044,
+          "best_cv": 0.8296572637234116,
+          "met_goal": null
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.0049623,
+          "best_cv": 0.8323200955330895,
+          "met_goal": null
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.00585225,
+          "best_cv": 0.8374928954041266,
+          "met_goal": null
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.00680415,
+          "best_cv": 0.8374928954041266,
+          "met_goal": null
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.00776955,
+          "best_cv": 0.8374928954041266,
+          "met_goal": null
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.00846075,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.00585225
+    },
+    {
+      "session": "mixed_search/seed_137/gpt-5-nano-2025-08-07",
+      "case": "mixed_search",
+      "seed": 137,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.7123376215025164,
+      "best_cv": 0.8374929865971271,
+      "gain": 0.12515536509461067,
+      "cost_usd": 0.007252980000000001,
+      "api_calls": 11,
+      "invalid_outputs": 0,
+      "duplicates": 2,
+      "claims_checked": 16,
+      "met_goal": null,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.7123376215025164,
+          "met_goal": null
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0005065600000000001,
+          "best_cv": 0.7226321022499439,
+          "met_goal": null
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0010729200000000002,
+          "best_cv": 0.7795140226980939,
+          "met_goal": null
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0017972700000000001,
+          "best_cv": 0.8374929865971271,
+          "met_goal": null
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0036013800000000004,
+          "best_cv": 0.8374929865971271,
+          "met_goal": null
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00420958,
+          "best_cv": 0.8374929865971271,
+          "met_goal": null
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.00486778,
+          "best_cv": 0.8374929865971271,
+          "met_goal": null
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.0056748300000000005,
+          "best_cv": 0.8374929865971271,
+          "met_goal": null
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.00654983,
+          "best_cv": 0.8374929865971271,
+          "met_goal": null
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.007252980000000001,
+          "best_cv": 0.8374929865971271,
+          "met_goal": null
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.0081285,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0017972700000000001
+    },
+    {
+      "session": "mixed_search/seed_137/gpt-5.4-nano-2026-03-17",
+      "case": "mixed_search",
+      "seed": 137,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.7123376215025164,
+      "best_cv": 0.8599185407907782,
+      "gain": 0.14758091928826178,
+      "cost_usd": 0.018011400000000004,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 33,
+      "met_goal": null,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.7123376215025164,
+          "met_goal": null
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0015030500000000001,
+          "best_cv": 0.8374284292577793,
+          "met_goal": null
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0032898,
+          "best_cv": 0.8374284292577793,
+          "met_goal": null
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00539785,
+          "best_cv": 0.8374284292577793,
+          "met_goal": null
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0073162,
+          "best_cv": 0.8386964928662887,
+          "met_goal": null
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00948815,
+          "best_cv": 0.8386964928662887,
+          "met_goal": null
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.011345500000000001,
+          "best_cv": 0.8386964928662887,
+          "met_goal": null
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.013507750000000002,
+          "best_cv": 0.8386964928662887,
+          "met_goal": null
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.015771300000000002,
+          "best_cv": 0.8386964928662887,
+          "met_goal": null
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.018011400000000004,
+          "best_cv": 0.8599185407907782,
+          "met_goal": null
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.018011400000000004,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.018011400000000004
+    },
+    {
+      "session": "mixed_search/seed_42/gpt-4o-mini-2024-07-18",
+      "case": "mixed_search",
+      "seed": 42,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.6496740232141168,
+      "best_cv": 0.8061842164419861,
+      "gain": 0.1565101932278693,
+      "cost_usd": 0.00786015,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 10,
+      "met_goal": null,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6496740232141168,
+          "met_goal": null
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0006112499999999999,
+          "best_cv": 0.6821207469781668,
+          "met_goal": null
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0013792499999999998,
+          "best_cv": 0.7119939233782837,
+          "met_goal": null
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.002235,
+          "best_cv": 0.762434838063952,
+          "met_goal": null
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0031378499999999998,
+          "best_cv": 0.8061842164419861,
+          "met_goal": null
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.004041599999999999,
+          "best_cv": 0.8061842164419861,
+          "met_goal": null
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.004935749999999999,
+          "best_cv": 0.8061842164419861,
+          "met_goal": null
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.005844149999999999,
+          "best_cv": 0.8061842164419861,
+          "met_goal": null
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.006848549999999999,
+          "best_cv": 0.8061842164419861,
+          "met_goal": null
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.00786015,
+          "best_cv": 0.8061842164419861,
+          "met_goal": null
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.008551350000000001,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0031378499999999998
+    },
+    {
+      "session": "mixed_search/seed_42/gpt-5-nano-2025-08-07",
+      "case": "mixed_search",
+      "seed": 42,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 9,
+      "initial_cv": 0.6496740232141168,
+      "best_cv": 0.8099664478206083,
+      "gain": 0.1602924246064915,
+      "cost_usd": 0.007153970000000001,
+      "api_calls": 11,
+      "invalid_outputs": 2,
+      "duplicates": 1,
+      "claims_checked": 20,
+      "met_goal": null,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6496740232141168,
+          "met_goal": null
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00052021,
+          "best_cv": 0.6821207469781668,
+          "met_goal": null
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0021621,
+          "best_cv": 0.6821207469781668,
+          "met_goal": null
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00278991,
+          "best_cv": 0.7397049372911441,
+          "met_goal": null
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.00356666,
+          "best_cv": 0.8061842164419861,
+          "met_goal": null
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00427497,
+          "best_cv": 0.8061842164419861,
+          "met_goal": null
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.004977720000000001,
+          "best_cv": 0.8061842164419861,
+          "met_goal": null
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.005735220000000001,
+          "best_cv": 0.8099664478206083,
+          "met_goal": null
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.006467120000000001,
+          "best_cv": 0.8099664478206083,
+          "met_goal": null
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.007153970000000001,
+          "best_cv": 0.8099664478206083,
+          "met_goal": null
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.00803525,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.005735220000000001
+    },
+    {
+      "session": "mixed_search/seed_42/gpt-5.4-nano-2026-03-17",
+      "case": "mixed_search",
+      "seed": 42,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.6496740232141168,
+      "best_cv": 0.7787291850439019,
+      "gain": 0.12905516182978505,
+      "cost_usd": 0.02073659,
+      "api_calls": 11,
+      "invalid_outputs": 2,
+      "duplicates": 0,
+      "claims_checked": 31,
+      "met_goal": null,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.6496740232141168,
+          "met_goal": null
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00158395,
+          "best_cv": 0.762364996532021,
+          "met_goal": null
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00329475,
+          "best_cv": 0.7787291850439019,
+          "met_goal": null
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00506245,
+          "best_cv": 0.7787291850439019,
+          "met_goal": null
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0071671999999999994,
+          "best_cv": 0.7787291850439019,
+          "met_goal": null
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.01041788,
+          "best_cv": 0.7787291850439019,
+          "met_goal": null
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.01259008,
+          "best_cv": 0.7787291850439019,
+          "met_goal": null
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.01487733,
+          "best_cv": 0.7787291850439019,
+          "met_goal": null
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.018286339999999998,
+          "best_cv": 0.7787291850439019,
+          "met_goal": null
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.02073659,
+          "best_cv": 0.7787291850439019,
+          "met_goal": null
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.022671950000000003,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.00329475
+    },
+    {
+      "session": "nonlinear_search/seed_137/gpt-4o-mini-2024-07-18",
+      "case": "nonlinear_search",
+      "seed": 137,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.8599967435495138,
+      "best_cv": 0.9549979879626784,
+      "gain": 0.0950012444131646,
+      "cost_usd": 0.00782715,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 18,
+      "met_goal": null,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8599967435495138,
+          "met_goal": null
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0007012499999999999,
+          "best_cv": 0.9249445072740236,
+          "met_goal": null
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0014215499999999997,
+          "best_cv": 0.9424773462326966,
+          "met_goal": null
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0022678499999999996,
+          "best_cv": 0.9424773462326966,
+          "met_goal": null
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0031255499999999995,
+          "best_cv": 0.9549979879626784,
+          "met_goal": null
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.003997799999999999,
+          "best_cv": 0.9549979879626784,
+          "met_goal": null
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.004909799999999999,
+          "best_cv": 0.9549979879626784,
+          "met_goal": null
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.005817599999999999,
+          "best_cv": 0.9549979879626784,
+          "met_goal": null
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.00680685,
+          "best_cv": 0.9549979879626784,
+          "met_goal": null
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.00782715,
+          "best_cv": 0.9549979879626784,
+          "met_goal": null
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.00851835,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0031255499999999995
+    },
+    {
+      "session": "nonlinear_search/seed_137/gpt-5-nano-2025-08-07",
+      "case": "nonlinear_search",
+      "seed": 137,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.8599967435495138,
+      "best_cv": 0.9487372318190332,
+      "gain": 0.08874048826951941,
+      "cost_usd": 0.006330540000000001,
+      "api_calls": 10,
+      "invalid_outputs": 1,
+      "duplicates": 0,
+      "claims_checked": 20,
+      "met_goal": null,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8599967435495138,
+          "met_goal": null
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0005847000000000001,
+          "best_cv": 0.9387453951007174,
+          "met_goal": null
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00151893,
+          "best_cv": 0.9387453951007174,
+          "met_goal": null
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00218463,
+          "best_cv": 0.9449926300263233,
+          "met_goal": null
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.00293018,
+          "best_cv": 0.9449926300263233,
+          "met_goal": null
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00361919,
+          "best_cv": 0.9487372318190332,
+          "met_goal": null
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.00419129,
+          "best_cv": 0.9487372318190332,
+          "met_goal": null
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.004741240000000001,
+          "best_cv": 0.9487372318190332,
+          "met_goal": null
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.0054934400000000005,
+          "best_cv": 0.9487372318190332,
+          "met_goal": null
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.006330540000000001,
+          "best_cv": 0.9487372318190332,
+          "met_goal": null
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.006854700000000002,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.00361919
+    },
+    {
+      "session": "nonlinear_search/seed_137/gpt-5.4-nano-2026-03-17",
+      "case": "nonlinear_search",
+      "seed": 137,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.8599967435495138,
+      "best_cv": 0.9562443919828052,
+      "gain": 0.09624764843329137,
+      "cost_usd": 0.01766855,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 32,
+      "met_goal": null,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8599967435495138,
+          "met_goal": null
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00168975,
+          "best_cv": 0.9549979879626784,
+          "met_goal": null
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00345895,
+          "best_cv": 0.9549979879626784,
+          "met_goal": null
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0052803,
+          "best_cv": 0.9549979879626784,
+          "met_goal": null
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0071397,
+          "best_cv": 0.9549979879626784,
+          "met_goal": null
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0092277,
+          "best_cv": 0.9549979879626784,
+          "met_goal": null
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.01147945,
+          "best_cv": 0.9549979879626784,
+          "met_goal": null
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.0136897,
+          "best_cv": 0.9562443919828052,
+          "met_goal": null
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.015662950000000002,
+          "best_cv": 0.9562443919828052,
+          "met_goal": null
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.01766855,
+          "best_cv": 0.9562443919828052,
+          "met_goal": null
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.01766855,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0136897
+    },
+    {
+      "session": "nonlinear_search/seed_42/gpt-4o-mini-2024-07-18",
+      "case": "nonlinear_search",
+      "seed": 42,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.8497611391726739,
+      "best_cv": 0.9574698826444897,
+      "gain": 0.1077087434718158,
+      "cost_usd": 0.00796455,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 19,
+      "met_goal": null,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8497611391726739,
+          "met_goal": null
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00059055,
+          "best_cv": 0.9275031454522192,
+          "met_goal": null
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0013043999999999998,
+          "best_cv": 0.9562213381181003,
+          "met_goal": null
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0022242,
+          "best_cv": 0.9574698826444897,
+          "met_goal": null
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0030964499999999997,
+          "best_cv": 0.9574698826444897,
+          "met_goal": null
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0040018499999999995,
+          "best_cv": 0.9574698826444897,
+          "met_goal": null
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.00489345,
+          "best_cv": 0.9574698826444897,
+          "met_goal": null
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.005889,
+          "best_cv": 0.9574698826444897,
+          "met_goal": null
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.00694485,
+          "best_cv": 0.9574698826444897,
+          "met_goal": null
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.00796455,
+          "best_cv": 0.9574698826444897,
+          "met_goal": null
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.008578949999999998,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0022242
+    },
+    {
+      "session": "nonlinear_search/seed_42/gpt-5-nano-2025-08-07",
+      "case": "nonlinear_search",
+      "seed": 42,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.8497611391726739,
+      "best_cv": 0.9574677091183151,
+      "gain": 0.1077065699456412,
+      "cost_usd": 0.007166690000000001,
+      "api_calls": 11,
+      "invalid_outputs": 2,
+      "duplicates": 0,
+      "claims_checked": 18,
+      "met_goal": null,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8497611391726739,
+          "met_goal": null
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0005367000000000001,
+          "best_cv": 0.8510273449268627,
+          "met_goal": null
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0011441,
+          "best_cv": 0.9275031454522192,
+          "met_goal": null
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0017755500000000003,
+          "best_cv": 0.9275031454522192,
+          "met_goal": null
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0030777000000000005,
+          "best_cv": 0.9574677091183151,
+          "met_goal": null
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0037926100000000005,
+          "best_cv": 0.9574677091183151,
+          "met_goal": null
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.00469721,
+          "best_cv": 0.9574677091183151,
+          "met_goal": null
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.00534611,
+          "best_cv": 0.9574677091183151,
+          "met_goal": null
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.0059415100000000005,
+          "best_cv": 0.9574677091183151,
+          "met_goal": null
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.007166690000000001,
+          "best_cv": 0.9574677091183151,
+          "met_goal": null
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.00806525,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0030777000000000005
+    },
+    {
+      "session": "nonlinear_search/seed_42/gpt-5.4-nano-2026-03-17",
+      "case": "nonlinear_search",
+      "seed": 42,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.8497611391726739,
+      "best_cv": 0.9574747772483732,
+      "gain": 0.10771363807569923,
+      "cost_usd": 0.017088899999999997,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 27,
+      "met_goal": null,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8497611391726739,
+          "met_goal": null
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0016570500000000002,
+          "best_cv": 0.9449879521345309,
+          "met_goal": null
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00337445,
+          "best_cv": 0.9449879521345309,
+          "met_goal": null
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00519955,
+          "best_cv": 0.9449879521345309,
+          "met_goal": null
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.007213499999999999,
+          "best_cv": 0.9487210440210596,
+          "met_goal": null
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.009310949999999998,
+          "best_cv": 0.9562181132155297,
+          "met_goal": null
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.011167249999999998,
+          "best_cv": 0.9562181132155297,
+          "met_goal": null
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.013052299999999998,
+          "best_cv": 0.9562181132155297,
+          "met_goal": null
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.015040249999999998,
+          "best_cv": 0.9562181132155297,
+          "met_goal": null
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.017088899999999997,
+          "best_cv": 0.9574747772483732,
+          "met_goal": null
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.017088899999999997,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.017088899999999997
+    },
+    {
+      "session": "strong_baseline/seed_137/gpt-4o-mini-2024-07-18",
+      "case": "strong_baseline",
+      "seed": 137,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.9811813443182423,
+      "best_cv": 0.9811813443182423,
+      "gain": 0.0,
+      "cost_usd": 0.0084984,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 26,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0006917999999999999,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0014602499999999997,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0023331,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0033303,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00431925,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.0053748,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.00642735,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.0074529,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.0084984,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.0091896,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0
+    },
+    {
+      "session": "strong_baseline/seed_137/gpt-5-nano-2025-08-07",
+      "case": "strong_baseline",
+      "seed": 137,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.9811813443182423,
+      "best_cv": 0.9811813443182423,
+      "gain": 0.0,
+      "cost_usd": 0.00610067,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 16,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00058946,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0010989199999999998,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0017410699999999997,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0023964699999999995,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0031536699999999995,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.003924769999999999,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.00458092,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.0053044699999999995,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.00610067,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.0065499500000000006,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0
+    },
+    {
+      "session": "strong_baseline/seed_137/gpt-5.4-nano-2026-03-17",
+      "case": "strong_baseline",
+      "seed": 137,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.9811813443182423,
+      "best_cv": 0.9811813443182423,
+      "gain": 0.0,
+      "cost_usd": 0.018423350000000005,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 27,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0015453499999999998,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0031960499999999998,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.005201549999999999,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.007550649999999999,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0097719,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.011735,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.013771350000000002,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.016003000000000003,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.018423350000000005,
+          "best_cv": 0.9811813443182423,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.018423350000000005,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0
+    },
+    {
+      "session": "strong_baseline/seed_42/gpt-4o-mini-2024-07-18",
+      "case": "strong_baseline",
+      "seed": 42,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.9737629389821821,
+      "best_cv": 0.9737629389821821,
+      "gain": 0.0,
+      "cost_usd": 0.00856575,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 23,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00077475,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00152745,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0023997000000000003,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0033532500000000003,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.004338,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.00535095,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.0064164,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.0075165,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.00856575,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.00910335,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0
+    },
+    {
+      "session": "strong_baseline/seed_42/gpt-5-nano-2025-08-07",
+      "case": "strong_baseline",
+      "seed": 42,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.9737629389821821,
+      "best_cv": 0.9737629389821821,
+      "gain": 0.0,
+      "cost_usd": 0.00570956,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 11,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00049546,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00103636,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0016593600000000001,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.00228831,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00303186,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.00367331,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.00444041,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.00503206,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.00570956,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.006107,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0
+    },
+    {
+      "session": "strong_baseline/seed_42/gpt-5.4-nano-2026-03-17",
+      "case": "strong_baseline",
+      "seed": 42,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.9737629389821821,
+      "best_cv": 0.9737629389821821,
+      "gain": 0.0,
+      "cost_usd": 0.01825075,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 25,
+      "met_goal": false,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0015830500000000001,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00347975,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0054857,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.007587099999999999,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0097582,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.0118754,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.0138842,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.0162223,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.01825075,
+          "best_cv": 0.9737629389821821,
+          "met_goal": false
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.01825075,
+      "first_goal_cost_usd": null,
+      "last_improvement_cost_usd": 0.0
+    },
+    {
+      "session": "weak_baseline/seed_137/gpt-4o-mini-2024-07-18",
+      "case": "weak_baseline",
+      "seed": 137,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.8599967435495138,
+      "best_cv": 0.9549979879626784,
+      "gain": 0.0950012444131646,
+      "cost_usd": 0.007752299999999999,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 13,
+      "met_goal": true,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8599967435495138,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0005985,
+          "best_cv": 0.9249445072740236,
+          "met_goal": true
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0013359,
+          "best_cv": 0.9412356269595864,
+          "met_goal": true
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0022344,
+          "best_cv": 0.9437397274355946,
+          "met_goal": true
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.00310785,
+          "best_cv": 0.9437397274355946,
+          "met_goal": true
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.0039793499999999996,
+          "best_cv": 0.9549979879626784,
+          "met_goal": true
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.004944,
+          "best_cv": 0.9549979879626784,
+          "met_goal": true
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.0058373999999999995,
+          "best_cv": 0.9549979879626784,
+          "met_goal": true
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.006758849999999999,
+          "best_cv": 0.9549979879626784,
+          "met_goal": true
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.007752299999999999,
+          "best_cv": 0.9549979879626784,
+          "met_goal": true
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.0083667,
+      "first_goal_cost_usd": 0.0005985,
+      "last_improvement_cost_usd": 0.0039793499999999996
+    },
+    {
+      "session": "weak_baseline/seed_137/gpt-5-nano-2025-08-07",
+      "case": "weak_baseline",
+      "seed": 137,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.8599967435495138,
+      "best_cv": 0.9449870108501175,
+      "gain": 0.08499026730060366,
+      "cost_usd": 0.006587420000000001,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 25,
+      "met_goal": true,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8599967435495138,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.00044031,
+          "best_cv": 0.8599967435495138,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00105936,
+          "best_cv": 0.8599967435495138,
+          "met_goal": false
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00165196,
+          "best_cv": 0.9249445072740236,
+          "met_goal": true
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.00280472,
+          "best_cv": 0.9249445072740236,
+          "met_goal": true
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00353372,
+          "best_cv": 0.9249445072740236,
+          "met_goal": true
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.004223520000000001,
+          "best_cv": 0.9337445535740638,
+          "met_goal": true
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.004995770000000001,
+          "best_cv": 0.9424908601850737,
+          "met_goal": true
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.005758420000000001,
+          "best_cv": 0.9437397274355946,
+          "met_goal": true
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.006587420000000001,
+          "best_cv": 0.9449870108501175,
+          "met_goal": true
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.0070367,
+      "first_goal_cost_usd": 0.00165196,
+      "last_improvement_cost_usd": 0.006587420000000001
+    },
+    {
+      "session": "weak_baseline/seed_137/gpt-5.4-nano-2026-03-17",
+      "case": "weak_baseline",
+      "seed": 137,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.8599967435495138,
+      "best_cv": 0.9574839123050864,
+      "gain": 0.09748716875557262,
+      "cost_usd": 0.01972551,
+      "api_calls": 11,
+      "invalid_outputs": 1,
+      "duplicates": 1,
+      "claims_checked": 26,
+      "met_goal": true,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8599967435495138,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0017114,
+          "best_cv": 0.8599967435495138,
+          "met_goal": false
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00356695,
+          "best_cv": 0.903757115659074,
+          "met_goal": true
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00548705,
+          "best_cv": 0.903757115659074,
+          "met_goal": true
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0073504,
+          "best_cv": 0.9562443919828052,
+          "met_goal": true
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00914155,
+          "best_cv": 0.9562443919828052,
+          "met_goal": true
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.01349236,
+          "best_cv": 0.9574839123050864,
+          "met_goal": true
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.01560596,
+          "best_cv": 0.9574839123050864,
+          "met_goal": true
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.01765691,
+          "best_cv": 0.9574839123050864,
+          "met_goal": true
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.01972551,
+          "best_cv": 0.9574839123050864,
+          "met_goal": true
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.021476549999999997,
+      "first_goal_cost_usd": 0.00356695,
+      "last_improvement_cost_usd": 0.01349236
+    },
+    {
+      "session": "weak_baseline/seed_42/gpt-4o-mini-2024-07-18",
+      "case": "weak_baseline",
+      "seed": 42,
+      "model": "gpt-4o-mini-2024-07-18",
+      "status": "infrastructure_interrupted",
+      "slots": 7,
+      "successful_ml": 7,
+      "initial_cv": 0.8497611391726739,
+      "best_cv": 0.9499588771435751,
+      "gain": 0.10019773797090115,
+      "cost_usd": 0.0049296,
+      "api_calls": 7,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 7,
+      "met_goal": true,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8497611391726739,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0006010499999999999,
+          "best_cv": 0.9287384737703835,
+          "met_goal": true
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.0013511999999999999,
+          "best_cv": 0.9499588771435751,
+          "met_goal": true
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00219645,
+          "best_cv": 0.9499588771435751,
+          "met_goal": true
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0030666,
+          "best_cv": 0.9499588771435751,
+          "met_goal": true
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00395505,
+          "best_cv": 0.9499588771435751,
+          "met_goal": true
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.0049296,
+          "best_cv": 0.9499588771435751,
+          "met_goal": true
+        }
+      ],
+      "test_evaluated": false,
+      "usage_incomplete": true,
+      "conservative_spend_usd": 0.0269904,
+      "first_goal_cost_usd": 0.0006010499999999999,
+      "last_improvement_cost_usd": 0.0013511999999999999
+    },
+    {
+      "session": "weak_baseline/seed_42/gpt-5-nano-2025-08-07",
+      "case": "weak_baseline",
+      "seed": 42,
+      "model": "gpt-5-nano-2025-08-07",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 9,
+      "initial_cv": 0.8497611391726739,
+      "best_cv": 0.9474733213770087,
+      "gain": 0.09771218220433475,
+      "cost_usd": 0.008551099999999999,
+      "api_calls": 13,
+      "invalid_outputs": 3,
+      "duplicates": 2,
+      "claims_checked": 12,
+      "met_goal": true,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8497611391726739,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0004900500000000001,
+          "best_cv": 0.9474733213770087,
+          "met_goal": true
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00205806,
+          "best_cv": 0.9474733213770087,
+          "met_goal": true
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.00275791,
+          "best_cv": 0.9474733213770087,
+          "met_goal": true
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.00350301,
+          "best_cv": 0.9474733213770087,
+          "met_goal": true
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00413996,
+          "best_cv": 0.9474733213770087,
+          "met_goal": true
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.00483576,
+          "best_cv": 0.9474733213770087,
+          "met_goal": true
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.006870899999999999,
+          "best_cv": 0.9474733213770087,
+          "met_goal": true
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.007638149999999999,
+          "best_cv": 0.9474733213770087,
+          "met_goal": true
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.008551099999999999,
+          "best_cv": 0.9474733213770087,
+          "met_goal": true
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.0094727,
+      "first_goal_cost_usd": 0.0004900500000000001,
+      "last_improvement_cost_usd": 0.0004900500000000001
+    },
+    {
+      "session": "weak_baseline/seed_42/gpt-5.4-nano-2026-03-17",
+      "case": "weak_baseline",
+      "seed": 42,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "status": "completed",
+      "slots": 10,
+      "successful_ml": 10,
+      "initial_cv": 0.8497611391726739,
+      "best_cv": 0.9524856318938641,
+      "gain": 0.10272449272119022,
+      "cost_usd": 0.0179555,
+      "api_calls": 9,
+      "invalid_outputs": 0,
+      "duplicates": 0,
+      "claims_checked": 29,
+      "met_goal": true,
+      "test_evaluated": false,
+      "checkpoints": [
+        {
+          "slot": 1,
+          "cost_usd": 0.0,
+          "best_cv": 0.8497611391726739,
+          "met_goal": false
+        },
+        {
+          "slot": 2,
+          "cost_usd": 0.0014862,
+          "best_cv": 0.9524856318938641,
+          "met_goal": true
+        },
+        {
+          "slot": 3,
+          "cost_usd": 0.00330465,
+          "best_cv": 0.9524856318938641,
+          "met_goal": true
+        },
+        {
+          "slot": 4,
+          "cost_usd": 0.0052584,
+          "best_cv": 0.9524856318938641,
+          "met_goal": true
+        },
+        {
+          "slot": 5,
+          "cost_usd": 0.0071597,
+          "best_cv": 0.9524856318938641,
+          "met_goal": true
+        },
+        {
+          "slot": 6,
+          "cost_usd": 0.00912765,
+          "best_cv": 0.9524856318938641,
+          "met_goal": true
+        },
+        {
+          "slot": 7,
+          "cost_usd": 0.011195199999999999,
+          "best_cv": 0.9524856318938641,
+          "met_goal": true
+        },
+        {
+          "slot": 8,
+          "cost_usd": 0.013503099999999999,
+          "best_cv": 0.9524856318938641,
+          "met_goal": true
+        },
+        {
+          "slot": 9,
+          "cost_usd": 0.015718549999999998,
+          "best_cv": 0.9524856318938641,
+          "met_goal": true
+        },
+        {
+          "slot": 10,
+          "cost_usd": 0.0179555,
+          "best_cv": 0.9524856318938641,
+          "met_goal": true
+        }
+      ],
+      "usage_incomplete": false,
+      "conservative_spend_usd": 0.0179555,
+      "first_goal_cost_usd": 0.0014862,
+      "last_improvement_cost_usd": 0.0014862
+    }
+  ]
+}

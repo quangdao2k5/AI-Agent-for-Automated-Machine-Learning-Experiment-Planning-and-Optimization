@@ -1,5 +1,7 @@
 # Báo cáo tiến độ
 
+**Bản bàn giao 12/12/2026** · [Báo cáo tổng kết](088-project-handoff.md) · [Slide](../docs/defense/ML-Studio.pptx) · [Video demo](../docs/defense/ML-Studio-demo.mp4) · [Hỏi đáp bảo vệ](../docs/defense/DEMO.md)
+
 ## Báo cáo hàng tuần
 
 Mỗi tuần dùng đúng ba mục: **Đã làm những gì, kết quả**; **Những vấn đề**; **Kế hoạch tuần sau**. Mẫu: [weekly/TEMPLATE.md](weekly/TEMPLATE.md).
@@ -149,3 +151,13 @@ Cập nhật báo cáo [016](016-focused-demo-and-positioning.md): demo có chu�
 - [080 — Quyền chọn cấu hình và tác dụng của feedback](080-direct-feedback-development.md) kiểm tra 36 phiên phát triển, đo đủ 40 ứng viên và đối chứng bước chọn cuối.
 - [081 — Feedback khi sửa tám lượt cuối](081-matched-feedback-plan-revision.md) đối chiếu 18 quyết định GPT, 30 vị trí thay và kết quả cuối của chín cặp có cùng 16 lượt đầu.
 - [082 — Agent đề cử cấu hình cuối trên ba bộ UCI](082-feedback-nominated-finalist.md) có 18 phiên đủ 24 lượt; chênh lệch test +0,00522 macro-F1, dương ở 2/3 bộ, kèm đối chứng chỉ lấy cấu hình dẫn đầu CV và kiểm tra riêng MiniBooNE.
+
+- [083 — So trực tiếp 079 và 082 khi cả hai có feedback](083-studio-079-vs-082.md) cho điểm test 0,81854 và 0,79565 trên cùng chín cặp. Giữ 079 trong Studio.
+
+- [084 — Nghiệm thu sản phẩm ML Studio](084-studio-product-review.md) ghi các lỗi CSV, cách xem tiến trình, kiểm tra Chromium và HTTP, cùng kết quả mở lại lịch sử cũ.
+
+- [085 — Feedback có giúp Agent chọn mô hình tốt hơn?](085-feedback-and-stacking.md) đo 36 ca trên 12 bài toán. Stacking có feedback đạt 0,95074, ẩn feedback 0,94808, 079 đạt 0,95016. Có đối chứng chạy lại tám lượt cuối và lý do giữ 079 trong Studio.
+
+- [086 · Đánh giá cách 079 sử dụng phản hồi](086-review-studio-079.md) đối chiếu 108 quyết định và chấm 36 giải thích ở lượt 16.
+- [087 · Nghiệm thu Studio và tải mô hình](087-studio-release.md) ghi phiên thật, đồ thị CV, bản phát lại và kiểm tra dự đoán CSV mới.
+- [088 · Tổng kết và bàn giao Project 3](088-project-handoff.md) tổng hợp phương pháp, chi phí, benchmark, sản phẩm và tài liệu bảo vệ.

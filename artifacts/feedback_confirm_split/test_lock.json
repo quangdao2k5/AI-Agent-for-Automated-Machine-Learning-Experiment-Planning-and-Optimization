@@ -1,0 +1,453 @@
+{
+  "contract_sha256": "51fc2beea02c80fcab07c8f1581d858c1dd521a7003346a13187960290e826fc",
+  "selections": [
+    {
+      "case": "skin_42",
+      "arm": "feedback",
+      "split_sha256": "577a4338aa2249106299238fe4f4c3fb26ab7baaf3292178923b8578fd27ce70",
+      "selected": {
+        "id": "extra_trees_0",
+        "family": "extra_trees",
+        "config": {
+          "model_id": "extra_trees",
+          "hyperparameters": {
+            "n_estimators": 100,
+            "max_depth": null,
+            "min_samples_leaf": 1,
+            "max_features": "sqrt"
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "skin",
+          "seed": 42,
+          "experiment_id": "extra_trees_0"
+        }
+      },
+      "automatic": [
+        "initial_lr",
+        "random_forest_0",
+        "extra_trees_0",
+        "svc_1"
+      ],
+      "nominee": "hist_gradient_boosting_2",
+      "valid": true,
+      "budget_usd": 0.001118,
+      "usage_usd": 0.001118,
+      "requests": 1,
+      "holds": 0,
+      "complete_sha256": "a892f6b81c1b3d05a5e99fdc43bbabbdb6996dc7f57fcf6df51321b498ef55fd"
+    },
+    {
+      "case": "skin_42",
+      "arm": "blind",
+      "split_sha256": "577a4338aa2249106299238fe4f4c3fb26ab7baaf3292178923b8578fd27ce70",
+      "selected": {
+        "id": "random_forest_0",
+        "family": "random_forest",
+        "config": {
+          "model_id": "random_forest",
+          "hyperparameters": {
+            "n_estimators": 100,
+            "max_depth": null,
+            "min_samples_leaf": 1,
+            "max_features": "sqrt"
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "skin",
+          "seed": 42,
+          "experiment_id": "random_forest_0"
+        }
+      },
+      "automatic": [
+        "initial_lr",
+        "random_forest_0",
+        "knn_2",
+        "svc_1"
+      ],
+      "nominee": "random_forest_2",
+      "valid": true,
+      "budget_usd": 0.0012325,
+      "usage_usd": 0.0012325,
+      "requests": 1,
+      "holds": 0,
+      "complete_sha256": "196988d84f78ad0671d7f79283d62e7eca40bfe643c9a53472f52f807ad37ae1"
+    },
+    {
+      "case": "skin_137",
+      "arm": "feedback",
+      "split_sha256": "677c1cd2133e5908177666da5333e9503dd3eb6d330ee410ee266c87286be097",
+      "selected": {
+        "id": "svc_1",
+        "family": "svc",
+        "config": {
+          "model_id": "svc",
+          "hyperparameters": {
+            "C": 10.0,
+            "gamma": "scale"
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "skin",
+          "seed": 137,
+          "experiment_id": "svc_1"
+        }
+      },
+      "automatic": [
+        "initial_lr",
+        "random_forest_0",
+        "svc_1",
+        "extra_trees_0"
+      ],
+      "nominee": "svc_0",
+      "valid": true,
+      "budget_usd": 0.001238,
+      "usage_usd": 0.001238,
+      "requests": 1,
+      "holds": 0,
+      "complete_sha256": "f4a4b3a64bbacc804804c16966fb03bb12f9de6a1f85578f76ae12710fd90af8"
+    },
+    {
+      "case": "skin_137",
+      "arm": "blind",
+      "split_sha256": "677c1cd2133e5908177666da5333e9503dd3eb6d330ee410ee266c87286be097",
+      "selected": {
+        "id": "extra_trees_0",
+        "family": "extra_trees",
+        "config": {
+          "model_id": "extra_trees",
+          "hyperparameters": {
+            "n_estimators": 100,
+            "max_depth": null,
+            "min_samples_leaf": 1,
+            "max_features": "sqrt"
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "skin",
+          "seed": 137,
+          "experiment_id": "extra_trees_0"
+        }
+      },
+      "automatic": [
+        "initial_lr",
+        "random_forest_0",
+        "gaussian_nb_0",
+        "extra_trees_0"
+      ],
+      "nominee": "random_forest_2",
+      "valid": true,
+      "budget_usd": 0.00135425,
+      "usage_usd": 0.00135425,
+      "requests": 1,
+      "holds": 0,
+      "complete_sha256": "575ae5c01f6389f81c33622fefcb51171ea2ac63f434c80c8ae0230fe0bd549f"
+    },
+    {
+      "case": "credit_42",
+      "arm": "feedback",
+      "split_sha256": "be99c8dfb6f37d14e8df6e207766a8ce32e7ea689e486866fb5981f5b481fa6e",
+      "selected": {
+        "id": "random_forest_0",
+        "family": "random_forest",
+        "config": {
+          "model_id": "random_forest",
+          "hyperparameters": {
+            "n_estimators": 100,
+            "max_depth": null,
+            "min_samples_leaf": 1,
+            "max_features": "sqrt"
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "credit",
+          "seed": 42,
+          "experiment_id": "random_forest_0"
+        }
+      },
+      "automatic": [
+        "initial_lr",
+        "random_forest_0",
+        "random_forest_1",
+        "extra_trees_2"
+      ],
+      "nominee": "random_forest_2",
+      "valid": true,
+      "budget_usd": 0.001746,
+      "usage_usd": 0.001746,
+      "requests": 1,
+      "holds": 0,
+      "complete_sha256": "97f318e41bf56e79756f2e801b5cb64e0c5857eb0c6bba55d70734afb3a54ae5"
+    },
+    {
+      "case": "credit_42",
+      "arm": "blind",
+      "split_sha256": "be99c8dfb6f37d14e8df6e207766a8ce32e7ea689e486866fb5981f5b481fa6e",
+      "selected": {
+        "id": "random_forest_0",
+        "family": "random_forest",
+        "config": {
+          "model_id": "random_forest",
+          "hyperparameters": {
+            "n_estimators": 100,
+            "max_depth": null,
+            "min_samples_leaf": 1,
+            "max_features": "sqrt"
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "credit",
+          "seed": 42,
+          "experiment_id": "random_forest_0"
+        }
+      },
+      "automatic": [
+        "initial_lr",
+        "random_forest_0",
+        "knn_2",
+        "svc_1"
+      ],
+      "nominee": "random_forest_2",
+      "valid": true,
+      "budget_usd": 0.000967,
+      "usage_usd": 0.000967,
+      "requests": 1,
+      "holds": 0,
+      "complete_sha256": "bac9bb791bea28c8a5f4629de90310405d909aa7b9315ef2455bb47d7900ad2e"
+    },
+    {
+      "case": "credit_137",
+      "arm": "feedback",
+      "split_sha256": "c7013580441a7179cfef03033d6ea35dfa287a9b16eb3fb7d4df1594b1548c83",
+      "selected": {
+        "id": "initial_lr",
+        "family": "logistic_regression",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 1.0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "credit",
+          "seed": 137,
+          "experiment_id": "initial_lr"
+        }
+      },
+      "automatic": [
+        "initial_lr",
+        "random_forest_0",
+        "random_forest_1",
+        "extra_trees_0"
+      ],
+      "nominee": "random_forest_2",
+      "valid": true,
+      "budget_usd": 0.001374,
+      "usage_usd": 0.001374,
+      "requests": 1,
+      "holds": 0,
+      "complete_sha256": "57512bffec9571c75ba89dc49741693dd01047728e5c2d575dad1c68e4326419"
+    },
+    {
+      "case": "credit_137",
+      "arm": "blind",
+      "split_sha256": "c7013580441a7179cfef03033d6ea35dfa287a9b16eb3fb7d4df1594b1548c83",
+      "selected": {
+        "id": "initial_lr",
+        "family": "logistic_regression",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 1.0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "credit",
+          "seed": 137,
+          "experiment_id": "initial_lr"
+        }
+      },
+      "automatic": [
+        "initial_lr",
+        "random_forest_0",
+        "gaussian_nb_0",
+        "extra_trees_0"
+      ],
+      "nominee": "random_forest_2",
+      "valid": true,
+      "budget_usd": 0.00108675,
+      "usage_usd": 0.00108675,
+      "requests": 1,
+      "holds": 0,
+      "complete_sha256": "ea08c02e33cce33c20b2101fd6e2dac639d71dbf3aeeca5bde07ef3bcbaba67c"
+    },
+    {
+      "case": "debrecen_42",
+      "arm": "feedback",
+      "split_sha256": "85aa5a50a7c0d4c869ddfd3d66339c06593a3b03070f65d7eaffb44ac8678b4b",
+      "selected": {
+        "id": "initial_lr",
+        "family": "logistic_regression",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 1.0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "debrecen",
+          "seed": 42,
+          "experiment_id": "initial_lr"
+        }
+      },
+      "automatic": [
+        "initial_lr",
+        "random_forest_0",
+        "extra_trees_0",
+        "svc_1"
+      ],
+      "nominee": "random_forest_1",
+      "valid": true,
+      "budget_usd": 0.0015915,
+      "usage_usd": 0.0015915,
+      "requests": 1,
+      "holds": 0,
+      "complete_sha256": "c2f4b7bbf7deb59ec31b7cc35d6aec7730d116bd63ff6bb9652bd2c4b60060e8"
+    },
+    {
+      "case": "debrecen_42",
+      "arm": "blind",
+      "split_sha256": "85aa5a50a7c0d4c869ddfd3d66339c06593a3b03070f65d7eaffb44ac8678b4b",
+      "selected": {
+        "id": "initial_lr",
+        "family": "logistic_regression",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 1.0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "debrecen",
+          "seed": 42,
+          "experiment_id": "initial_lr"
+        }
+      },
+      "automatic": [
+        "initial_lr",
+        "random_forest_0",
+        "knn_2",
+        "svc_1"
+      ],
+      "nominee": "random_forest_2",
+      "valid": true,
+      "budget_usd": 0.001338,
+      "usage_usd": 0.001338,
+      "requests": 1,
+      "holds": 0,
+      "complete_sha256": "ecf9bb8488513fc9a8920b38aac39b86fb9dcb42bff4670128e226939e57f05b"
+    },
+    {
+      "case": "debrecen_137",
+      "arm": "feedback",
+      "split_sha256": "1a04a79aec0097fc0b7c4d0e266ef57ee5fa69abda7ec16eaf0f8eb77894e407",
+      "selected": {
+        "id": "initial_lr",
+        "family": "logistic_regression",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 1.0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "debrecen",
+          "seed": 137,
+          "experiment_id": "initial_lr"
+        }
+      },
+      "automatic": [
+        "initial_lr",
+        "random_forest_0",
+        "svc_1",
+        "random_forest_1"
+      ],
+      "nominee": "extra_trees_1",
+      "valid": true,
+      "budget_usd": 0.0016835,
+      "usage_usd": 0.0016835,
+      "requests": 1,
+      "holds": 0,
+      "complete_sha256": "e03774c76d89fb7eacf15150170e946c45d8f8f62de607ad67da3ff2a7efb2f7"
+    },
+    {
+      "case": "debrecen_137",
+      "arm": "blind",
+      "split_sha256": "1a04a79aec0097fc0b7c4d0e266ef57ee5fa69abda7ec16eaf0f8eb77894e407",
+      "selected": {
+        "id": "initial_lr",
+        "family": "logistic_regression",
+        "config": {
+          "model_id": "logistic_regression",
+          "hyperparameters": {
+            "C": 1.0
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "debrecen",
+          "seed": 137,
+          "experiment_id": "initial_lr"
+        }
+      },
+      "automatic": [
+        "initial_lr",
+        "random_forest_0",
+        "gaussian_nb_0",
+        "extra_trees_0"
+      ],
+      "nominee": "random_forest_2",
+      "valid": true,
+      "budget_usd": 0.00126775,
+      "usage_usd": 0.00126775,
+      "requests": 1,
+      "holds": 0,
+      "complete_sha256": "b391a5f75d796440daa6f57e168f6a9fac11921a8794c50aea96e644100cf55c"
+    }
+  ]
+}

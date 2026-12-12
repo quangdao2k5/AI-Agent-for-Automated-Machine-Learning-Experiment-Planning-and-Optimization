@@ -1,0 +1,1157 @@
+[
+  {
+    "partition": "gate",
+    "seed": 201,
+    "case": {
+      "id": "gate_moons_maximize",
+      "profile": "moons",
+      "slots": 8,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8521581496400946}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8521581496400946
+    },
+    "group": "maximize__numeric",
+    "reference_file": "references/moons_201.json"
+  },
+  {
+    "partition": "gate",
+    "seed": 201,
+    "case": {
+      "id": "gate_mixed_maximize",
+      "profile": "mixed",
+      "slots": 8,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7486633519220584}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7486633519220584
+    },
+    "group": "maximize__structured",
+    "reference_file": "references/mixed_201.json"
+  },
+  {
+    "partition": "gate",
+    "seed": 201,
+    "case": {
+      "id": "gate_high_dim_maximize",
+      "profile": "high_dim",
+      "slots": 8,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7500130702413778}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7500130702413778
+    },
+    "group": "maximize__structured",
+    "reference_file": "references/high_dim_201.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_linear_maximize",
+      "profile": "linear",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.9787539597223424}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.9787539597223424
+    },
+    "group": "maximize__numeric",
+    "reference_file": "references/linear_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_linear_0p1",
+      "profile": "linear",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.9787539597223424, \"target_cv\": 0.9808785637501081}",
+      "target": 0.9808785637501081
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.9787539597223424,
+      "target_cv": 0.9808785637501081
+    },
+    "group": "target_modest__numeric",
+    "reference_file": "references/linear_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_linear_0p4",
+      "profile": "linear",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.9787539597223424, \"target_cv\": 0.9872523758334054}",
+      "target": 0.9872523758334054
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.9787539597223424,
+      "target_cv": 0.9872523758334054
+    },
+    "group": "target_stretch__numeric",
+    "reference_file": "references/linear_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_moons_maximize",
+      "profile": "moons",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8786447940458176}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8786447940458176
+    },
+    "group": "maximize__numeric",
+    "reference_file": "references/moons_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_moons_0p1",
+      "profile": "moons",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8786447940458176, \"target_cv\": 0.8907803146412359}",
+      "target": 0.8907803146412359
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8786447940458176,
+      "target_cv": 0.8907803146412359
+    },
+    "group": "target_modest__numeric",
+    "reference_file": "references/moons_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_moons_0p4",
+      "profile": "moons",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8786447940458176, \"target_cv\": 0.9271868764274905}",
+      "target": 0.9271868764274905
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8786447940458176,
+      "target_cv": 0.9271868764274905
+    },
+    "group": "target_stretch__numeric",
+    "reference_file": "references/moons_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_noisy_maximize",
+      "profile": "noisy",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7983953837626224}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7983953837626224
+    },
+    "group": "maximize__numeric",
+    "reference_file": "references/noisy_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_noisy_0p1",
+      "profile": "noisy",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7983953837626224, \"target_cv\": 0.8185558453863602}",
+      "target": 0.8185558453863602
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7983953837626224,
+      "target_cv": 0.8185558453863602
+    },
+    "group": "target_modest__numeric",
+    "reference_file": "references/noisy_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_noisy_0p4",
+      "profile": "noisy",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7983953837626224, \"target_cv\": 0.8790372302575735}",
+      "target": 0.8790372302575735
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7983953837626224,
+      "target_cv": 0.8790372302575735
+    },
+    "group": "target_stretch__numeric",
+    "reference_file": "references/noisy_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_mixed_maximize",
+      "profile": "mixed",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8710449226565359}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8710449226565359
+    },
+    "group": "maximize__structured",
+    "reference_file": "references/mixed_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_mixed_0p1",
+      "profile": "mixed",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8710449226565359, \"target_cv\": 0.8839404303908823}",
+      "target": 0.8839404303908823
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8710449226565359,
+      "target_cv": 0.8839404303908823
+    },
+    "group": "target_modest__structured",
+    "reference_file": "references/mixed_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_mixed_0p4",
+      "profile": "mixed",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8710449226565359, \"target_cv\": 0.9226269535939216}",
+      "target": 0.9226269535939216
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8710449226565359,
+      "target_cv": 0.9226269535939216
+    },
+    "group": "target_stretch__structured",
+    "reference_file": "references/mixed_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_imbalanced_maximize",
+      "profile": "imbalanced",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8054459586496416}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8054459586496416
+    },
+    "group": "maximize__structured",
+    "reference_file": "references/imbalanced_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_imbalanced_0p1",
+      "profile": "imbalanced",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8054459586496416, \"target_cv\": 0.8249013627846775}",
+      "target": 0.8249013627846775
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8054459586496416,
+      "target_cv": 0.8249013627846775
+    },
+    "group": "target_modest__structured",
+    "reference_file": "references/imbalanced_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_imbalanced_0p4",
+      "profile": "imbalanced",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8054459586496416, \"target_cv\": 0.8832675751897849}",
+      "target": 0.8832675751897849
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8054459586496416,
+      "target_cv": 0.8832675751897849
+    },
+    "group": "target_stretch__structured",
+    "reference_file": "references/imbalanced_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_high_dim_maximize",
+      "profile": "high_dim",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8461200183907799}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8461200183907799
+    },
+    "group": "maximize__structured",
+    "reference_file": "references/high_dim_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_high_dim_0p1",
+      "profile": "high_dim",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8461200183907799, \"target_cv\": 0.861508016551702}",
+      "target": 0.861508016551702
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8461200183907799,
+      "target_cv": 0.861508016551702
+    },
+    "group": "target_modest__structured",
+    "reference_file": "references/high_dim_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 301,
+    "case": {
+      "id": "train_high_dim_0p4",
+      "profile": "high_dim",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8461200183907799, \"target_cv\": 0.9076720110344679}",
+      "target": 0.9076720110344679
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8461200183907799,
+      "target_cv": 0.9076720110344679
+    },
+    "group": "target_stretch__structured",
+    "reference_file": "references/high_dim_301.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_linear_maximize",
+      "profile": "linear",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.9224493013066472}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.9224493013066472
+    },
+    "group": "maximize__numeric",
+    "reference_file": "references/linear_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_linear_0p1",
+      "profile": "linear",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.9224493013066472, \"target_cv\": 0.9302043711759824}",
+      "target": 0.9302043711759824
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.9224493013066472,
+      "target_cv": 0.9302043711759824
+    },
+    "group": "target_modest__numeric",
+    "reference_file": "references/linear_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_linear_0p4",
+      "profile": "linear",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.9224493013066472, \"target_cv\": 0.9534695807839882}",
+      "target": 0.9534695807839882
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.9224493013066472,
+      "target_cv": 0.9534695807839882
+    },
+    "group": "target_stretch__numeric",
+    "reference_file": "references/linear_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_moons_maximize",
+      "profile": "moons",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8749535869353894}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8749535869353894
+    },
+    "group": "maximize__numeric",
+    "reference_file": "references/moons_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_moons_0p1",
+      "profile": "moons",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8749535869353894, \"target_cv\": 0.8874582282418504}",
+      "target": 0.8874582282418504
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8749535869353894,
+      "target_cv": 0.8874582282418504
+    },
+    "group": "target_modest__numeric",
+    "reference_file": "references/moons_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_moons_0p4",
+      "profile": "moons",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8749535869353894, \"target_cv\": 0.9249721521612336}",
+      "target": 0.9249721521612336
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8749535869353894,
+      "target_cv": 0.9249721521612336
+    },
+    "group": "target_stretch__numeric",
+    "reference_file": "references/moons_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_noisy_maximize",
+      "profile": "noisy",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7474946162591936}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7474946162591936
+    },
+    "group": "maximize__numeric",
+    "reference_file": "references/noisy_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_noisy_0p1",
+      "profile": "noisy",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7474946162591936, \"target_cv\": 0.7727451546332742}",
+      "target": 0.7727451546332742
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7474946162591936,
+      "target_cv": 0.7727451546332742
+    },
+    "group": "target_modest__numeric",
+    "reference_file": "references/noisy_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_noisy_0p4",
+      "profile": "noisy",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7474946162591936, \"target_cv\": 0.8484967697555161}",
+      "target": 0.8484967697555161
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7474946162591936,
+      "target_cv": 0.8484967697555161
+    },
+    "group": "target_stretch__numeric",
+    "reference_file": "references/noisy_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_mixed_maximize",
+      "profile": "mixed",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7673862585755641}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7673862585755641
+    },
+    "group": "maximize__structured",
+    "reference_file": "references/mixed_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_mixed_0p1",
+      "profile": "mixed",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7673862585755641, \"target_cv\": 0.7906476327180076}",
+      "target": 0.7906476327180076
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7673862585755641,
+      "target_cv": 0.7906476327180076
+    },
+    "group": "target_modest__structured",
+    "reference_file": "references/mixed_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_mixed_0p4",
+      "profile": "mixed",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7673862585755641, \"target_cv\": 0.8604317551453384}",
+      "target": 0.8604317551453384
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7673862585755641,
+      "target_cv": 0.8604317551453384
+    },
+    "group": "target_stretch__structured",
+    "reference_file": "references/mixed_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_imbalanced_maximize",
+      "profile": "imbalanced",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7224727549667245}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7224727549667245
+    },
+    "group": "maximize__structured",
+    "reference_file": "references/imbalanced_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_imbalanced_0p1",
+      "profile": "imbalanced",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7224727549667245, \"target_cv\": 0.750225479470052}",
+      "target": 0.750225479470052
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7224727549667245,
+      "target_cv": 0.750225479470052
+    },
+    "group": "target_modest__structured",
+    "reference_file": "references/imbalanced_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_imbalanced_0p4",
+      "profile": "imbalanced",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7224727549667245, \"target_cv\": 0.8334836529800347}",
+      "target": 0.8334836529800347
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7224727549667245,
+      "target_cv": 0.8334836529800347
+    },
+    "group": "target_stretch__structured",
+    "reference_file": "references/imbalanced_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_high_dim_maximize",
+      "profile": "high_dim",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7548866568295934}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7548866568295934
+    },
+    "group": "maximize__structured",
+    "reference_file": "references/high_dim_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_high_dim_0p1",
+      "profile": "high_dim",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7548866568295934, \"target_cv\": 0.7793979911466341}",
+      "target": 0.7793979911466341
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7548866568295934,
+      "target_cv": 0.7793979911466341
+    },
+    "group": "target_modest__structured",
+    "reference_file": "references/high_dim_302.json"
+  },
+  {
+    "partition": "train",
+    "seed": 302,
+    "case": {
+      "id": "train_high_dim_0p4",
+      "profile": "high_dim",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.7548866568295934, \"target_cv\": 0.8529319940977561}",
+      "target": 0.8529319940977561
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.7548866568295934,
+      "target_cv": 0.8529319940977561
+    },
+    "group": "target_stretch__structured",
+    "reference_file": "references/high_dim_302.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_linear_maximize",
+      "profile": "linear",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.9666412380646232}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.9666412380646232
+    },
+    "group": "maximize__numeric",
+    "reference_file": "references/linear_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_linear_0p1",
+      "profile": "linear",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.9666412380646232, \"target_cv\": 0.9699771142581609}",
+      "target": 0.9699771142581609
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.9666412380646232,
+      "target_cv": 0.9699771142581609
+    },
+    "group": "target_modest__numeric",
+    "reference_file": "references/linear_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_linear_0p4",
+      "profile": "linear",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.9666412380646232, \"target_cv\": 0.9799847428387739}",
+      "target": 0.9799847428387739
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.9666412380646232,
+      "target_cv": 0.9799847428387739
+    },
+    "group": "target_stretch__numeric",
+    "reference_file": "references/linear_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_moons_maximize",
+      "profile": "moons",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8593259974480895}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8593259974480895
+    },
+    "group": "maximize__numeric",
+    "reference_file": "references/moons_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_moons_0p1",
+      "profile": "moons",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8593259974480895, \"target_cv\": 0.8733933977032805}",
+      "target": 0.8733933977032805
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8593259974480895,
+      "target_cv": 0.8733933977032805
+    },
+    "group": "target_modest__numeric",
+    "reference_file": "references/moons_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_moons_0p4",
+      "profile": "moons",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8593259974480895, \"target_cv\": 0.9155955984688536}",
+      "target": 0.9155955984688536
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8593259974480895,
+      "target_cv": 0.9155955984688536
+    },
+    "group": "target_stretch__numeric",
+    "reference_file": "references/moons_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_noisy_maximize",
+      "profile": "noisy",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8311045957547837}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8311045957547837
+    },
+    "group": "maximize__numeric",
+    "reference_file": "references/noisy_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_noisy_0p1",
+      "profile": "noisy",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8311045957547837, \"target_cv\": 0.8479941361793053}",
+      "target": 0.8479941361793053
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8311045957547837,
+      "target_cv": 0.8479941361793053
+    },
+    "group": "target_modest__numeric",
+    "reference_file": "references/noisy_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_noisy_0p4",
+      "profile": "noisy",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8311045957547837, \"target_cv\": 0.8986627574528702}",
+      "target": 0.8986627574528702
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8311045957547837,
+      "target_cv": 0.8986627574528702
+    },
+    "group": "target_stretch__numeric",
+    "reference_file": "references/noisy_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_mixed_maximize",
+      "profile": "mixed",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8905272946344187}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8905272946344187
+    },
+    "group": "maximize__structured",
+    "reference_file": "references/mixed_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_mixed_0p1",
+      "profile": "mixed",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8905272946344187, \"target_cv\": 0.9014745651709768}",
+      "target": 0.9014745651709768
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8905272946344187,
+      "target_cv": 0.9014745651709768
+    },
+    "group": "target_modest__structured",
+    "reference_file": "references/mixed_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_mixed_0p4",
+      "profile": "mixed",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8905272946344187, \"target_cv\": 0.9343163767806513}",
+      "target": 0.9343163767806513
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8905272946344187,
+      "target_cv": 0.9343163767806513
+    },
+    "group": "target_stretch__structured",
+    "reference_file": "references/mixed_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_imbalanced_maximize",
+      "profile": "imbalanced",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8858291203265404}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8858291203265404
+    },
+    "group": "maximize__structured",
+    "reference_file": "references/imbalanced_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_imbalanced_0p1",
+      "profile": "imbalanced",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8858291203265404, \"target_cv\": 0.8972462082938863}",
+      "target": 0.8972462082938863
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8858291203265404,
+      "target_cv": 0.8972462082938863
+    },
+    "group": "target_modest__structured",
+    "reference_file": "references/imbalanced_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_imbalanced_0p4",
+      "profile": "imbalanced",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.8858291203265404, \"target_cv\": 0.9314974721959243}",
+      "target": 0.9314974721959243
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.8858291203265404,
+      "target_cv": 0.9314974721959243
+    },
+    "group": "target_stretch__structured",
+    "reference_file": "references/imbalanced_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_high_dim_maximize",
+      "profile": "high_dim",
+      "slots": 24,
+      "goal": "search",
+      "request": "Optimize the full permitted pipeline. Find the best CV macro-F1 possible. Request contract: {\"objective\": \"maximize\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.882231457350071}"
+    },
+    "request": {
+      "objective": "maximize",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.882231457350071
+    },
+    "group": "maximize__structured",
+    "reference_file": "references/high_dim_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_high_dim_0p1",
+      "profile": "high_dim",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.882231457350071, \"target_cv\": 0.8940083116150639}",
+      "target": 0.8940083116150639
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.882231457350071,
+      "target_cv": 0.8940083116150639
+    },
+    "group": "target_modest__structured",
+    "reference_file": "references/high_dim_901.json"
+  },
+  {
+    "partition": "validation",
+    "seed": 901,
+    "case": {
+      "id": "validation_high_dim_0p4",
+      "profile": "high_dim",
+      "slots": 24,
+      "goal": "target",
+      "request": "Optimize the full permitted pipeline. Reach the specified CV macro-F1 target. Request contract: {\"objective\": \"target\", \"metric\": \"macro_f1\", \"constraints\": {}, \"baseline_cv\": 0.882231457350071, \"target_cv\": 0.9293388744100426}",
+      "target": 0.9293388744100426
+    },
+    "request": {
+      "objective": "target",
+      "metric": "macro_f1",
+      "constraints": {},
+      "baseline_cv": 0.882231457350071,
+      "target_cv": 0.9293388744100426
+    },
+    "group": "target_stretch__structured",
+    "reference_file": "references/high_dim_901.json"
+  }
+]

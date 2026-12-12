@@ -1,0 +1,115 @@
+{
+  "rows": [
+    {
+      "model": "nano",
+      "seed": 42,
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.12
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "uci_raisin_850",
+        "seed": 42,
+        "experiment_id": "turn_19"
+      },
+      "cv_macro_f1": 0.8739732434713755,
+      "baseline_cv": 0.8698271924066668,
+      "slots": 19,
+      "attempts": 18,
+      "unknown_requests": 0,
+      "status": "budget_exhausted",
+      "usage_usd": 0.03004045,
+      "budget_usd": 0.03004045,
+      "state_sha256": "4be7b8fc328df34cb11f658d46fb7bf313981cca13befacfd454b11f28ed6b51"
+    },
+    {
+      "model": "mini",
+      "seed": 42,
+      "selected_config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.05
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "uci_raisin_850",
+        "seed": 42,
+        "experiment_id": "turn_13"
+      },
+      "cv_macro_f1": 0.8744135302849184,
+      "baseline_cv": 0.8698271924066668,
+      "slots": 13,
+      "attempts": 12,
+      "unknown_requests": 0,
+      "status": "budget_exhausted",
+      "usage_usd": 0.028063,
+      "budget_usd": 0.028063,
+      "state_sha256": "bd371e0b015f516192bffb88d6e56315ddbfcb0fc0a2ca31ee260ed97f788701"
+    },
+    {
+      "model": "nano",
+      "seed": 137,
+      "selected_config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 1.0,
+          "gamma": 0.1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "uci_raisin_850",
+        "seed": 137,
+        "experiment_id": "turn_12"
+      },
+      "cv_macro_f1": 0.8732579855134254,
+      "baseline_cv": 0.8637678575626133,
+      "slots": 19,
+      "attempts": 18,
+      "unknown_requests": 0,
+      "status": "budget_exhausted",
+      "usage_usd": 0.0315378,
+      "budget_usd": 0.0315378,
+      "state_sha256": "291c6c5152ef7ec3e6db96d46c9237a45a4207d4e19e241e0325b3497cf7425e"
+    },
+    {
+      "model": "mini",
+      "seed": 137,
+      "selected_config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 1.0,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "uci_raisin_850",
+        "seed": 137,
+        "experiment_id": "turn_05"
+      },
+      "cv_macro_f1": 0.8718817806794771,
+      "baseline_cv": 0.8637678575626133,
+      "slots": 12,
+      "attempts": 12,
+      "unknown_requests": 0,
+      "status": "budget_exhausted",
+      "usage_usd": 0.0259709,
+      "budget_usd": 0.0266045,
+      "state_sha256": "e166bea5038282c20071a59c0ce2c1b0ef351796954aef6a7fde3eda7008040b"
+    }
+  ],
+  "audit_sha256": "74c4d5998bbb977c1d0a691ec32a7633bba8b05601ddcc2aeff0ed4ad55fa08c"
+}

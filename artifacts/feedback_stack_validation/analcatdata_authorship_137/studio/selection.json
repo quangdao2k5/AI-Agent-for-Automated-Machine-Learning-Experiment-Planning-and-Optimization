@@ -1,0 +1,328 @@
+{
+  "method": "feedback",
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "svc_1",
+    "random_forest_1",
+    "extra_trees_1",
+    "logistic_regression_1",
+    "svc_2",
+    "random_forest_2",
+    "extra_trees_2",
+    "logistic_regression_2",
+    "svc_3",
+    "random_forest_3",
+    "extra_trees_3",
+    "logistic_regression_3",
+    "svc_4",
+    "random_forest_4",
+    "extra_trees_4",
+    "logistic_regression_4"
+  ],
+  "scores": {
+    "initial_lr": 0.9955704253381402,
+    "decision_tree_0": 0.9433765290935078,
+    "random_forest_0": 0.9980994245951343,
+    "extra_trees_0": 0.9955739235011776,
+    "hist_gradient_boosting_0": 0.9911325968783572,
+    "svc_0": 0.9993668689294318,
+    "knn_0": 0.993671032126436,
+    "gaussian_nb_0": 0.9898862383551768,
+    "svc_1": 0.9987337378588638,
+    "random_forest_1": 0.997465111331405,
+    "extra_trees_1": 0.9955657181197006,
+    "logistic_regression_1": 0.9943088166909618,
+    "svc_2": 0.9987349092749223,
+    "random_forest_2": 0.9968295942116754,
+    "extra_trees_2": 0.9955739235011776,
+    "logistic_regression_2": 0.994939621014551,
+    "svc_3": 0.9987337378588638,
+    "random_forest_3": 0.9720097247123,
+    "extra_trees_3": 0.9930176297545583,
+    "logistic_regression_3": 0.9943134542058704,
+    "svc_4": 0.9987337378588638,
+    "random_forest_4": 0.9936674692998229,
+    "extra_trees_4": 0.9968319802608369,
+    "logistic_regression_4": 0.9949302064156808
+  },
+  "winner": "svc_0",
+  "cutoff": 0.5,
+  "product_cutoff": 0.5,
+  "stop": "complete",
+  "decisions": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "svc_0",
+        "evidence": "svc_0",
+        "reason": "Cấu hình mốc đang dẫn đầu theo macro_f1 trong batch đo và cũng là leader hiện tại: macro_f1=0.9993669 (recall=1.0, precision=0.9984277, accuracy=0.9994048), cao hơn rõ so với các họ còn lại (random_forest_0=0.9980994, extra_trees_0=0.9955739, knn_0=0.9936710, …). Vì vậy ưu tiên thử biến thể cùng họ SVC để khai thác vùng hiệu năng cao.",
+        "expectation": "Kỳ vọng một biến thể mới cùng họ SVC trong nhóm kế tiếp đạt macro_f1 ≥ 0.9985 và duy trì điều kiện phụ (đảm bảo meets_secondary), vì hiện tại SVC_0 đã đạt macro_f1 gần ngưỡng tối đa trong lịch sử đo và recall=1.0, cho thấy mô hình đã bắt được toàn bộ nhãn quan trọng; biến thể SVC mới thường sẽ chỉ dao động trong khoảng rất hẹp quanh mức này.",
+        "previous_result": "no_prior_plan",
+        "choice_role": "leader",
+        "expected_min_score": 0.9985
+      },
+      "planned_ids": [
+        "svc_1",
+        "random_forest_1",
+        "extra_trees_1",
+        "logistic_regression_1",
+        "svc_2",
+        "random_forest_2",
+        "extra_trees_2",
+        "logistic_regression_2"
+      ],
+      "feedback": {
+        "through_trial": 8,
+        "metric": "macro_f1",
+        "leader": {
+          "id": "svc_0",
+          "family": "svc",
+          "values": {
+            "macro_f1": 0.9993668689294318,
+            "recall": 1.0,
+            "precision": 0.9984276729559749,
+            "accuracy": 0.999404761904762
+          },
+          "meets_secondary": true
+        },
+        "leader_ids": [
+          "svc_0"
+        ],
+        "batch_best": {
+          "id": "svc_0",
+          "family": "svc",
+          "values": {
+            "macro_f1": 0.9993668689294318,
+            "recall": 1.0,
+            "precision": 0.9984276729559749,
+            "accuracy": 0.999404761904762
+          },
+          "meets_secondary": true
+        },
+        "previous_check": null
+      },
+      "same_anchor_hidden_batch": [
+        "svc_1",
+        "logistic_regression_1",
+        "decision_tree_1",
+        "random_forest_1",
+        "svc_2",
+        "logistic_regression_2",
+        "decision_tree_2",
+        "random_forest_2"
+      ],
+      "outcome": {
+        "after_trial": 8,
+        "anchor": "svc_0",
+        "family": "svc",
+        "metric": "macro_f1",
+        "operator": ">=",
+        "expected_min_score": 0.9985,
+        "tested_variants": [
+          "svc_1",
+          "svc_2"
+        ],
+        "best_variant": {
+          "id": "svc_2",
+          "family": "svc",
+          "values": {
+            "macro_f1": 0.9987349092749223,
+            "recall": 1.0,
+            "precision": 0.9968701095461658,
+            "accuracy": 0.9988095238095238
+          },
+          "meets_secondary": true
+        },
+        "measured": 8,
+        "planned": 8,
+        "status": "met"
+      }
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "svc_0",
+        "evidence": "svc_0",
+        "reason": "svc_0 đang là leader trong toàn bộ lịch sử (macro_f1=0.9993669, recall=1.0, precision=0.9984277, accuracy=0.9994048) và batch_best (svc_2) chỉ thấp hơn đôi chút (macro_f1=0.9987349). Vì vậy mốc phù hợp nhất để khai thác tiếp là cùng họ SVC.",
+        "expectation": "Kỳ vọng một biến thể mới cùng họ SVC trong nhóm kế tiếp đạt macro_f1 ≥ 0.9986 và vẫn thỏa điều kiện phụ (meets_secondary), vì SVC đang áp đảo so với các họ còn lại trong các vòng đo gần đây và đã duy trì recall=1.0.",
+        "previous_result": "met",
+        "choice_role": "leader",
+        "expected_min_score": 0.9986
+      },
+      "planned_ids": [
+        "svc_3",
+        "random_forest_3",
+        "extra_trees_3",
+        "logistic_regression_3",
+        "svc_4",
+        "random_forest_4",
+        "extra_trees_4",
+        "logistic_regression_4"
+      ],
+      "feedback": {
+        "through_trial": 16,
+        "metric": "macro_f1",
+        "leader": {
+          "id": "svc_0",
+          "family": "svc",
+          "values": {
+            "macro_f1": 0.9993668689294318,
+            "recall": 1.0,
+            "precision": 0.9984276729559749,
+            "accuracy": 0.999404761904762
+          },
+          "meets_secondary": true
+        },
+        "leader_ids": [
+          "svc_0"
+        ],
+        "batch_best": {
+          "id": "svc_2",
+          "family": "svc",
+          "values": {
+            "macro_f1": 0.9987349092749223,
+            "recall": 1.0,
+            "precision": 0.9968701095461658,
+            "accuracy": 0.9988095238095238
+          },
+          "meets_secondary": true
+        },
+        "previous_check": {
+          "after_trial": 8,
+          "anchor": "svc_0",
+          "family": "svc",
+          "metric": "macro_f1",
+          "operator": ">=",
+          "expected_min_score": 0.9985,
+          "tested_variants": [
+            "svc_1",
+            "svc_2"
+          ],
+          "best_variant": {
+            "id": "svc_2",
+            "family": "svc",
+            "values": {
+              "macro_f1": 0.9987349092749223,
+              "recall": 1.0,
+              "precision": 0.9968701095461658,
+              "accuracy": 0.9988095238095238
+            },
+            "meets_secondary": true
+          },
+          "measured": 8,
+          "planned": 8,
+          "status": "met"
+        }
+      },
+      "same_anchor_hidden_batch": [
+        "svc_3",
+        "logistic_regression_3",
+        "decision_tree_1",
+        "random_forest_3",
+        "svc_4",
+        "logistic_regression_4",
+        "decision_tree_2",
+        "random_forest_4"
+      ],
+      "outcome": {
+        "after_trial": 16,
+        "anchor": "svc_0",
+        "family": "svc",
+        "metric": "macro_f1",
+        "operator": ">=",
+        "expected_min_score": 0.9986,
+        "tested_variants": [
+          "svc_3",
+          "svc_4"
+        ],
+        "best_variant": {
+          "id": "svc_3",
+          "family": "svc",
+          "values": {
+            "macro_f1": 0.9987337378588638,
+            "recall": 1.0,
+            "precision": 0.9968553459119497,
+            "accuracy": 0.9988095238095238
+          },
+          "meets_secondary": true
+        },
+        "measured": 8,
+        "planned": 8,
+        "status": "met"
+      }
+    }
+  ],
+  "requests": 3,
+  "usage_usd": 0.0019216,
+  "budget_usd": 0.0019216,
+  "selected": {
+    "members": [
+      "svc_0"
+    ],
+    "cutoff": 0.5
+  },
+  "usage": 0.0019216,
+  "charged": 0.0019216,
+  "automatic": {
+    "members": [
+      "initial_lr",
+      "random_forest_0",
+      "extra_trees_0",
+      "svc_0",
+      "svc_1",
+      "random_forest_1",
+      "extra_trees_1",
+      "logistic_regression_1",
+      "svc_2",
+      "random_forest_2",
+      "extra_trees_2",
+      "logistic_regression_2",
+      "svc_3",
+      "random_forest_3",
+      "extra_trees_3",
+      "logistic_regression_3",
+      "svc_4",
+      "random_forest_4",
+      "extra_trees_4",
+      "logistic_regression_4"
+    ],
+    "coef": [
+      1.3943807740946124,
+      1.6962875837178253,
+      1.2180592771115801,
+      1.3385031927425262,
+      1.3224055138869577,
+      1.5089612307913303,
+      0.8457616506312282,
+      1.1968068305560793,
+      0.6811127521842916,
+      1.4129326941811573,
+      1.1783930766047896,
+      1.2206979424527054,
+      1.3224055138869577,
+      2.7253053261942153,
+      1.2455167523249933,
+      1.131823666272338,
+      1.347217595682403,
+      1.1096985032689843,
+      0.47516498125070894,
+      0.8352810131010724
+    ],
+    "intercept": -12.910291049324186,
+    "prevalence": 0.3767857142857143,
+    "cutoff": 0.4374280272411778
+  },
+  "single": {
+    "members": [
+      "svc_0"
+    ],
+    "cutoff": 0.5
+  }
+}

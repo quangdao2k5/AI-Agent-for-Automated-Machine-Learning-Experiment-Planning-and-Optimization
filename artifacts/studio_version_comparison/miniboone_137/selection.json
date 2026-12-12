@@ -1,0 +1,265 @@
+{
+  "method": "feedback",
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "hist_gradient_boosting_1",
+    "extra_trees_1",
+    "random_forest_1",
+    "knn_1",
+    "hist_gradient_boosting_2",
+    "extra_trees_2",
+    "random_forest_2",
+    "knn_2",
+    "hist_gradient_boosting_3",
+    "extra_trees_3",
+    "random_forest_3",
+    "knn_3",
+    "hist_gradient_boosting_4",
+    "extra_trees_4",
+    "random_forest_4",
+    "knn_4"
+  ],
+  "scores": {
+    "initial_lr": 0.8403906084801239,
+    "decision_tree_0": 0.8167907690670902,
+    "random_forest_0": 0.8930249352199043,
+    "extra_trees_0": 0.8994999853205483,
+    "hist_gradient_boosting_0": 0.9164067838184256,
+    "svc_0": 0.8402477899082982,
+    "knn_0": 0.8563268010844265,
+    "gaussian_nb_0": 0.47979333581447453,
+    "hist_gradient_boosting_1": 0.9095610465146464,
+    "extra_trees_1": 0.8939034835177336,
+    "random_forest_1": 0.8894454858255777,
+    "knn_1": 0.8564753500600673,
+    "hist_gradient_boosting_2": 0.9149251398895674,
+    "extra_trees_2": 0.8893894234879206,
+    "random_forest_2": 0.8944584142195154,
+    "knn_2": 0.8646796699544543,
+    "hist_gradient_boosting_3": 0.9163058915245988,
+    "extra_trees_3": 0.9022470246446769,
+    "random_forest_3": 0.8854076637944978,
+    "knn_3": 0.8644530384589905,
+    "hist_gradient_boosting_4": 0.9143772827761163,
+    "extra_trees_4": 0.8853609913508586,
+    "random_forest_4": 0.8848036593893887,
+    "knn_4": 0.8601168652307122
+  },
+  "winner": "hist_gradient_boosting_0",
+  "cutoff": 0.45,
+  "product_cutoff": 0.45,
+  "stop": "complete",
+  "decisions": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "hist_gradient_boosting_0",
+        "evidence": "hist_gradient_boosting_0",
+        "reason": "hist_gradient_boosting_0 là dẫn đầu trên toàn bộ lịch sử và cũng là batch_best với macro_f1=0.9164, recall và precision cao; giữ gia đình này để thử biến thể (thay đổi độ sâu, learning rate, regularization) có khả năng cải thiện nhẹ hoặc duy trì hiệu năng tốt.",
+        "expectation": "Kỳ vọng ít nhất một biến thể mới cùng họ trong nhóm kế tiếp đạt macro_f1 ≥ 0.912 và đồng thời thỏa các điều kiện phụ (precision/recall không giảm đáng kể). Cơ sở: 1) hist_gradient_boosting_0 đang dẫn với macro_f1=0.9164; 2) các cây ensemble khác (random_forest_0, extra_trees_0) đã cho macro_f1 gần 0.89–0.90, cho thấy không gian huy động cây có tiềm năng nhỏ để cải thiện; 3) biến thể trong cùng họ thường cải thiện vài phần nghìn điểm MACRO_F1 khi tối ưu hóa hyperparameters.",
+        "previous_result": "no_prior_plan",
+        "choice_role": "leader",
+        "expected_min_score": 0.912
+      },
+      "planned_ids": [
+        "hist_gradient_boosting_1",
+        "extra_trees_1",
+        "random_forest_1",
+        "knn_1",
+        "hist_gradient_boosting_2",
+        "extra_trees_2",
+        "random_forest_2",
+        "knn_2"
+      ],
+      "feedback": {
+        "through_trial": 8,
+        "metric": "macro_f1",
+        "leader": {
+          "id": "hist_gradient_boosting_0",
+          "family": "hist_gradient_boosting",
+          "values": {
+            "macro_f1": 0.9164067838184256,
+            "recall": 0.8790436005625879,
+            "precision": 0.8815632511350485,
+            "accuracy": 0.932013597280544
+          },
+          "meets_secondary": true
+        },
+        "leader_ids": [
+          "hist_gradient_boosting_0"
+        ],
+        "batch_best": {
+          "id": "hist_gradient_boosting_0",
+          "family": "hist_gradient_boosting",
+          "values": {
+            "macro_f1": 0.9164067838184256,
+            "recall": 0.8790436005625879,
+            "precision": 0.8815632511350485,
+            "accuracy": 0.932013597280544
+          },
+          "meets_secondary": true
+        },
+        "previous_check": null
+      },
+      "same_anchor_hidden_batch": [
+        "hist_gradient_boosting_1",
+        "logistic_regression_1",
+        "decision_tree_1",
+        "random_forest_1",
+        "hist_gradient_boosting_2",
+        "logistic_regression_2",
+        "decision_tree_2",
+        "random_forest_2"
+      ],
+      "outcome": {
+        "after_trial": 8,
+        "anchor": "hist_gradient_boosting_0",
+        "family": "hist_gradient_boosting",
+        "metric": "macro_f1",
+        "operator": ">=",
+        "expected_min_score": 0.912,
+        "tested_variants": [
+          "hist_gradient_boosting_1",
+          "hist_gradient_boosting_2"
+        ],
+        "best_variant": {
+          "id": "hist_gradient_boosting_2",
+          "family": "hist_gradient_boosting",
+          "values": {
+            "macro_f1": 0.9149251398895674,
+            "recall": 0.8769338959212377,
+            "precision": 0.8794213774769459,
+            "accuracy": 0.9308138372325535
+          },
+          "meets_secondary": true
+        },
+        "measured": 8,
+        "planned": 8,
+        "status": "met"
+      }
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "hist_gradient_boosting_0",
+        "evidence": "hist_gradient_boosting_0",
+        "reason": "hist_gradient_boosting_0 là dẫn đầu lịch sử (macro_f1=0.9164) và batch_best nhóm đã đo gần đây; biến thể cùng họ (đã thử 1 và 2) cho macro_f1 cao và ổn định nên tiếp tục khảo sát biến thể trong cùng họ để tối ưu tinh chỉnh.",
+        "expectation": "Kỳ vọng ít nhất một biến thể mới trong họ hist_gradient_boosting ở nhóm kế tiếp đạt macro_f1 ≥ 0.912 và đồng thời duy trì các điều kiện phụ (precision/recall không giảm đáng kể). Cơ sở: anchor hiện dẫn đầu với 0.9164; các biến thể trước (hb_1=0.9096, hb_2=0.9149) đã met mục tiêu trước đó, cho thấy không gian biến thể trong họ có khả năng đạt điểm mục tiêu.",
+        "previous_result": "met",
+        "choice_role": "leader",
+        "expected_min_score": 0.912
+      },
+      "planned_ids": [
+        "hist_gradient_boosting_3",
+        "extra_trees_3",
+        "random_forest_3",
+        "knn_3",
+        "hist_gradient_boosting_4",
+        "extra_trees_4",
+        "random_forest_4",
+        "knn_4"
+      ],
+      "feedback": {
+        "through_trial": 16,
+        "metric": "macro_f1",
+        "leader": {
+          "id": "hist_gradient_boosting_0",
+          "family": "hist_gradient_boosting",
+          "values": {
+            "macro_f1": 0.9164067838184256,
+            "recall": 0.8790436005625879,
+            "precision": 0.8815632511350485,
+            "accuracy": 0.932013597280544
+          },
+          "meets_secondary": true
+        },
+        "leader_ids": [
+          "hist_gradient_boosting_0"
+        ],
+        "batch_best": {
+          "id": "hist_gradient_boosting_2",
+          "family": "hist_gradient_boosting",
+          "values": {
+            "macro_f1": 0.9149251398895674,
+            "recall": 0.8769338959212377,
+            "precision": 0.8794213774769459,
+            "accuracy": 0.9308138372325535
+          },
+          "meets_secondary": true
+        },
+        "previous_check": {
+          "after_trial": 8,
+          "anchor": "hist_gradient_boosting_0",
+          "family": "hist_gradient_boosting",
+          "metric": "macro_f1",
+          "operator": ">=",
+          "expected_min_score": 0.912,
+          "tested_variants": [
+            "hist_gradient_boosting_1",
+            "hist_gradient_boosting_2"
+          ],
+          "best_variant": {
+            "id": "hist_gradient_boosting_2",
+            "family": "hist_gradient_boosting",
+            "values": {
+              "macro_f1": 0.9149251398895674,
+              "recall": 0.8769338959212377,
+              "precision": 0.8794213774769459,
+              "accuracy": 0.9308138372325535
+            },
+            "meets_secondary": true
+          },
+          "measured": 8,
+          "planned": 8,
+          "status": "met"
+        }
+      },
+      "same_anchor_hidden_batch": [
+        "hist_gradient_boosting_3",
+        "logistic_regression_1",
+        "decision_tree_1",
+        "random_forest_3",
+        "hist_gradient_boosting_4",
+        "logistic_regression_2",
+        "decision_tree_2",
+        "random_forest_4"
+      ],
+      "outcome": {
+        "after_trial": 16,
+        "anchor": "hist_gradient_boosting_0",
+        "family": "hist_gradient_boosting",
+        "metric": "macro_f1",
+        "operator": ">=",
+        "expected_min_score": 0.912,
+        "tested_variants": [
+          "hist_gradient_boosting_3",
+          "hist_gradient_boosting_4"
+        ],
+        "best_variant": {
+          "id": "hist_gradient_boosting_3",
+          "family": "hist_gradient_boosting",
+          "values": {
+            "macro_f1": 0.9163058915245988,
+            "recall": 0.8952180028129395,
+            "precision": 0.8672796844718945,
+            "accuracy": 0.9312137572485503
+          },
+          "meets_secondary": true
+        },
+        "measured": 8,
+        "planned": 8,
+        "status": "met"
+      }
+    }
+  ],
+  "requests": 3,
+  "usage_usd": 0.003715,
+  "budget_usd": 0.003715
+}

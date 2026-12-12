@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-28",
+  "reason": "Rebuilding ExperimentResult assigns a fresh timestamp; original checker compared this generated timestamp as if it were a measured metric.",
+  "change": "Exclude only timestamp from aggregate comparison; all configurations, scores, errors, elapsed_seconds and fold results must match.",
+  "optimizer_or_budget_changed": false,
+  "contract_changed": false,
+  "reference_audit_passed": true,
+  "hashes": {
+    "scripts/selection_v4/audit.py": "72260fcdbdaf87e0398be9c0f265455870a397f4758f16521a587335c832c618",
+    "scripts/selection_v4/audit_checked.py": "69d4b5b930620807cf62c8721d2674cbb281d6043ccc2a2c2eb6a89cb6ff8a22"
+  }
+}

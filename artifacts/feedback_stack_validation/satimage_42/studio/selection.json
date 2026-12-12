@@ -1,0 +1,328 @@
+{
+  "method": "feedback",
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "knn_1",
+    "logistic_regression_1",
+    "svc_1",
+    "extra_trees_1",
+    "knn_2",
+    "logistic_regression_2",
+    "svc_2",
+    "extra_trees_2",
+    "logistic_regression_3",
+    "knn_3",
+    "svc_3",
+    "extra_trees_3",
+    "logistic_regression_4",
+    "knn_4",
+    "svc_4",
+    "extra_trees_4"
+  ],
+  "scores": {
+    "initial_lr": 0.9830728121248242,
+    "decision_tree_0": 0.9366060824017083,
+    "random_forest_0": 0.9750299578943381,
+    "extra_trees_0": 0.9830179464153109,
+    "hist_gradient_boosting_0": 0.9770895182019457,
+    "svc_0": 0.9830257489981928,
+    "knn_0": 0.9833873263495589,
+    "gaussian_nb_0": 0.9076181502849456,
+    "knn_1": 0.9775334104110177,
+    "logistic_regression_1": 0.9826445879077458,
+    "svc_1": 0.9826030777971843,
+    "extra_trees_1": 0.9773065255938939,
+    "knn_2": 0.9722343276156874,
+    "logistic_regression_2": 0.9843944879228023,
+    "svc_2": 0.970397888980754,
+    "extra_trees_2": 0.9780307736438493,
+    "logistic_regression_3": 0.9783628898438096,
+    "knn_3": 0.9778080188866314,
+    "svc_3": 0.9842758036158369,
+    "extra_trees_3": 0.9797267326687811,
+    "logistic_regression_4": 0.9826456434138446,
+    "knn_4": 0.9696552267118554,
+    "svc_4": 0.9796694785704956,
+    "extra_trees_4": 0.9729253130794157
+  },
+  "winner": "logistic_regression_2",
+  "cutoff": 0.5,
+  "product_cutoff": 0.5,
+  "stop": "complete",
+  "decisions": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "knn_0",
+        "evidence": "knn_0",
+        "reason": "knn_0 là cấu hình đồng hạng dẫn đầu (leader_ids: [knn_0]) và là batch_best với macro_f1=0.983387 (cao nhất trong các cấu hình đã đo). Các họ khác thấp hơn: initial_lr 0.983073, extra_trees_0 0.983018, svc_0 0.983026, còn decision_tree_0 0.9366 và gaussain_nb_0 0.9076. Vì vậy giữ hướng theo họ KNN để thử biến thể tiếp theo (cùng family knn).",
+        "expectation": "Kỳ vọng biến thể mới cùng họ KNN (tiến hành trong nhóm kế tiếp) có thể đạt macro_f1 ≥ expected_min_score vì hiện tại knn_0 đang đạt giá trị cao nhất quan sát được (~0.9834) và cũng thỏa điều kiện secondary (meets_secondary=true).",
+        "previous_result": "no_prior_plan",
+        "choice_role": "leader",
+        "expected_min_score": 0.982
+      },
+      "planned_ids": [
+        "knn_1",
+        "logistic_regression_1",
+        "svc_1",
+        "extra_trees_1",
+        "knn_2",
+        "logistic_regression_2",
+        "svc_2",
+        "extra_trees_2"
+      ],
+      "feedback": {
+        "through_trial": 8,
+        "metric": "macro_f1",
+        "leader": {
+          "id": "knn_0",
+          "family": "knn",
+          "values": {
+            "macro_f1": 0.9833873263495589,
+            "recall": 0.9689922480620154,
+            "precision": 0.9816785597112861,
+            "accuracy": 0.9873333333333333
+          },
+          "meets_secondary": true
+        },
+        "leader_ids": [
+          "knn_0"
+        ],
+        "batch_best": {
+          "id": "knn_0",
+          "family": "knn",
+          "values": {
+            "macro_f1": 0.9833873263495589,
+            "recall": 0.9689922480620154,
+            "precision": 0.9816785597112861,
+            "accuracy": 0.9873333333333333
+          },
+          "meets_secondary": true
+        },
+        "previous_check": null
+      },
+      "same_anchor_hidden_batch": [
+        "knn_1",
+        "logistic_regression_1",
+        "decision_tree_1",
+        "random_forest_1",
+        "knn_2",
+        "logistic_regression_2",
+        "decision_tree_2",
+        "random_forest_2"
+      ],
+      "outcome": {
+        "after_trial": 8,
+        "anchor": "knn_0",
+        "family": "knn",
+        "metric": "macro_f1",
+        "operator": ">=",
+        "expected_min_score": 0.982,
+        "tested_variants": [
+          "knn_1",
+          "knn_2"
+        ],
+        "best_variant": {
+          "id": "knn_1",
+          "family": "knn",
+          "values": {
+            "macro_f1": 0.9775334104110177,
+            "recall": 0.9780361757105943,
+            "precision": 0.9558080808080809,
+            "accuracy": 0.9826666666666667
+          },
+          "meets_secondary": true
+        },
+        "measured": 8,
+        "planned": 8,
+        "status": "missed"
+      }
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "logistic_regression_2",
+        "evidence": "logistic_regression_2",
+        "reason": "logistic_regression_2 là cấu hình đồng hạng dẫn đầu (leader_ids) và có macro_f1 cao nhất trong các cấu hình đã đo: 0.984394. Các họ còn lại thấp hơn (ví dụ knn_0=0.983387, initial_lr=0.983073, extra_trees_0=0.983018, svc_0=0.983026). Do đó chọn logistic_regression làm mốc để thử biến thể cùng họ trong nhóm kế tiếp.",
+        "expectation": "Kỳ vọng biến thể mới cùng họ logistic_regression sẽ đạt macro_f1 ≥ 0.984 vì hiện tại logistic_regression_2 đã cho macro_f1 cao nhất quan sát được (0.984394) và cũng thỏa điều kiện secondary (meets_secondary=true).",
+        "previous_result": "missed",
+        "choice_role": "leader",
+        "expected_min_score": 0.984
+      },
+      "planned_ids": [
+        "logistic_regression_3",
+        "knn_3",
+        "svc_3",
+        "extra_trees_3",
+        "logistic_regression_4",
+        "knn_4",
+        "svc_4",
+        "extra_trees_4"
+      ],
+      "feedback": {
+        "through_trial": 16,
+        "metric": "macro_f1",
+        "leader": {
+          "id": "logistic_regression_2",
+          "family": "logistic_regression",
+          "values": {
+            "macro_f1": 0.9843944879228023,
+            "recall": 0.983204134366925,
+            "precision": 0.9706647948290485,
+            "accuracy": 0.988
+          },
+          "meets_secondary": true
+        },
+        "leader_ids": [
+          "logistic_regression_2"
+        ],
+        "batch_best": {
+          "id": "logistic_regression_2",
+          "family": "logistic_regression",
+          "values": {
+            "macro_f1": 0.9843944879228023,
+            "recall": 0.983204134366925,
+            "precision": 0.9706647948290485,
+            "accuracy": 0.988
+          },
+          "meets_secondary": true
+        },
+        "previous_check": {
+          "after_trial": 8,
+          "anchor": "knn_0",
+          "family": "knn",
+          "metric": "macro_f1",
+          "operator": ">=",
+          "expected_min_score": 0.982,
+          "tested_variants": [
+            "knn_1",
+            "knn_2"
+          ],
+          "best_variant": {
+            "id": "knn_1",
+            "family": "knn",
+            "values": {
+              "macro_f1": 0.9775334104110177,
+              "recall": 0.9780361757105943,
+              "precision": 0.9558080808080809,
+              "accuracy": 0.9826666666666667
+            },
+            "meets_secondary": true
+          },
+          "measured": 8,
+          "planned": 8,
+          "status": "missed"
+        }
+      },
+      "same_anchor_hidden_batch": [
+        "logistic_regression_3",
+        "decision_tree_1",
+        "random_forest_1",
+        "extra_trees_3",
+        "logistic_regression_4",
+        "decision_tree_2",
+        "random_forest_2",
+        "extra_trees_4"
+      ],
+      "outcome": {
+        "after_trial": 16,
+        "anchor": "logistic_regression_2",
+        "family": "logistic_regression",
+        "metric": "macro_f1",
+        "operator": ">=",
+        "expected_min_score": 0.984,
+        "tested_variants": [
+          "logistic_regression_3",
+          "logistic_regression_4"
+        ],
+        "best_variant": {
+          "id": "logistic_regression_4",
+          "family": "logistic_regression",
+          "values": {
+            "macro_f1": 0.9826456434138446,
+            "recall": 0.9793281653746769,
+            "precision": 0.9693186210690817,
+            "accuracy": 0.9866666666666667
+          },
+          "meets_secondary": true
+        },
+        "measured": 8,
+        "planned": 8,
+        "status": "missed"
+      }
+    }
+  ],
+  "requests": 3,
+  "usage_usd": 0.00198605,
+  "budget_usd": 0.00198605,
+  "selected": {
+    "members": [
+      "logistic_regression_2"
+    ],
+    "cutoff": 0.5
+  },
+  "usage": 0.00198605,
+  "charged": 0.00198605,
+  "automatic": {
+    "members": [
+      "initial_lr",
+      "extra_trees_0",
+      "svc_0",
+      "knn_0",
+      "knn_1",
+      "logistic_regression_1",
+      "svc_1",
+      "extra_trees_1",
+      "knn_2",
+      "logistic_regression_2",
+      "svc_2",
+      "extra_trees_2",
+      "logistic_regression_3",
+      "knn_3",
+      "svc_3",
+      "extra_trees_3",
+      "logistic_regression_4",
+      "knn_4",
+      "svc_4",
+      "extra_trees_4"
+    ],
+    "coef": [
+      -0.09988951034204627,
+      2.8728992109254614,
+      -0.02313352027352636,
+      4.73635185681849,
+      0.32639642896660614,
+      0.3337908989596982,
+      2.8400641532081004,
+      -0.21358517508401217,
+      -2.1993737880567235,
+      1.6026657100414776,
+      -1.25282107273688,
+      1.6735245684441034,
+      -1.152486783091503,
+      1.4818378193905064,
+      3.1542637593254144,
+      1.4347589414291146,
+      1.5630041547765894,
+      -4.050673488471519,
+      0.19267062233152596,
+      -0.060103594618488486
+    ],
+    "intercept": -6.928510267657736,
+    "prevalence": 0.258,
+    "cutoff": 0.37093801379950375
+  },
+  "single": {
+    "members": [
+      "logistic_regression_2"
+    ],
+    "cutoff": 0.5
+  }
+}

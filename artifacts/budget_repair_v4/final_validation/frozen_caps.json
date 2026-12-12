@@ -1,0 +1,213 @@
+{
+  "date": "2026-11-27",
+  "groups": {
+    "target_lower_gap__numeric": {
+      "old_cap_usd": 0.009,
+      "cap_usd": 0.011,
+      "revised": true,
+      "original_calibration": {
+        "rate": 0.9166666666666667,
+        "by_dataset": {
+          "1120": 0.8333333333333334,
+          "1464": 1.0
+        }
+      },
+      "old_confirmation_now_development": {
+        "rate": 1.0,
+        "by_dataset": {
+          "1488": 1.0
+        }
+      },
+      "original_independent_test": {
+        "cap_usd": 0.009,
+        "requests": 2,
+        "rate": 0.5,
+        "by_dataset": {
+          "1488": 0.5
+        },
+        "status": "not_confirmed"
+      }
+    },
+    "target_higher_gap__numeric": {
+      "old_cap_usd": 0.051,
+      "cap_usd": 0.051,
+      "revised": false,
+      "original_calibration": {
+        "rate": 0.8888888888888888,
+        "by_dataset": {
+          "1120": 1.0,
+          "1489": 0.7777777777777777
+        }
+      },
+      "old_confirmation_now_development": {
+        "rate": 1.0,
+        "by_dataset": {
+          "1460": 1.0,
+          "1496": 1.0
+        }
+      },
+      "original_independent_test": {
+        "cap_usd": 0.051,
+        "requests": 6,
+        "rate": 1.0,
+        "by_dataset": {
+          "1460": 1.0,
+          "1496": 1.0
+        },
+        "status": "pilot_pass"
+      }
+    },
+    "maximize__numeric": {
+      "old_cap_usd": 0.034,
+      "cap_usd": 0.036,
+      "revised": true,
+      "original_calibration": {
+        "rate": 0.8888888888888888,
+        "by_dataset": {
+          "1120": 1.0,
+          "1489": 0.6666666666666666,
+          "1464": 1.0
+        }
+      },
+      "old_confirmation_now_development": {
+        "rate": 0.8333333333333333,
+        "by_dataset": {
+          "1460": 1.0,
+          "1524": 0.6666666666666666,
+          "1496": 1.0,
+          "1488": 0.6666666666666666
+        }
+      },
+      "original_independent_test": {
+        "cap_usd": 0.034,
+        "requests": 12,
+        "rate": 0.6666666666666666,
+        "by_dataset": {
+          "1460": 1.0,
+          "1524": 0.6666666666666666,
+          "1496": 1.0,
+          "1488": 0.0
+        },
+        "status": "not_confirmed"
+      }
+    },
+    "target_lower_gap__structured": {
+      "old_cap_usd": 0.012,
+      "cap_usd": 0.012,
+      "revised": false,
+      "original_calibration": {
+        "rate": 0.8333333333333333,
+        "by_dataset": {
+          "15": 1.0,
+          "40": 0.6666666666666666
+        }
+      },
+      "old_confirmation_now_development": {
+        "rate": 1.0,
+        "by_dataset": {
+          "59": 1.0,
+          "1067": 1.0
+        }
+      },
+      "original_independent_test": {
+        "cap_usd": 0.012,
+        "requests": 3,
+        "rate": 1.0,
+        "by_dataset": {
+          "59": 1.0,
+          "1067": 1.0
+        },
+        "status": "pilot_pass"
+      }
+    },
+    "target_higher_gap__structured": {
+      "old_cap_usd": 0.027,
+      "cap_usd": 0.027,
+      "revised": false,
+      "original_calibration": {
+        "rate": 0.9166666666666666,
+        "by_dataset": {
+          "15": 1.0,
+          "1485": 1.0,
+          "40": 0.6666666666666666,
+          "44": 1.0
+        }
+      },
+      "old_confirmation_now_development": {
+        "rate": 1.0,
+        "by_dataset": {
+          "1570": 1.0
+        }
+      },
+      "original_independent_test": {
+        "cap_usd": 0.027,
+        "requests": 3,
+        "rate": 1.0,
+        "by_dataset": {
+          "1570": 1.0
+        },
+        "status": "pilot_pass"
+      }
+    },
+    "maximize__structured": {
+      "old_cap_usd": 0.038,
+      "cap_usd": 0.066,
+      "revised": true,
+      "original_calibration": {
+        "rate": 0.9333333333333332,
+        "by_dataset": {
+          "15": 0.6666666666666666,
+          "1485": 1.0,
+          "1494": 1.0,
+          "40": 1.0,
+          "44": 1.0
+        }
+      },
+      "old_confirmation_now_development": {
+        "rate": 0.8888888888888888,
+        "by_dataset": {
+          "59": 1.0,
+          "1570": 1.0,
+          "1067": 0.6666666666666666
+        }
+      },
+      "original_independent_test": {
+        "cap_usd": 0.038,
+        "requests": 9,
+        "rate": 0.7777777777777777,
+        "by_dataset": {
+          "59": 0.6666666666666666,
+          "1570": 1.0,
+          "1067": 0.6666666666666666
+        },
+        "status": "not_confirmed"
+      }
+    }
+  },
+  "rule": "Keep passing caps. For failed caps choose smallest .001 USD grid value >= old cap with >=80% dataset-balanced coverage in BOTH old partitions. Old confirmation is now development for revisions.",
+  "previous_budget_usd": 3.5704587499999993,
+  "previous_usage_usd": 3.34763315,
+  "new_sessions": 9,
+  "new_session_cap_usd": 0.104,
+  "new_stage_ceiling_usd": 0.9359999999999999,
+  "approved_total_usd": 4.68,
+  "new_dataset_ids": [
+    37,
+    53,
+    1467
+  ],
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "selection_reason": "Pima: numeric A and existing compatible public RF witness; Heart: different numeric A domain; Climate: rare-class numeric B. Chosen before their agent costs; no replacement based on cost/outcome.",
+  "data_independence": "All three absent from the 15-dataset v4 study. Pima was used in older project pilots and is not a pristine project-wide holdout.",
+  "limits": "Only the three revised groups are the primary validation endpoints. New data failing 80% stays failed; no further tuning in this stage.",
+  "source_sha256": {
+    "artifacts/budget_repair_v4/study/cap_completion/frozen_caps.json": "051dfcc000cb40ba192114cbcdeb877915b97a48f0662422129d76e9df2d90a4",
+    "artifacts/budget_repair_v4/study/cap_completion/confirmation.json": "27335ba992e21d4630efc16448e0e658ce118a873b6efe271809a9bbe1cb1097",
+    "artifacts/budget_repair_v4/study/cap_completion/audit_all.json": "471ea44e1d169f1b5f6a20dce54100ba27bccfb3ec839bed57e827fb4f4eeb92"
+  },
+  "new_policy_activated": false
+}

@@ -1,0 +1,141 @@
+{
+  "api_calls": 0,
+  "new_api_cost_usd": 0,
+  "datasets": 11,
+  "observed_ml_experiments": 90,
+  "ml_statuses": {
+    "success": 90
+  },
+  "request_counts": {
+    "reach_target": 31,
+    "maximize": 33
+  },
+  "coverage": [
+    {
+      "role": "calibration",
+      "group": "target_lower_gap__numeric",
+      "requests": 3,
+      "datasets": [
+        "openml_1120"
+      ],
+      "unique_datasets": 1
+    },
+    {
+      "role": "calibration",
+      "group": "target_lower_gap__structured",
+      "requests": 3,
+      "datasets": [
+        "openml_15"
+      ],
+      "unique_datasets": 1
+    },
+    {
+      "role": "calibration",
+      "group": "target_higher_gap__numeric",
+      "requests": 9,
+      "datasets": [
+        "openml_1120",
+        "openml_1489"
+      ],
+      "unique_datasets": 2
+    },
+    {
+      "role": "calibration",
+      "group": "target_higher_gap__structured",
+      "requests": 3,
+      "datasets": [
+        "openml_1485"
+      ],
+      "unique_datasets": 1
+    },
+    {
+      "role": "calibration",
+      "group": "maximize__numeric",
+      "requests": 9,
+      "datasets": [
+        "openml_1120",
+        "openml_1489",
+        "openml_37"
+      ],
+      "unique_datasets": 3
+    },
+    {
+      "role": "calibration",
+      "group": "maximize__structured",
+      "requests": 6,
+      "datasets": [
+        "openml_1485",
+        "openml_15"
+      ],
+      "unique_datasets": 2
+    },
+    {
+      "role": "validation",
+      "group": "target_lower_gap__numeric",
+      "requests": 7,
+      "datasets": [
+        "openml_1462",
+        "openml_1464"
+      ],
+      "unique_datasets": 2
+    },
+    {
+      "role": "validation",
+      "group": "target_lower_gap__structured",
+      "requests": 1,
+      "datasets": [
+        "openml_41138"
+      ],
+      "unique_datasets": 1
+    },
+    {
+      "role": "validation",
+      "group": "target_higher_gap__numeric",
+      "requests": 3,
+      "datasets": [
+        "openml_1046"
+      ],
+      "unique_datasets": 1
+    },
+    {
+      "role": "validation",
+      "group": "target_higher_gap__structured",
+      "requests": 2,
+      "datasets": [
+        "openml_41138"
+      ],
+      "unique_datasets": 1
+    },
+    {
+      "role": "validation",
+      "group": "maximize__numeric",
+      "requests": 12,
+      "datasets": [
+        "openml_1046",
+        "openml_1063",
+        "openml_1462",
+        "openml_1464"
+      ],
+      "unique_datasets": 4
+    },
+    {
+      "role": "validation",
+      "group": "maximize__structured",
+      "requests": 6,
+      "datasets": [
+        "openml_1494",
+        "openml_41138"
+      ],
+      "unique_datasets": 2
+    }
+  ],
+  "all_six_groups_present_both_roles": true,
+  "all_groups_have_two_datasets_both_roles": false,
+  "cost_policy_validated": false,
+  "partition_sha256": "7498b4930dd384ad44ac92aafa509fb0d8ecbaeedc179c84aa18d35da79f8bd7",
+  "requests_sha256": "b654efa92581589d49c0cf9813ca87e0339d7d9413fc45aecc13d84b8897070c",
+  "audit_sources": {
+    "scripts/grounded_groups.py": "2e3f446eab9a942f32b5146d78d9808b7f2f24e1a9d200f294004ea0b5fc63ea",
+    "scripts/freeze_grounded_cases.py": "bb42a0c20b86365ba2a3b17ba3ce2e6e900f20cdf1e69455af942aa134e3ee14"
+  }
+}

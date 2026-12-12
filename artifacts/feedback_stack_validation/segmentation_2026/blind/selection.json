@@ -1,0 +1,221 @@
+{
+  "trial_ids": [
+    "initial_lr",
+    "decision_tree_0",
+    "random_forest_0",
+    "extra_trees_0",
+    "hist_gradient_boosting_0",
+    "svc_0",
+    "knn_0",
+    "gaussian_nb_0",
+    "logistic_regression_1",
+    "random_forest_1",
+    "svc_1",
+    "knn_1",
+    "logistic_regression_2",
+    "random_forest_2",
+    "svc_2",
+    "knn_2",
+    "logistic_regression_3",
+    "random_forest_3",
+    "svc_3",
+    "knn_3",
+    "logistic_regression_4",
+    "random_forest_4",
+    "svc_4",
+    "knn_4"
+  ],
+  "trace": [
+    {
+      "after": 8,
+      "plan": {
+        "choice": "ACFG",
+        "basis": "initial_lr",
+        "reason": "Chọn A (logistic_regression) kết hợp C (random_forest), F (svc) và G (knn) để bao phủ đồng thời tuyến tính/margin và mô hình phi tuyến theo cụm lân cận, kỳ vọng tăng macro-F1 nhờ giảm sai khác kiểu lỗi giữa các họ."
+      },
+      "families": [
+        "logistic_regression",
+        "random_forest",
+        "svc",
+        "knn"
+      ],
+      "batch": [
+        "logistic_regression_1",
+        "random_forest_1",
+        "svc_1",
+        "knn_1",
+        "logistic_regression_2",
+        "random_forest_2",
+        "svc_2",
+        "knn_2"
+      ],
+      "prior_best": 0.997291857969683,
+      "batch_best": 0.9965821047196518
+    },
+    {
+      "after": 16,
+      "plan": {
+        "choice": "ACFG",
+        "basis": "initial_lr",
+        "reason": "Vì chưa có điểm phản hồi, tôi chọn A (logistic_regression) làm nền tuyến tính + C (random_forest) cho quan hệ phi tuyến dạng cây + F (svc) để bắt ranh giới biên tối ưu và G (knn) để bổ sung tín hiệu láng giềng, nhằm bao phủ các kiểu lỗi khác nhau và tối đa macro-F1."
+      },
+      "families": [
+        "logistic_regression",
+        "random_forest",
+        "svc",
+        "knn"
+      ],
+      "batch": [
+        "logistic_regression_3",
+        "random_forest_3",
+        "svc_3",
+        "knn_3",
+        "logistic_regression_4",
+        "random_forest_4",
+        "svc_4",
+        "knn_4"
+      ],
+      "prior_best": 0.997291857969683,
+      "batch_best": 0.9993219847134673
+    }
+  ],
+  "usage": 0.00127585,
+  "charged": 0.00127585,
+  "automatic": {
+    "members": [
+      "initial_lr",
+      "extra_trees_0",
+      "svc_0",
+      "knn_0",
+      "logistic_regression_1",
+      "svc_1",
+      "knn_1",
+      "logistic_regression_2",
+      "svc_2",
+      "knn_2",
+      "logistic_regression_3",
+      "svc_3",
+      "knn_3",
+      "logistic_regression_4",
+      "svc_4",
+      "knn_4"
+    ],
+    "coef": [
+      1.8495553369166873,
+      2.105600939867261,
+      0.898347579836498,
+      0.8686209101033586,
+      0.21287203832862717,
+      1.4729689114690205,
+      0.974525120644029,
+      1.2363373759193947,
+      0.09037755307795098,
+      1.5496457245271835,
+      2.6478950850281793,
+      1.551957700719985,
+      2.7175243543189715,
+      0.11181162213921966,
+      0.47879304172742615,
+      1.2366561243871141
+    ],
+    "intercept": -10.389626703170064,
+    "prevalence": 0.143,
+    "cutoff": 0.2900179965845166
+  },
+  "single": {
+    "members": [
+      "knn_3"
+    ],
+    "cutoff": 0.65
+  },
+  "selected": {
+    "members": [
+      "initial_lr",
+      "random_forest_0",
+      "svc_0",
+      "knn_0",
+      "logistic_regression_1",
+      "random_forest_1",
+      "svc_1",
+      "knn_1",
+      "logistic_regression_2",
+      "random_forest_2",
+      "svc_2",
+      "knn_2",
+      "logistic_regression_3",
+      "random_forest_3",
+      "svc_3",
+      "knn_3",
+      "logistic_regression_4",
+      "random_forest_4",
+      "svc_4",
+      "knn_4"
+    ],
+    "coef": [
+      1.4354833469928934,
+      1.1766105646141976,
+      0.669181475955415,
+      1.1295384994419229,
+      -0.07332487989987883,
+      1.1540218044381048,
+      1.2927247704212674,
+      1.0912402000881039,
+      0.8254999049176874,
+      0.89854980236161,
+      -0.23198829327918558,
+      1.533921004613684,
+      2.2813995484574856,
+      0.9014657711233925,
+      1.3842362953352394,
+      2.4583826529538912,
+      -0.3011872795630218,
+      0.735974136219869,
+      0.0875782654584989,
+      1.0469833216083058
+    ],
+    "intercept": -9.923204454885457,
+    "prevalence": 0.143,
+    "cutoff": 0.2900179965845166
+  },
+  "crossed": {
+    "members": [
+      "initial_lr",
+      "random_forest_0",
+      "extra_trees_0",
+      "svc_0",
+      "logistic_regression_1",
+      "random_forest_1",
+      "svc_1",
+      "logistic_regression_2",
+      "random_forest_2",
+      "svc_2",
+      "logistic_regression_3",
+      "random_forest_3",
+      "svc_3",
+      "logistic_regression_4",
+      "random_forest_4",
+      "svc_4"
+    ],
+    "coef": [
+      1.8344224499473158,
+      1.593626020101304,
+      2.8328472963476194,
+      0.9931651246058154,
+      -0.05320054408969778,
+      1.3851511828403038,
+      1.9979425218507965,
+      1.0942370551181722,
+      1.5243703429161513,
+      -0.5312391754254324,
+      3.101692824510644,
+      0.27028252426425387,
+      2.1542096067945185,
+      -0.3466780932381094,
+      0.970653076920445,
+      -0.00047108562956199584
+    ],
+    "intercept": -8.903999178514646,
+    "prevalence": 0.143,
+    "cutoff": 0.2900179965845166
+  }
+}

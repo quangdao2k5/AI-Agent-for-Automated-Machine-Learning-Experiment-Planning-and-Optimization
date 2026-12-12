@@ -1,0 +1,110 @@
+{
+  "config": {
+    "backend": "live",
+    "shared_cap_usd": 5.0,
+    "stage_cap_usd": 0.08,
+    "max_output_tokens": 4000,
+    "max_ml_slots": 24,
+    "max_proposal_attempts": 2,
+    "timeout_seconds": 120,
+    "api_timeout_seconds": 300,
+    "max_stage_api_attempts": 24,
+    "model": {
+      "id": "gpt-5-mini-2025-08-07",
+      "input": 0.25,
+      "cached": 0.025,
+      "output": 2.0,
+      "context": 58192,
+      "reasoning_effort": "low"
+    },
+    "prior_ledgers": [
+      {
+        "path": "artifacts/week7/grounded_runner_v1/ledger.jsonl",
+        "sha256": "490aaf274846157ce39507f2b47ac47be9d5f4cc48d3417c521316ba235f9da9"
+      },
+      {
+        "path": "artifacts/week7/grounded_stage1_v2/ledger.jsonl",
+        "sha256": "9f6efe023436b469428606cb200d6453cccd4364c4e7ffd95199c99f04fa7850"
+      },
+      {
+        "path": "artifacts/week7/grounded_stage2_v3/ledger.jsonl",
+        "sha256": "fbc35e7e2e2b68f6f0ea3f255461478c6f382cda63cc6a8eba2070a9140e9c09"
+      },
+      {
+        "path": "artifacts/week7/grounded_stage3_v4/ledger.jsonl",
+        "sha256": "130a7369c3a980b3075f86ff9c903fabccf54d63e68d581b142b756e2af8fece"
+      },
+      {
+        "path": "artifacts/week7/grounded_budget_final_v1/calibration/ledger.jsonl",
+        "sha256": "5f9ebc6cabfd3bdef36d81876390a739dde5281858a216405f936af4b6b0d848"
+      },
+      {
+        "path": "artifacts/week7/grounded_budget_final_v2/calibration/ledger.jsonl",
+        "sha256": "b9cdb396378044f90fd943818b3ca0cf1fd888abf8c3c6f2408a2d740b852c9b"
+      },
+      {
+        "path": "artifacts/week7/grounded_budget_final_v3/calibration/ledger.jsonl",
+        "sha256": "b5dbe8f754b7abc2852d2235cf0d935cc3113421ad3dab8e711c9849d6748d58"
+      },
+      {
+        "path": "artifacts/week7/grounded_budget_final_v3/validation/ledger.jsonl",
+        "sha256": "0fc9ebad950bf0b758193af75cc2af4a71c840c8516c238e2f5caa3b2ed658f3"
+      },
+      {
+        "path": "artifacts/week7/grounded_budget_final_tail/validation/ledger.jsonl",
+        "sha256": "27aae2f849aaa98b0b91da8794519e5edfd10ff20bf115ecfe95470910b32573"
+      },
+      {
+        "path": "artifacts/week7/model_selection_v1/ledger.jsonl",
+        "sha256": "5b5e5a7cbe5a05a65bb1216426bcc8e8ce7bea655b17abcd53fa8eef3a7d2049"
+      },
+      {
+        "path": "artifacts/main_benchmark_v1/ledger.jsonl",
+        "sha256": "07157593215f3d5f773d72b15d35e65e78f8f590e32eb759bdc5a7b665723a04"
+      },
+      {
+        "path": "artifacts/main_benchmark_v1/recovery_01/ledger.jsonl",
+        "sha256": "3679cddf4baaf94c9e63df78e5778d2475c27399670d9055d9b6154b435627f6"
+      },
+      {
+        "path": "artifacts/main_benchmark_v1/recovery_02/ledger.jsonl",
+        "sha256": "d165d317037f37f050b1fe66e3e229a0a639bf1cbf73a7203804429c84642ec2"
+      },
+      {
+        "path": "artifacts/main_benchmark_v1/recovery_03/ledger.jsonl",
+        "sha256": "72f9e5ae7eeb999a0fac6002f5f9b6c6ad96cf61e0cf35c1bd158f36d64537e7"
+      },
+      {
+        "path": "artifacts/week7/budget_recovery_v2/ledger.jsonl",
+        "sha256": "75de9b38b1d4c7fbea2b5b9928756bda1b6608791eab015ea19098ace3b388c0"
+      },
+      {
+        "path": "artifacts/week7/budget_recovery_v2/continuation_01/ledger.jsonl",
+        "sha256": "50d8fb0ebb1761678690d7efc22272ef038defd5c294e2aad1a6b81234b658f9"
+      },
+      {
+        "path": "artifacts/week7/budget_recovery_v2/continuation_02/ledger.jsonl",
+        "sha256": "4815e18fd054283940239767820b73b9d119a16f8f9bbdbc731224a00db7b89a"
+      },
+      {
+        "path": "artifacts/week7/budget_policy_v2_confirmation/ledger.jsonl",
+        "sha256": "74eaa2052703f4009715c17e4a542d2a0ba32d92a75ed9c37058c16219fd9bc8"
+      },
+      {
+        "path": "artifacts/week7/budget_policy_v2_confirmation/recovery_01/ledger.jsonl",
+        "sha256": "79857babc3435381b9ce3d7c75116920857633232456f8c71beee5121ee20496"
+      },
+      {
+        "path": "artifacts/week7/model_selection_v2/ledger.jsonl",
+        "sha256": "702a94eba7ab927406504c52cb4213ef3d586b86cabf8c301d60021114262e9d"
+      },
+      {
+        "path": "artifacts/main_benchmark_v2/ledger.jsonl",
+        "sha256": "c108054a48f347a781996d7f249ca7fd8ae1d89eeafe72ba87d3a15673642960"
+      }
+    ]
+  },
+  "source_sha256": "7483b4a18516eff3753c253b34cfd5be36b871d7274d7409f44694f051a0a731",
+  "original_contract_sha256": "553e7272bbb1921d9db9e512b74312cf845ec73ea813ebcfa988b07740e66104",
+  "disposition": "Explicit connection-error recovery; old reservation retained in study and affected case; never claimed free."
+}

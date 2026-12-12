@@ -1,0 +1,65 @@
+{
+  "status": "validated_pilot",
+  "version": "request-policy-v2",
+  "classifier_version": "objective-data-v1",
+  "model": "gpt-5-mini-2025-08-07",
+  "max_ml_slots": 24,
+  "metadata_bounds": {
+    "n_samples": [
+      800,
+      960
+    ],
+    "n_features": [
+      2,
+      80
+    ],
+    "minority_fraction": [
+      0.10625,
+      0.5
+    ],
+    "missing_fraction": [
+      0.0,
+      0.1216796875
+    ]
+  },
+  "groups": {
+    "maximize__numeric": {
+      "candidate_cap_usd": 0.16,
+      "validation_n": 3,
+      "success_rate": 1.0,
+      "validated_cap_usd": 0.16
+    },
+    "maximize__structured": {
+      "candidate_cap_usd": 0.16,
+      "validation_n": 3,
+      "success_rate": 1.0,
+      "validated_cap_usd": 0.16
+    },
+    "target_modest__numeric": {
+      "candidate_cap_usd": 0.16,
+      "validation_n": 3,
+      "success_rate": 0.3333333333333333,
+      "validated_cap_usd": null
+    },
+    "target_modest__structured": {
+      "candidate_cap_usd": 0.16,
+      "validation_n": 3,
+      "success_rate": 0.6666666666666666,
+      "validated_cap_usd": null
+    },
+    "target_stretch__numeric": {
+      "candidate_cap_usd": null,
+      "validation_n": 3,
+      "success_rate": 0.0,
+      "validated_cap_usd": null
+    },
+    "target_stretch__structured": {
+      "candidate_cap_usd": null,
+      "validation_n": 3,
+      "success_rate": 0.0,
+      "validated_cap_usd": null
+    }
+  },
+  "reference": "validated_policy.json",
+  "limitations": "Small synthetic sample, not a success guarantee; no cap for unsupported/failed groups."
+}

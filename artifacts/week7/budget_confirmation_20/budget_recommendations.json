@@ -1,0 +1,80 @@
+{
+  "date": "2026-10-27",
+  "status": "provisional recommendation; production configuration unchanged",
+  "unit": "USD API per complete optimization request, including repairs and retries",
+  "model_for_these_caps": "gpt-5-nano-2025-08-07",
+  "model_selection_scope": "cost-oriented candidate; not a reasoning-quality winner",
+  "profiles": [
+    {
+      "id": "discovery",
+      "max_ml_slots": 4,
+      "session_cap_usd": 0.03,
+      "basis": "retrospective admission replay, rounded up to one cent",
+      "completed": 2,
+      "attempted": 2,
+      "case_ids": [
+        "bootstrap"
+      ],
+      "min_observed_cost_usd": 0.00170812,
+      "max_observed_cost_usd": 0.0025966699999999997,
+      "observed_required_admission_usd": 0.023686950000000002,
+      "measured_target_successes": 2,
+      "target_bearing_completed_sessions": 2,
+      "evidence": "artifacts/week7/budget_calibration_v2_20261025/analysis.json",
+      "guarantees_target_success": false
+    },
+    {
+      "id": "search",
+      "max_ml_slots": 10,
+      "session_cap_usd": 0.04,
+      "basis": "retrospective admission replay, rounded up to one cent",
+      "completed": 14,
+      "attempted": 14,
+      "case_ids": [
+        "ambitious_target",
+        "high_dim_target",
+        "imbalanced_target",
+        "mixed_search",
+        "nonlinear_search",
+        "strong_baseline",
+        "weak_baseline"
+      ],
+      "min_observed_cost_usd": 0.00570956,
+      "max_observed_cost_usd": 0.008551099999999999,
+      "observed_required_admission_usd": 0.03010215,
+      "measured_target_successes": 2,
+      "target_bearing_completed_sessions": 10,
+      "evidence": "artifacts/week7/budget_calibration_v2_20261025/analysis.json",
+      "guarantees_target_success": false
+    },
+    {
+      "id": "extended_search",
+      "max_ml_slots": 20,
+      "session_cap_usd": 0.05,
+      "basis": "prospectively tested cap",
+      "completed": 4,
+      "attempted": 4,
+      "case_ids": [
+        "high_dim_target",
+        "mixed_search"
+      ],
+      "min_observed_cost_usd": 0.013726539999999999,
+      "max_observed_cost_usd": 0.01572732,
+      "observed_required_admission_usd": 0.0383266,
+      "measured_target_successes": 0,
+      "target_bearing_completed_sessions": 2,
+      "evidence": "artifacts/week7/budget_confirmation_20/analysis.json",
+      "guarantees_target_success": false
+    }
+  ],
+  "automatic_difficulty_classifier_implemented": false,
+  "limitations": [
+    "Two data/ML seeds, no fixed API seed",
+    "Most data synthetic and small",
+    "20-slot confirmation only mixed_search and high_dim_target",
+    "Unmet targets have no demonstrated sufficient budget",
+    "Caps include conservative full-context admission reservation, not just observed spend"
+  ],
+  "known_api_cost_usd": 0.5466331299999996,
+  "combined_conservative_usd": 0.8174782500000005
+}

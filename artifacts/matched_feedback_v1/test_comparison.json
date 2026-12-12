@@ -1,0 +1,2350 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "id": "openml_43_seed_42/with_feedback/repeat_1",
+      "case_id": "openml_43_seed_42",
+      "method": "with_feedback",
+      "repeat": 1,
+      "cap_usd": 0.089,
+      "data_id": 43,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.5463386727688787,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/daf8eb6add82ca0773999077b0cc9f010c41a9eb555ff43ebc8c8322fc6297aa/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_16"
+      }
+    },
+    {
+      "id": "openml_43_seed_42/without_feedback/repeat_1",
+      "case_id": "openml_43_seed_42",
+      "method": "without_feedback",
+      "repeat": 1,
+      "cap_usd": 0.089,
+      "data_id": 43,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.6756469337114499,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/39c1226c81b9a0a11a4b83b2d92e360bb82086e38b8c01de6d0088676ffa6ddb/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.5
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_21"
+      }
+    },
+    {
+      "id": "openml_43_seed_42/without_feedback/repeat_2",
+      "case_id": "openml_43_seed_42",
+      "method": "without_feedback",
+      "repeat": 2,
+      "cap_usd": 0.089,
+      "data_id": 43,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.6756469337114499,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/e05caed8ad0edfbf576936ca9a108fb1012d2456b865f0843759b4e046a7a2eb/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.3
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_16"
+      }
+    },
+    {
+      "id": "openml_43_seed_42/with_feedback/repeat_2",
+      "case_id": "openml_43_seed_42",
+      "method": "with_feedback",
+      "repeat": 2,
+      "cap_usd": 0.089,
+      "data_id": 43,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.6042632066728453,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/03f88734c2b6d3a1b285d28982ad336e2314314d3521c4898e0e5ecd664103b7/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_05"
+      }
+    },
+    {
+      "id": "openml_43_seed_42/random_search/repeat_1",
+      "case_id": "openml_43_seed_42",
+      "method": "random_search",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 43,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.6142728093947606,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/c8ca22b4e88137a53bbe62dd0a944ab5c2b2bac75ac34224e97b9bc80aebebc9/result.json",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 20,
+          "min_samples_leaf": 20,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_24"
+      }
+    },
+    {
+      "id": "openml_43_seed_42/optuna_tpe/repeat_1",
+      "case_id": "openml_43_seed_42",
+      "method": "optuna_tpe",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 43,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.6330213903743316,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/a67f8320a1cf06ad5dc20ecc77dd88658318929f74d618311f87e3ade0b1591b/result.json",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 93.41319265167911,
+          "gamma": 0.01
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_24"
+      }
+    },
+    {
+      "id": "openml_43_seed_42/rule_based/repeat_1",
+      "case_id": "openml_43_seed_42",
+      "method": "rule_based",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 43,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.5164634146341464,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/56985075e32fcfb2d68e03204258f52925359e7b05abdd14d8d9fadf366e88ef/result.json",
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.010696941373511905,
+          "max_iter": 400,
+          "max_leaf_nodes": 15,
+          "l2_regularization": 0.1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "turn_24"
+      }
+    },
+    {
+      "id": "openml_43_seed_137/without_feedback/repeat_1",
+      "case_id": "openml_43_seed_137",
+      "method": "without_feedback",
+      "repeat": 1,
+      "cap_usd": 0.089,
+      "data_id": 43,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.6702702702702703,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/aea1d31d61b93d5a1cc4c76ad662c0c45141fbf5ef7e17bd39b7e4ca2bcbf667/result.json",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 1.0,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "turn_06"
+      }
+    },
+    {
+      "id": "openml_43_seed_137/with_feedback/repeat_1",
+      "case_id": "openml_43_seed_137",
+      "method": "with_feedback",
+      "repeat": 1,
+      "cap_usd": 0.089,
+      "data_id": 43,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.6995073891625616,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/f207c99464f4f62d399cafdca858d7ffa5b4fa2e9b202b8de57198d67cc8f603/result.json",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 0.3,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "turn_14"
+      }
+    },
+    {
+      "id": "openml_43_seed_137/with_feedback/repeat_2",
+      "case_id": "openml_43_seed_137",
+      "method": "with_feedback",
+      "repeat": 2,
+      "cap_usd": 0.089,
+      "data_id": 43,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.6995073891625616,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/0fd3cac924bc9df2b3c0dcda2b579f067949e2c7397a1fdf9dcbd73722a753b6/result.json",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 0.31622776601683794,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "turn_12"
+      }
+    },
+    {
+      "id": "openml_43_seed_137/without_feedback/repeat_2",
+      "case_id": "openml_43_seed_137",
+      "method": "without_feedback",
+      "repeat": 2,
+      "cap_usd": 0.089,
+      "data_id": 43,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.6908382066276804,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/bac6ae8616b623ca4c8d5c015c5158d0693fa08a5ab8522c6766e12c07a930db/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.5
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "turn_15"
+      }
+    },
+    {
+      "id": "openml_43_seed_137/random_search/repeat_1",
+      "case_id": "openml_43_seed_137",
+      "method": "random_search",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 43,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.6419524250849552,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/83277a8e64ad7ee4c64eb34fc9609855e62b734f18fe08f40d571f038526450e/result.json",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 11.017525133753688,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "turn_18"
+      }
+    },
+    {
+      "id": "openml_43_seed_137/optuna_tpe/repeat_1",
+      "case_id": "openml_43_seed_137",
+      "method": "optuna_tpe",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 43,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.6411764705882352,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/d10f47a127651214d93746c0b00746bd3973659c3dec1840ad47598246e1f3b0/result.json",
+      "config": {
+        "model_id": "knn",
+        "hyperparameters": {
+          "n_neighbors": 11,
+          "weights": "uniform",
+          "p": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "turn_16"
+      }
+    },
+    {
+      "id": "openml_43_seed_137/rule_based/repeat_1",
+      "case_id": "openml_43_seed_137",
+      "method": "rule_based",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 43,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.6908382066276804,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/4b948b1ce7044e811954e415af6b70e961ad5c318b48c57b25831595331bdd12/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "turn_03"
+      }
+    },
+    {
+      "id": "openml_43_seed_2026/with_feedback/repeat_1",
+      "case_id": "openml_43_seed_2026",
+      "method": "with_feedback",
+      "repeat": 1,
+      "cap_usd": 0.089,
+      "data_id": 43,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6142728093947606,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/433dbc992f4cdc9d441a5d8dd8f6e265b6eae5fd2ae5c4de4cfcc94b36d978a6/result.json",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 0.8,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "turn_19"
+      }
+    },
+    {
+      "id": "openml_43_seed_2026/without_feedback/repeat_1",
+      "case_id": "openml_43_seed_2026",
+      "method": "without_feedback",
+      "repeat": 1,
+      "cap_usd": 0.089,
+      "data_id": 43,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6059431524547804,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/6509a1daf8845af5c274d0159ac2c0906bbdd8d9386502cad40e15986eee82c8/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "turn_12"
+      }
+    },
+    {
+      "id": "openml_43_seed_2026/without_feedback/repeat_2",
+      "case_id": "openml_43_seed_2026",
+      "method": "without_feedback",
+      "repeat": 2,
+      "cap_usd": 0.089,
+      "data_id": 43,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6059431524547804,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/efdf7aecb751c4d44c9565a8b0dde8d678c5f13efcffb15416ff833a730060fd/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 0.001
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "turn_20"
+      }
+    },
+    {
+      "id": "openml_43_seed_2026/with_feedback/repeat_2",
+      "case_id": "openml_43_seed_2026",
+      "method": "with_feedback",
+      "repeat": 2,
+      "cap_usd": 0.089,
+      "data_id": 43,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6142728093947606,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/739f3d3ce7c80866cf8ed91992a067da4c23a40b8e475afdf962ed76a381892e/result.json",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 0.2,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "turn_15"
+      }
+    },
+    {
+      "id": "openml_43_seed_2026/random_search/repeat_1",
+      "case_id": "openml_43_seed_2026",
+      "method": "random_search",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 43,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6942355889724311,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/90cada26050b80d419414ffffab635f70ae0bc37f64f48ad6b05b6cdd0ded113/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": 3,
+          "min_samples_leaf": 20,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "turn_11"
+      }
+    },
+    {
+      "id": "openml_43_seed_2026/optuna_tpe/repeat_1",
+      "case_id": "openml_43_seed_2026",
+      "method": "optuna_tpe",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 43,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6847545219638242,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/7c268d74ed9ebc75ad4b2d88057633bfe62090f623bad4e3a133184ab439aa2d/result.json",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 2.4375694892083177,
+          "gamma": 0.1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "turn_06"
+      }
+    },
+    {
+      "id": "openml_43_seed_2026/rule_based/repeat_1",
+      "case_id": "openml_43_seed_2026",
+      "method": "rule_based",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 43,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.7024390243902439,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/2670c144d1e5588b85238ae3420498ca298336c0e578d1106fc226e5216740af/result.json",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 3,
+          "min_samples_leaf": 10,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "turn_22"
+      }
+    },
+    {
+      "id": "openml_1068_seed_42/without_feedback/repeat_1",
+      "case_id": "openml_1068_seed_42",
+      "method": "without_feedback",
+      "repeat": 1,
+      "cap_usd": 0.104,
+      "data_id": 1068,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.7363604610548375,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/9e3f5e158bd917b5a9a9f354d32bf4d054de37ca051d84220132d73b37878921/result.json",
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.05,
+          "max_iter": 400,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 10
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_14"
+      }
+    },
+    {
+      "id": "openml_1068_seed_42/with_feedback/repeat_1",
+      "case_id": "openml_1068_seed_42",
+      "method": "with_feedback",
+      "repeat": 1,
+      "cap_usd": 0.104,
+      "data_id": 1068,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.6702970297029702,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/e0273e68abe801475bfc58518956cf9233ac703b1bd4d527b5b7781ab590b4d1/result.json",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_03"
+      }
+    },
+    {
+      "id": "openml_1068_seed_42/with_feedback/repeat_2",
+      "case_id": "openml_1068_seed_42",
+      "method": "with_feedback",
+      "repeat": 2,
+      "cap_usd": 0.104,
+      "data_id": 1068,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.6890068568900686,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/60eb49d8278f5a322d49beacf797e2d6b6f793e36e181cfb9659d546b2366ebc/result.json",
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.05,
+          "max_iter": 200,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_05"
+      }
+    },
+    {
+      "id": "openml_1068_seed_42/without_feedback/repeat_2",
+      "case_id": "openml_1068_seed_42",
+      "method": "without_feedback",
+      "repeat": 2,
+      "cap_usd": 0.104,
+      "data_id": 1068,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.6562707365627074,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/be5eb5e24b5822a027693c76f5478fb8d939a814deb3a8c9d705da8002e681e0/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_04"
+      }
+    },
+    {
+      "id": "openml_1068_seed_42/random_search/repeat_1",
+      "case_id": "openml_1068_seed_42",
+      "method": "random_search",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1068,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.6549654322310949,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/f81c583ad6c096a0eca7174ae0d9d8efefe3d0dca45e54dc28889c711384ab2f/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": 20,
+          "min_samples_leaf": 5,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_10"
+      }
+    },
+    {
+      "id": "openml_1068_seed_42/optuna_tpe/repeat_1",
+      "case_id": "openml_1068_seed_42",
+      "method": "optuna_tpe",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1068,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.7025564070957715,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/41c3fcd4c47ef275fbd9b9f2853e1501beb26c687239020a0630cb2cb4da44d3/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 20,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_18"
+      }
+    },
+    {
+      "id": "openml_1068_seed_42/rule_based/repeat_1",
+      "case_id": "openml_1068_seed_42",
+      "method": "rule_based",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1068,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.7052253378114505,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/360de491061d7b89938e927de634e59144f5e9d42bcc7e2d7a6ac224e7b2404b/result.json",
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.1,
+          "max_iter": 100,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "turn_10"
+      }
+    },
+    {
+      "id": "openml_1068_seed_137/with_feedback/repeat_1",
+      "case_id": "openml_1068_seed_137",
+      "method": "with_feedback",
+      "repeat": 1,
+      "cap_usd": 0.104,
+      "data_id": 1068,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.5907984959079849,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/57c52998eb64be279c03dd21bf1247e7b55e1d574844690fd7a73b658011e979/result.json",
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.05,
+          "max_iter": 200,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 10
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "turn_12"
+      }
+    },
+    {
+      "id": "openml_1068_seed_137/without_feedback/repeat_1",
+      "case_id": "openml_1068_seed_137",
+      "method": "without_feedback",
+      "repeat": 1,
+      "cap_usd": 0.104,
+      "data_id": 1068,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.5412591266014602,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/8b995a7fe881b02ce7b26c537f6908e746eb9f7f5b6c372d8c32cdcc1b1f5f55/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 20,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "turn_20"
+      }
+    },
+    {
+      "id": "openml_1068_seed_137/without_feedback/repeat_2",
+      "case_id": "openml_1068_seed_137",
+      "method": "without_feedback",
+      "repeat": 2,
+      "cap_usd": 0.104,
+      "data_id": 1068,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.5367762128325508,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/29b55dc92bb91678ccaba46fb0bdbb4d782259a04a639476da83b51a30f056d6/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "turn_04"
+      }
+    },
+    {
+      "id": "openml_1068_seed_137/with_feedback/repeat_2",
+      "case_id": "openml_1068_seed_137",
+      "method": "with_feedback",
+      "repeat": 2,
+      "cap_usd": 0.104,
+      "data_id": 1068,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.5097534044902466,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/f105032b60bce8d7d80508b5b664173d2f3ae72495aeaca8811663c3b2c6ceb7/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "turn_12"
+      }
+    },
+    {
+      "id": "openml_1068_seed_137/random_search/repeat_1",
+      "case_id": "openml_1068_seed_137",
+      "method": "random_search",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1068,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.546496136424194,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/fc40510a8033d0c5bc2fa29811aa8cfd205b607148d9bc7531f19ed27e3016e3/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "turn_11"
+      }
+    },
+    {
+      "id": "openml_1068_seed_137/optuna_tpe/repeat_1",
+      "case_id": "openml_1068_seed_137",
+      "method": "optuna_tpe",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1068,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.5643912010740473,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/51444035dc558397f2c8cb6cad542d6b4f367af8f3e26c75b82ce3dcf052bafc/result.json",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "turn_23"
+      }
+    },
+    {
+      "id": "openml_1068_seed_137/rule_based/repeat_1",
+      "case_id": "openml_1068_seed_137",
+      "method": "rule_based",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1068,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.5595238095238095,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/3d1a9882032f7c3159dcc4ab993df8f79ec4970d72fdc7e3b7de751fda43aa0f/result.json",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "turn_09"
+      }
+    },
+    {
+      "id": "openml_1068_seed_2026/without_feedback/repeat_1",
+      "case_id": "openml_1068_seed_2026",
+      "method": "without_feedback",
+      "repeat": 1,
+      "cap_usd": 0.104,
+      "data_id": 1068,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6560983166374057,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/8f12c53c6864203b416109452a8a8dc05902884de336351fdfbe88d0da2c348a/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "turn_06"
+      }
+    },
+    {
+      "id": "openml_1068_seed_2026/with_feedback/repeat_1",
+      "case_id": "openml_1068_seed_2026",
+      "method": "with_feedback",
+      "repeat": 1,
+      "cap_usd": 0.104,
+      "data_id": 1068,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.649522226838388,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/cdb2fc41f053bc35d6db0e32cef6eac43eb3680de4ba962dbba22c1f05dd6df1/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "turn_04"
+      }
+    },
+    {
+      "id": "openml_1068_seed_2026/with_feedback/repeat_2",
+      "case_id": "openml_1068_seed_2026",
+      "method": "with_feedback",
+      "repeat": 2,
+      "cap_usd": 0.104,
+      "data_id": 1068,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6560983166374057,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/9a84867bc270a8830a45a1ef2f532078a2b477629c683809d5cb57a30a4b16f0/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 20,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "turn_04"
+      }
+    },
+    {
+      "id": "openml_1068_seed_2026/without_feedback/repeat_2",
+      "case_id": "openml_1068_seed_2026",
+      "method": "without_feedback",
+      "repeat": 2,
+      "cap_usd": 0.104,
+      "data_id": 1068,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6560983166374057,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/8f12c53c6864203b416109452a8a8dc05902884de336351fdfbe88d0da2c348a/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "turn_04"
+      }
+    },
+    {
+      "id": "openml_1068_seed_2026/random_search/repeat_1",
+      "case_id": "openml_1068_seed_2026",
+      "method": "random_search",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1068,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6560983166374057,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/a3cd0dfc9e737d584f70bf987107d38eb982b7cca352070783cc99e258d3c0c2/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "turn_23"
+      }
+    },
+    {
+      "id": "openml_1068_seed_2026/optuna_tpe/repeat_1",
+      "case_id": "openml_1068_seed_2026",
+      "method": "optuna_tpe",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1068,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6562707365627074,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/cf6358b3a4713a2450418fe5266861a259850549c91bbf38551f1da207ed0cd2/result.json",
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.03230504326942215,
+          "max_iter": 100,
+          "max_leaf_nodes": 15,
+          "l2_regularization": 0.1
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "turn_07"
+      }
+    },
+    {
+      "id": "openml_1068_seed_2026/rule_based/repeat_1",
+      "case_id": "openml_1068_seed_2026",
+      "method": "rule_based",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1068,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6323150533676849,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/40cbd270890c5e75529b902e25c59dd993208da405408a0050ea80b74d483991/result.json",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "turn_08"
+      }
+    },
+    {
+      "id": "openml_1467_seed_42/with_feedback/repeat_1",
+      "case_id": "openml_1467_seed_42",
+      "method": "with_feedback",
+      "repeat": 1,
+      "cap_usd": 0.104,
+      "data_id": 1467,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.71875,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/549049aa0be002a6d2fbed150dc40da36d3120d5b17aa60452f35f7be5b7619a/result.json",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 1.0,
+          "gamma": "scale"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_06"
+      }
+    },
+    {
+      "id": "openml_1467_seed_42/without_feedback/repeat_1",
+      "case_id": "openml_1467_seed_42",
+      "method": "without_feedback",
+      "repeat": 1,
+      "cap_usd": 0.104,
+      "data_id": 1467,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.7248677248677249,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/78216255a133cd5b59372d3f6a5c9a05782fac1391dc6765e6ce91cc0fac6951/result.json",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 10.0,
+          "gamma": 0.01
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_21"
+      }
+    },
+    {
+      "id": "openml_1467_seed_42/without_feedback/repeat_2",
+      "case_id": "openml_1467_seed_42",
+      "method": "without_feedback",
+      "repeat": 2,
+      "cap_usd": 0.104,
+      "data_id": 1467,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.7248677248677249,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/78216255a133cd5b59372d3f6a5c9a05782fac1391dc6765e6ce91cc0fac6951/result.json",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 10.0,
+          "gamma": 0.01
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_22"
+      }
+    },
+    {
+      "id": "openml_1467_seed_42/with_feedback/repeat_2",
+      "case_id": "openml_1467_seed_42",
+      "method": "with_feedback",
+      "repeat": 2,
+      "cap_usd": 0.104,
+      "data_id": 1467,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.7964397905759162,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/250f3113c18737a22f400601110a8b669ecbf39e28d8c16cfbaac77adfc0fb67/result.json",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 10,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_16"
+      }
+    },
+    {
+      "id": "openml_1467_seed_42/random_search/repeat_1",
+      "case_id": "openml_1467_seed_42",
+      "method": "random_search",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1467,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.7175239755884917,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/6e861fe016a82367b6025d473870c5d407ffbb0dd3cde0a69c3f16efac8348a7/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": 20,
+          "min_samples_leaf": 10,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_12"
+      }
+    },
+    {
+      "id": "openml_1467_seed_42/optuna_tpe/repeat_1",
+      "case_id": "openml_1467_seed_42",
+      "method": "optuna_tpe",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1467,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.7537993920972644,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/3cbad2ff64acfab93f0bd0f75d3af380fdcc46592d266f960a679916e43bef05/result.json",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_18"
+      }
+    },
+    {
+      "id": "openml_1467_seed_42/rule_based/repeat_1",
+      "case_id": "openml_1467_seed_42",
+      "method": "rule_based",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1467,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.6363636363636364,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/41c70e1dbf6141b13e876b786523e452aeb341452b95281d39911f2566faa01f/result.json",
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.010696941373511905,
+          "max_iter": 400,
+          "max_leaf_nodes": 15,
+          "l2_regularization": 0.1
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "turn_24"
+      }
+    },
+    {
+      "id": "openml_1467_seed_137/without_feedback/repeat_1",
+      "case_id": "openml_1467_seed_137",
+      "method": "without_feedback",
+      "repeat": 1,
+      "cap_usd": 0.104,
+      "data_id": 1467,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.5863933318314936,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/2a834139ef3517d98678c18147895b65f7cbe5c74a0a22d297a36886d7bbf7ef/result.json",
+      "config": {
+        "model_id": "hist_gradient_boosting",
+        "hyperparameters": {
+          "learning_rate": 0.02,
+          "max_iter": 400,
+          "max_leaf_nodes": 15,
+          "l2_regularization": 10
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "turn_19"
+      }
+    },
+    {
+      "id": "openml_1467_seed_137/with_feedback/repeat_1",
+      "case_id": "openml_1467_seed_137",
+      "method": "with_feedback",
+      "repeat": 1,
+      "cap_usd": 0.104,
+      "data_id": 1467,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.5863933318314936,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/e280ee4e3b9bdf46f904a9f6560f10e10a3997f99df901f09adc86c408af6f09/result.json",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 5,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "turn_09"
+      }
+    },
+    {
+      "id": "openml_1467_seed_137/with_feedback/repeat_2",
+      "case_id": "openml_1467_seed_137",
+      "method": "with_feedback",
+      "repeat": 2,
+      "cap_usd": 0.104,
+      "data_id": 1467,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.5445173383317713,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/85cb8e23e995bbb59946359b622c48c60fa2814da3dcc3ef9fb78c1cc029f7c8/result.json",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "turn_09"
+      }
+    },
+    {
+      "id": "openml_1467_seed_137/without_feedback/repeat_2",
+      "case_id": "openml_1467_seed_137",
+      "method": "without_feedback",
+      "repeat": 2,
+      "cap_usd": 0.104,
+      "data_id": 1467,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.6043956043956045,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/3cbc752f68c07fd33e51f3bf7318dd90207cafef6144a7269cc1b6c55a23dba2/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 20,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "turn_22"
+      }
+    },
+    {
+      "id": "openml_1467_seed_137/random_search/repeat_1",
+      "case_id": "openml_1467_seed_137",
+      "method": "random_search",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1467,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.6457357075913777,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/bc5e1873a131f5ef6b87a4156cb08a059f323d2c3c7d68837abe17919b6c4e9b/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 10,
+          "min_samples_leaf": 5,
+          "max_features": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "turn_11"
+      }
+    },
+    {
+      "id": "openml_1467_seed_137/optuna_tpe/repeat_1",
+      "case_id": "openml_1467_seed_137",
+      "method": "optuna_tpe",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1467,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.6350529398513178,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/40b3cd90f3a9d407807f04e5925f23282301bafad53aa663481db4a1c66a7d34/result.json",
+      "config": {
+        "model_id": "extra_trees",
+        "hyperparameters": {
+          "n_estimators": 100,
+          "max_depth": null,
+          "min_samples_leaf": 5,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "robust"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "turn_11"
+      }
+    },
+    {
+      "id": "openml_1467_seed_137/rule_based/repeat_1",
+      "case_id": "openml_1467_seed_137",
+      "method": "rule_based",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1467,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.5863933318314936,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/8b2b1a41a8e562ee6163a8c92d2db84dc75592e3d5d8df23049472ee53f5c388/result.json",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 10,
+          "min_samples_leaf": 5,
+          "max_features": "log2"
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "turn_24"
+      }
+    },
+    {
+      "id": "openml_1467_seed_2026/with_feedback/repeat_1",
+      "case_id": "openml_1467_seed_2026",
+      "method": "with_feedback",
+      "repeat": 1,
+      "cap_usd": 0.104,
+      "data_id": 1467,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6837125478711421,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/cd8c4128ab005b2adf0635750e0e202f1cc6835e839c746b2682542ca76bd647/result.json",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 5,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "turn_10"
+      }
+    },
+    {
+      "id": "openml_1467_seed_2026/without_feedback/repeat_1",
+      "case_id": "openml_1467_seed_2026",
+      "method": "without_feedback",
+      "repeat": 1,
+      "cap_usd": 0.104,
+      "data_id": 1467,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.7012723584731698,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/15c2eec760fed589041f26fbe2d857209f194406a3c8c38e4b19536b0e947949/result.json",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 10.0,
+          "gamma": 0.01
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "turn_14"
+      }
+    },
+    {
+      "id": "openml_1467_seed_2026/without_feedback/repeat_2",
+      "case_id": "openml_1467_seed_2026",
+      "method": "without_feedback",
+      "repeat": 2,
+      "cap_usd": 0.104,
+      "data_id": 1467,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.7012723584731698,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/15c2eec760fed589041f26fbe2d857209f194406a3c8c38e4b19536b0e947949/result.json",
+      "config": {
+        "model_id": "svc",
+        "hyperparameters": {
+          "C": 10.0,
+          "gamma": 0.01
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "turn_18"
+      }
+    },
+    {
+      "id": "openml_1467_seed_2026/with_feedback/repeat_2",
+      "case_id": "openml_1467_seed_2026",
+      "method": "with_feedback",
+      "repeat": 2,
+      "cap_usd": 0.104,
+      "data_id": 1467,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6837125478711421,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/cd8c4128ab005b2adf0635750e0e202f1cc6835e839c746b2682542ca76bd647/result.json",
+      "config": {
+        "model_id": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 400,
+          "max_depth": 5,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": "balanced",
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "turn_10"
+      }
+    },
+    {
+      "id": "openml_1467_seed_2026/random_search/repeat_1",
+      "case_id": "openml_1467_seed_2026",
+      "method": "random_search",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1467,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.7244897959183674,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/a79f3bd39c384b43faadde9ec691575a63b9345628ef610736cb9f0548c8614b/result.json",
+      "config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1.1921575569073917e-08
+        },
+        "preprocessing": {
+          "numeric_imputation": "mean",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "turn_05"
+      }
+    },
+    {
+      "id": "openml_1467_seed_2026/optuna_tpe/repeat_1",
+      "case_id": "openml_1467_seed_2026",
+      "method": "optuna_tpe",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1467,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.7244897959183674,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/64f22538c41d4d87dae3254aa26722cf5b80887771d31d5fb049d73efd7cb799/result.json",
+      "config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 2.152282687778727e-10
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "none"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "turn_13"
+      }
+    },
+    {
+      "id": "openml_1467_seed_2026/rule_based/repeat_1",
+      "case_id": "openml_1467_seed_2026",
+      "method": "rule_based",
+      "repeat": 1,
+      "cap_usd": 0,
+      "data_id": 1467,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.7244897959183674,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/551f27456c92215efbf0afd08accb20fe8b71de01c3ce56a1e83bd1faa2a4212/result.json",
+      "config": {
+        "model_id": "gaussian_nb",
+        "hyperparameters": {
+          "var_smoothing": 1e-09
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "turn_10"
+      }
+    },
+    {
+      "case_id": "openml_43_seed_42",
+      "method": "initial_lr",
+      "repeat": 1,
+      "data_id": 43,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.5110796793965111,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/885af56e972f3ed7ad0d24ed8603dfc033d025f8d5566e2b3413971ee3783245/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_43",
+        "seed": 42,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "case_id": "openml_43_seed_137",
+      "method": "initial_lr",
+      "repeat": 1,
+      "data_id": 43,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.5215686274509804,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/1cb1cd5f2d837e6298488cc0e3a4b43c07d9ff7b43afd4f55b07cce252621318/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_43",
+        "seed": 137,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "case_id": "openml_43_seed_2026",
+      "method": "initial_lr",
+      "repeat": 1,
+      "data_id": 43,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.5981554677206851,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/1a0782d7821bbfa33e5da174c3259d4e1e551653e0dacb37fc1a5243e512bd0b/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_43",
+        "seed": 2026,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "case_id": "openml_1068_seed_42",
+      "method": "initial_lr",
+      "repeat": 1,
+      "data_id": 1068,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.4776470588235294,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/05104c54b3bdeeb357e0e806c1d4b6616636cea96e5645324eaf91f1c7433b40/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1068",
+        "seed": 42,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "case_id": "openml_1068_seed_137",
+      "method": "initial_lr",
+      "repeat": 1,
+      "data_id": 1068,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.5326315789473683,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/a06b8fbe1b5e70a74687320312cee2643e2075fb77046386a619c6a96d486fb2/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1068",
+        "seed": 137,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "case_id": "openml_1068_seed_2026",
+      "method": "initial_lr",
+      "repeat": 1,
+      "data_id": 1068,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.5367762128325508,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/ea3389e342a01604fc52d6f68a44e13bdb3a1285579ec4c2b569525fcc950eb0/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1068",
+        "seed": 2026,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "case_id": "openml_1467_seed_42",
+      "method": "initial_lr",
+      "repeat": 1,
+      "data_id": 1467,
+      "seed": 42,
+      "status": "success",
+      "test_macro_f1": 0.7126810523204257,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/b736eeaf6c278ad7152925079c8538cf1632869007e77d9be790214d9db31f26/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 42,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "case_id": "openml_1467_seed_137",
+      "method": "initial_lr",
+      "repeat": 1,
+      "data_id": 1467,
+      "seed": 137,
+      "status": "success",
+      "test_macro_f1": 0.5275000000000001,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/0514ed56ed45843a8a3713f42ea60cf639ea0804efa2f8dedfe35b6a542356c6/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 137,
+        "experiment_id": "initial_lr"
+      }
+    },
+    {
+      "case_id": "openml_1467_seed_2026",
+      "method": "initial_lr",
+      "repeat": 1,
+      "data_id": 1467,
+      "seed": 2026,
+      "status": "success",
+      "test_macro_f1": 0.6944837340876945,
+      "evaluation": "artifacts/matched_feedback_v1/test_evaluations/09d204694b96c2c6b0658b1e1196bbd38e8cb0902681ea57ec66af856afc21f2/result.json",
+      "config": {
+        "model_id": "logistic_regression",
+        "hyperparameters": {
+          "C": 1.0
+        },
+        "preprocessing": {
+          "numeric_imputation": "median",
+          "numeric_scaling": "standard"
+        },
+        "class_weight": null,
+        "dataset": "openml_1467",
+        "seed": 2026,
+        "experiment_id": "initial_lr"
+      }
+    }
+  ],
+  "per_dataset": [
+    {
+      "data_id": 43,
+      "method": "initial_lr",
+      "n": 3,
+      "failed": 0,
+      "mean_test": 0.5436012581893922,
+      "seed_means": [
+        0.5110796793965111,
+        0.5215686274509804,
+        0.5981554677206851
+      ],
+      "seed_stdev": 0.0475355218863798
+    },
+    {
+      "data_id": 43,
+      "method": "optuna_tpe",
+      "n": 3,
+      "failed": 0,
+      "mean_test": 0.6529841276421303,
+      "seed_means": [
+        0.6330213903743316,
+        0.6411764705882352,
+        0.6847545219638242
+      ],
+      "seed_stdev": 0.027814471050888967
+    },
+    {
+      "data_id": 43,
+      "method": "random_search",
+      "n": 3,
+      "failed": 0,
+      "mean_test": 0.6501536078173823,
+      "seed_means": [
+        0.6142728093947606,
+        0.6419524250849552,
+        0.6942355889724311
+      ],
+      "seed_stdev": 0.04060734019983056
+    },
+    {
+      "data_id": 43,
+      "method": "rule_based",
+      "n": 3,
+      "failed": 0,
+      "mean_test": 0.6365802152173569,
+      "seed_means": [
+        0.5164634146341464,
+        0.6908382066276804,
+        0.7024390243902439
+      ],
+      "seed_stdev": 0.10418579116151166
+    },
+    {
+      "data_id": 43,
+      "method": "with_feedback",
+      "n": 6,
+      "failed": 0,
+      "mean_test": 0.6296937127593947,
+      "seed_means": [
+        0.5753009397208619,
+        0.6995073891625616,
+        0.6142728093947606
+      ],
+      "seed_stdev": 0.06352293850385396
+    },
+    {
+      "data_id": 43,
+      "method": "without_feedback",
+      "n": 6,
+      "failed": 0,
+      "mean_test": 0.6540481082050685,
+      "seed_means": [
+        0.6756469337114499,
+        0.6805542384489753,
+        0.6059431524547804
+      ],
+      "seed_stdev": 0.04173230745776732
+    },
+    {
+      "data_id": 1068,
+      "method": "initial_lr",
+      "n": 3,
+      "failed": 0,
+      "mean_test": 0.5156849502011496,
+      "seed_means": [
+        0.4776470588235294,
+        0.5326315789473683,
+        0.5367762128325508
+      ],
+      "seed_stdev": 0.033006899019027376
+    },
+    {
+      "data_id": 1068,
+      "method": "optuna_tpe",
+      "n": 3,
+      "failed": 0,
+      "mean_test": 0.6410727815775087,
+      "seed_means": [
+        0.7025564070957715,
+        0.5643912010740473,
+        0.6562707365627074
+      ],
+      "seed_stdev": 0.07032524024527373
+    },
+    {
+      "data_id": 1068,
+      "method": "random_search",
+      "n": 3,
+      "failed": 0,
+      "mean_test": 0.6191866284308982,
+      "seed_means": [
+        0.6549654322310949,
+        0.546496136424194,
+        0.6560983166374057
+      ],
+      "seed_stdev": 0.0629543610713512
+    },
+    {
+      "data_id": 1068,
+      "method": "rule_based",
+      "n": 3,
+      "failed": 0,
+      "mean_test": 0.6323547335676483,
+      "seed_means": [
+        0.7052253378114505,
+        0.5595238095238095,
+        0.6323150533676849
+      ],
+      "seed_stdev": 0.07285077224866776
+    },
+    {
+      "data_id": 1068,
+      "method": "with_feedback",
+      "n": 6,
+      "failed": 0,
+      "mean_test": 0.6275793884111773,
+      "seed_means": [
+        0.6796519432965193,
+        0.5502759501991158,
+        0.6528102717378969
+      ],
+      "seed_stdev": 0.06827873023548221
+    },
+    {
+      "data_id": 1068,
+      "method": "without_feedback",
+      "n": 6,
+      "failed": 0,
+      "mean_test": 0.6304771950543946,
+      "seed_means": [
+        0.6963155988087725,
+        0.5390176697170055,
+        0.6560983166374057
+      ],
+      "seed_stdev": 0.08171897593287754
+    },
+    {
+      "data_id": 1467,
+      "method": "initial_lr",
+      "n": 3,
+      "failed": 0,
+      "mean_test": 0.6448882621360401,
+      "seed_means": [
+        0.7126810523204257,
+        0.5275000000000001,
+        0.6944837340876945
+      ],
+      "seed_stdev": 0.1020675691059876
+    },
+    {
+      "data_id": 1467,
+      "method": "optuna_tpe",
+      "n": 3,
+      "failed": 0,
+      "mean_test": 0.7044473759556499,
+      "seed_means": [
+        0.7537993920972644,
+        0.6350529398513178,
+        0.7244897959183674
+      ],
+      "seed_stdev": 0.06185833758452591
+    },
+    {
+      "data_id": 1467,
+      "method": "random_search",
+      "n": 3,
+      "failed": 0,
+      "mean_test": 0.6959164930327456,
+      "seed_means": [
+        0.7175239755884917,
+        0.6457357075913777,
+        0.7244897959183674
+      ],
+      "seed_stdev": 0.04359717976946994
+    },
+    {
+      "data_id": 1467,
+      "method": "rule_based",
+      "n": 3,
+      "failed": 0,
+      "mean_test": 0.6490822547044991,
+      "seed_means": [
+        0.6363636363636364,
+        0.5863933318314936,
+        0.7244897959183674
+      ],
+      "seed_stdev": 0.06992124704050769
+    },
+    {
+      "data_id": 1467,
+      "method": "with_feedback",
+      "n": 6,
+      "failed": 0,
+      "mean_test": 0.6689209260802442,
+      "seed_means": [
+        0.7575948952879581,
+        0.5654553350816325,
+        0.6837125478711421
+      ],
+      "seed_stdev": 0.09692005316483158
+    },
+    {
+      "data_id": 1467,
+      "method": "without_feedback",
+      "n": 6,
+      "failed": 0,
+      "mean_test": 0.6738448504848146,
+      "seed_means": [
+        0.7248677248677249,
+        0.595394468113549,
+        0.7012723584731698
+      ],
+      "seed_stdev": 0.06895674150851137
+    }
+  ],
+  "paired_deltas": [
+    {
+      "data_id": 43,
+      "seed": 42,
+      "repeat": 1,
+      "delta": -0.1293082609425712
+    },
+    {
+      "data_id": 43,
+      "seed": 42,
+      "repeat": 2,
+      "delta": -0.07138372703860463
+    },
+    {
+      "data_id": 43,
+      "seed": 137,
+      "repeat": 1,
+      "delta": 0.029237118892291303
+    },
+    {
+      "data_id": 43,
+      "seed": 137,
+      "repeat": 2,
+      "delta": 0.008669182534881248
+    },
+    {
+      "data_id": 43,
+      "seed": 2026,
+      "repeat": 1,
+      "delta": 0.008329656939980223
+    },
+    {
+      "data_id": 43,
+      "seed": 2026,
+      "repeat": 2,
+      "delta": 0.008329656939980223
+    },
+    {
+      "data_id": 1068,
+      "seed": 42,
+      "repeat": 1,
+      "delta": -0.06606343135186732
+    },
+    {
+      "data_id": 1068,
+      "seed": 42,
+      "repeat": 2,
+      "delta": 0.03273612032736117
+    },
+    {
+      "data_id": 1068,
+      "seed": 137,
+      "repeat": 1,
+      "delta": 0.049539369306524694
+    },
+    {
+      "data_id": 1068,
+      "seed": 137,
+      "repeat": 2,
+      "delta": -0.027022808342304194
+    },
+    {
+      "data_id": 1068,
+      "seed": 2026,
+      "repeat": 1,
+      "delta": -0.0065760897990176925
+    },
+    {
+      "data_id": 1068,
+      "seed": 2026,
+      "repeat": 2,
+      "delta": 0.0
+    },
+    {
+      "data_id": 1467,
+      "seed": 42,
+      "repeat": 1,
+      "delta": -0.006117724867724883
+    },
+    {
+      "data_id": 1467,
+      "seed": 42,
+      "repeat": 2,
+      "delta": 0.0715720657081913
+    },
+    {
+      "data_id": 1467,
+      "seed": 137,
+      "repeat": 1,
+      "delta": 0.0
+    },
+    {
+      "data_id": 1467,
+      "seed": 137,
+      "repeat": 2,
+      "delta": -0.059878266063833174
+    },
+    {
+      "data_id": 1467,
+      "seed": 2026,
+      "repeat": 1,
+      "delta": -0.017559810602027714
+    },
+    {
+      "data_id": 1467,
+      "seed": 2026,
+      "repeat": 2,
+      "delta": -0.017559810602027714
+    }
+  ],
+  "overall_equal_dataset_means": {
+    "initial_lr": 0.568058156842194,
+    "optuna_tpe": 0.6661680950584297,
+    "random_search": 0.6550855764270087,
+    "rule_based": 0.6393390678298347,
+    "with_feedback": 0.642064675750272,
+    "without_feedback": 0.6527900512480925
+  },
+  "selection_uses_test": false,
+  "scope": "New datasets for this revision; three datasets only, dependent splits, no universal claim"
+}

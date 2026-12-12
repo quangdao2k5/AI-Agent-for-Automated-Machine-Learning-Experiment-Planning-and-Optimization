@@ -1,0 +1,1959 @@
+{
+  "api_calls_in_audit": 0,
+  "ml_runs_in_audit": 0,
+  "decisions_checked": 69,
+  "accepted_decisions_checked": 68,
+  "claims_checked": 261,
+  "all_memory_and_schema_reconstructed": true,
+  "full_prose_semantics_verified": false,
+  "rows": [
+    {
+      "case_id": "case_1120_42_target_2",
+      "decision_id": "e60c010f814a",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 6,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "random_forest"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "1120_42_baseline",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_1485_42_target_1",
+      "decision_id": "0f13d4b697f1",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 6,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "random_forest"
+          },
+          {
+            "component": "preprocessing.numeric_scaling",
+            "before": "standard",
+            "after": "none"
+          },
+          {
+            "component": "class_weight",
+            "before": null,
+            "after": "balanced"
+          }
+        ],
+        "attribution": "joint_change",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "1485_42_baseline",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_1485_42_target_1",
+      "decision_id": "66ab479fd0c5",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 6,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "random_forest",
+            "after": "hist_gradient_boosting"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "b5d60769ac21",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_1489_42_target_2",
+      "decision_id": "245af4ff20dc",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 6,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "random_forest"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "1489_42_baseline",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_1489_42_target_2",
+      "decision_id": "1700ff03f83c",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 2,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.max_depth",
+            "before": 10,
+            "after": null
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "e02529c178bd",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_1489_42_target_2",
+      "decision_id": "8e297dd2ea55",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.n_estimators",
+            "before": 200,
+            "after": 400
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "125a17505feb",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_1489_42_target_2",
+      "decision_id": "ea339d55990d",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "class_weight",
+            "before": null,
+            "after": "balanced"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "125a17505feb",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_1489_42_target_2",
+      "decision_id": "a3d7640ae09f",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 6,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.max_features",
+            "before": "sqrt",
+            "after": "log2"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "125a17505feb",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_1489_42_target_2",
+      "decision_id": "78e0f558b76a",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.n_estimators",
+            "before": 200,
+            "after": 100
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "125a17505feb",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_1489_42_target_2",
+      "decision_id": "ef12aa6dfa25",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "random_forest",
+            "after": "hist_gradient_boosting"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "125a17505feb",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_1489_42_target_2",
+      "decision_id": "ed614f4a6060",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.min_samples_leaf",
+            "before": 2,
+            "after": 5
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "125a17505feb",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_1489_42_target_2",
+      "decision_id": "36b457a0a25b",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.max_features",
+            "before": "sqrt",
+            "after": 1.0
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "125a17505feb",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_1489_42_target_2",
+      "decision_id": "84103078f232",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.min_samples_leaf",
+            "before": 2,
+            "after": 1
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "125a17505feb",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "63d5373527e2",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 6,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "class_weight",
+            "before": null,
+            "after": "balanced"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "15_42_baseline",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "5665bc94add5",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 1.0,
+            "after": 0.1
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "9c0471870ea7",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "f42a59dfdc17",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 0.1,
+            "after": 0.01
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "bf4ed102030b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "dd54ac84a67a",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 0.1,
+            "after": 0.05
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "bf4ed102030b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "50f36f0e0008",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 0.1,
+            "after": 0.2
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "bf4ed102030b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "5a70883d73d8",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 0.1,
+            "after": 0.07
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "bf4ed102030b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "45a0536a78a8",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 5,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "preprocessing.numeric_imputation",
+            "before": "median",
+            "after": "mean"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "bf4ed102030b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "d1830a2062ca",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "hist_gradient_boosting"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "bf4ed102030b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "42f965d44fee",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "random_forest"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "bf4ed102030b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "ea68d7d8e071",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.n_estimators",
+            "before": 200,
+            "after": 400
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "ec1f1afad9bf",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "cee33862eda7",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.max_features",
+            "before": "sqrt",
+            "after": 1.0
+          },
+          {
+            "component": "hyperparameters.n_estimators",
+            "before": 200,
+            "after": 400
+          }
+        ],
+        "attribution": "joint_change",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "ec1f1afad9bf",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "9bb032da317c",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.min_samples_leaf",
+            "before": 2,
+            "after": 1
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "ec1f1afad9bf",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "ec1d94125646",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.max_depth",
+            "before": 10,
+            "after": null
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "ec1f1afad9bf",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "c0791f3c1b99",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 6,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.max_features",
+            "before": "sqrt",
+            "after": "log2"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "ec1f1afad9bf",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "6b92ab5d93ab",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.min_samples_leaf",
+            "before": 2,
+            "after": 5
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "ec1f1afad9bf",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "6fd179ea2090",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "random_forest",
+            "after": "svc"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "a6f6351734c8",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "5973c40917b3",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.n_estimators",
+            "before": 200,
+            "after": 400
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "a6f6351734c8",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "6863fc739927",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "random_forest",
+            "after": "extra_trees"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "a6f6351734c8",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "5cdfbeb5a712",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.n_estimators",
+            "before": 200,
+            "after": 400
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "a2fd4cf62d4c",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "cfe7de27e081",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.max_depth",
+            "before": 10,
+            "after": null
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "a2fd4cf62d4c",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "c8adcf53a7d1",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.min_samples_leaf",
+            "before": 5,
+            "after": 2
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "a2fd4cf62d4c",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "1e613ab1ce36",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.max_features",
+            "before": "sqrt",
+            "after": 1.0
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "a2fd4cf62d4c",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "decision_id": "3906438b5ecc",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.max_depth",
+            "before": 10,
+            "after": 20
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "a2fd4cf62d4c",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_target_1",
+      "decision_id": "233063dbf539",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 5,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 1.0,
+            "after": 0.1
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "15_42_baseline",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_target_1",
+      "decision_id": "983b8f2c5f03",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 2,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 0.1,
+            "after": 0.01
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "bb859a9abf71",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_target_1",
+      "decision_id": "0d49fba0bfdd",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 6,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "random_forest"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "bb859a9abf71",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_target_1",
+      "decision_id": "b3ac45332175",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.n_estimators",
+            "before": 200,
+            "after": 400
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "427d5ae35836",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_target_1",
+      "decision_id": "5cf8f4c6dfed",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "class_weight",
+            "before": null,
+            "after": "balanced"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "427d5ae35836",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_target_1",
+      "decision_id": "88228da3fadf",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.max_depth",
+            "before": 10,
+            "after": null
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "45b428b55a59",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_target_1",
+      "decision_id": "97a7e30498aa",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.max_features",
+            "before": "sqrt",
+            "after": 1.0
+          },
+          {
+            "component": "hyperparameters.n_estimators",
+            "before": 200,
+            "after": 400
+          }
+        ],
+        "attribution": "joint_change",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "45b428b55a59",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_target_1",
+      "decision_id": "2193f3416519",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "random_forest",
+            "after": "hist_gradient_boosting"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "45b428b55a59",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_15_42_target_1",
+      "decision_id": "2a39bf4c953e",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "random_forest",
+            "after": "extra_trees"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "45b428b55a59",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "69c559c4de38",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 5,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 1.0,
+            "after": 0.1
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "37_42_baseline",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "0bc2f52beb82",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "class_weight",
+            "before": null,
+            "after": "balanced"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "37_42_baseline",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "f9a184c6ffb0",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 1.0,
+            "after": 10.0
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "4d72a5f2d9c1",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "cb79710405b2",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 10.0,
+            "after": 50.0
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "bfeef4eae80c",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 10.0,
+            "after": 20.0
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "ec863b34d94e",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "preprocessing.numeric_scaling",
+            "before": "standard",
+            "after": "none"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "143bf0ab3383",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "random_forest"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "407d1457619c",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "hist_gradient_boosting"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "38a36acfac88",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "decision_tree"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "9d72fc86e6ca",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "extra_trees"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "68606e466d2b",
+      "status": "invalid_output",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": null,
+      "error": "Action type does not match actual configuration changes",
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "0e767bb63026",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "gaussian_nb"
+          },
+          {
+            "component": "class_weight",
+            "before": "balanced",
+            "after": null
+          }
+        ],
+        "attribution": "joint_change",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "9775fbfbaf29",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "knn"
+          },
+          {
+            "component": "class_weight",
+            "before": "balanced",
+            "after": null
+          }
+        ],
+        "attribution": "joint_change",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "2c98cfa87077",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "preprocessing.numeric_imputation",
+            "before": "median",
+            "after": "mean"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "c1b650b80d33",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 10.0,
+            "after": 5.0
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "7fd3590fcb32",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "svc"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "7de344224f37",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 10.0,
+            "after": 2.0
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "01a5706dbd56",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 10.0,
+            "after": 0.5
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "43c726bbcad8",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 10.0,
+            "after": 3.0
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "4b516cafe8e3",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "hist_gradient_boosting"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "3255c520da98",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "model",
+            "before": "logistic_regression",
+            "after": "random_forest"
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "ed34e61e93be",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 3,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "class_weight",
+            "before": "balanced",
+            "after": null
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "735ca381cdb0",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 10.0,
+            "after": 100.0
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "decision_id": "aa96b5bb449c",
+      "status": "executed",
+      "memory_reconstructed": true,
+      "schema_reconstructed": true,
+      "structured_checks": {
+        "claims_checked": 4,
+        "reflection_checked": true,
+        "tolerance": 5.1e-05,
+        "free_text_semantics_verified": false,
+        "latest_plan_binding_checked": true,
+        "conditional_plan_actions_checked": true,
+        "actual_changes": [
+          {
+            "component": "hyperparameters.C",
+            "before": 10.0,
+            "after": 0.01
+          }
+        ],
+        "attribution": "single_component",
+        "change_summary_source": "python_derived",
+        "reference_experiment_id": "fb10b96eda4b",
+        "llm_change_claim_checked": false
+      },
+      "error": null,
+      "free_text_semantics_verified": false
+    }
+  ],
+  "artifacts_sha256": {
+    "artifacts/week7/grounded_stage3_v4/analysis.json": "d0a3432c7c4ceb1fceb10864ee9429ee063a2658143942879676ec3c4df17b94",
+    "artifacts/week7/grounded_stage3_v4/ledger.jsonl": "130a7369c3a980b3075f86ff9c903fabccf54d63e68d581b142b756e2af8fece"
+  }
+}

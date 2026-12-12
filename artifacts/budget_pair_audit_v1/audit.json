@@ -1,0 +1,475 @@
+{
+  "version": "budget-pair-audit-v1",
+  "scope": "offline diagnostic, no cap fitting or activation",
+  "verified_reference_rows": 57,
+  "requests": 64,
+  "pairs": [
+    {
+      "dataset": "openml_1120",
+      "seed": 42,
+      "original_role": "calibration",
+      "current_role": "development_only_previously_inspected",
+      "profile": "numeric",
+      "request_ids": [
+        "case_1120_42_target_2",
+        "case_1120_42_target_1"
+      ],
+      "targets": [
+        0.7959905835030529,
+        0.8581003832974248
+      ],
+      "old_groups": [
+        "target_lower_gap__numeric",
+        "target_higher_gap__numeric"
+      ],
+      "straddles_old_boundary": true,
+      "witness_files": [
+        "artifacts/week7/grounded_suite_v1/cases/1120/seed_42/run_10592132.json",
+        "artifacts/week7/grounded_suite_v1/cases/1120/seed_42/run_10588922.json"
+      ],
+      "public_sources": [
+        "https://www.openml.org/search?type=run&id=10592132",
+        "https://www.openml.org/search?type=run&id=10588922"
+      ],
+      "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+      "split_sha256": "4a76fa2a8ee2f8607d5b015c90f87d719258142f2d21f6151b1235557a8f8d5d",
+      "trajectory": "artifacts/week7/budget_recovery_v2/live/case_1120_42_maximize",
+      "trajectory_status": "completed",
+      "hits": [
+        {
+          "calls": 1,
+          "best_cv": 0.8581003832974248,
+          "known_usd": 0.0032455,
+          "upper_usd": 0.0032455,
+          "admission_cap_usd": 0.0093455
+        },
+        {
+          "calls": 1,
+          "best_cv": 0.8581003832974248,
+          "known_usd": 0.0032455,
+          "upper_usd": 0.0032455,
+          "admission_cap_usd": 0.0093455
+        }
+      ],
+      "interpretation": "shared maximize path, not a target-conditioned live comparison"
+    },
+    {
+      "dataset": "openml_1120",
+      "seed": 137,
+      "original_role": "calibration",
+      "current_role": "development_only_previously_inspected",
+      "profile": "numeric",
+      "request_ids": [
+        "case_1120_137_target_2",
+        "case_1120_137_target_1"
+      ],
+      "targets": [
+        0.7953380288794768,
+        0.8589432807037586
+      ],
+      "old_groups": [
+        "target_lower_gap__numeric",
+        "target_higher_gap__numeric"
+      ],
+      "straddles_old_boundary": true,
+      "witness_files": [
+        "artifacts/week7/grounded_suite_v1/cases/1120/seed_137/run_10592132.json",
+        "artifacts/week7/grounded_suite_v1/cases/1120/seed_137/run_10588922.json"
+      ],
+      "public_sources": [
+        "https://www.openml.org/search?type=run&id=10592132",
+        "https://www.openml.org/search?type=run&id=10588922"
+      ],
+      "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+      "split_sha256": "8c4ba4d39c04430e4d127fae1f64a63ac11411c6e4330241d98b0f0035b6e0cc",
+      "trajectory": null,
+      "trajectory_status": "not_available",
+      "hits": [
+        null,
+        null
+      ],
+      "interpretation": "shared maximize path, not a target-conditioned live comparison"
+    },
+    {
+      "dataset": "openml_1120",
+      "seed": 2026,
+      "original_role": "calibration",
+      "current_role": "development_only_previously_inspected",
+      "profile": "numeric",
+      "request_ids": [
+        "case_1120_2026_target_2",
+        "case_1120_2026_target_1"
+      ],
+      "targets": [
+        0.7888031171693166,
+        0.8576647415441632
+      ],
+      "old_groups": [
+        "target_lower_gap__numeric",
+        "target_higher_gap__numeric"
+      ],
+      "straddles_old_boundary": true,
+      "witness_files": [
+        "artifacts/week7/grounded_suite_v1/cases/1120/seed_2026/run_10592132.json",
+        "artifacts/week7/grounded_suite_v1/cases/1120/seed_2026/run_10588922.json"
+      ],
+      "public_sources": [
+        "https://www.openml.org/search?type=run&id=10592132",
+        "https://www.openml.org/search?type=run&id=10588922"
+      ],
+      "data_sha256": "ff35972a47140925b0b698b3f0de8471d3d2f0ede19a553b2d3c58ba7caa19ee",
+      "split_sha256": "79e3fab8589f7590d5a3d515d6e123d91b0207bc1b114409a750a8ec421d064e",
+      "trajectory": null,
+      "trajectory_status": "not_available",
+      "hits": [
+        null,
+        null
+      ],
+      "interpretation": "shared maximize path, not a target-conditioned live comparison"
+    },
+    {
+      "dataset": "openml_1464",
+      "seed": 42,
+      "original_role": "validation",
+      "current_role": "development_only_previously_inspected",
+      "profile": "numeric",
+      "request_ids": [
+        "case_1464_42_target_1",
+        "case_1464_42_target_2"
+      ],
+      "targets": [
+        0.5968904160188734,
+        0.6043239600655944
+      ],
+      "old_groups": [
+        "target_lower_gap__numeric",
+        "target_lower_gap__numeric"
+      ],
+      "straddles_old_boundary": false,
+      "witness_files": [
+        "artifacts/week7/grounded_suite_v1/cases/1464/seed_42/run_10587952.json",
+        "artifacts/week7/grounded_suite_v1/cases/1464/seed_42/run_10592154.json"
+      ],
+      "public_sources": [
+        "https://www.openml.org/search?type=run&id=10587952",
+        "https://www.openml.org/search?type=run&id=10592154"
+      ],
+      "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+      "split_sha256": "f54afbc3032f68530fdb5584f1bc59f450598daf0dc39a579eff99abed174da8",
+      "trajectory": "artifacts/week7/grounded_budget_final_v3/validation/live/case_1464_42_maximize",
+      "trajectory_status": "completed",
+      "hits": [
+        {
+          "calls": 1,
+          "best_cv": 0.635633185964178,
+          "known_usd": 0.00306825,
+          "upper_usd": 0.00306825,
+          "admission_cap_usd": 0.009332
+        },
+        {
+          "calls": 1,
+          "best_cv": 0.635633185964178,
+          "known_usd": 0.00306825,
+          "upper_usd": 0.00306825,
+          "admission_cap_usd": 0.009332
+        }
+      ],
+      "interpretation": "shared maximize path, not a target-conditioned live comparison"
+    },
+    {
+      "dataset": "openml_1464",
+      "seed": 137,
+      "original_role": "validation",
+      "current_role": "development_only_previously_inspected",
+      "profile": "numeric",
+      "request_ids": [
+        "case_1464_137_target_2",
+        "case_1464_137_target_1"
+      ],
+      "targets": [
+        0.6352190664324883,
+        0.6651004094745304
+      ],
+      "old_groups": [
+        "target_lower_gap__numeric",
+        "target_lower_gap__numeric"
+      ],
+      "straddles_old_boundary": false,
+      "witness_files": [
+        "artifacts/week7/grounded_suite_v1/cases/1464/seed_137/run_10592154.json",
+        "artifacts/week7/grounded_suite_v1/cases/1464/seed_137/run_10587952.json"
+      ],
+      "public_sources": [
+        "https://www.openml.org/search?type=run&id=10592154",
+        "https://www.openml.org/search?type=run&id=10587952"
+      ],
+      "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+      "split_sha256": "bd84aada0a34ed8af5d2b7e6b712b8907e74019d23a06417b022bc3848d3ee3b",
+      "trajectory": null,
+      "trajectory_status": "not_available",
+      "hits": [
+        null,
+        null
+      ],
+      "interpretation": "shared maximize path, not a target-conditioned live comparison"
+    },
+    {
+      "dataset": "openml_1464",
+      "seed": 2026,
+      "original_role": "validation",
+      "current_role": "development_only_previously_inspected",
+      "profile": "numeric",
+      "request_ids": [
+        "case_1464_2026_target_2",
+        "case_1464_2026_target_1"
+      ],
+      "targets": [
+        0.5984334588065608,
+        0.606785820849947
+      ],
+      "old_groups": [
+        "target_lower_gap__numeric",
+        "target_lower_gap__numeric"
+      ],
+      "straddles_old_boundary": false,
+      "witness_files": [
+        "artifacts/week7/grounded_suite_v1/cases/1464/seed_2026/run_10592154.json",
+        "artifacts/week7/grounded_suite_v1/cases/1464/seed_2026/run_10587952.json"
+      ],
+      "public_sources": [
+        "https://www.openml.org/search?type=run&id=10592154",
+        "https://www.openml.org/search?type=run&id=10587952"
+      ],
+      "data_sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+      "split_sha256": "c17b0ac0e649ff814b90d24fb85413f9974971633c52e92c09eed6d11a42644d",
+      "trajectory": null,
+      "trajectory_status": "not_available",
+      "hits": [
+        null,
+        null
+      ],
+      "interpretation": "shared maximize path, not a target-conditioned live comparison"
+    },
+    {
+      "dataset": "openml_1489",
+      "seed": 42,
+      "original_role": "calibration",
+      "current_role": "development_only_previously_inspected",
+      "profile": "numeric",
+      "request_ids": [
+        "case_1489_42_target_1",
+        "case_1489_42_target_2"
+      ],
+      "targets": [
+        0.8282181589496943,
+        0.8795552791374134
+      ],
+      "old_groups": [
+        "target_higher_gap__numeric",
+        "target_higher_gap__numeric"
+      ],
+      "straddles_old_boundary": false,
+      "witness_files": [
+        "artifacts/week7/grounded_suite_v1/cases/1489/seed_42/run_10591999.json",
+        "artifacts/week7/grounded_suite_v1/cases/1489/seed_42/run_10593676.json"
+      ],
+      "public_sources": [
+        "https://www.openml.org/search?type=run&id=10591999",
+        "https://www.openml.org/search?type=run&id=10593676"
+      ],
+      "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+      "split_sha256": "5a2a02a032b0fe77335b8dd79476afbd1ff2b08342169be4422df338f71dc1a4",
+      "trajectory": null,
+      "trajectory_status": "not_available",
+      "hits": [
+        null,
+        null
+      ],
+      "interpretation": "shared maximize path, not a target-conditioned live comparison"
+    },
+    {
+      "dataset": "openml_1489",
+      "seed": 137,
+      "original_role": "calibration",
+      "current_role": "development_only_previously_inspected",
+      "profile": "numeric",
+      "request_ids": [
+        "case_1489_137_target_1",
+        "case_1489_137_target_2"
+      ],
+      "targets": [
+        0.8266565983372368,
+        0.8732999340213242
+      ],
+      "old_groups": [
+        "target_higher_gap__numeric",
+        "target_higher_gap__numeric"
+      ],
+      "straddles_old_boundary": false,
+      "witness_files": [
+        "artifacts/week7/grounded_suite_v1/cases/1489/seed_137/run_10591999.json",
+        "artifacts/week7/grounded_suite_v1/cases/1489/seed_137/run_10593676.json"
+      ],
+      "public_sources": [
+        "https://www.openml.org/search?type=run&id=10591999",
+        "https://www.openml.org/search?type=run&id=10593676"
+      ],
+      "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+      "split_sha256": "8a6b480525b9f9732f1e4c582c4442ac858ebff827b698b9464c2b5ae4d49530",
+      "trajectory": "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1489_137_maximize",
+      "trajectory_status": "completed",
+      "hits": [
+        {
+          "calls": 4,
+          "best_cv": 0.8511204966462503,
+          "known_usd": 0.01422825,
+          "upper_usd": 0.01422825,
+          "admission_cap_usd": 0.019989
+        },
+        null
+      ],
+      "interpretation": "shared maximize path, not a target-conditioned live comparison"
+    },
+    {
+      "dataset": "openml_1489",
+      "seed": 2026,
+      "original_role": "calibration",
+      "current_role": "development_only_previously_inspected",
+      "profile": "numeric",
+      "request_ids": [
+        "case_1489_2026_target_1",
+        "case_1489_2026_target_2"
+      ],
+      "targets": [
+        0.817047754920131,
+        0.8666063467583879
+      ],
+      "old_groups": [
+        "target_higher_gap__numeric",
+        "target_higher_gap__numeric"
+      ],
+      "straddles_old_boundary": false,
+      "witness_files": [
+        "artifacts/week7/grounded_suite_v1/cases/1489/seed_2026/run_10591999.json",
+        "artifacts/week7/grounded_suite_v1/cases/1489/seed_2026/run_10593676.json"
+      ],
+      "public_sources": [
+        "https://www.openml.org/search?type=run&id=10591999",
+        "https://www.openml.org/search?type=run&id=10593676"
+      ],
+      "data_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+      "split_sha256": "4949b1c6bae42f0a32f1fe059e7a9fe6cc3bd714ea79b163f80748c3217477cc",
+      "trajectory": null,
+      "trajectory_status": "not_available",
+      "hits": [
+        null,
+        null
+      ],
+      "interpretation": "shared maximize path, not a target-conditioned live comparison"
+    },
+    {
+      "dataset": "openml_15",
+      "seed": 42,
+      "original_role": "calibration",
+      "current_role": "development_only_previously_inspected",
+      "profile": "structured",
+      "request_ids": [
+        "case_15_42_target_2",
+        "case_15_42_target_1"
+      ],
+      "targets": [
+        0.9701631542045029,
+        0.9723953723587155
+      ],
+      "old_groups": [
+        "target_lower_gap__structured",
+        "target_lower_gap__structured"
+      ],
+      "straddles_old_boundary": false,
+      "witness_files": [
+        "artifacts/week7/grounded_extension_v1/cases/15/seed_42/run_10592523.json",
+        "artifacts/week7/grounded_extension_v1/cases/15/seed_42/run_10592483.json"
+      ],
+      "public_sources": [
+        "https://www.openml.org/search?type=run&id=10592523",
+        "https://www.openml.org/search?type=run&id=10592483"
+      ],
+      "data_sha256": "cb44e7f62f4a962881147264e5f985eacc13256712e7a4b9d1731ced05f3ee9b",
+      "split_sha256": "a1dfd9def930efd9207b8eae624ac6720a68c71fb0414ad7242a9be4aefe225e",
+      "trajectory": "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize",
+      "trajectory_status": "completed",
+      "hits": [
+        {
+          "calls": 2,
+          "best_cv": 0.970391003658249,
+          "known_usd": 0.00660075,
+          "upper_usd": 0.00660075,
+          "admission_cap_usd": 0.0125475
+        },
+        {
+          "calls": 9,
+          "best_cv": 0.9745459810316975,
+          "known_usd": 0.03475275,
+          "upper_usd": 0.03475275,
+          "admission_cap_usd": 0.0403935
+        }
+      ],
+      "interpretation": "shared maximize path, not a target-conditioned live comparison"
+    }
+  ],
+  "coverage": [
+    {
+      "profile": "numeric",
+      "matched_pairs": 9,
+      "datasets": [
+        "openml_1120",
+        "openml_1464",
+        "openml_1489"
+      ],
+      "boundary_crossing_pairs": 3,
+      "both_targets_reached_pairs": 2
+    },
+    {
+      "profile": "structured",
+      "matched_pairs": 1,
+      "datasets": [
+        "openml_15"
+      ],
+      "boundary_crossing_pairs": 0,
+      "both_targets_reached_pairs": 1
+    }
+  ],
+  "sources": {
+    "artifacts/week7/grounded_suite_v1/evidence.json": "df98479d2af19ba4b12c36f605827b50c117781f8886a225453b166527f7ebb5",
+    "artifacts/week7/grounded_extension_v1/evidence.json": "0ba2c0a057d35ececdc185db5d98e28e244b2467b0452ea381335abf49a73a90",
+    "artifacts/week7/budget_recovery_v2/recovered_conclusions.json": "6d288915ac8f38e225c7fc7e1f380dbbc810eab3417ac16e6111b756b10a04f2",
+    "scripts/budget_pair_audit.py": "e9ad85957003bfa88849521cca03379269053da338dd3722ea3aea81042ae0e8",
+    "configs/grounded_partition_v1.json": "7498b4930dd384ad44ac92aafa509fb0d8ecbaeedc179c84aa18d35da79f8bd7",
+    "configs/grounded_cost_policy_v2.json": "e4bf393a98657f68071fd560c386d6bbfed3e84e1df3f12b13773f155b96506b",
+    "artifacts/week7/budget_recovery_v2/live/case_1120_42_maximize/decisions.jsonl": "92ec8a13060566b272c1cffe7943fded0617ba1bda24d9694d90429f04949df4",
+    "artifacts/week7/budget_recovery_v2/live/case_1120_42_maximize/api_calls.jsonl": "4438484a1e3c3b5e8d5bb04583d356f801a295346774d610db9017dcd082df18",
+    "artifacts/week7/budget_recovery_v2/live/case_1120_42_maximize/results.jsonl": "58367b588ebbb4af668ccf5c26c2dce956ec4eec1bab5a295cf76da5608a1547",
+    "artifacts/week7/budget_recovery_v2/live/case_1120_42_maximize/session.json": "c8f2880ce50640a5d6de08c1b0118f4d4da3cab507503502eca25f34628d443a",
+    "artifacts/week7/budget_recovery_v2/live/case_1120_42_maximize/committed.json": "a5cd7d0b6783c79aaf6d5d2a25cb71b33c43e48680c5452f99b3919639a5350a",
+    "artifacts/week7/grounded_budget_final_v3/validation/live/case_1464_42_maximize/decisions.jsonl": "2eff24440e78b9f2d0275eb85e110f7d3a6fd05a39dccb33d1a8caacef2423b9",
+    "artifacts/week7/grounded_budget_final_v3/validation/live/case_1464_42_maximize/api_calls.jsonl": "b2ab5fc621881ec679ffdb9ba84ba33554fb15f05ecb4af8071a4528e77f1eff",
+    "artifacts/week7/grounded_budget_final_v3/validation/live/case_1464_42_maximize/results.jsonl": "b6d2652ed1d88dbd5389f2e60b9f38abb8801c909bb8329813e352ce6a4a4b47",
+    "artifacts/week7/grounded_budget_final_v3/validation/live/case_1464_42_maximize/session.json": "23d2372a1fcc121e3579414e4844f7a3e3e089f00442c4b62665b27f813cf067",
+    "artifacts/week7/grounded_budget_final_v3/validation/live/case_1464_42_maximize/committed.json": "f5f4de9ad0af1a32b45a04a68a8141d20d79e1d2c723175b2458ea1c3a8d069a",
+    "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1489_137_maximize/decisions.jsonl": "ee7659ea6fe2e227cc4cca5880d4116fef167e37f6c612cd530cb89c20f4e54f",
+    "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1489_137_maximize/api_calls.jsonl": "a8842b5a4d116e6196920de8e9d0c8bc2de6fd3a7d59e5bb20535935747bce7a",
+    "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1489_137_maximize/results.jsonl": "1c4f9589fbf05eed0c99d0ef79bc71112f6e41549c45b63dde2d9dd7fe6287fd",
+    "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1489_137_maximize/session.json": "5136e6556fa7678e03d100b4a69b235c352fe197703d6ec6bc46da61b8dc6d67",
+    "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1489_137_maximize/committed.json": "660bdbbb53ce9210180354d13e1eada67fcd8c614becbcf08cc3b262daaff50d",
+    "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize/decisions.jsonl": "c4a2b1def33354b293ec08fc8d0b8ebeb00ce6cfe1ab00af3a2c68d70f2ecb92",
+    "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize/api_calls.jsonl": "e56f63731dc4bfda4983be0f2f202fb4f42f912d340dc49ece882b8d2ab5c52e",
+    "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize/results.jsonl": "b4e1d1000fd7659e34fb00134612728569413ba2ab0e6396537017f4a7443f8f",
+    "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize/session.json": "fe399a41dedf79cd5a72c4819ed0e93b668c0a9ce81bfaa1c424594a6f748cb3",
+    "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize/committed.json": "69ae90c63674ad6c210f308c5e6dc1d51ed94fc6c35c95293c0c297202a8d6f6"
+  },
+  "api_calls": 0,
+  "new_ml_runs": 0,
+  "new_api_cost_usd": 0,
+  "new_policy_activated": false,
+  "independent_confirmation": false
+}

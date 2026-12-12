@@ -1,0 +1,40 @@
+{
+  "status": "success",
+  "test_macro_f1": 1.0,
+  "test_balanced_accuracy": 1.0,
+  "test_confusion_matrix": [
+    [
+      72,
+      0
+    ],
+    [
+      0,
+      42
+    ]
+  ],
+  "development_samples": 455,
+  "test_samples": 114,
+  "results_sha256": "d49b6e0d561d45c6d281961f0b755225a6dd170ded6b4d756f16b8a32429ae34",
+  "selected_experiment_id": "4900a9dc4a1d",
+  "source_sha256": "eee4e099f69f8bc4abcfdf0f731a34b523c9fa65f375ed9404604834efa04ac9",
+  "timeout_seconds": 120,
+  "selection_metric": "mean_cv_macro_f1",
+  "selection_uses_test": false,
+  "elapsed_seconds": 1.2371131251566112,
+  "selected_config": {
+    "model_id": "logistic_regression",
+    "hyperparameters": {
+      "C": 1.0
+    },
+    "preprocessing": {
+      "numeric_imputation": "median",
+      "numeric_scaling": "standard"
+    },
+    "class_weight": null,
+    "dataset": "breast_cancer",
+    "seed": 42,
+    "experiment_id": "4900a9dc4a1d"
+  },
+  "selected_cv_macro_f1": 0.9737629389821821,
+  "model_sha256": "17f6ab0ede19394cdfecb94020ab382f06db2c247df146f1b1499756fdf30106"
+}

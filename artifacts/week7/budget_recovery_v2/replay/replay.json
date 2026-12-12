@@ -1,0 +1,4888 @@
+{
+  "status": "offline_candidates_not_live_validated",
+  "output_limit_unchanged": 4000,
+  "source_sha256": "6d288915ac8f38e225c7fc7e1f380dbbc810eab3417ac16e6111b756b10a04f2",
+  "profile": {
+    "version": "input-estimate-v2",
+    "model": "gpt-5-mini-2025-08-07",
+    "encoding": "o200k_base",
+    "overhead_tokens": 0,
+    "scope": "empirical calibration maximum residual, not guaranteed provider token count",
+    "calibration_responses": 206,
+    "source_sha256": {
+      "artifacts/week7/grounded_stage3_v4/live/case_1120_42_target_2/decisions.jsonl": "437fa8742eaa68fa7e75ac208c8f84903a8098fb6b887610e5fdd41470b8ef09",
+      "artifacts/week7/grounded_stage3_v4/live/case_1485_42_target_1/decisions.jsonl": "119910bc9ae4ffbc9ebd120e0dbca6eca79f4ba85cc28bbf3e3f1e28bcb3eed4",
+      "artifacts/week7/grounded_stage3_v4/live/case_1489_42_target_2/decisions.jsonl": "762715f0ac2561660f38c2f3b385b62b0f2ef85dcc84f9bf904b825c3010454e",
+      "artifacts/week7/grounded_stage3_v4/live/case_15_42_maximize/decisions.jsonl": "c4a2b1def33354b293ec08fc8d0b8ebeb00ce6cfe1ab00af3a2c68d70f2ecb92",
+      "artifacts/week7/grounded_stage3_v4/live/case_15_42_target_1/decisions.jsonl": "ef94f23a155a64488bc6749cb4deb06a415fa420913c5bd50a68c9521a9eb6df",
+      "artifacts/week7/grounded_stage3_v4/live/case_37_42_maximize/decisions.jsonl": "77933007206e743b8eac4faad6b5e75909869dd6512a7a635124d1aefb5ac443",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_137_target_2/decisions.jsonl": "fd294bc3664d5754fd881528b10f9369116f5872733077d0d01a793d157d2ee6",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_2026_target_2/decisions.jsonl": "104dbc1562a381fb77a69473f50517b5777158626c92a5f72903ce388966a38b",
+      "artifacts/week7/budget_recovery_v2/live/case_1120_42_maximize/decisions.jsonl": "92ec8a13060566b272c1cffe7943fded0617ba1bda24d9694d90429f04949df4",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1120_42_target_1/decisions.jsonl": "d1d590a02a0cbf998aeb79fbb94ff1677302af348949d456162796e3a120a4ec",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_137_target_1/decisions.jsonl": "2e4c272e5b71db387ac7470fa26c86f565ca4f5352601ea6f9dbe08d2c84f0d3",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1485_2026_target_1/decisions.jsonl": "e56d4a6988f7948ea12fe1d787c6417c52e0b87b402463378b5a7be1c19e2e7e",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_1489_137_target_2/decisions.jsonl": "a3801542b64a8be1993349566f3d603ff66d07859a8ccc5e48d77424d62e096a",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_137_target_1/decisions.jsonl": "cd770626de65cb5b0dd55df1a0046004f7881ad4ace5eb6d2dad121da07c6e2c",
+      "artifacts/week7/grounded_budget_final_v1/calibration/live/case_15_42_target_2/decisions.jsonl": "60925a1e0871f92e40b05fcba7da39bd68625831a66f73870a4e96114b716048",
+      "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1485_42_maximize/decisions.jsonl": "4f79b1af20addcf50b54557b2d0da26434a71ed689774fccc227dc51829336f1",
+      "artifacts/week7/grounded_budget_final_v2/calibration/live/case_1489_137_maximize/decisions.jsonl": "ee7659ea6fe2e227cc4cca5880d4116fef167e37f6c612cd530cb89c20f4e54f",
+      "artifacts/week7/grounded_budget_final_v3/calibration/live/case_15_137_maximize/decisions.jsonl": "ff99dfa0a862de1446aa83e61f9ee12c1ee44472ae8551ddf305701c62c9fec0"
+    }
+  },
+  "request_reservation_min": 0.009331,
+  "request_reservation_median": 0.010020874999999999,
+  "request_reservation_max": 0.0106745,
+  "cases": [
+    {
+      "case_id": "case_1120_42_target_2",
+      "group": "target_lower_gap__numeric",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.7959905835030529,
+      "first_quality": {
+        "calls": 1,
+        "upper_usd": 0.004036,
+        "known_usd": 0.004036,
+        "best_cv": 0.8448019903687971,
+        "admission_cap_usd": 0.009348,
+        "request_reservation_usd": 0.009348,
+        "input_estimate": 5392,
+        "actual_input": 4824,
+        "actual_output": 1415
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.004036,
+          "known_usd": 0.004036,
+          "best_cv": 0.8448019903687971,
+          "admission_cap_usd": 0.009348,
+          "request_reservation_usd": 0.009348,
+          "input_estimate": 5392,
+          "actual_input": 4824,
+          "actual_output": 1415
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1485_42_target_1",
+      "group": "target_higher_gap__structured",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.6820700428283059,
+      "first_quality": {
+        "calls": 2,
+        "upper_usd": 0.0082285,
+        "known_usd": 0.0082285,
+        "best_cv": 0.7864284139177471,
+        "admission_cap_usd": 0.01360625,
+        "request_reservation_usd": 0.00994475,
+        "input_estimate": 7779,
+        "actual_input": 7180,
+        "actual_output": 1386
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.0036615,
+          "known_usd": 0.0036615,
+          "best_cv": 0.6701845883146436,
+          "admission_cap_usd": 0.00970725,
+          "request_reservation_usd": 0.00970725,
+          "input_estimate": 6829,
+          "actual_input": 6270,
+          "actual_output": 1047
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0082285,
+          "known_usd": 0.0082285,
+          "best_cv": 0.7864284139177471,
+          "admission_cap_usd": 0.01360625,
+          "request_reservation_usd": 0.00994475,
+          "input_estimate": 7779,
+          "actual_input": 7180,
+          "actual_output": 1386
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1489_42_target_2",
+      "group": "target_higher_gap__numeric",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.8795552791374134,
+      "first_quality": {
+        "calls": 10,
+        "upper_usd": 0.03970475,
+        "known_usd": 0.03970475,
+        "best_cv": 0.8797477299561987,
+        "admission_cap_usd": 0.045692250000000004,
+        "request_reservation_usd": 0.01011,
+        "input_estimate": 8440,
+        "actual_input": 7770,
+        "actual_output": 1090
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00336625,
+          "known_usd": 0.00336625,
+          "best_cv": 0.8628518327438957,
+          "admission_cap_usd": 0.009336,
+          "request_reservation_usd": 0.009336,
+          "input_estimate": 5344,
+          "actual_input": 4785,
+          "actual_output": 1085
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00665725,
+          "known_usd": 0.00665725,
+          "best_cv": 0.8740660294010341,
+          "admission_cap_usd": 0.012935499999999999,
+          "request_reservation_usd": 0.00956925,
+          "input_estimate": 6277,
+          "actual_input": 5684,
+          "actual_output": 935
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01052825,
+          "known_usd": 0.01052825,
+          "best_cv": 0.8740660294010341,
+          "admission_cap_usd": 0.01641975,
+          "request_reservation_usd": 0.0097625,
+          "input_estimate": 7050,
+          "actual_input": 6428,
+          "actual_output": 1132
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01432825,
+          "known_usd": 0.01432825,
+          "best_cv": 0.8740660294010341,
+          "admission_cap_usd": 0.020356,
+          "request_reservation_usd": 0.00982775,
+          "input_estimate": 7311,
+          "actual_input": 6680,
+          "actual_output": 1065
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.0186495,
+          "known_usd": 0.0186495,
+          "best_cv": 0.8740660294010341,
+          "admission_cap_usd": 0.02418425,
+          "request_reservation_usd": 0.009856,
+          "input_estimate": 7424,
+          "actual_input": 6789,
+          "actual_output": 1312
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02303225,
+          "known_usd": 0.02303225,
+          "best_cv": 0.8740660294010341,
+          "admission_cap_usd": 0.02867875,
+          "request_reservation_usd": 0.01002925,
+          "input_estimate": 8117,
+          "actual_input": 7459,
+          "actual_output": 1259
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02682025,
+          "known_usd": 0.02682025,
+          "best_cv": 0.8740660294010341,
+          "admission_cap_usd": 0.0330815,
+          "request_reservation_usd": 0.01004925,
+          "input_estimate": 8197,
+          "actual_input": 7536,
+          "actual_output": 952
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03099175,
+          "known_usd": 0.03099175,
+          "best_cv": 0.8740660294010341,
+          "admission_cap_usd": 0.03689175,
+          "request_reservation_usd": 0.0100715,
+          "input_estimate": 8286,
+          "actual_input": 7622,
+          "actual_output": 1133
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03558225,
+          "known_usd": 0.03558225,
+          "best_cv": 0.8740660294010341,
+          "admission_cap_usd": 0.041075,
+          "request_reservation_usd": 0.01008325,
+          "input_estimate": 8333,
+          "actual_input": 7666,
+          "actual_output": 1337
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.03970475,
+          "known_usd": 0.03970475,
+          "best_cv": 0.8797477299561987,
+          "admission_cap_usd": 0.045692250000000004,
+          "request_reservation_usd": 0.01011,
+          "input_estimate": 8440,
+          "actual_input": 7770,
+          "actual_output": 1090
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_15_42_maximize",
+      "group": "maximize__structured",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.9777427451118053,
+      "first_quality": {
+        "calls": 18,
+        "upper_usd": 0.07347925,
+        "known_usd": 0.07347925,
+        "best_cv": 0.9784570311563666,
+        "admission_cap_usd": 0.07935400000000001,
+        "request_reservation_usd": 0.01006925,
+        "input_estimate": 8277,
+        "actual_input": 7586,
+        "actual_output": 1149
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.002971,
+          "known_usd": 0.002971,
+          "best_cv": 0.9663056648632328,
+          "admission_cap_usd": 0.00934075,
+          "request_reservation_usd": 0.00934075,
+          "input_estimate": 5363,
+          "actual_input": 4804,
+          "actual_output": 885
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00660075,
+          "known_usd": 0.00660075,
+          "best_cv": 0.970391003658249,
+          "admission_cap_usd": 0.0125475,
+          "request_reservation_usd": 0.0095765,
+          "input_estimate": 6306,
+          "actual_input": 5711,
+          "actual_output": 1101
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01044175,
+          "known_usd": 0.01044175,
+          "best_cv": 0.970391003658249,
+          "admission_cap_usd": 0.01637,
+          "request_reservation_usd": 0.00976925,
+          "input_estimate": 7077,
+          "actual_input": 6452,
+          "actual_output": 1114
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01405975,
+          "known_usd": 0.01405975,
+          "best_cv": 0.970391003658249,
+          "admission_cap_usd": 0.0202625,
+          "request_reservation_usd": 0.00982075,
+          "input_estimate": 7283,
+          "actual_input": 6648,
+          "actual_output": 978
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01808525,
+          "known_usd": 0.01808525,
+          "best_cv": 0.970391003658249,
+          "admission_cap_usd": 0.023905,
+          "request_reservation_usd": 0.00984525,
+          "input_estimate": 7381,
+          "actual_input": 6742,
+          "actual_output": 1170
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02176375,
+          "known_usd": 0.02176375,
+          "best_cv": 0.970391003658249,
+          "admission_cap_usd": 0.0280835,
+          "request_reservation_usd": 0.00999825,
+          "input_estimate": 7993,
+          "actual_input": 7330,
+          "actual_output": 923
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.0259185,
+          "known_usd": 0.0259185,
+          "best_cv": 0.970391003658249,
+          "admission_cap_usd": 0.03178125,
+          "request_reservation_usd": 0.0100175,
+          "input_estimate": 8070,
+          "actual_input": 7403,
+          "actual_output": 1152
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.0303585,
+          "known_usd": 0.0303585,
+          "best_cv": 0.970391003658249,
+          "admission_cap_usd": 0.03594825,
+          "request_reservation_usd": 0.01002975,
+          "input_estimate": 8119,
+          "actual_input": 7448,
+          "actual_output": 1289
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03475275,
+          "known_usd": 0.03475275,
+          "best_cv": 0.9745459810316975,
+          "admission_cap_usd": 0.0403935,
+          "request_reservation_usd": 0.010035,
+          "input_estimate": 8140,
+          "actual_input": 7465,
+          "actual_output": 1264
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.0385665,
+          "known_usd": 0.0385665,
+          "best_cv": 0.9745459810316975,
+          "admission_cap_usd": 0.04467725,
+          "request_reservation_usd": 0.0099245,
+          "input_estimate": 7698,
+          "actual_input": 7039,
+          "actual_output": 1027
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.04261575,
+          "known_usd": 0.04261575,
+          "best_cv": 0.9745459810316975,
+          "admission_cap_usd": 0.0485035,
+          "request_reservation_usd": 0.009937,
+          "input_estimate": 7748,
+          "actual_input": 7085,
+          "actual_output": 1139
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.04680225,
+          "known_usd": 0.04680225,
+          "best_cv": 0.9745459810316975,
+          "admission_cap_usd": 0.05258825,
+          "request_reservation_usd": 0.0099725,
+          "input_estimate": 7890,
+          "actual_input": 7226,
+          "actual_output": 1190
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.051434,
+          "known_usd": 0.051434,
+          "best_cv": 0.9745459810316975,
+          "admission_cap_usd": 0.056922249999999994,
+          "request_reservation_usd": 0.01012,
+          "input_estimate": 8480,
+          "actual_input": 7791,
+          "actual_output": 1342
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05591,
+          "known_usd": 0.05591,
+          "best_cv": 0.9745459810316975,
+          "admission_cap_usd": 0.06157725,
+          "request_reservation_usd": 0.01014325,
+          "input_estimate": 8573,
+          "actual_input": 7880,
+          "actual_output": 1253
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.060718,
+          "known_usd": 0.060718,
+          "best_cv": 0.9765328994755734,
+          "admission_cap_usd": 0.06608675,
+          "request_reservation_usd": 0.01017675,
+          "input_estimate": 8707,
+          "actual_input": 8008,
+          "actual_output": 1403
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.06515525,
+          "known_usd": 0.06515525,
+          "best_cv": 0.9765328994755734,
+          "admission_cap_usd": 0.070772,
+          "request_reservation_usd": 0.010054,
+          "input_estimate": 8216,
+          "actual_input": 7533,
+          "actual_output": 1277
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.06928475,
+          "known_usd": 0.06928475,
+          "best_cv": 0.9765328994755734,
+          "admission_cap_usd": 0.0752185,
+          "request_reservation_usd": 0.01006325,
+          "input_estimate": 8253,
+          "actual_input": 7566,
+          "actual_output": 1119
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.07347925,
+          "known_usd": 0.07347925,
+          "best_cv": 0.9784570311563666,
+          "admission_cap_usd": 0.07935400000000001,
+          "request_reservation_usd": 0.01006925,
+          "input_estimate": 8277,
+          "actual_input": 7586,
+          "actual_output": 1149
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.07757825,
+          "known_usd": 0.07757825,
+          "best_cv": 0.9784570311563666,
+          "admission_cap_usd": 0.083574,
+          "request_reservation_usd": 0.01009475,
+          "input_estimate": 8379,
+          "actual_input": 7684,
+          "actual_output": 1089
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.081688,
+          "known_usd": 0.081688,
+          "best_cv": 0.9784570311563666,
+          "admission_cap_usd": 0.08768075,
+          "request_reservation_usd": 0.0101025,
+          "input_estimate": 8410,
+          "actual_input": 7711,
+          "actual_output": 1091
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.08636975,
+          "known_usd": 0.08636975,
+          "best_cv": 0.9784570311563666,
+          "admission_cap_usd": 0.0918175,
+          "request_reservation_usd": 0.0101295,
+          "input_estimate": 8518,
+          "actual_input": 7815,
+          "actual_output": 1364
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.091747,
+          "known_usd": 0.091747,
+          "best_cv": 0.9784570311563666,
+          "admission_cap_usd": 0.09665675,
+          "request_reservation_usd": 0.010287,
+          "input_estimate": 9148,
+          "actual_input": 8421,
+          "actual_output": 1636
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.09664525,
+          "known_usd": 0.09664525,
+          "best_cv": 0.9784570311563666,
+          "admission_cap_usd": 0.10206,
+          "request_reservation_usd": 0.010313,
+          "input_estimate": 9252,
+          "actual_input": 8521,
+          "actual_output": 1384
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_15_42_target_1",
+      "group": "target_lower_gap__structured",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.9723953723587155,
+      "first_quality": {
+        "calls": 9,
+        "upper_usd": 0.0346565,
+        "known_usd": 0.0346565,
+        "best_cv": 0.972450115595277,
+        "admission_cap_usd": 0.04063425,
+        "request_reservation_usd": 0.0100685,
+        "input_estimate": 8274,
+        "actual_input": 7603,
+        "actual_output": 1095
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.0033615,
+          "known_usd": 0.0033615,
+          "best_cv": 0.9661042013381819,
+          "admission_cap_usd": 0.00934325,
+          "request_reservation_usd": 0.00934325,
+          "input_estimate": 5373,
+          "actual_input": 4814,
+          "actual_output": 1079
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0067985,
+          "known_usd": 0.0067985,
+          "best_cv": 0.9661042013381819,
+          "admission_cap_usd": 0.01293275,
+          "request_reservation_usd": 0.00957125,
+          "input_estimate": 6285,
+          "actual_input": 5692,
+          "actual_output": 1007
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01075475,
+          "known_usd": 0.01075475,
+          "best_cv": 0.9704592606072092,
+          "admission_cap_usd": 0.01657425,
+          "request_reservation_usd": 0.00977575,
+          "input_estimate": 7103,
+          "actual_input": 6481,
+          "actual_output": 1168
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.014581,
+          "known_usd": 0.014581,
+          "best_cv": 0.9704592606072092,
+          "admission_cap_usd": 0.02058675,
+          "request_reservation_usd": 0.009832,
+          "input_estimate": 7328,
+          "actual_input": 6697,
+          "actual_output": 1076
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.018567,
+          "known_usd": 0.018567,
+          "best_cv": 0.9705538521431601,
+          "admission_cap_usd": 0.0244235,
+          "request_reservation_usd": 0.0098425,
+          "input_estimate": 7370,
+          "actual_input": 6736,
+          "actual_output": 1151
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.022507,
+          "known_usd": 0.022507,
+          "best_cv": 0.9705538521431601,
+          "admission_cap_usd": 0.028424249999999998,
+          "request_reservation_usd": 0.00985725,
+          "input_estimate": 7429,
+          "actual_input": 6784,
+          "actual_output": 1122
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02655325,
+          "known_usd": 0.02655325,
+          "best_cv": 0.9705538521431601,
+          "admission_cap_usd": 0.03237875,
+          "request_reservation_usd": 0.00987175,
+          "input_estimate": 7487,
+          "actual_input": 6841,
+          "actual_output": 1168
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03056575,
+          "known_usd": 0.03056575,
+          "best_cv": 0.9705538521431601,
+          "admission_cap_usd": 0.0364605,
+          "request_reservation_usd": 0.00990725,
+          "input_estimate": 7629,
+          "actual_input": 6978,
+          "actual_output": 1134
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.0346565,
+          "known_usd": 0.0346565,
+          "best_cv": 0.972450115595277,
+          "admission_cap_usd": 0.04063425,
+          "request_reservation_usd": 0.0100685,
+          "input_estimate": 8274,
+          "actual_input": 7603,
+          "actual_output": 1095
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_37_42_maximize",
+      "group": "maximize__numeric",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.740293208527287,
+      "first_quality": {
+        "calls": 3,
+        "upper_usd": 0.01109325,
+        "known_usd": 0.01109325,
+        "best_cv": 0.7407628191938006,
+        "admission_cap_usd": 0.01725925,
+        "request_reservation_usd": 0.00976625,
+        "input_estimate": 7065,
+        "actual_input": 6441,
+        "actual_output": 995
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00350525,
+          "known_usd": 0.00350525,
+          "best_cv": 0.7313706058635271,
+          "admission_cap_usd": 0.009331,
+          "request_reservation_usd": 0.009331,
+          "input_estimate": 5324,
+          "actual_input": 4765,
+          "actual_output": 1157
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.007493,
+          "known_usd": 0.007493,
+          "best_cv": 0.7371683070381492,
+          "admission_cap_usd": 0.01306925,
+          "request_reservation_usd": 0.009564,
+          "input_estimate": 6256,
+          "actual_input": 5663,
+          "actual_output": 1286
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01109325,
+          "known_usd": 0.01109325,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.01725925,
+          "request_reservation_usd": 0.00976625,
+          "input_estimate": 7065,
+          "actual_input": 6441,
+          "actual_output": 995
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.014965,
+          "known_usd": 0.014965,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.0209135,
+          "request_reservation_usd": 0.00982025,
+          "input_estimate": 7281,
+          "actual_input": 6647,
+          "actual_output": 1105
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.0192325,
+          "known_usd": 0.0192325,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.024798,
+          "request_reservation_usd": 0.009833,
+          "input_estimate": 7332,
+          "actual_input": 6694,
+          "actual_output": 1297
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.023055,
+          "known_usd": 0.023055,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.029089499999999997,
+          "request_reservation_usd": 0.009857,
+          "input_estimate": 7428,
+          "actual_input": 6786,
+          "actual_output": 1063
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02690175,
+          "known_usd": 0.02690175,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.03305825,
+          "request_reservation_usd": 0.01000325,
+          "input_estimate": 8013,
+          "actual_input": 7347,
+          "actual_output": 1005
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03145625,
+          "known_usd": 0.03145625,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.03692975,
+          "request_reservation_usd": 0.010028,
+          "input_estimate": 8112,
+          "actual_input": 7442,
+          "actual_output": 1347
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.0356785,
+          "known_usd": 0.0356785,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.041498999999999994,
+          "request_reservation_usd": 0.01004275,
+          "input_estimate": 8171,
+          "actual_input": 7497,
+          "actual_output": 1174
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.03997775,
+          "known_usd": 0.03997775,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.04573725,
+          "request_reservation_usd": 0.01005875,
+          "input_estimate": 8235,
+          "actual_input": 7557,
+          "actual_output": 1205
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.044856,
+          "known_usd": 0.044856,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.0500545,
+          "request_reservation_usd": 0.01007675,
+          "input_estimate": 8307,
+          "actual_input": 7625,
+          "actual_output": 1486
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.0498885,
+          "known_usd": 0.0485637,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.05495225,
+          "request_reservation_usd": 0.01009625,
+          "input_estimate": 8385,
+          "actual_input": 7698,
+          "actual_output": 1554
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.05379425,
+          "known_usd": 0.05246945,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.059972250000000005,
+          "request_reservation_usd": 0.01008375,
+          "input_estimate": 8335,
+          "actual_input": 7647,
+          "actual_output": 997
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.0576315,
+          "known_usd": 0.0563067,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.06388625,
+          "request_reservation_usd": 0.010092,
+          "input_estimate": 8368,
+          "actual_input": 7677,
+          "actual_output": 959
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.06202375,
+          "known_usd": 0.06069895,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.067731,
+          "request_reservation_usd": 0.0100995,
+          "input_estimate": 8398,
+          "actual_input": 7705,
+          "actual_output": 1233
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.066795,
+          "known_usd": 0.0654702,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.07214925,
+          "request_reservation_usd": 0.0101255,
+          "input_estimate": 8502,
+          "actual_input": 7805,
+          "actual_output": 1410
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.0708495,
+          "known_usd": 0.0695247,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.07694024999999999,
+          "request_reservation_usd": 0.01014525,
+          "input_estimate": 8581,
+          "actual_input": 7882,
+          "actual_output": 1042
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.075087,
+          "known_usd": 0.0737622,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.08100874999999999,
+          "request_reservation_usd": 0.01015925,
+          "input_estimate": 8637,
+          "actual_input": 7934,
+          "actual_output": 1127
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.07900825,
+          "known_usd": 0.07768345,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.085255,
+          "request_reservation_usd": 0.010168,
+          "input_estimate": 8672,
+          "actual_input": 7965,
+          "actual_output": 965
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.0839435,
+          "known_usd": 0.0826187,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.08919125,
+          "request_reservation_usd": 0.010183,
+          "input_estimate": 8732,
+          "actual_input": 8021,
+          "actual_output": 1465
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.0881175,
+          "known_usd": 0.0867927,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.09414425,
+          "request_reservation_usd": 0.01020075,
+          "input_estimate": 8803,
+          "actual_input": 8088,
+          "actual_output": 1076
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.0931975,
+          "known_usd": 0.0918727,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.09833525,
+          "request_reservation_usd": 0.01021775,
+          "input_estimate": 8871,
+          "actual_input": 8152,
+          "actual_output": 1521
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.09777525,
+          "known_usd": 0.09645045,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.10342975,
+          "request_reservation_usd": 0.01023225,
+          "input_estimate": 8929,
+          "actual_input": 8207,
+          "actual_output": 1263
+        },
+        {
+          "calls": 24,
+          "upper_usd": 0.10234825,
+          "known_usd": 0.10102345,
+          "best_cv": 0.7407628191938006,
+          "admission_cap_usd": 0.10803175,
+          "request_reservation_usd": 0.0102565,
+          "input_estimate": 9026,
+          "actual_input": 8300,
+          "actual_output": 1249
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1120_137_target_2",
+      "group": "target_lower_gap__numeric",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.7953380288794768,
+      "first_quality": {
+        "calls": 4,
+        "upper_usd": 0.01383725,
+        "known_usd": 0.01383725,
+        "best_cv": 0.8514134615128458,
+        "admission_cap_usd": 0.02007225,
+        "request_reservation_usd": 0.00983725,
+        "input_estimate": 7349,
+        "actual_input": 6705,
+        "actual_output": 963
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00307725,
+          "known_usd": 0.00307725,
+          "best_cv": 0.7666741620570886,
+          "admission_cap_usd": 0.00934725,
+          "request_reservation_usd": 0.00934725,
+          "input_estimate": 5389,
+          "actual_input": 4821,
+          "actual_output": 936
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00679825,
+          "known_usd": 0.00679825,
+          "best_cv": 0.7666741620570886,
+          "admission_cap_usd": 0.01265525,
+          "request_reservation_usd": 0.009578,
+          "input_estimate": 6312,
+          "actual_input": 5708,
+          "actual_output": 1147
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.010235,
+          "known_usd": 0.010235,
+          "best_cv": 0.767254438993992,
+          "admission_cap_usd": 0.016573499999999998,
+          "request_reservation_usd": 0.00977525,
+          "input_estimate": 7101,
+          "actual_input": 6467,
+          "actual_output": 910
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01383725,
+          "known_usd": 0.01383725,
+          "best_cv": 0.8514134615128458,
+          "admission_cap_usd": 0.02007225,
+          "request_reservation_usd": 0.00983725,
+          "input_estimate": 7349,
+          "actual_input": 6705,
+          "actual_output": 963
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1120_2026_target_2",
+      "group": "target_lower_gap__numeric",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.7888031171693166,
+      "first_quality": {
+        "calls": 4,
+        "upper_usd": 0.01341275,
+        "known_usd": 0.01341275,
+        "best_cv": 0.8470829583264002,
+        "admission_cap_usd": 0.019311250000000002,
+        "request_reservation_usd": 0.009826,
+        "input_estimate": 7304,
+        "actual_input": 6662,
+        "actual_output": 1131
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00299225,
+          "known_usd": 0.00299225,
+          "best_cv": 0.7581410081891864,
+          "admission_cap_usd": 0.00935025,
+          "request_reservation_usd": 0.00935025,
+          "input_estimate": 5401,
+          "actual_input": 4833,
+          "actual_output": 892
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0061745,
+          "known_usd": 0.0061745,
+          "best_cv": 0.7581410081891864,
+          "admission_cap_usd": 0.012573,
+          "request_reservation_usd": 0.00958075,
+          "input_estimate": 6323,
+          "actual_input": 5721,
+          "actual_output": 876
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.00948525,
+          "known_usd": 0.00948525,
+          "best_cv": 0.7669382291397459,
+          "admission_cap_usd": 0.015949,
+          "request_reservation_usd": 0.0097745,
+          "input_estimate": 7098,
+          "actual_input": 6467,
+          "actual_output": 847
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01341275,
+          "known_usd": 0.01341275,
+          "best_cv": 0.8470829583264002,
+          "admission_cap_usd": 0.019311250000000002,
+          "request_reservation_usd": 0.009826,
+          "input_estimate": 7304,
+          "actual_input": 6662,
+          "actual_output": 1131
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1120_42_maximize",
+      "group": "maximize__numeric",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.8585514311453553,
+      "first_quality": {
+        "calls": 2,
+        "upper_usd": 0.00681375,
+        "known_usd": 0.00681375,
+        "best_cv": 0.8593000033973593,
+        "admission_cap_usd": 0.01283425,
+        "request_reservation_usd": 0.00958875,
+        "input_estimate": 6355,
+        "actual_input": 5753,
+        "actual_output": 1065
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.0032455,
+          "known_usd": 0.0032455,
+          "best_cv": 0.8581003832974248,
+          "admission_cap_usd": 0.0093455,
+          "request_reservation_usd": 0.0093455,
+          "input_estimate": 5382,
+          "actual_input": 4814,
+          "actual_output": 1021
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00681375,
+          "known_usd": 0.00681375,
+          "best_cv": 0.8593000033973593,
+          "admission_cap_usd": 0.01283425,
+          "request_reservation_usd": 0.00958875,
+          "input_estimate": 6355,
+          "actual_input": 5753,
+          "actual_output": 1065
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.010312,
+          "known_usd": 0.010312,
+          "best_cv": 0.8593000033973593,
+          "admission_cap_usd": 0.01658975,
+          "request_reservation_usd": 0.009776,
+          "input_estimate": 7104,
+          "actual_input": 6473,
+          "actual_output": 940
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01432525,
+          "known_usd": 0.01432525,
+          "best_cv": 0.8593000033973593,
+          "admission_cap_usd": 0.02015725,
+          "request_reservation_usd": 0.00984525,
+          "input_estimate": 7381,
+          "actual_input": 6741,
+          "actual_output": 1164
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.0181635,
+          "known_usd": 0.0181635,
+          "best_cv": 0.8593000033973593,
+          "admission_cap_usd": 0.024184499999999998,
+          "request_reservation_usd": 0.00985925,
+          "input_estimate": 7437,
+          "actual_input": 6793,
+          "actual_output": 1070
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02249825,
+          "known_usd": 0.02249825,
+          "best_cv": 0.8613995105000297,
+          "admission_cap_usd": 0.028180999999999998,
+          "request_reservation_usd": 0.0100175,
+          "input_estimate": 8070,
+          "actual_input": 7403,
+          "actual_output": 1242
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.027129,
+          "known_usd": 0.027129,
+          "best_cv": 0.8613995105000297,
+          "admission_cap_usd": 0.0324035,
+          "request_reservation_usd": 0.00990525,
+          "input_estimate": 7621,
+          "actual_input": 6971,
+          "actual_output": 1444
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03118275,
+          "known_usd": 0.03118275,
+          "best_cv": 0.8630314087743399,
+          "admission_cap_usd": 0.037062,
+          "request_reservation_usd": 0.009933,
+          "input_estimate": 7732,
+          "actual_input": 7079,
+          "actual_output": 1142
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.035576,
+          "known_usd": 0.035576,
+          "best_cv": 0.8630314087743399,
+          "admission_cap_usd": 0.041144,
+          "request_reservation_usd": 0.00996125,
+          "input_estimate": 7845,
+          "actual_input": 7189,
+          "actual_output": 1298
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.039886,
+          "known_usd": 0.039886,
+          "best_cv": 0.8634323541948171,
+          "admission_cap_usd": 0.04555075,
+          "request_reservation_usd": 0.00997475,
+          "input_estimate": 7899,
+          "actual_input": 7240,
+          "actual_output": 1250
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.04391575,
+          "known_usd": 0.04391575,
+          "best_cv": 0.8637074374278292,
+          "admission_cap_usd": 0.049875249999999996,
+          "request_reservation_usd": 0.00998925,
+          "input_estimate": 7957,
+          "actual_input": 7295,
+          "actual_output": 1103
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.0479495,
+          "known_usd": 0.0479495,
+          "best_cv": 0.8637074374278292,
+          "admission_cap_usd": 0.05393175,
+          "request_reservation_usd": 0.010016,
+          "input_estimate": 8064,
+          "actual_input": 7399,
+          "actual_output": 1092
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.0520565,
+          "known_usd": 0.0520565,
+          "best_cv": 0.8637074374278292,
+          "admission_cap_usd": 0.0579815,
+          "request_reservation_usd": 0.010032,
+          "input_estimate": 8128,
+          "actual_input": 7460,
+          "actual_output": 1121
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05619625,
+          "known_usd": 0.05619625,
+          "best_cv": 0.8637074374278292,
+          "admission_cap_usd": 0.062096,
+          "request_reservation_usd": 0.0100395,
+          "input_estimate": 8158,
+          "actual_input": 7487,
+          "actual_output": 1134
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.06037125,
+          "known_usd": 0.06037125,
+          "best_cv": 0.8637074374278292,
+          "admission_cap_usd": 0.06638875,
+          "request_reservation_usd": 0.0101925,
+          "input_estimate": 8770,
+          "actual_input": 8076,
+          "actual_output": 1078
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.06474675,
+          "known_usd": 0.06474675,
+          "best_cv": 0.8637074374278292,
+          "admission_cap_usd": 0.070579,
+          "request_reservation_usd": 0.01020775,
+          "input_estimate": 8831,
+          "actual_input": 8134,
+          "actual_output": 1171
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.0690785,
+          "known_usd": 0.0690785,
+          "best_cv": 0.8637074374278292,
+          "admission_cap_usd": 0.0749515,
+          "request_reservation_usd": 0.01020475,
+          "input_estimate": 8819,
+          "actual_input": 8119,
+          "actual_output": 1151
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.07380825,
+          "known_usd": 0.07380825,
+          "best_cv": 0.8637074374278292,
+          "admission_cap_usd": 0.07929800000000001,
+          "request_reservation_usd": 0.0102195,
+          "input_estimate": 8878,
+          "actual_input": 8175,
+          "actual_output": 1343
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.0786675,
+          "known_usd": 0.0786675,
+          "best_cv": 0.863925277459627,
+          "admission_cap_usd": 0.084064,
+          "request_reservation_usd": 0.01025575,
+          "input_estimate": 9023,
+          "actual_input": 8317,
+          "actual_output": 1390
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.0829035,
+          "known_usd": 0.0829035,
+          "best_cv": 0.863925277459627,
+          "admission_cap_usd": 0.08880775,
+          "request_reservation_usd": 0.01014025,
+          "input_estimate": 8561,
+          "actual_input": 7872,
+          "actual_output": 1134
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.087599,
+          "known_usd": 0.087599,
+          "best_cv": 0.863925277459627,
+          "admission_cap_usd": 0.09308000000000001,
+          "request_reservation_usd": 0.0101765,
+          "input_estimate": 8706,
+          "actual_input": 8014,
+          "actual_output": 1346
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.09245175,
+          "known_usd": 0.09245175,
+          "best_cv": 0.863925277459627,
+          "admission_cap_usd": 0.0977955,
+          "request_reservation_usd": 0.0101965,
+          "input_estimate": 8786,
+          "actual_input": 8091,
+          "actual_output": 1415
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.0967015,
+          "known_usd": 0.0967015,
+          "best_cv": 0.863925277459627,
+          "admission_cap_usd": 0.10282325,
+          "request_reservation_usd": 0.0103715,
+          "input_estimate": 9486,
+          "actual_input": 8767,
+          "actual_output": 1029
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1120_42_target_1",
+      "group": "target_higher_gap__numeric",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.8581003832974248,
+      "first_quality": {
+        "calls": 7,
+        "upper_usd": 0.026727,
+        "known_usd": 0.026727,
+        "best_cv": 0.8593000033973593,
+        "admission_cap_usd": 0.03229525,
+        "request_reservation_usd": 0.00990725,
+        "input_estimate": 7629,
+        "actual_input": 6980,
+        "actual_output": 1297
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.003294,
+          "known_usd": 0.003294,
+          "best_cv": 0.7564483511741935,
+          "admission_cap_usd": 0.009348,
+          "request_reservation_usd": 0.009348,
+          "input_estimate": 5392,
+          "actual_input": 4824,
+          "actual_output": 1044
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.006767,
+          "known_usd": 0.006767,
+          "best_cv": 0.7564483511741935,
+          "admission_cap_usd": 0.0128675,
+          "request_reservation_usd": 0.0095735,
+          "input_estimate": 6294,
+          "actual_input": 5692,
+          "actual_output": 1025
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01061225,
+          "known_usd": 0.01061225,
+          "best_cv": 0.8448019903687971,
+          "admission_cap_usd": 0.01654625,
+          "request_reservation_usd": 0.00977925,
+          "input_estimate": 7117,
+          "actual_input": 6485,
+          "actual_output": 1112
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01443175,
+          "known_usd": 0.01443175,
+          "best_cv": 0.8460220869450517,
+          "admission_cap_usd": 0.02044775,
+          "request_reservation_usd": 0.0098355,
+          "input_estimate": 7342,
+          "actual_input": 6702,
+          "actual_output": 1072
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01848625,
+          "known_usd": 0.01848625,
+          "best_cv": 0.8460220869450517,
+          "admission_cap_usd": 0.024295,
+          "request_reservation_usd": 0.00986325,
+          "input_estimate": 7453,
+          "actual_input": 6810,
+          "actual_output": 1176
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.022388,
+          "known_usd": 0.022388,
+          "best_cv": 0.8578501907601885,
+          "admission_cap_usd": 0.0283715,
+          "request_reservation_usd": 0.00988525,
+          "input_estimate": 7541,
+          "actual_input": 6895,
+          "actual_output": 1089
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.026727,
+          "known_usd": 0.026727,
+          "best_cv": 0.8593000033973593,
+          "admission_cap_usd": 0.03229525,
+          "request_reservation_usd": 0.00990725,
+          "input_estimate": 7629,
+          "actual_input": 6980,
+          "actual_output": 1297
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1485_137_target_1",
+      "group": "target_higher_gap__structured",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.7126193981954057,
+      "first_quality": {
+        "calls": 1,
+        "upper_usd": 0.003852,
+        "known_usd": 0.003852,
+        "best_cv": 0.7702978735849052,
+        "admission_cap_usd": 0.00970775,
+        "request_reservation_usd": 0.00970775,
+        "input_estimate": 6831,
+        "actual_input": 6272,
+        "actual_output": 1142
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.003852,
+          "known_usd": 0.003852,
+          "best_cv": 0.7702978735849052,
+          "admission_cap_usd": 0.00970775,
+          "request_reservation_usd": 0.00970775,
+          "input_estimate": 6831,
+          "actual_input": 6272,
+          "actual_output": 1142
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1485_2026_target_1",
+      "group": "target_higher_gap__structured",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.6908131115441684,
+      "first_quality": {
+        "calls": 4,
+        "upper_usd": 0.01514625,
+        "known_usd": 0.01514625,
+        "best_cv": 0.6942324396698076,
+        "admission_cap_usd": 0.021268250000000002,
+        "request_reservation_usd": 0.01018625,
+        "input_estimate": 8745,
+        "actual_input": 8113,
+        "actual_output": 1018
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.0034175,
+          "known_usd": 0.0034175,
+          "best_cv": 0.5384238961374835,
+          "admission_cap_usd": 0.00970925,
+          "request_reservation_usd": 0.00970925,
+          "input_estimate": 6837,
+          "actual_input": 6278,
+          "actual_output": 924
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00681625,
+          "known_usd": 0.00681625,
+          "best_cv": 0.5384238961374835,
+          "admission_cap_usd": 0.0133525,
+          "request_reservation_usd": 0.009935,
+          "input_estimate": 7740,
+          "actual_input": 7147,
+          "actual_output": 806
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.011082,
+          "known_usd": 0.011082,
+          "best_cv": 0.6693564963491886,
+          "admission_cap_usd": 0.016941750000000002,
+          "request_reservation_usd": 0.0101255,
+          "input_estimate": 8502,
+          "actual_input": 7879,
+          "actual_output": 1148
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01514625,
+          "known_usd": 0.01514625,
+          "best_cv": 0.6942324396698076,
+          "admission_cap_usd": 0.021268250000000002,
+          "request_reservation_usd": 0.01018625,
+          "input_estimate": 8745,
+          "actual_input": 8113,
+          "actual_output": 1018
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1489_137_target_2",
+      "group": "target_higher_gap__numeric",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.8732999340213242,
+      "first_quality": {
+        "calls": 16,
+        "upper_usd": 0.06424625,
+        "known_usd": 0.06424625,
+        "best_cv": 0.87958472949254,
+        "admission_cap_usd": 0.070146,
+        "request_reservation_usd": 0.01019475,
+        "input_estimate": 8779,
+        "actual_input": 8076,
+        "actual_output": 1138
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00317925,
+          "known_usd": 0.00317925,
+          "best_cv": 0.7039541099394188,
+          "admission_cap_usd": 0.009335,
+          "request_reservation_usd": 0.009335,
+          "input_estimate": 5340,
+          "actual_input": 4781,
+          "actual_output": 992
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00699625,
+          "known_usd": 0.00699625,
+          "best_cv": 0.7039541099394188,
+          "admission_cap_usd": 0.012749,
+          "request_reservation_usd": 0.00956975,
+          "input_estimate": 6279,
+          "actual_input": 5684,
+          "actual_output": 1198
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01087075,
+          "known_usd": 0.01087075,
+          "best_cv": 0.7039541099394188,
+          "admission_cap_usd": 0.016767,
+          "request_reservation_usd": 0.00977075,
+          "input_estimate": 7083,
+          "actual_input": 6458,
+          "actual_output": 1130
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01476375,
+          "known_usd": 0.01476375,
+          "best_cv": 0.8511204966462503,
+          "admission_cap_usd": 0.0206985,
+          "request_reservation_usd": 0.00982775,
+          "input_estimate": 7311,
+          "actual_input": 6676,
+          "actual_output": 1112
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01872575,
+          "known_usd": 0.01872575,
+          "best_cv": 0.8511204966462503,
+          "admission_cap_usd": 0.0246075,
+          "request_reservation_usd": 0.00984375,
+          "input_estimate": 7375,
+          "actual_input": 6736,
+          "actual_output": 1139
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02275525,
+          "known_usd": 0.02275525,
+          "best_cv": 0.8511204966462503,
+          "admission_cap_usd": 0.028592,
+          "request_reservation_usd": 0.00986625,
+          "input_estimate": 7465,
+          "actual_input": 6822,
+          "actual_output": 1162
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02680575,
+          "known_usd": 0.02680575,
+          "best_cv": 0.8681730831572879,
+          "admission_cap_usd": 0.03265175,
+          "request_reservation_usd": 0.0098965,
+          "input_estimate": 7586,
+          "actual_input": 6938,
+          "actual_output": 1158
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03051925,
+          "known_usd": 0.03051925,
+          "best_cv": 0.8707819930915649,
+          "admission_cap_usd": 0.036718,
+          "request_reservation_usd": 0.00991225,
+          "input_estimate": 7649,
+          "actual_input": 6998,
+          "actual_output": 982
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.034473,
+          "known_usd": 0.034473,
+          "best_cv": 0.8707819930915649,
+          "admission_cap_usd": 0.04045075,
+          "request_reservation_usd": 0.0099315,
+          "input_estimate": 7726,
+          "actual_input": 7071,
+          "actual_output": 1093
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.03867725,
+          "known_usd": 0.03867725,
+          "best_cv": 0.8716464832541116,
+          "admission_cap_usd": 0.044416,
+          "request_reservation_usd": 0.009943,
+          "input_estimate": 7772,
+          "actual_input": 7113,
+          "actual_output": 1213
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.04283,
+          "known_usd": 0.04283,
+          "best_cv": 0.8716464832541116,
+          "admission_cap_usd": 0.048627750000000004,
+          "request_reservation_usd": 0.0099505,
+          "input_estimate": 7802,
+          "actual_input": 7139,
+          "actual_output": 1184
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.04695,
+          "known_usd": 0.04695,
+          "best_cv": 0.8716464832541116,
+          "admission_cap_usd": 0.05279875,
+          "request_reservation_usd": 0.00996875,
+          "input_estimate": 7875,
+          "actual_input": 7208,
+          "actual_output": 1159
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.051195,
+          "known_usd": 0.051195,
+          "best_cv": 0.8716464832541116,
+          "admission_cap_usd": 0.05694275,
+          "request_reservation_usd": 0.00999275,
+          "input_estimate": 7971,
+          "actual_input": 7300,
+          "actual_output": 1210
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.055322,
+          "known_usd": 0.055322,
+          "best_cv": 0.8716464832541116,
+          "admission_cap_usd": 0.06136175,
+          "request_reservation_usd": 0.01016675,
+          "input_estimate": 8667,
+          "actual_input": 7972,
+          "actual_output": 1067
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.05995125,
+          "known_usd": 0.05995125,
+          "best_cv": 0.8716464832541116,
+          "admission_cap_usd": 0.065502,
+          "request_reservation_usd": 0.01018,
+          "input_estimate": 8720,
+          "actual_input": 8021,
+          "actual_output": 1312
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.06424625,
+          "known_usd": 0.06424625,
+          "best_cv": 0.87958472949254,
+          "admission_cap_usd": 0.070146,
+          "request_reservation_usd": 0.01019475,
+          "input_estimate": 8779,
+          "actual_input": 8076,
+          "actual_output": 1138
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_15_137_target_1",
+      "group": "target_lower_gap__structured",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.952366733799937,
+      "first_quality": {
+        "calls": 1,
+        "upper_usd": 0.003123,
+        "known_usd": 0.003123,
+        "best_cv": 0.9543310092635835,
+        "admission_cap_usd": 0.00934275,
+        "request_reservation_usd": 0.00934275,
+        "input_estimate": 5371,
+        "actual_input": 4812,
+        "actual_output": 960
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.003123,
+          "known_usd": 0.003123,
+          "best_cv": 0.9543310092635835,
+          "admission_cap_usd": 0.00934275,
+          "request_reservation_usd": 0.00934275,
+          "input_estimate": 5371,
+          "actual_input": 4812,
+          "actual_output": 960
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_15_42_target_2",
+      "group": "target_lower_gap__structured",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.9701631542045029,
+      "first_quality": {
+        "calls": 5,
+        "upper_usd": 0.01816775,
+        "known_usd": 0.01816775,
+        "best_cv": 0.9704592606072092,
+        "admission_cap_usd": 0.02422725,
+        "request_reservation_usd": 0.00998275,
+        "input_estimate": 7931,
+        "actual_input": 7277,
+        "actual_output": 1052
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.0032815,
+          "known_usd": 0.0032815,
+          "best_cv": 0.9662074327638548,
+          "admission_cap_usd": 0.00934325,
+          "request_reservation_usd": 0.00934325,
+          "input_estimate": 5373,
+          "actual_input": 4814,
+          "actual_output": 1039
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00696325,
+          "known_usd": 0.00696325,
+          "best_cv": 0.9662074327638548,
+          "admission_cap_usd": 0.0128575,
+          "request_reservation_usd": 0.009576,
+          "input_estimate": 6304,
+          "actual_input": 5711,
+          "actual_output": 1127
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01048575,
+          "known_usd": 0.01048575,
+          "best_cv": 0.9662074327638548,
+          "admission_cap_usd": 0.016733249999999998,
+          "request_reservation_usd": 0.00977,
+          "input_estimate": 7080,
+          "actual_input": 6458,
+          "actual_output": 954
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.0142445,
+          "known_usd": 0.0142445,
+          "best_cv": 0.9662074327638548,
+          "admission_cap_usd": 0.02032225,
+          "request_reservation_usd": 0.0098365,
+          "input_estimate": 7346,
+          "actual_input": 6715,
+          "actual_output": 1040
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01816775,
+          "known_usd": 0.01816775,
+          "best_cv": 0.9704592606072092,
+          "admission_cap_usd": 0.02422725,
+          "request_reservation_usd": 0.00998275,
+          "input_estimate": 7931,
+          "actual_input": 7277,
+          "actual_output": 1052
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1485_42_maximize",
+      "group": "maximize__structured",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.8330231076640557,
+      "first_quality": {
+        "calls": 13,
+        "upper_usd": 0.057654,
+        "known_usd": 0.057654,
+        "best_cv": 0.8451247247285751,
+        "admission_cap_usd": 0.061208,
+        "request_reservation_usd": 0.01037075,
+        "input_estimate": 9483,
+        "actual_input": 8819,
+        "actual_output": 2306
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.003757,
+          "known_usd": 0.003757,
+          "best_cv": 0.5392367841982245,
+          "admission_cap_usd": 0.00970475,
+          "request_reservation_usd": 0.00970475,
+          "input_estimate": 6819,
+          "actual_input": 6260,
+          "actual_output": 1096
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0073875,
+          "known_usd": 0.0073875,
+          "best_cv": 0.5392367841982245,
+          "admission_cap_usd": 0.01368975,
+          "request_reservation_usd": 0.00993275,
+          "input_estimate": 7731,
+          "actual_input": 7138,
+          "actual_output": 923
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01162525,
+          "known_usd": 0.01162525,
+          "best_cv": 0.6808259161442521,
+          "admission_cap_usd": 0.017515,
+          "request_reservation_usd": 0.0101275,
+          "input_estimate": 8510,
+          "actual_input": 7887,
+          "actual_output": 1133
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.0156595,
+          "known_usd": 0.0156595,
+          "best_cv": 0.6808259161442521,
+          "admission_cap_usd": 0.021809500000000002,
+          "request_reservation_usd": 0.01018425,
+          "input_estimate": 8737,
+          "actual_input": 8105,
+          "actual_output": 1004
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.0197565,
+          "known_usd": 0.0197565,
+          "best_cv": 0.6862043466878842,
+          "admission_cap_usd": 0.02585525,
+          "request_reservation_usd": 0.01019575,
+          "input_estimate": 8783,
+          "actual_input": 8148,
+          "actual_output": 1030
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02393475,
+          "known_usd": 0.02393475,
+          "best_cv": 0.6862043466878842,
+          "admission_cap_usd": 0.02997025,
+          "request_reservation_usd": 0.01021375,
+          "input_estimate": 8855,
+          "actual_input": 8217,
+          "actual_output": 1062
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02793075,
+          "known_usd": 0.02793075,
+          "best_cv": 0.7929481793151281,
+          "admission_cap_usd": 0.03416525,
+          "request_reservation_usd": 0.0102305,
+          "input_estimate": 8922,
+          "actual_input": 8280,
+          "actual_output": 963
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.032197,
+          "known_usd": 0.032197,
+          "best_cv": 0.7929481793151281,
+          "admission_cap_usd": 0.03819225,
+          "request_reservation_usd": 0.0102615,
+          "input_estimate": 9046,
+          "actual_input": 8401,
+          "actual_output": 1083
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03709675,
+          "known_usd": 0.03709675,
+          "best_cv": 0.7929481793151281,
+          "admission_cap_usd": 0.0423795,
+          "request_reservation_usd": 0.0101825,
+          "input_estimate": 8730,
+          "actual_input": 8079,
+          "actual_output": 1440
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.04154325,
+          "known_usd": 0.04154325,
+          "best_cv": 0.7929481793151281,
+          "admission_cap_usd": 0.04731275,
+          "request_reservation_usd": 0.010216,
+          "input_estimate": 8864,
+          "actual_input": 8210,
+          "actual_output": 1197
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.046252,
+          "known_usd": 0.046252,
+          "best_cv": 0.8029848215443544,
+          "admission_cap_usd": 0.05191125,
+          "request_reservation_usd": 0.010368,
+          "input_estimate": 9472,
+          "actual_input": 8795,
+          "actual_output": 1255
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.05083725,
+          "known_usd": 0.05083725,
+          "best_cv": 0.8029848215443544,
+          "admission_cap_usd": 0.05659625,
+          "request_reservation_usd": 0.01034425,
+          "input_estimate": 9377,
+          "actual_input": 8717,
+          "actual_output": 1203
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.057654,
+          "known_usd": 0.057654,
+          "best_cv": 0.8451247247285751,
+          "admission_cap_usd": 0.061208,
+          "request_reservation_usd": 0.01037075,
+          "input_estimate": 9483,
+          "actual_input": 8819,
+          "actual_output": 2306
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.062406,
+          "known_usd": 0.062406,
+          "best_cv": 0.8455976747392127,
+          "admission_cap_usd": 0.068027,
+          "request_reservation_usd": 0.010373,
+          "input_estimate": 9492,
+          "actual_input": 8824,
+          "actual_output": 1273
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.06693875,
+          "known_usd": 0.06693875,
+          "best_cv": 0.8455976747392127,
+          "admission_cap_usd": 0.07280275,
+          "request_reservation_usd": 0.01039675,
+          "input_estimate": 9587,
+          "actual_input": 8915,
+          "actual_output": 1152
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.07161275,
+          "known_usd": 0.07161275,
+          "best_cv": 0.8455976747392127,
+          "admission_cap_usd": 0.07733975000000001,
+          "request_reservation_usd": 0.010401,
+          "input_estimate": 9604,
+          "actual_input": 8928,
+          "actual_output": 1221
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.076548,
+          "known_usd": 0.076548,
+          "best_cv": 0.847998489407012,
+          "admission_cap_usd": 0.082034,
+          "request_reservation_usd": 0.01042125,
+          "input_estimate": 9685,
+          "actual_input": 9005,
+          "actual_output": 1342
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.0811085,
+          "known_usd": 0.0811085,
+          "best_cv": 0.847998489407012,
+          "admission_cap_usd": 0.08698550000000001,
+          "request_reservation_usd": 0.0104375,
+          "input_estimate": 9750,
+          "actual_input": 9066,
+          "actual_output": 1147
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.08555525,
+          "known_usd": 0.08555525,
+          "best_cv": 0.847998489407012,
+          "admission_cap_usd": 0.09156725,
+          "request_reservation_usd": 0.01045875,
+          "input_estimate": 9835,
+          "actual_input": 9147,
+          "actual_output": 1080
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.090134,
+          "known_usd": 0.090134,
+          "best_cv": 0.847998489407012,
+          "admission_cap_usd": 0.096037,
+          "request_reservation_usd": 0.01048175,
+          "input_estimate": 9927,
+          "actual_input": 9235,
+          "actual_output": 1135
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.094939,
+          "known_usd": 0.094939,
+          "best_cv": 0.847998489407012,
+          "admission_cap_usd": 0.10078400000000001,
+          "request_reservation_usd": 0.01065,
+          "input_estimate": 10600,
+          "actual_input": 9884,
+          "actual_output": 1167
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.10018425,
+          "known_usd": 0.10018425,
+          "best_cv": 0.847998489407012,
+          "admission_cap_usd": 0.10560225,
+          "request_reservation_usd": 0.01066325,
+          "input_estimate": 10653,
+          "actual_input": 9933,
+          "actual_output": 1381
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.10548775,
+          "known_usd": 0.10548775,
+          "best_cv": 0.8484855457412048,
+          "admission_cap_usd": 0.11085875,
+          "request_reservation_usd": 0.0106745,
+          "input_estimate": 10698,
+          "actual_input": 9974,
+          "actual_output": 1405
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1489_137_maximize",
+      "group": "maximize__numeric",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.8611235528392552,
+      "first_quality": {
+        "calls": 9,
+        "upper_usd": 0.0348755,
+        "known_usd": 0.0348755,
+        "best_cv": 0.863746757979939,
+        "admission_cap_usd": 0.04075525,
+        "request_reservation_usd": 0.009943,
+        "input_estimate": 7772,
+        "actual_input": 7117,
+        "actual_output": 1142
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00329075,
+          "known_usd": 0.00329075,
+          "best_cv": 0.7039541099394188,
+          "admission_cap_usd": 0.0093325,
+          "request_reservation_usd": 0.0093325,
+          "input_estimate": 5330,
+          "actual_input": 4771,
+          "actual_output": 1049
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00668375,
+          "known_usd": 0.00668375,
+          "best_cv": 0.7039541099394188,
+          "admission_cap_usd": 0.0128505,
+          "request_reservation_usd": 0.00955975,
+          "input_estimate": 6239,
+          "actual_input": 5644,
+          "actual_output": 991
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.0101665,
+          "known_usd": 0.0101665,
+          "best_cv": 0.7039541099394188,
+          "admission_cap_usd": 0.01644675,
+          "request_reservation_usd": 0.009763,
+          "input_estimate": 7052,
+          "actual_input": 6427,
+          "actual_output": 938
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01422825,
+          "known_usd": 0.01422825,
+          "best_cv": 0.8511204966462503,
+          "admission_cap_usd": 0.019989,
+          "request_reservation_usd": 0.0098225,
+          "input_estimate": 7290,
+          "actual_input": 6655,
+          "actual_output": 1199
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01809725,
+          "known_usd": 0.01809725,
+          "best_cv": 0.8511204966462503,
+          "admission_cap_usd": 0.024077,
+          "request_reservation_usd": 0.00984875,
+          "input_estimate": 7395,
+          "actual_input": 6756,
+          "actual_output": 1090
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.0222025,
+          "known_usd": 0.0222025,
+          "best_cv": 0.8596351075692891,
+          "admission_cap_usd": 0.027965249999999997,
+          "request_reservation_usd": 0.009868,
+          "input_estimate": 7472,
+          "actual_input": 6829,
+          "actual_output": 1199
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.0261705,
+          "known_usd": 0.0261705,
+          "best_cv": 0.8596351075692891,
+          "admission_cap_usd": 0.03209625,
+          "request_reservation_usd": 0.00989375,
+          "input_estimate": 7575,
+          "actual_input": 6928,
+          "actual_output": 1118
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03081225,
+          "known_usd": 0.03081225,
+          "best_cv": 0.8596490194952376,
+          "admission_cap_usd": 0.036088999999999996,
+          "request_reservation_usd": 0.0099185,
+          "input_estimate": 7674,
+          "actual_input": 7023,
+          "actual_output": 1443
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.0348755,
+          "known_usd": 0.0348755,
+          "best_cv": 0.863746757979939,
+          "admission_cap_usd": 0.04075525,
+          "request_reservation_usd": 0.009943,
+          "input_estimate": 7772,
+          "actual_input": 7117,
+          "actual_output": 1142
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.03949075,
+          "known_usd": 0.03949075,
+          "best_cv": 0.863746757979939,
+          "admission_cap_usd": 0.0448255,
+          "request_reservation_usd": 0.00995,
+          "input_estimate": 7800,
+          "actual_input": 7141,
+          "actual_output": 1415
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.04339925,
+          "known_usd": 0.04339925,
+          "best_cv": 0.863746757979939,
+          "admission_cap_usd": 0.049455,
+          "request_reservation_usd": 0.00996425,
+          "input_estimate": 7857,
+          "actual_input": 7194,
+          "actual_output": 1055
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.0475315,
+          "known_usd": 0.0475315,
+          "best_cv": 0.863746757979939,
+          "admission_cap_usd": 0.05338425,
+          "request_reservation_usd": 0.009985,
+          "input_estimate": 7940,
+          "actual_input": 7273,
+          "actual_output": 1157
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.051815,
+          "known_usd": 0.051815,
+          "best_cv": 0.863746757979939,
+          "admission_cap_usd": 0.05767775,
+          "request_reservation_usd": 0.01014625,
+          "input_estimate": 8585,
+          "actual_input": 7894,
+          "actual_output": 1155
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05624375,
+          "known_usd": 0.05624375,
+          "best_cv": 0.8655006889341651,
+          "admission_cap_usd": 0.0619875,
+          "request_reservation_usd": 0.0101725,
+          "input_estimate": 8690,
+          "actual_input": 7995,
+          "actual_output": 1215
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.06050125,
+          "known_usd": 0.06050125,
+          "best_cv": 0.8655006889341651,
+          "admission_cap_usd": 0.066295,
+          "request_reservation_usd": 0.01005125,
+          "input_estimate": 8205,
+          "actual_input": 7526,
+          "actual_output": 1188
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.0646735,
+          "known_usd": 0.0646735,
+          "best_cv": 0.8655006889341651,
+          "admission_cap_usd": 0.07056625,
+          "request_reservation_usd": 0.010065,
+          "input_estimate": 8260,
+          "actual_input": 7577,
+          "actual_output": 1139
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.0686725,
+          "known_usd": 0.0686725,
+          "best_cv": 0.866483745963456,
+          "admission_cap_usd": 0.07476025,
+          "request_reservation_usd": 0.01008675,
+          "input_estimate": 8347,
+          "actual_input": 7660,
+          "actual_output": 1042
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.0729,
+          "known_usd": 0.0729,
+          "best_cv": 0.866483745963456,
+          "admission_cap_usd": 0.07877475,
+          "request_reservation_usd": 0.01010225,
+          "input_estimate": 8409,
+          "actual_input": 7718,
+          "actual_output": 1149
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.07775225,
+          "known_usd": 0.07775225,
+          "best_cv": 0.866483745963456,
+          "admission_cap_usd": 0.08300800000000001,
+          "request_reservation_usd": 0.010108,
+          "input_estimate": 8432,
+          "actual_input": 7737,
+          "actual_output": 1459
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.08212125,
+          "known_usd": 0.08079645,
+          "best_cv": 0.866483745963456,
+          "admission_cap_usd": 0.08788025,
+          "request_reservation_usd": 0.010128,
+          "input_estimate": 8512,
+          "actual_input": 7812,
+          "actual_output": 1208
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.0864565,
+          "known_usd": 0.0851317,
+          "best_cv": 0.8669470488613542,
+          "admission_cap_usd": 0.09224750000000001,
+          "request_reservation_usd": 0.01012625,
+          "input_estimate": 8505,
+          "actual_input": 7805,
+          "actual_output": 1192
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.09093075,
+          "known_usd": 0.08960595,
+          "best_cv": 0.8711164975267085,
+          "admission_cap_usd": 0.09659275,
+          "request_reservation_usd": 0.01013625,
+          "input_estimate": 8545,
+          "actual_input": 7841,
+          "actual_output": 1257
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.09538675,
+          "known_usd": 0.09406195,
+          "best_cv": 0.8711164975267085,
+          "admission_cap_usd": 0.10108575,
+          "request_reservation_usd": 0.010155,
+          "input_estimate": 8620,
+          "actual_input": 7912,
+          "actual_output": 1239
+        },
+        {
+          "calls": 24,
+          "upper_usd": 0.09956525,
+          "known_usd": 0.09824044999999999,
+          "best_cv": 0.8711164975267085,
+          "admission_cap_usd": 0.10556125000000001,
+          "request_reservation_usd": 0.0101745,
+          "input_estimate": 8698,
+          "actual_input": 7986,
+          "actual_output": 1091
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_15_137_maximize",
+      "group": "maximize__structured",
+      "role": "calibration",
+      "censored": false,
+      "quality_threshold": 0.967937211540044,
+      "first_quality": {
+        "calls": 10,
+        "upper_usd": 0.03915275,
+        "known_usd": 0.03915275,
+        "best_cv": 0.9686501128106157,
+        "admission_cap_usd": 0.044956,
+        "request_reservation_usd": 0.01010225,
+        "input_estimate": 8409,
+        "actual_input": 7740,
+        "actual_output": 1182
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00334675,
+          "known_usd": 0.00334675,
+          "best_cv": 0.9565502036919721,
+          "admission_cap_usd": 0.0093405,
+          "request_reservation_usd": 0.0093405,
+          "input_estimate": 5362,
+          "actual_input": 4803,
+          "actual_output": 1073
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0067605,
+          "known_usd": 0.0067605,
+          "best_cv": 0.9565502036919721,
+          "admission_cap_usd": 0.01291275,
+          "request_reservation_usd": 0.009566,
+          "input_estimate": 6264,
+          "actual_input": 5671,
+          "actual_output": 998
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.010904,
+          "known_usd": 0.010904,
+          "best_cv": 0.9565502036919721,
+          "admission_cap_usd": 0.0165175,
+          "request_reservation_usd": 0.009757,
+          "input_estimate": 7028,
+          "actual_input": 6406,
+          "actual_output": 1271
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01480875,
+          "known_usd": 0.01480875,
+          "best_cv": 0.9565502036919721,
+          "admission_cap_usd": 0.0207185,
+          "request_reservation_usd": 0.0098145,
+          "input_estimate": 7258,
+          "actual_input": 6627,
+          "actual_output": 1124
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.018817,
+          "known_usd": 0.018817,
+          "best_cv": 0.9565502036919721,
+          "admission_cap_usd": 0.024778500000000002,
+          "request_reservation_usd": 0.00996975,
+          "input_estimate": 7879,
+          "actual_input": 7225,
+          "actual_output": 1101
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.0227755,
+          "known_usd": 0.0227755,
+          "best_cv": 0.962584652895877,
+          "admission_cap_usd": 0.02881175,
+          "request_reservation_usd": 0.00999475,
+          "input_estimate": 7979,
+          "actual_input": 7322,
+          "actual_output": 1064
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02700825,
+          "known_usd": 0.02700825,
+          "best_cv": 0.962584652895877,
+          "admission_cap_usd": 0.03266825,
+          "request_reservation_usd": 0.00989275,
+          "input_estimate": 7571,
+          "actual_input": 6931,
+          "actual_output": 1250
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03075975,
+          "known_usd": 0.03075975,
+          "best_cv": 0.962584652895877,
+          "admission_cap_usd": 0.0369225,
+          "request_reservation_usd": 0.00991425,
+          "input_estimate": 7657,
+          "actual_input": 7014,
+          "actual_output": 999
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03485375,
+          "known_usd": 0.03485375,
+          "best_cv": 0.962584652895877,
+          "admission_cap_usd": 0.04069325,
+          "request_reservation_usd": 0.0099335,
+          "input_estimate": 7734,
+          "actual_input": 7088,
+          "actual_output": 1161
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.03915275,
+          "known_usd": 0.03915275,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.044956,
+          "request_reservation_usd": 0.01010225,
+          "input_estimate": 8409,
+          "actual_input": 7740,
+          "actual_output": 1182
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.04315375,
+          "known_usd": 0.04315375,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.04913125,
+          "request_reservation_usd": 0.0099785,
+          "input_estimate": 7914,
+          "actual_input": 7260,
+          "actual_output": 1093
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.04745625,
+          "known_usd": 0.04745625,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.05314675,
+          "request_reservation_usd": 0.009993,
+          "input_estimate": 7972,
+          "actual_input": 7314,
+          "actual_output": 1237
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.05145525,
+          "known_usd": 0.05145525,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.05746675,
+          "request_reservation_usd": 0.0100105,
+          "input_estimate": 8042,
+          "actual_input": 7380,
+          "actual_output": 1077
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05655425,
+          "known_usd": 0.05655425,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.06162975,
+          "request_reservation_usd": 0.0101745,
+          "input_estimate": 8698,
+          "actual_input": 8012,
+          "actual_output": 1548
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.06088175,
+          "known_usd": 0.06088175,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.06674825,
+          "request_reservation_usd": 0.010194,
+          "input_estimate": 8776,
+          "actual_input": 8086,
+          "actual_output": 1153
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.06566,
+          "known_usd": 0.0641048,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.07109575,
+          "request_reservation_usd": 0.010214,
+          "input_estimate": 8856,
+          "actual_input": 8161,
+          "actual_output": 1369
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.0703515,
+          "known_usd": 0.0687963,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.07586725,
+          "request_reservation_usd": 0.01020725,
+          "input_estimate": 8829,
+          "actual_input": 8134,
+          "actual_output": 1329
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.074735,
+          "known_usd": 0.0731798,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.08058499999999999,
+          "request_reservation_usd": 0.0102335,
+          "input_estimate": 8934,
+          "actual_input": 8230,
+          "actual_output": 1163
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.07921825,
+          "known_usd": 0.07766305,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.08497574999999999,
+          "request_reservation_usd": 0.01024075,
+          "input_estimate": 8963,
+          "actual_input": 8261,
+          "actual_output": 1209
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.083929,
+          "known_usd": 0.0823738,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.0894815,
+          "request_reservation_usd": 0.01026325,
+          "input_estimate": 9053,
+          "actual_input": 8347,
+          "actual_output": 1312
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.0881495,
+          "known_usd": 0.0865943,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.09419525000000001,
+          "request_reservation_usd": 0.01026625,
+          "input_estimate": 9065,
+          "actual_input": 8354,
+          "actual_output": 1066
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.0925895,
+          "known_usd": 0.0910343,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.09842725000000001,
+          "request_reservation_usd": 0.01027775,
+          "input_estimate": 9111,
+          "actual_input": 8400,
+          "actual_output": 1170
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.097168,
+          "known_usd": 0.0940576,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.10288725,
+          "request_reservation_usd": 0.01029775,
+          "input_estimate": 9191,
+          "actual_input": 8474,
+          "actual_output": 1230
+        },
+        {
+          "calls": 24,
+          "upper_usd": 0.10199025,
+          "known_usd": 0.09887985,
+          "best_cv": 0.9686501128106157,
+          "admission_cap_usd": 0.10746775,
+          "request_reservation_usd": 0.01029975,
+          "input_estimate": 9199,
+          "actual_input": 8481,
+          "actual_output": 1351
+        },
+        {
+          "calls": 25,
+          "upper_usd": 0.10682725,
+          "known_usd": 0.10371685,
+          "best_cv": 0.9687713279361807,
+          "admission_cap_usd": 0.1123235,
+          "request_reservation_usd": 0.01033325,
+          "input_estimate": 9333,
+          "actual_input": 8612,
+          "actual_output": 1342
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1046_137_target_1",
+      "group": "target_higher_gap__numeric",
+      "role": "validation",
+      "censored": false,
+      "quality_threshold": 0.9143004617721591,
+      "first_quality": {
+        "calls": 3,
+        "upper_usd": 0.0096475,
+        "known_usd": 0.0096475,
+        "best_cv": 0.9345172909048137,
+        "admission_cap_usd": 0.015865,
+        "request_reservation_usd": 0.0097585,
+        "input_estimate": 7034,
+        "actual_input": 6412,
+        "actual_output": 969
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00301325,
+          "known_usd": 0.00301325,
+          "best_cv": 0.8293701158595422,
+          "admission_cap_usd": 0.009337,
+          "request_reservation_usd": 0.009337,
+          "input_estimate": 5348,
+          "actual_input": 4789,
+          "actual_output": 908
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0061065,
+          "known_usd": 0.0061065,
+          "best_cv": 0.8293701158595422,
+          "admission_cap_usd": 0.01257275,
+          "request_reservation_usd": 0.0095595,
+          "input_estimate": 6238,
+          "actual_input": 5645,
+          "actual_output": 841
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.0096475,
+          "known_usd": 0.0096475,
+          "best_cv": 0.9345172909048137,
+          "admission_cap_usd": 0.015865,
+          "request_reservation_usd": 0.0097585,
+          "input_estimate": 7034,
+          "actual_input": 6412,
+          "actual_output": 969
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1046_42_maximize",
+      "group": "maximize__numeric",
+      "role": "validation",
+      "censored": false,
+      "quality_threshold": 0.938773038645209,
+      "first_quality": {
+        "calls": 8,
+        "upper_usd": 0.0289995,
+        "known_usd": 0.0289995,
+        "best_cv": 0.9406820715518398,
+        "admission_cap_usd": 0.0349265,
+        "request_reservation_usd": 0.00989875,
+        "input_estimate": 7595,
+        "actual_input": 6951,
+        "actual_output": 1117
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00297025,
+          "known_usd": 0.00297025,
+          "best_cv": 0.830984532078964,
+          "admission_cap_usd": 0.009334,
+          "request_reservation_usd": 0.009334,
+          "input_estimate": 5336,
+          "actual_input": 4777,
+          "actual_output": 888
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00671125,
+          "known_usd": 0.00671125,
+          "best_cv": 0.830984532078964,
+          "admission_cap_usd": 0.01252775,
+          "request_reservation_usd": 0.0095575,
+          "input_estimate": 6230,
+          "actual_input": 5636,
+          "actual_output": 1166
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.009961,
+          "known_usd": 0.009961,
+          "best_cv": 0.8310045865376839,
+          "admission_cap_usd": 0.01648275,
+          "request_reservation_usd": 0.0097715,
+          "input_estimate": 7086,
+          "actual_input": 6463,
+          "actual_output": 817
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.013574,
+          "known_usd": 0.013574,
+          "best_cv": 0.8310045865376839,
+          "admission_cap_usd": 0.019782,
+          "request_reservation_usd": 0.009821,
+          "input_estimate": 7284,
+          "actual_input": 6652,
+          "actual_output": 975
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.0176405,
+          "known_usd": 0.0176405,
+          "best_cv": 0.9365853693680752,
+          "admission_cap_usd": 0.02341325,
+          "request_reservation_usd": 0.00983925,
+          "input_estimate": 7357,
+          "actual_input": 6722,
+          "actual_output": 1193
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02151625,
+          "known_usd": 0.02151625,
+          "best_cv": 0.9368659675854887,
+          "admission_cap_usd": 0.027491750000000002,
+          "request_reservation_usd": 0.00985125,
+          "input_estimate": 7405,
+          "actual_input": 6767,
+          "actual_output": 1092
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02502775,
+          "known_usd": 0.02502775,
+          "best_cv": 0.9373100732744368,
+          "admission_cap_usd": 0.031386,
+          "request_reservation_usd": 0.00986975,
+          "input_estimate": 7479,
+          "actual_input": 6838,
+          "actual_output": 901
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.0289995,
+          "known_usd": 0.0289995,
+          "best_cv": 0.9406820715518398,
+          "admission_cap_usd": 0.0349265,
+          "request_reservation_usd": 0.00989875,
+          "input_estimate": 7595,
+          "actual_input": 6951,
+          "actual_output": 1117
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03275425,
+          "known_usd": 0.03275425,
+          "best_cv": 0.9406820715518398,
+          "admission_cap_usd": 0.038936,
+          "request_reservation_usd": 0.0099365,
+          "input_estimate": 7746,
+          "actual_input": 7099,
+          "actual_output": 990
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.03715075,
+          "known_usd": 0.03715075,
+          "best_cv": 0.9406820715518398,
+          "admission_cap_usd": 0.04270525,
+          "request_reservation_usd": 0.009951,
+          "input_estimate": 7804,
+          "actual_input": 7154,
+          "actual_output": 1304
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.041458,
+          "known_usd": 0.041458,
+          "best_cv": 0.9406820715518398,
+          "admission_cap_usd": 0.0471195,
+          "request_reservation_usd": 0.00996875,
+          "input_estimate": 7875,
+          "actual_input": 7221,
+          "actual_output": 1251
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.046074,
+          "known_usd": 0.046074,
+          "best_cv": 0.9417885187035807,
+          "admission_cap_usd": 0.05157925,
+          "request_reservation_usd": 0.01012125,
+          "input_estimate": 8485,
+          "actual_input": 7808,
+          "actual_output": 1332
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.050119,
+          "known_usd": 0.050119,
+          "best_cv": 0.9421470980750729,
+          "admission_cap_usd": 0.05606,
+          "request_reservation_usd": 0.009986,
+          "input_estimate": 7944,
+          "actual_input": 7284,
+          "actual_output": 1112
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05462925,
+          "known_usd": 0.05462925,
+          "best_cv": 0.9421470980750729,
+          "admission_cap_usd": 0.060113,
+          "request_reservation_usd": 0.009994,
+          "input_estimate": 7976,
+          "actual_input": 7313,
+          "actual_output": 1341
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.05880775,
+          "known_usd": 0.05880775,
+          "best_cv": 0.9421470980750729,
+          "admission_cap_usd": 0.06463624999999999,
+          "request_reservation_usd": 0.010007,
+          "input_estimate": 8028,
+          "actual_input": 7362,
+          "actual_output": 1169
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.06305975,
+          "known_usd": 0.06305975,
+          "best_cv": 0.9421470980750729,
+          "admission_cap_usd": 0.06883525,
+          "request_reservation_usd": 0.0100275,
+          "input_estimate": 8110,
+          "actual_input": 7440,
+          "actual_output": 1196
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.0679875,
+          "known_usd": 0.0679875,
+          "best_cv": 0.9421470980750729,
+          "admission_cap_usd": 0.07325275,
+          "request_reservation_usd": 0.010193,
+          "input_estimate": 8772,
+          "actual_input": 8079,
+          "actual_output": 1454
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.072402,
+          "known_usd": 0.072402,
+          "best_cv": 0.9421470980750729,
+          "admission_cap_usd": 0.07820400000000001,
+          "request_reservation_usd": 0.0102165,
+          "input_estimate": 8866,
+          "actual_input": 8170,
+          "actual_output": 1186
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.07722275,
+          "known_usd": 0.07722275,
+          "best_cv": 0.9444461179381692,
+          "admission_cap_usd": 0.0826475,
+          "request_reservation_usd": 0.0102455,
+          "input_estimate": 8982,
+          "actual_input": 8283,
+          "actual_output": 1375
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.081893,
+          "known_usd": 0.081893,
+          "best_cv": 0.9444461179381692,
+          "admission_cap_usd": 0.08733350000000001,
+          "request_reservation_usd": 0.01011075,
+          "input_estimate": 8443,
+          "actual_input": 7761,
+          "actual_output": 1365
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.08598825,
+          "known_usd": 0.08598825,
+          "best_cv": 0.9444461179381692,
+          "admission_cap_usd": 0.09201949999999999,
+          "request_reservation_usd": 0.0101265,
+          "input_estimate": 8506,
+          "actual_input": 7821,
+          "actual_output": 1070
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.09036625,
+          "known_usd": 0.09036625,
+          "best_cv": 0.9444461179381692,
+          "admission_cap_usd": 0.09612225,
+          "request_reservation_usd": 0.010134,
+          "input_estimate": 8536,
+          "actual_input": 7848,
+          "actual_output": 1208
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.09455875,
+          "known_usd": 0.09455875,
+          "best_cv": 0.9444461179381692,
+          "admission_cap_usd": 0.1006565,
+          "request_reservation_usd": 0.01029025,
+          "input_estimate": 9161,
+          "actual_input": 8450,
+          "actual_output": 1040
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1046_42_target_1",
+      "group": "target_higher_gap__numeric",
+      "role": "validation",
+      "censored": false,
+      "quality_threshold": 0.9160940236471488,
+      "first_quality": {
+        "calls": 7,
+        "upper_usd": 0.02742325,
+        "known_usd": 0.02742325,
+        "best_cv": 0.9399488542179381,
+        "admission_cap_usd": 0.0333065,
+        "request_reservation_usd": 0.01001825,
+        "input_estimate": 8073,
+        "actual_input": 7412,
+        "actual_output": 1141
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00319875,
+          "known_usd": 0.00319875,
+          "best_cv": 0.8310045865376839,
+          "admission_cap_usd": 0.0093365,
+          "request_reservation_usd": 0.0093365,
+          "input_estimate": 5346,
+          "actual_input": 4787,
+          "actual_output": 1001
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00671375,
+          "known_usd": 0.00671375,
+          "best_cv": 0.8310045865376839,
+          "admission_cap_usd": 0.012778,
+          "request_reservation_usd": 0.00957925,
+          "input_estimate": 6317,
+          "actual_input": 5724,
+          "actual_output": 1042
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01129675,
+          "known_usd": 0.01129675,
+          "best_cv": 0.8310045865376839,
+          "admission_cap_usd": 0.01648425,
+          "request_reservation_usd": 0.0097705,
+          "input_estimate": 7082,
+          "actual_input": 6460,
+          "actual_output": 1484
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01492075,
+          "known_usd": 0.01492075,
+          "best_cv": 0.8310045865376839,
+          "admission_cap_usd": 0.0211225,
+          "request_reservation_usd": 0.00982575,
+          "input_estimate": 7303,
+          "actual_input": 6672,
+          "actual_output": 978
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01896475,
+          "known_usd": 0.01896475,
+          "best_cv": 0.8310045865376839,
+          "admission_cap_usd": 0.0248985,
+          "request_reservation_usd": 0.00997775,
+          "input_estimate": 7911,
+          "actual_input": 7256,
+          "actual_output": 1115
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02328825,
+          "known_usd": 0.02328825,
+          "best_cv": 0.8310045865376839,
+          "admission_cap_usd": 0.02896675,
+          "request_reservation_usd": 0.010002,
+          "input_estimate": 8008,
+          "actual_input": 7350,
+          "actual_output": 1243
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02742325,
+          "known_usd": 0.02742325,
+          "best_cv": 0.9399488542179381,
+          "admission_cap_usd": 0.0333065,
+          "request_reservation_usd": 0.01001825,
+          "input_estimate": 8073,
+          "actual_input": 7412,
+          "actual_output": 1141
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1063_137_maximize",
+      "group": "maximize__numeric",
+      "role": "validation",
+      "censored": false,
+      "quality_threshold": 0.7705768682384943,
+      "first_quality": {
+        "calls": 14,
+        "upper_usd": 0.0579135,
+        "known_usd": 0.0579135,
+        "best_cv": 0.7728989303013973,
+        "admission_cap_usd": 0.0634965,
+        "request_reservation_usd": 0.010027,
+        "input_estimate": 8108,
+        "actual_input": 7440,
+        "actual_output": 1292
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.003531,
+          "known_usd": 0.003531,
+          "best_cv": 0.7341998758808984,
+          "admission_cap_usd": 0.0093475,
+          "request_reservation_usd": 0.0093475,
+          "input_estimate": 5390,
+          "actual_input": 4828,
+          "actual_output": 1162
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.007243,
+          "known_usd": 0.007243,
+          "best_cv": 0.7341998758808984,
+          "admission_cap_usd": 0.01311,
+          "request_reservation_usd": 0.009579,
+          "input_estimate": 6316,
+          "actual_input": 5720,
+          "actual_output": 1141
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01105325,
+          "known_usd": 0.01105325,
+          "best_cv": 0.7341998758808984,
+          "admission_cap_usd": 0.01702775,
+          "request_reservation_usd": 0.00978475,
+          "input_estimate": 7139,
+          "actual_input": 6513,
+          "actual_output": 1091
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.01506,
+          "known_usd": 0.01506,
+          "best_cv": 0.7341998758808984,
+          "admission_cap_usd": 0.02089875,
+          "request_reservation_usd": 0.0098455,
+          "input_estimate": 7382,
+          "actual_input": 6747,
+          "actual_output": 1160
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.019318,
+          "known_usd": 0.019318,
+          "best_cv": 0.7341998758808984,
+          "admission_cap_usd": 0.0250745,
+          "request_reservation_usd": 0.0100145,
+          "input_estimate": 8058,
+          "actual_input": 7400,
+          "actual_output": 1204
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02382575,
+          "known_usd": 0.02382575,
+          "best_cv": 0.7341998758808984,
+          "admission_cap_usd": 0.029351,
+          "request_reservation_usd": 0.010033,
+          "input_estimate": 8132,
+          "actual_input": 7471,
+          "actual_output": 1320
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.0282325,
+          "known_usd": 0.0282325,
+          "best_cv": 0.7341998758808984,
+          "admission_cap_usd": 0.033876500000000004,
+          "request_reservation_usd": 0.01005075,
+          "input_estimate": 8203,
+          "actual_input": 7539,
+          "actual_output": 1261
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.0326765,
+          "known_usd": 0.0326765,
+          "best_cv": 0.7341998758808984,
+          "admission_cap_usd": 0.03831325,
+          "request_reservation_usd": 0.01008075,
+          "input_estimate": 8323,
+          "actual_input": 7656,
+          "actual_output": 1265
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03696375,
+          "known_usd": 0.03696375,
+          "best_cv": 0.7482452800800637,
+          "admission_cap_usd": 0.04276525,
+          "request_reservation_usd": 0.01008875,
+          "input_estimate": 8355,
+          "actual_input": 7685,
+          "actual_output": 1183
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.040656,
+          "known_usd": 0.040656,
+          "best_cv": 0.7482452800800637,
+          "admission_cap_usd": 0.04692725,
+          "request_reservation_usd": 0.0099635,
+          "input_estimate": 7854,
+          "actual_input": 7201,
+          "actual_output": 946
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.0447385,
+          "known_usd": 0.0447385,
+          "best_cv": 0.7482452800800637,
+          "admission_cap_usd": 0.050630499999999995,
+          "request_reservation_usd": 0.0099745,
+          "input_estimate": 7898,
+          "actual_input": 7242,
+          "actual_output": 1136
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.0490015,
+          "known_usd": 0.0490015,
+          "best_cv": 0.7482452800800637,
+          "admission_cap_usd": 0.0547365,
+          "request_reservation_usd": 0.009998,
+          "input_estimate": 7992,
+          "actual_input": 7332,
+          "actual_output": 1215
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.0534695,
+          "known_usd": 0.0534695,
+          "best_cv": 0.7624209513918357,
+          "admission_cap_usd": 0.059152750000000004,
+          "request_reservation_usd": 0.01015125,
+          "input_estimate": 8605,
+          "actual_input": 7920,
+          "actual_output": 1244
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.0579135,
+          "known_usd": 0.0579135,
+          "best_cv": 0.7728989303013973,
+          "admission_cap_usd": 0.0634965,
+          "request_reservation_usd": 0.010027,
+          "input_estimate": 8108,
+          "actual_input": 7440,
+          "actual_output": 1292
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.06192775,
+          "known_usd": 0.06192775,
+          "best_cv": 0.7728989303013973,
+          "admission_cap_usd": 0.06795575,
+          "request_reservation_usd": 0.01004225,
+          "input_estimate": 8169,
+          "actual_input": 7497,
+          "actual_output": 1070
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.06663475,
+          "known_usd": 0.06663475,
+          "best_cv": 0.7728989303013973,
+          "admission_cap_usd": 0.07199375,
+          "request_reservation_usd": 0.010066,
+          "input_estimate": 8264,
+          "actual_input": 7588,
+          "actual_output": 1405
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.07133325,
+          "known_usd": 0.07133325,
+          "best_cv": 0.7728989303013973,
+          "admission_cap_usd": 0.07672325,
+          "request_reservation_usd": 0.0100885,
+          "input_estimate": 8354,
+          "actual_input": 7674,
+          "actual_output": 1390
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.0759705,
+          "known_usd": 0.0759705,
+          "best_cv": 0.7728989303013973,
+          "admission_cap_usd": 0.0815925,
+          "request_reservation_usd": 0.01025925,
+          "input_estimate": 9037,
+          "actual_input": 8333,
+          "actual_output": 1277
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.0805205,
+          "known_usd": 0.0805205,
+          "best_cv": 0.7728989303013973,
+          "admission_cap_usd": 0.08623975,
+          "request_reservation_usd": 0.01026925,
+          "input_estimate": 9077,
+          "actual_input": 8368,
+          "actual_output": 1229
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.085601,
+          "known_usd": 0.085601,
+          "best_cv": 0.7728989303013973,
+          "admission_cap_usd": 0.090806,
+          "request_reservation_usd": 0.0102855,
+          "input_estimate": 9142,
+          "actual_input": 8426,
+          "actual_output": 1487
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.091047,
+          "known_usd": 0.091047,
+          "best_cv": 0.7728989303013973,
+          "admission_cap_usd": 0.0958875,
+          "request_reservation_usd": 0.0102865,
+          "input_estimate": 9146,
+          "actual_input": 8432,
+          "actual_output": 1669
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.095699,
+          "known_usd": 0.095699,
+          "best_cv": 0.7728989303013973,
+          "admission_cap_usd": 0.1013585,
+          "request_reservation_usd": 0.0103115,
+          "input_estimate": 9246,
+          "actual_input": 8528,
+          "actual_output": 1260
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.1002275,
+          "known_usd": 0.1002275,
+          "best_cv": 0.7728989303013973,
+          "admission_cap_usd": 0.106034,
+          "request_reservation_usd": 0.010335,
+          "input_estimate": 9340,
+          "actual_input": 8618,
+          "actual_output": 1187
+        },
+        {
+          "calls": 24,
+          "upper_usd": 0.10451675,
+          "known_usd": 0.10296155,
+          "best_cv": 0.7728989303013973,
+          "admission_cap_usd": 0.1105825,
+          "request_reservation_usd": 0.010355,
+          "input_estimate": 9420,
+          "actual_input": 8693,
+          "actual_output": 1058
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1462_2026_maximize",
+      "group": "maximize__numeric",
+      "role": "validation",
+      "censored": false,
+      "quality_threshold": 0.99723546336756,
+      "first_quality": {
+        "calls": 20,
+        "upper_usd": 0.0828875,
+        "known_usd": 0.0828875,
+        "best_cv": 0.9981544502237671,
+        "admission_cap_usd": 0.08822975,
+        "request_reservation_usd": 0.01007925,
+        "input_estimate": 8317,
+        "actual_input": 7636,
+        "actual_output": 1414
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.0032475,
+          "known_usd": 0.0032475,
+          "best_cv": 0.9834348100188954,
+          "admission_cap_usd": 0.00933525,
+          "request_reservation_usd": 0.00933525,
+          "input_estimate": 5341,
+          "actual_input": 4782,
+          "actual_output": 1026
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0065195,
+          "known_usd": 0.0065195,
+          "best_cv": 0.9870892385368449,
+          "admission_cap_usd": 0.01280975,
+          "request_reservation_usd": 0.00956225,
+          "input_estimate": 6249,
+          "actual_input": 5656,
+          "actual_output": 929
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.0102235,
+          "known_usd": 0.0102235,
+          "best_cv": 0.9870892385368449,
+          "admission_cap_usd": 0.016279000000000002,
+          "request_reservation_usd": 0.0097595,
+          "input_estimate": 7038,
+          "actual_input": 6416,
+          "actual_output": 1050
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.014039,
+          "known_usd": 0.014039,
+          "best_cv": 0.9880340600200196,
+          "admission_cap_usd": 0.02003675,
+          "request_reservation_usd": 0.00981325,
+          "input_estimate": 7253,
+          "actual_input": 6622,
+          "actual_output": 1080
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01826225,
+          "known_usd": 0.01826225,
+          "best_cv": 0.9935399446604579,
+          "admission_cap_usd": 0.02386875,
+          "request_reservation_usd": 0.00982975,
+          "input_estimate": 7319,
+          "actual_input": 6685,
+          "actual_output": 1276
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.022265,
+          "known_usd": 0.022265,
+          "best_cv": 0.9935399446604579,
+          "admission_cap_usd": 0.028096250000000003,
+          "request_reservation_usd": 0.009834,
+          "input_estimate": 7336,
+          "actual_input": 6699,
+          "actual_output": 1164
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02624775,
+          "known_usd": 0.02624775,
+          "best_cv": 0.9935399446604579,
+          "admission_cap_usd": 0.03210975,
+          "request_reservation_usd": 0.00984475,
+          "input_estimate": 7379,
+          "actual_input": 6739,
+          "actual_output": 1149
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03004275,
+          "known_usd": 0.03004275,
+          "best_cv": 0.9935399446604579,
+          "admission_cap_usd": 0.0361195,
+          "request_reservation_usd": 0.00987175,
+          "input_estimate": 7487,
+          "actual_input": 6844,
+          "actual_output": 1042
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.034188,
+          "known_usd": 0.034188,
+          "best_cv": 0.9935399446604579,
+          "admission_cap_usd": 0.0400665,
+          "request_reservation_usd": 0.01002375,
+          "input_estimate": 8095,
+          "actual_input": 7429,
+          "actual_output": 1144
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.038771,
+          "known_usd": 0.038771,
+          "best_cv": 0.9935399446604579,
+          "admission_cap_usd": 0.0442265,
+          "request_reservation_usd": 0.0100385,
+          "input_estimate": 8154,
+          "actual_input": 7484,
+          "actual_output": 1356
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.042976,
+          "known_usd": 0.042976,
+          "best_cv": 0.9935399446604579,
+          "admission_cap_usd": 0.04883625,
+          "request_reservation_usd": 0.01006525,
+          "input_estimate": 8261,
+          "actual_input": 7588,
+          "actual_output": 1154
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.0476705,
+          "known_usd": 0.0476705,
+          "best_cv": 0.9935399446604579,
+          "admission_cap_usd": 0.0530595,
+          "request_reservation_usd": 0.0100835,
+          "input_estimate": 8334,
+          "actual_input": 7658,
+          "actual_output": 1390
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.05210175,
+          "known_usd": 0.05210175,
+          "best_cv": 0.9935399446604579,
+          "admission_cap_usd": 0.0577655,
+          "request_reservation_usd": 0.010095,
+          "input_estimate": 8380,
+          "actual_input": 7701,
+          "actual_output": 1253
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05663875,
+          "known_usd": 0.05663875,
+          "best_cv": 0.9935636086606635,
+          "admission_cap_usd": 0.062219250000000004,
+          "request_reservation_usd": 0.0101175,
+          "input_estimate": 8470,
+          "actual_input": 7788,
+          "actual_output": 1295
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.06087525,
+          "known_usd": 0.06087525,
+          "best_cv": 0.9935636086606635,
+          "admission_cap_usd": 0.0666315,
+          "request_reservation_usd": 0.00999275,
+          "input_estimate": 7971,
+          "actual_input": 7306,
+          "actual_output": 1205
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.06509425,
+          "known_usd": 0.06509425,
+          "best_cv": 0.9935636086606635,
+          "admission_cap_usd": 0.07089524999999999,
+          "request_reservation_usd": 0.01002,
+          "input_estimate": 8080,
+          "actual_input": 7412,
+          "actual_output": 1183
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.0698535,
+          "known_usd": 0.0698535,
+          "best_cv": 0.9944798955015274,
+          "admission_cap_usd": 0.0751195,
+          "request_reservation_usd": 0.01002525,
+          "input_estimate": 8101,
+          "actual_input": 7429,
+          "actual_output": 1451
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.074046,
+          "known_usd": 0.074046,
+          "best_cv": 0.9972343141825822,
+          "admission_cap_usd": 0.07990275,
+          "request_reservation_usd": 0.01004925,
+          "input_estimate": 8197,
+          "actual_input": 7522,
+          "actual_output": 1156
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.0781505,
+          "known_usd": 0.0781505,
+          "best_cv": 0.9972343141825822,
+          "admission_cap_usd": 0.084106,
+          "request_reservation_usd": 0.01006,
+          "input_estimate": 8240,
+          "actual_input": 7562,
+          "actual_output": 1107
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.0828875,
+          "known_usd": 0.0828875,
+          "best_cv": 0.9981544502237671,
+          "admission_cap_usd": 0.08822975,
+          "request_reservation_usd": 0.01007925,
+          "input_estimate": 8317,
+          "actual_input": 7636,
+          "actual_output": 1414
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.08695775,
+          "known_usd": 0.08695775,
+          "best_cv": 0.9981544502237671,
+          "admission_cap_usd": 0.09298075,
+          "request_reservation_usd": 0.01009325,
+          "input_estimate": 8373,
+          "actual_input": 7689,
+          "actual_output": 1074
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.0910525,
+          "known_usd": 0.0910525,
+          "best_cv": 0.9981544502237671,
+          "admission_cap_usd": 0.09706825,
+          "request_reservation_usd": 0.0101105,
+          "input_estimate": 8442,
+          "actual_input": 7755,
+          "actual_output": 1078
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.095046,
+          "known_usd": 0.095046,
+          "best_cv": 0.9981544502237671,
+          "admission_cap_usd": 0.10119275,
+          "request_reservation_usd": 0.01014025,
+          "input_estimate": 8561,
+          "actual_input": 7870,
+          "actual_output": 1013
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1462_2026_target_1",
+      "group": "target_lower_gap__numeric",
+      "role": "validation",
+      "censored": false,
+      "quality_threshold": 0.980609033116773,
+      "first_quality": {
+        "calls": 2,
+        "upper_usd": 0.0073805,
+        "known_usd": 0.0073805,
+        "best_cv": 0.9806974143392263,
+        "admission_cap_usd": 0.01303475,
+        "request_reservation_usd": 0.009569,
+        "input_estimate": 6276,
+        "actual_input": 5683,
+        "actual_output": 1247
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00346575,
+          "known_usd": 0.00346575,
+          "best_cv": 0.9797747130996238,
+          "admission_cap_usd": 0.0093375,
+          "request_reservation_usd": 0.0093375,
+          "input_estimate": 5350,
+          "actual_input": 4791,
+          "actual_output": 1134
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0073805,
+          "known_usd": 0.0073805,
+          "best_cv": 0.9806974143392263,
+          "admission_cap_usd": 0.01303475,
+          "request_reservation_usd": 0.009569,
+          "input_estimate": 6276,
+          "actual_input": 5683,
+          "actual_output": 1247
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1464_42_maximize",
+      "group": "maximize__numeric",
+      "role": "validation",
+      "censored": false,
+      "quality_threshold": 0.6730162494024343,
+      "first_quality": {
+        "calls": 10,
+        "upper_usd": 0.03829575,
+        "known_usd": 0.03829575,
+        "best_cv": 0.6752129388341137,
+        "admission_cap_usd": 0.043756,
+        "request_reservation_usd": 0.010095,
+        "input_estimate": 8380,
+        "actual_input": 7699,
+        "actual_output": 1355
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00306825,
+          "known_usd": 0.00306825,
+          "best_cv": 0.635633185964178,
+          "admission_cap_usd": 0.009332,
+          "request_reservation_usd": 0.009332,
+          "input_estimate": 5328,
+          "actual_input": 4769,
+          "actual_output": 938
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0063145,
+          "known_usd": 0.0063145,
+          "best_cv": 0.6395670451786928,
+          "admission_cap_usd": 0.012623249999999999,
+          "request_reservation_usd": 0.009555,
+          "input_estimate": 6220,
+          "actual_input": 5625,
+          "actual_output": 920
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.00986425,
+          "known_usd": 0.00986425,
+          "best_cv": 0.6395670451786928,
+          "admission_cap_usd": 0.0160705,
+          "request_reservation_usd": 0.009756,
+          "input_estimate": 7024,
+          "actual_input": 6399,
+          "actual_output": 975
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.0137725,
+          "known_usd": 0.0137725,
+          "best_cv": 0.6431785764387764,
+          "admission_cap_usd": 0.019681249999999997,
+          "request_reservation_usd": 0.009817,
+          "input_estimate": 7268,
+          "actual_input": 6633,
+          "actual_output": 1125
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01751975,
+          "known_usd": 0.01751975,
+          "best_cv": 0.6474329114349805,
+          "admission_cap_usd": 0.0236035,
+          "request_reservation_usd": 0.009831,
+          "input_estimate": 7324,
+          "actual_input": 6685,
+          "actual_output": 1038
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02172225,
+          "known_usd": 0.02172225,
+          "best_cv": 0.6474329114349805,
+          "admission_cap_usd": 0.027377,
+          "request_reservation_usd": 0.00985725,
+          "input_estimate": 7429,
+          "actual_input": 6786,
+          "actual_output": 1253
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02578275,
+          "known_usd": 0.02578275,
+          "best_cv": 0.6474329114349805,
+          "admission_cap_usd": 0.0316045,
+          "request_reservation_usd": 0.00988225,
+          "input_estimate": 7529,
+          "actual_input": 6882,
+          "actual_output": 1170
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.029463,
+          "known_usd": 0.029463,
+          "best_cv": 0.6474329114349805,
+          "admission_cap_usd": 0.03569575,
+          "request_reservation_usd": 0.009913,
+          "input_estimate": 7652,
+          "actual_input": 7001,
+          "actual_output": 965
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.033661,
+          "known_usd": 0.033661,
+          "best_cv": 0.6474329114349805,
+          "admission_cap_usd": 0.03953575,
+          "request_reservation_usd": 0.01007275,
+          "input_estimate": 8291,
+          "actual_input": 7616,
+          "actual_output": 1147
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.03829575,
+          "known_usd": 0.03829575,
+          "best_cv": 0.6752129388341137,
+          "admission_cap_usd": 0.043756,
+          "request_reservation_usd": 0.010095,
+          "input_estimate": 8380,
+          "actual_input": 7699,
+          "actual_output": 1355
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.0424695,
+          "known_usd": 0.0424695,
+          "best_cv": 0.6752129388341137,
+          "admission_cap_usd": 0.048253250000000004,
+          "request_reservation_usd": 0.0099575,
+          "input_estimate": 7830,
+          "actual_input": 7167,
+          "actual_output": 1191
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.046781,
+          "known_usd": 0.046781,
+          "best_cv": 0.6752129388341137,
+          "admission_cap_usd": 0.05244375,
+          "request_reservation_usd": 0.00997425,
+          "input_estimate": 7897,
+          "actual_input": 7230,
+          "actual_output": 1252
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.05098475,
+          "known_usd": 0.05098475,
+          "best_cv": 0.6752129388341137,
+          "admission_cap_usd": 0.056774500000000006,
+          "request_reservation_usd": 0.0099935,
+          "input_estimate": 7974,
+          "actual_input": 7303,
+          "actual_output": 1189
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.05553125,
+          "known_usd": 0.05553125,
+          "best_cv": 0.6780736007141738,
+          "admission_cap_usd": 0.061141,
+          "request_reservation_usd": 0.01015625,
+          "input_estimate": 8625,
+          "actual_input": 7930,
+          "actual_output": 1282
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.05979175,
+          "known_usd": 0.05979175,
+          "best_cv": 0.6780736007141738,
+          "admission_cap_usd": 0.0655655,
+          "request_reservation_usd": 0.01003425,
+          "input_estimate": 8137,
+          "actual_input": 7458,
+          "actual_output": 1198
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.064285,
+          "known_usd": 0.064285,
+          "best_cv": 0.6780736007141738,
+          "admission_cap_usd": 0.06985374999999999,
+          "request_reservation_usd": 0.010062,
+          "input_estimate": 8248,
+          "actual_input": 7565,
+          "actual_output": 1301
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.06822675,
+          "known_usd": 0.06822675,
+          "best_cv": 0.6780736007141738,
+          "admission_cap_usd": 0.07437049999999999,
+          "request_reservation_usd": 0.0100855,
+          "input_estimate": 8342,
+          "actual_input": 7655,
+          "actual_output": 1014
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.072987,
+          "known_usd": 0.072987,
+          "best_cv": 0.679315444646388,
+          "admission_cap_usd": 0.07845675,
+          "request_reservation_usd": 0.01023,
+          "input_estimate": 8920,
+          "actual_input": 8209,
+          "actual_output": 1354
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.0774695,
+          "known_usd": 0.0774695,
+          "best_cv": 0.679315444646388,
+          "admission_cap_usd": 0.08308325,
+          "request_reservation_usd": 0.01009625,
+          "input_estimate": 8385,
+          "actual_input": 7690,
+          "actual_output": 1280
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.08163675,
+          "known_usd": 0.08163675,
+          "best_cv": 0.679315444646388,
+          "admission_cap_usd": 0.0875735,
+          "request_reservation_usd": 0.010104,
+          "input_estimate": 8416,
+          "actual_input": 7717,
+          "actual_output": 1119
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.08594525,
+          "known_usd": 0.08594525,
+          "best_cv": 0.679315444646388,
+          "admission_cap_usd": 0.09175924999999999,
+          "request_reservation_usd": 0.0101225,
+          "input_estimate": 8490,
+          "actual_input": 7786,
+          "actual_output": 1181
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.09073175,
+          "known_usd": 0.09073175,
+          "best_cv": 0.679315444646388,
+          "admission_cap_usd": 0.09623125,
+          "request_reservation_usd": 0.010286,
+          "input_estimate": 9144,
+          "actual_input": 8418,
+          "actual_output": 1341
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.095454,
+          "known_usd": 0.095454,
+          "best_cv": 0.679315444646388,
+          "admission_cap_usd": 0.1010385,
+          "request_reservation_usd": 0.01030675,
+          "input_estimate": 9227,
+          "actual_input": 8497,
+          "actual_output": 1299
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1464_42_target_2",
+      "group": "target_lower_gap__numeric",
+      "role": "validation",
+      "censored": false,
+      "quality_threshold": 0.6043239600655944,
+      "first_quality": {
+        "calls": 2,
+        "upper_usd": 0.0075635,
+        "known_usd": 0.0075635,
+        "best_cv": 0.656232714528672,
+        "admission_cap_usd": 0.013117750000000001,
+        "request_reservation_usd": 0.009563,
+        "input_estimate": 6252,
+        "actual_input": 5659,
+        "actual_output": 1297
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00355475,
+          "known_usd": 0.00355475,
+          "best_cv": 0.5533315397673139,
+          "admission_cap_usd": 0.0093345,
+          "request_reservation_usd": 0.0093345,
+          "input_estimate": 5338,
+          "actual_input": 4779,
+          "actual_output": 1180
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0075635,
+          "known_usd": 0.0075635,
+          "best_cv": 0.656232714528672,
+          "admission_cap_usd": 0.013117750000000001,
+          "request_reservation_usd": 0.009563,
+          "input_estimate": 6252,
+          "actual_input": 5659,
+          "actual_output": 1297
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_1494_42_maximize",
+      "group": "maximize__structured",
+      "role": "validation",
+      "censored": false,
+      "quality_threshold": 0.8628402034743881,
+      "first_quality": {
+        "calls": 21,
+        "upper_usd": 0.09823525,
+        "known_usd": 0.07659565,
+        "best_cv": 0.8630320176960421,
+        "admission_cap_usd": 0.1039235,
+        "request_reservation_usd": 0.010211,
+        "input_estimate": 8844,
+        "actual_input": 8147,
+        "actual_output": 1243
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.003418,
+          "known_usd": 0.003418,
+          "best_cv": 0.8591957332629617,
+          "admission_cap_usd": 0.00935975,
+          "request_reservation_usd": 0.00935975,
+          "input_estimate": 5439,
+          "actual_input": 4880,
+          "actual_output": 1099
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.007076,
+          "known_usd": 0.007076,
+          "best_cv": 0.8591957332629617,
+          "admission_cap_usd": 0.013018249999999999,
+          "request_reservation_usd": 0.00960025,
+          "input_estimate": 6401,
+          "actual_input": 5808,
+          "actual_output": 1103
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01097575,
+          "known_usd": 0.01097575,
+          "best_cv": 0.8591957332629617,
+          "admission_cap_usd": 0.0168695,
+          "request_reservation_usd": 0.0097935,
+          "input_estimate": 7174,
+          "actual_input": 6551,
+          "actual_output": 1131
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.0149895,
+          "known_usd": 0.0149895,
+          "best_cv": 0.8591957332629617,
+          "admission_cap_usd": 0.0209665,
+          "request_reservation_usd": 0.00999075,
+          "input_estimate": 7963,
+          "actual_input": 7311,
+          "actual_output": 1093
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.01920425,
+          "known_usd": 0.01920425,
+          "best_cv": 0.8591957332629617,
+          "admission_cap_usd": 0.024992,
+          "request_reservation_usd": 0.0100025,
+          "input_estimate": 8010,
+          "actual_input": 7355,
+          "actual_output": 1188
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02357325,
+          "known_usd": 0.02357325,
+          "best_cv": 0.8591957332629617,
+          "admission_cap_usd": 0.02921775,
+          "request_reservation_usd": 0.0100135,
+          "input_estimate": 8054,
+          "actual_input": 7396,
+          "actual_output": 1260
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.02782175,
+          "known_usd": 0.02782175,
+          "best_cv": 0.8591957332629617,
+          "admission_cap_usd": 0.033595,
+          "request_reservation_usd": 0.01002175,
+          "input_estimate": 8087,
+          "actual_input": 7426,
+          "actual_output": 1196
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.0323455,
+          "known_usd": 0.0323455,
+          "best_cv": 0.8591957332629617,
+          "admission_cap_usd": 0.03785625,
+          "request_reservation_usd": 0.0100345,
+          "input_estimate": 8138,
+          "actual_input": 7471,
+          "actual_output": 1328
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.0362765,
+          "known_usd": 0.0362765,
+          "best_cv": 0.8591957332629617,
+          "admission_cap_usd": 0.0423935,
+          "request_reservation_usd": 0.010048,
+          "input_estimate": 8192,
+          "actual_input": 7524,
+          "actual_output": 1025
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.0401515,
+          "known_usd": 0.0401515,
+          "best_cv": 0.8591957332629617,
+          "admission_cap_usd": 0.046345250000000004,
+          "request_reservation_usd": 0.01006875,
+          "input_estimate": 8275,
+          "actual_input": 7604,
+          "actual_output": 987
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.0442365,
+          "known_usd": 0.0442365,
+          "best_cv": 0.8591957332629617,
+          "admission_cap_usd": 0.0502305,
+          "request_reservation_usd": 0.010079,
+          "input_estimate": 8316,
+          "actual_input": 7644,
+          "actual_output": 1087
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.048269,
+          "known_usd": 0.048269,
+          "best_cv": 0.8606550427269001,
+          "admission_cap_usd": 0.054329749999999996,
+          "request_reservation_usd": 0.01009325,
+          "input_estimate": 8373,
+          "actual_input": 7698,
+          "actual_output": 1054
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.05243275,
+          "known_usd": 0.05243275,
+          "best_cv": 0.8606550427269001,
+          "admission_cap_usd": 0.05823925,
+          "request_reservation_usd": 0.00997025,
+          "input_estimate": 7881,
+          "actual_input": 7223,
+          "actual_output": 1179
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.06685025,
+          "known_usd": 0.05686475,
+          "best_cv": 0.8606550427269001,
+          "admission_cap_usd": 0.07240375,
+          "request_reservation_usd": 0.0099855,
+          "input_estimate": 7942,
+          "actual_input": 7280,
+          "actual_output": 1306
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.080827,
+          "known_usd": 0.0591874,
+          "best_cv": 0.8606550427269001,
+          "admission_cap_usd": 0.08687524999999999,
+          "request_reservation_usd": 0.0100125,
+          "input_estimate": 8050,
+          "actual_input": 7385,
+          "actual_output": 1059
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.08531725,
+          "known_usd": 0.06367765,
+          "best_cv": 0.8606550427269001,
+          "admission_cap_usd": 0.09098524999999999,
+          "request_reservation_usd": 0.01015825,
+          "input_estimate": 8633,
+          "actual_input": 7945,
+          "actual_output": 1252
+        },
+        {
+          "calls": 19,
+          "upper_usd": 0.08958725,
+          "known_usd": 0.06794765,
+          "best_cv": 0.8606550427269001,
+          "admission_cap_usd": 0.095494,
+          "request_reservation_usd": 0.01017675,
+          "input_estimate": 8707,
+          "actual_input": 8016,
+          "actual_output": 1133
+        },
+        {
+          "calls": 20,
+          "upper_usd": 0.0937125,
+          "known_usd": 0.0720729,
+          "best_cv": 0.8606550427269001,
+          "admission_cap_usd": 0.09978799999999999,
+          "request_reservation_usd": 0.01020075,
+          "input_estimate": 8803,
+          "actual_input": 8109,
+          "actual_output": 1049
+        },
+        {
+          "calls": 21,
+          "upper_usd": 0.09823525,
+          "known_usd": 0.07659565,
+          "best_cv": 0.8630320176960421,
+          "admission_cap_usd": 0.1039235,
+          "request_reservation_usd": 0.010211,
+          "input_estimate": 8844,
+          "actual_input": 8147,
+          "actual_output": 1243
+        },
+        {
+          "calls": 22,
+          "upper_usd": 0.10267125,
+          "known_usd": 0.08103165,
+          "best_cv": 0.8630320176960421,
+          "admission_cap_usd": 0.10832325,
+          "request_reservation_usd": 0.010088,
+          "input_estimate": 8352,
+          "actual_input": 7672,
+          "actual_output": 1259
+        },
+        {
+          "calls": 23,
+          "upper_usd": 0.106784,
+          "known_usd": 0.0851444,
+          "best_cv": 0.8630320176960421,
+          "admission_cap_usd": 0.11276900000000001,
+          "request_reservation_usd": 0.01009775,
+          "input_estimate": 8391,
+          "actual_input": 7707,
+          "actual_output": 1093
+        },
+        {
+          "calls": 24,
+          "upper_usd": 0.111128,
+          "known_usd": 0.0894884,
+          "best_cv": 0.8630320176960421,
+          "admission_cap_usd": 0.11691575,
+          "request_reservation_usd": 0.01013175,
+          "input_estimate": 8527,
+          "actual_input": 7840,
+          "actual_output": 1192
+        },
+        {
+          "calls": 25,
+          "upper_usd": 0.115328,
+          "known_usd": 0.0936884,
+          "best_cv": 0.8630320176960421,
+          "admission_cap_usd": 0.12140150000000001,
+          "request_reservation_usd": 0.0102735,
+          "input_estimate": 9094,
+          "actual_input": 8384,
+          "actual_output": 1052
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": [
+        {
+          "calls": 14,
+          "upper_usd": 0.06241825,
+          "known_usd": 0.05243275,
+          "best_cv": 0.8606550427269001
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.07686275,
+          "known_usd": 0.05686475,
+          "best_cv": 0.8606550427269001
+        }
+      ]
+    },
+    {
+      "case_id": "case_41138_137_target_1",
+      "group": "target_lower_gap__structured",
+      "role": "validation",
+      "censored": false,
+      "quality_threshold": 0.8904578424680546,
+      "first_quality": {
+        "calls": 2,
+        "upper_usd": 0.00774225,
+        "known_usd": 0.00774225,
+        "best_cv": 0.8949247708069134,
+        "admission_cap_usd": 0.01347675,
+        "request_reservation_usd": 0.01000475,
+        "input_estimate": 8019,
+        "actual_input": 7425,
+        "actual_output": 1207
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.003472,
+          "known_usd": 0.003472,
+          "best_cv": 0.85683680408521,
+          "admission_cap_usd": 0.00977375,
+          "request_reservation_usd": 0.00977375,
+          "input_estimate": 7095,
+          "actual_input": 6536,
+          "actual_output": 919
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.00774225,
+          "known_usd": 0.00774225,
+          "best_cv": 0.8949247708069134,
+          "admission_cap_usd": 0.01347675,
+          "request_reservation_usd": 0.01000475,
+          "input_estimate": 8019,
+          "actual_input": 7425,
+          "actual_output": 1207
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_41138_2026_target_1",
+      "group": "target_higher_gap__structured",
+      "role": "validation",
+      "censored": false,
+      "quality_threshold": 0.8984584479258843,
+      "first_quality": {
+        "calls": 3,
+        "upper_usd": 0.01150925,
+        "known_usd": 0.01150925,
+        "best_cv": 0.899094589624066,
+        "admission_cap_usd": 0.017611,
+        "request_reservation_usd": 0.010208,
+        "input_estimate": 8832,
+        "actual_input": 8209,
+        "actual_output": 1027
+      },
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00365025,
+          "known_usd": 0.00365025,
+          "best_cv": 0.854430304661904,
+          "admission_cap_usd": 0.009776,
+          "request_reservation_usd": 0.009776,
+          "input_estimate": 7104,
+          "actual_input": 6545,
+          "actual_output": 1007
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.007403,
+          "known_usd": 0.007403,
+          "best_cv": 0.8557948323459109,
+          "admission_cap_usd": 0.013653499999999999,
+          "request_reservation_usd": 0.01000325,
+          "input_estimate": 8013,
+          "actual_input": 7419,
+          "actual_output": 949
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01150925,
+          "known_usd": 0.01150925,
+          "best_cv": 0.899094589624066,
+          "admission_cap_usd": 0.017611,
+          "request_reservation_usd": 0.010208,
+          "input_estimate": 8832,
+          "actual_input": 8209,
+          "actual_output": 1027
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_41138_42_target_1",
+      "group": "target_higher_gap__structured",
+      "role": "validation",
+      "censored": false,
+      "quality_threshold": 0.8918904565096705,
+      "first_quality": null,
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.00361175,
+          "known_usd": 0.00361175,
+          "best_cv": 0.8518096032536752,
+          "admission_cap_usd": 0.0097735,
+          "request_reservation_usd": 0.0097735,
+          "input_estimate": 7094,
+          "actual_input": 6535,
+          "actual_output": 989
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.0072395,
+          "known_usd": 0.0072395,
+          "best_cv": 0.8537501165720954,
+          "admission_cap_usd": 0.013606,
+          "request_reservation_usd": 0.00999425,
+          "input_estimate": 7977,
+          "actual_input": 7383,
+          "actual_output": 891
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01178625,
+          "known_usd": 0.01178625,
+          "best_cv": 0.8800847078665136,
+          "admission_cap_usd": 0.017436,
+          "request_reservation_usd": 0.0101965,
+          "input_estimate": 8786,
+          "actual_input": 8163,
+          "actual_output": 1253
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.0162845,
+          "known_usd": 0.0162845,
+          "best_cv": 0.8800847078665136,
+          "admission_cap_usd": 0.022054499999999998,
+          "request_reservation_usd": 0.01026825,
+          "input_estimate": 9073,
+          "actual_input": 8441,
+          "actual_output": 1194
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.0206375,
+          "known_usd": 0.0206375,
+          "best_cv": 0.8800847078665136,
+          "admission_cap_usd": 0.026475,
+          "request_reservation_usd": 0.0101905,
+          "input_estimate": 8762,
+          "actual_input": 8124,
+          "actual_output": 1161
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    },
+    {
+      "case_id": "case_41138_137_maximize",
+      "group": "maximize__structured",
+      "role": "validation",
+      "censored": false,
+      "quality_threshold": null,
+      "first_quality": null,
+      "steps": [
+        {
+          "calls": 1,
+          "upper_usd": 0.0036095,
+          "known_usd": 0.0036095,
+          "best_cv": 0.85683680408521,
+          "admission_cap_usd": 0.00977125,
+          "request_reservation_usd": 0.00977125,
+          "input_estimate": 7085,
+          "actual_input": 6526,
+          "actual_output": 989
+        },
+        {
+          "calls": 2,
+          "upper_usd": 0.007432,
+          "known_usd": 0.007432,
+          "best_cv": 0.85683680408521,
+          "admission_cap_usd": 0.0136065,
+          "request_reservation_usd": 0.009997,
+          "input_estimate": 7988,
+          "actual_input": 7394,
+          "actual_output": 987
+        },
+        {
+          "calls": 3,
+          "upper_usd": 0.01162425,
+          "known_usd": 0.01162425,
+          "best_cv": 0.8889046244117847,
+          "admission_cap_usd": 0.017626,
+          "request_reservation_usd": 0.010194,
+          "input_estimate": 8776,
+          "actual_input": 8153,
+          "actual_output": 1077
+        },
+        {
+          "calls": 4,
+          "upper_usd": 0.015871,
+          "known_usd": 0.015871,
+          "best_cv": 0.8889046244117847,
+          "admission_cap_usd": 0.021877,
+          "request_reservation_usd": 0.01025275,
+          "input_estimate": 9011,
+          "actual_input": 8379,
+          "actual_output": 1076
+        },
+        {
+          "calls": 5,
+          "upper_usd": 0.02008025,
+          "known_usd": 0.02008025,
+          "best_cv": 0.8889046244117847,
+          "admission_cap_usd": 0.026057749999999998,
+          "request_reservation_usd": 0.01018675,
+          "input_estimate": 8747,
+          "actual_input": 8109,
+          "actual_output": 1091
+        },
+        {
+          "calls": 6,
+          "upper_usd": 0.02408175,
+          "known_usd": 0.02408175,
+          "best_cv": 0.8889046244117847,
+          "admission_cap_usd": 0.030282000000000003,
+          "request_reservation_usd": 0.01020175,
+          "input_estimate": 8807,
+          "actual_input": 8166,
+          "actual_output": 980
+        },
+        {
+          "calls": 7,
+          "upper_usd": 0.0284935,
+          "known_usd": 0.0284935,
+          "best_cv": 0.8889046244117847,
+          "admission_cap_usd": 0.03445575,
+          "request_reservation_usd": 0.010374,
+          "input_estimate": 9496,
+          "actual_input": 8831,
+          "actual_output": 1102
+        },
+        {
+          "calls": 8,
+          "upper_usd": 0.03368925,
+          "known_usd": 0.03368925,
+          "best_cv": 0.8899014271430946,
+          "admission_cap_usd": 0.03897175,
+          "request_reservation_usd": 0.01047825,
+          "input_estimate": 9913,
+          "actual_input": 9247,
+          "actual_output": 1442
+        },
+        {
+          "calls": 9,
+          "upper_usd": 0.03836175,
+          "known_usd": 0.03836175,
+          "best_cv": 0.8899014271430946,
+          "admission_cap_usd": 0.044053999999999996,
+          "request_reservation_usd": 0.01036475,
+          "input_estimate": 9459,
+          "actual_input": 8810,
+          "actual_output": 1235
+        },
+        {
+          "calls": 10,
+          "upper_usd": 0.04266975,
+          "known_usd": 0.04266975,
+          "best_cv": 0.9027251234717593,
+          "admission_cap_usd": 0.04863775,
+          "request_reservation_usd": 0.010276,
+          "input_estimate": 9104,
+          "actual_input": 8448,
+          "actual_output": 1098
+        },
+        {
+          "calls": 11,
+          "upper_usd": 0.04801425,
+          "known_usd": 0.04801425,
+          "best_cv": 0.9027251234717593,
+          "admission_cap_usd": 0.052993,
+          "request_reservation_usd": 0.01032325,
+          "input_estimate": 9293,
+          "actual_input": 8634,
+          "actual_output": 1593
+        },
+        {
+          "calls": 12,
+          "upper_usd": 0.05254625,
+          "known_usd": 0.05254625,
+          "best_cv": 0.9067249679150654,
+          "admission_cap_usd": 0.058361750000000004,
+          "request_reservation_usd": 0.0103475,
+          "input_estimate": 9390,
+          "actual_input": 8728,
+          "actual_output": 1175
+        },
+        {
+          "calls": 13,
+          "upper_usd": 0.05763875,
+          "known_usd": 0.05763875,
+          "best_cv": 0.9067249679150654,
+          "admission_cap_usd": 0.0630145,
+          "request_reservation_usd": 0.01046825,
+          "input_estimate": 9873,
+          "actual_input": 9210,
+          "actual_output": 1395
+        },
+        {
+          "calls": 14,
+          "upper_usd": 0.062197,
+          "known_usd": 0.062197,
+          "best_cv": 0.906783401238395,
+          "admission_cap_usd": 0.06811350000000001,
+          "request_reservation_usd": 0.01047475,
+          "input_estimate": 9899,
+          "actual_input": 9233,
+          "actual_output": 1125
+        },
+        {
+          "calls": 15,
+          "upper_usd": 0.0669905,
+          "known_usd": 0.0669905,
+          "best_cv": 0.906783401238395,
+          "admission_cap_usd": 0.07267775,
+          "request_reservation_usd": 0.01048075,
+          "input_estimate": 9923,
+          "actual_input": 9254,
+          "actual_output": 1240
+        },
+        {
+          "calls": 16,
+          "upper_usd": 0.07176275,
+          "known_usd": 0.07176275,
+          "best_cv": 0.906783401238395,
+          "admission_cap_usd": 0.07748074999999999,
+          "request_reservation_usd": 0.01049025,
+          "input_estimate": 9961,
+          "actual_input": 9289,
+          "actual_output": 1225
+        },
+        {
+          "calls": 17,
+          "upper_usd": 0.07654275,
+          "known_usd": 0.07654275,
+          "best_cv": 0.906783401238395,
+          "admission_cap_usd": 0.0822695,
+          "request_reservation_usd": 0.01050675,
+          "input_estimate": 10027,
+          "actual_input": 9352,
+          "actual_output": 1221
+        },
+        {
+          "calls": 18,
+          "upper_usd": 0.082073,
+          "known_usd": 0.082073,
+          "best_cv": 0.906783401238395,
+          "admission_cap_usd": 0.08720750000000001,
+          "request_reservation_usd": 0.01066475,
+          "input_estimate": 10659,
+          "actual_input": 9961,
+          "actual_output": 1520
+        }
+      ],
+      "input_underestimates": [],
+      "unreplayed_tail": []
+    }
+  ],
+  "groups": [
+    {
+      "group": "maximize__numeric",
+      "frontier": [
+        {
+          "cap_usd": 0.0,
+          "hits": 0,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.01283425,
+          "hits": 1,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.01725925,
+          "hits": 2,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.04075525,
+          "hits": 3,
+          "n": 3
+        }
+      ],
+      "candidate_cap_usd": 0.041,
+      "candidate_rule": "smallest millidollar cap retaining all observed calibration quality milestones; no additive margin",
+      "quality_complete": true
+    },
+    {
+      "group": "maximize__structured",
+      "frontier": [
+        {
+          "cap_usd": 0.0,
+          "hits": 0,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.044956,
+          "hits": 1,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.061208,
+          "hits": 2,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.07935400000000001,
+          "hits": 3,
+          "n": 3
+        }
+      ],
+      "candidate_cap_usd": 0.08,
+      "candidate_rule": "smallest millidollar cap retaining all observed calibration quality milestones; no additive margin",
+      "quality_complete": true
+    },
+    {
+      "group": "target_higher_gap__numeric",
+      "frontier": [
+        {
+          "cap_usd": 0.0,
+          "hits": 0,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.03229525,
+          "hits": 1,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.045692250000000004,
+          "hits": 2,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.070146,
+          "hits": 3,
+          "n": 3
+        }
+      ],
+      "candidate_cap_usd": 0.071,
+      "candidate_rule": "smallest millidollar cap retaining all observed calibration quality milestones; no additive margin",
+      "quality_complete": true
+    },
+    {
+      "group": "target_higher_gap__structured",
+      "frontier": [
+        {
+          "cap_usd": 0.0,
+          "hits": 0,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.00970775,
+          "hits": 1,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.01360625,
+          "hits": 2,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.021268250000000002,
+          "hits": 3,
+          "n": 3
+        }
+      ],
+      "candidate_cap_usd": 0.022,
+      "candidate_rule": "smallest millidollar cap retaining all observed calibration quality milestones; no additive margin",
+      "quality_complete": true
+    },
+    {
+      "group": "target_lower_gap__numeric",
+      "frontier": [
+        {
+          "cap_usd": 0.0,
+          "hits": 0,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.009348,
+          "hits": 1,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.019311250000000002,
+          "hits": 2,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.02007225,
+          "hits": 3,
+          "n": 3
+        }
+      ],
+      "candidate_cap_usd": 0.021,
+      "candidate_rule": "smallest millidollar cap retaining all observed calibration quality milestones; no additive margin",
+      "quality_complete": true
+    },
+    {
+      "group": "target_lower_gap__structured",
+      "frontier": [
+        {
+          "cap_usd": 0.0,
+          "hits": 0,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.00934275,
+          "hits": 1,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.02422725,
+          "hits": 2,
+          "n": 3
+        },
+        {
+          "cap_usd": 0.04063425,
+          "hits": 3,
+          "n": 3
+        }
+      ],
+      "candidate_cap_usd": 0.041,
+      "candidate_rule": "smallest millidollar cap retaining all observed calibration quality milestones; no additive margin",
+      "quality_complete": true
+    }
+  ],
+  "new_policy_activated": false
+}

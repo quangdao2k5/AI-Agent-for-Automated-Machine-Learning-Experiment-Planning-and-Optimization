@@ -1,0 +1,423 @@
+{
+  "run_at_utc": "2026-09-26T14:24:09.434206+00:00",
+  "versions": {
+    "python": "3.11.15",
+    "sklearn": "1.9.1",
+    "pandas": "2.3.3",
+    "numpy": "2.4.6"
+  },
+  "api": {
+    "key_present": false,
+    "model_configured": false,
+    "live_request_made": false
+  },
+  "split_checks": {
+    "breast_cancer": [
+      {
+        "seed": 42,
+        "development_rows": 455,
+        "heldout_rows": 114,
+        "heldout_fraction": 0.20035149384885764,
+        "development_class_counts": {
+          "0": 285,
+          "1": 170
+        },
+        "heldout_class_counts": {
+          "0": 72,
+          "1": 42
+        },
+        "inner_fold_sizes": [
+          [
+            303,
+            152
+          ],
+          [
+            303,
+            152
+          ],
+          [
+            304,
+            151
+          ]
+        ],
+        "group_overlap": false,
+        "both_classes_in_all_folds": true
+      },
+      {
+        "seed": 137,
+        "development_rows": 455,
+        "heldout_rows": 114,
+        "heldout_fraction": 0.20035149384885764,
+        "development_class_counts": {
+          "0": 285,
+          "1": 170
+        },
+        "heldout_class_counts": {
+          "0": 72,
+          "1": 42
+        },
+        "inner_fold_sizes": [
+          [
+            303,
+            152
+          ],
+          [
+            303,
+            152
+          ],
+          [
+            304,
+            151
+          ]
+        ],
+        "group_overlap": false,
+        "both_classes_in_all_folds": true
+      },
+      {
+        "seed": 2026,
+        "development_rows": 455,
+        "heldout_rows": 114,
+        "heldout_fraction": 0.20035149384885764,
+        "development_class_counts": {
+          "0": 285,
+          "1": 170
+        },
+        "heldout_class_counts": {
+          "0": 72,
+          "1": 42
+        },
+        "inner_fold_sizes": [
+          [
+            303,
+            152
+          ],
+          [
+            304,
+            151
+          ],
+          [
+            303,
+            152
+          ]
+        ],
+        "group_overlap": false,
+        "both_classes_in_all_folds": true
+      }
+    ],
+    "adult": [
+      {
+        "seed": 42,
+        "development_rows": 39073,
+        "heldout_rows": 9769,
+        "heldout_fraction": 0.20001228450923386,
+        "development_class_counts": {
+          "0": 29724,
+          "1": 9349
+        },
+        "heldout_class_counts": {
+          "0": 7431,
+          "1": 2338
+        },
+        "inner_fold_sizes": [
+          [
+            26049,
+            13024
+          ],
+          [
+            26049,
+            13024
+          ],
+          [
+            26048,
+            13025
+          ]
+        ],
+        "group_overlap": false,
+        "both_classes_in_all_folds": true
+      },
+      {
+        "seed": 137,
+        "development_rows": 39073,
+        "heldout_rows": 9769,
+        "heldout_fraction": 0.20001228450923386,
+        "development_class_counts": {
+          "0": 29724,
+          "1": 9349
+        },
+        "heldout_class_counts": {
+          "0": 7431,
+          "1": 2338
+        },
+        "inner_fold_sizes": [
+          [
+            26049,
+            13024
+          ],
+          [
+            26049,
+            13024
+          ],
+          [
+            26048,
+            13025
+          ]
+        ],
+        "group_overlap": false,
+        "both_classes_in_all_folds": true
+      },
+      {
+        "seed": 2026,
+        "development_rows": 39073,
+        "heldout_rows": 9769,
+        "heldout_fraction": 0.20001228450923386,
+        "development_class_counts": {
+          "0": 29724,
+          "1": 9349
+        },
+        "heldout_class_counts": {
+          "0": 7431,
+          "1": 2338
+        },
+        "inner_fold_sizes": [
+          [
+            26049,
+            13024
+          ],
+          [
+            26049,
+            13024
+          ],
+          [
+            26048,
+            13025
+          ]
+        ],
+        "group_overlap": false,
+        "both_classes_in_all_folds": true
+      }
+    ],
+    "credit_default": [
+      {
+        "seed": 42,
+        "development_rows": 24000,
+        "heldout_rows": 6000,
+        "heldout_fraction": 0.2,
+        "development_class_counts": {
+          "0": 18691,
+          "1": 5309
+        },
+        "heldout_class_counts": {
+          "0": 4673,
+          "1": 1327
+        },
+        "inner_fold_sizes": [
+          [
+            15999,
+            8001
+          ],
+          [
+            16001,
+            7999
+          ],
+          [
+            16000,
+            8000
+          ]
+        ],
+        "group_overlap": false,
+        "both_classes_in_all_folds": true
+      },
+      {
+        "seed": 137,
+        "development_rows": 23999,
+        "heldout_rows": 6001,
+        "heldout_fraction": 0.20003333333333334,
+        "development_class_counts": {
+          "0": 18691,
+          "1": 5308
+        },
+        "heldout_class_counts": {
+          "0": 4673,
+          "1": 1328
+        },
+        "inner_fold_sizes": [
+          [
+            16000,
+            7999
+          ],
+          [
+            16000,
+            7999
+          ],
+          [
+            15998,
+            8001
+          ]
+        ],
+        "group_overlap": false,
+        "both_classes_in_all_folds": true
+      },
+      {
+        "seed": 2026,
+        "development_rows": 24000,
+        "heldout_rows": 6000,
+        "heldout_fraction": 0.2,
+        "development_class_counts": {
+          "0": 18691,
+          "1": 5309
+        },
+        "heldout_class_counts": {
+          "0": 4673,
+          "1": 1327
+        },
+        "inner_fold_sizes": [
+          [
+            15999,
+            8001
+          ],
+          [
+            16001,
+            7999
+          ],
+          [
+            16000,
+            8000
+          ]
+        ],
+        "group_overlap": false,
+        "both_classes_in_all_folds": true
+      }
+    ],
+    "spambase": [
+      {
+        "seed": 42,
+        "development_rows": 3680,
+        "heldout_rows": 921,
+        "heldout_fraction": 0.20017387524451205,
+        "development_class_counts": {
+          "0": 2230,
+          "1": 1450
+        },
+        "heldout_class_counts": {
+          "0": 558,
+          "1": 363
+        },
+        "inner_fold_sizes": [
+          [
+            2454,
+            1226
+          ],
+          [
+            2453,
+            1227
+          ],
+          [
+            2453,
+            1227
+          ]
+        ],
+        "group_overlap": false,
+        "both_classes_in_all_folds": true
+      },
+      {
+        "seed": 137,
+        "development_rows": 3680,
+        "heldout_rows": 921,
+        "heldout_fraction": 0.20017387524451205,
+        "development_class_counts": {
+          "0": 2230,
+          "1": 1450
+        },
+        "heldout_class_counts": {
+          "0": 558,
+          "1": 363
+        },
+        "inner_fold_sizes": [
+          [
+            2454,
+            1226
+          ],
+          [
+            2453,
+            1227
+          ],
+          [
+            2453,
+            1227
+          ]
+        ],
+        "group_overlap": false,
+        "both_classes_in_all_folds": true
+      },
+      {
+        "seed": 2026,
+        "development_rows": 3680,
+        "heldout_rows": 921,
+        "heldout_fraction": 0.20017387524451205,
+        "development_class_counts": {
+          "0": 2230,
+          "1": 1450
+        },
+        "heldout_class_counts": {
+          "0": 558,
+          "1": 363
+        },
+        "inner_fold_sizes": [
+          [
+            2453,
+            1227
+          ],
+          [
+            2454,
+            1226
+          ],
+          [
+            2453,
+            1227
+          ]
+        ],
+        "group_overlap": false,
+        "both_classes_in_all_folds": true
+      }
+    ]
+  },
+  "development_experiment": {
+    "dataset": "breast_cancer",
+    "seed": 42,
+    "model": "LogisticRegression",
+    "parameters": {
+      "C": 1.0,
+      "max_iter": 2000,
+      "random_state": 42
+    },
+    "preprocessing": [
+      "median_imputation",
+      "standard_scaling"
+    ],
+    "cv_macro_f1": [
+      0.9715089034676663,
+      0.9859649122807017,
+      0.9638150011981788
+    ],
+    "mean_cv_macro_f1": 0.9737629389821821,
+    "std_cv_macro_f1": 0.009182053049888235,
+    "mean_train_macro_f1": 0.9870119334288215,
+    "mean_cv_balanced_accuracy": 0.9687447786131996,
+    "oof_macro_f1": 0.9738845493584627,
+    "oof_balanced_accuracy": 0.9688338493292054,
+    "oof_confusion_matrix_labels_0_1": [
+      [
+        284,
+        1
+      ],
+      [
+        10,
+        160
+      ]
+    ],
+    "elapsed_seconds_first_cv": 0.06917791697196662,
+    "repeat_scores_match": true,
+    "preprocessing_fit_on_fold_train_verified": true,
+    "test_score_computed": false
+  }
+}

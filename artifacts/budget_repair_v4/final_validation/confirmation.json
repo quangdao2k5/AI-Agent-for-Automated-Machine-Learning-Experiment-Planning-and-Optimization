@@ -1,0 +1,374 @@
+{
+  "groups": {
+    "target_lower_gap__numeric": {
+      "cap_usd": 0.011,
+      "revised": true,
+      "requests": 1,
+      "rate": 1.0,
+      "by_dataset": {
+        "1462": 1.0
+      },
+      "status": "pilot_pass"
+    },
+    "target_higher_gap__numeric": {
+      "cap_usd": 0.051,
+      "revised": false,
+      "requests": 0,
+      "rate": null,
+      "by_dataset": {},
+      "status": "not_tested"
+    },
+    "maximize__numeric": {
+      "cap_usd": 0.036,
+      "revised": true,
+      "requests": 6,
+      "rate": 0.8333333333333333,
+      "by_dataset": {
+        "1462": 1.0,
+        "53": 0.6666666666666666
+      },
+      "status": "pilot_pass"
+    },
+    "target_lower_gap__structured": {
+      "cap_usd": 0.012,
+      "revised": false,
+      "requests": 0,
+      "rate": null,
+      "by_dataset": {},
+      "status": "not_tested"
+    },
+    "target_higher_gap__structured": {
+      "cap_usd": 0.027,
+      "revised": false,
+      "requests": 0,
+      "rate": null,
+      "by_dataset": {},
+      "status": "not_tested"
+    },
+    "maximize__structured": {
+      "cap_usd": 0.066,
+      "revised": true,
+      "requests": 3,
+      "rate": 1.0,
+      "by_dataset": {
+        "1467": 1.0
+      },
+      "status": "pilot_pass"
+    }
+  },
+  "rows": [
+    {
+      "id": "1462_42_0",
+      "session": "1462_42",
+      "data_id": 1462,
+      "seed": 42,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.9955814478704376,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.0142305,
+      "first_hit": {
+        "calls": 4,
+        "best_cv": 0.9963173170854278,
+        "upper_usd": 0.0074287500000000005,
+        "known_usd": 0.0071119500000000006,
+        "admission_cap_usd": 0.0142305
+      },
+      "replay": {
+        "best_cv": 0.9963173170854278,
+        "calls": 4,
+        "budget_usd": 0.0074287500000000005,
+        "hit": true
+      },
+      "status": "completed"
+    },
+    {
+      "id": "1462_137_0",
+      "session": "1462_137",
+      "data_id": 1462,
+      "seed": 137,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.9990801177058669,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.0144815,
+      "first_hit": {
+        "calls": 4,
+        "best_cv": 0.9993848167412557,
+        "upper_usd": 0.007711,
+        "known_usd": 0.007423,
+        "admission_cap_usd": 0.0144815
+      },
+      "replay": {
+        "best_cv": 0.9993848167412557,
+        "calls": 4,
+        "budget_usd": 0.007711,
+        "hit": true
+      },
+      "status": "completed"
+    },
+    {
+      "id": "1462_2026_0",
+      "session": "1462_2026",
+      "data_id": 1462,
+      "seed": 2026,
+      "role": "confirmation",
+      "target": 0.9809276281158839,
+      "p": 0.05738652554170471,
+      "group": "target_lower_gap__numeric",
+      "witness_files": [
+        "artifacts/budget_repair_v4/final_validation/eligibility_screen/additional_references/1462/2026/1462_2026_run10592153.json"
+      ],
+      "required_cap_usd": 0.00854875,
+      "first_hit": {
+        "calls": 1,
+        "best_cv": 0.989555449088866,
+        "upper_usd": 0.00171225,
+        "known_usd": 0.00139545,
+        "admission_cap_usd": 0.00854875
+      },
+      "replay": {
+        "best_cv": 0.989555449088866,
+        "calls": 1,
+        "budget_usd": 0.00171225,
+        "hit": true
+      },
+      "status": "completed"
+    },
+    {
+      "id": "1462_2026_1",
+      "session": "1462_2026",
+      "data_id": 1462,
+      "seed": 2026,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.9989883248860262,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.0171995,
+      "first_hit": {
+        "calls": 5,
+        "best_cv": 0.9996929311234442,
+        "upper_usd": 0.010583249999999999,
+        "known_usd": 0.01026645,
+        "admission_cap_usd": 0.0171995
+      },
+      "replay": {
+        "best_cv": 0.9996929311234442,
+        "calls": 5,
+        "budget_usd": 0.010583249999999999,
+        "hit": true
+      },
+      "status": "completed"
+    },
+    {
+      "id": "53_42_0",
+      "session": "53_42",
+      "data_id": 53,
+      "seed": 42,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.8349556106358322,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.041090249999999995,
+      "first_hit": {
+        "calls": 15,
+        "best_cv": 0.8349666802897168,
+        "upper_usd": 0.034775,
+        "known_usd": 0.032183,
+        "admission_cap_usd": 0.041090249999999995
+      },
+      "replay": {
+        "best_cv": 0.8347452872120265,
+        "calls": 13,
+        "budget_usd": 0.028997000000000002,
+        "hit": false
+      },
+      "status": "completed"
+    },
+    {
+      "id": "53_137_0",
+      "session": "53_137",
+      "data_id": 53,
+      "seed": 137,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.8400607219206079,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.0213845,
+      "first_hit": {
+        "calls": 7,
+        "best_cv": 0.8416483419241091,
+        "upper_usd": 0.01493525,
+        "known_usd": 0.01493525,
+        "admission_cap_usd": 0.0213845
+      },
+      "replay": {
+        "best_cv": 0.8416483419241091,
+        "calls": 7,
+        "budget_usd": 0.01493525,
+        "hit": true
+      },
+      "status": "completed"
+    },
+    {
+      "id": "53_2026_0",
+      "session": "53_2026",
+      "data_id": 53,
+      "seed": 2026,
+      "role": "confirmation",
+      "group": "maximize__numeric",
+      "target": 0.8332489716648608,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.0167095,
+      "first_hit": {
+        "calls": 5,
+        "best_cv": 0.8347889851627437,
+        "upper_usd": 0.010068999999999998,
+        "known_usd": 0.010068999999999998,
+        "admission_cap_usd": 0.0167095
+      },
+      "replay": {
+        "best_cv": 0.8347889851627437,
+        "calls": 5,
+        "budget_usd": 0.010068999999999998,
+        "hit": true
+      },
+      "status": "completed"
+    },
+    {
+      "id": "1467_42_0",
+      "session": "1467_42",
+      "data_id": 1467,
+      "seed": 42,
+      "role": "confirmation",
+      "group": "maximize__structured",
+      "target": 0.6577052098156417,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.06425099999999999,
+      "first_hit": {
+        "calls": 21,
+        "best_cv": 0.6615924011133326,
+        "upper_usd": 0.057782499999999994,
+        "known_usd": 0.056918500000000004,
+        "admission_cap_usd": 0.06425099999999999
+      },
+      "replay": {
+        "best_cv": 0.6615924011133326,
+        "calls": 21,
+        "budget_usd": 0.057782499999999994,
+        "hit": true
+      },
+      "status": "completed"
+    },
+    {
+      "id": "1467_137_0",
+      "session": "1467_137",
+      "data_id": 1467,
+      "seed": 137,
+      "role": "confirmation",
+      "group": "maximize__structured",
+      "target": 0.7571341307263376,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.04599475,
+      "first_hit": {
+        "calls": 16,
+        "best_cv": 0.7615216940972576,
+        "upper_usd": 0.03959825,
+        "known_usd": 0.03850385,
+        "admission_cap_usd": 0.04599475
+      },
+      "replay": {
+        "best_cv": 0.7615216940972576,
+        "calls": 16,
+        "budget_usd": 0.03959825,
+        "hit": true
+      },
+      "status": "completed"
+    },
+    {
+      "id": "1467_2026_0",
+      "session": "1467_2026",
+      "data_id": 1467,
+      "seed": 2026,
+      "role": "confirmation",
+      "group": "maximize__structured",
+      "target": 0.6627202269455464,
+      "reference_complete": true,
+      "flat_baseline": false,
+      "required_cap_usd": 0.03166025,
+      "first_hit": {
+        "calls": 9,
+        "best_cv": 0.666641996168645,
+        "upper_usd": 0.025064,
+        "known_usd": 0.0246608,
+        "admission_cap_usd": 0.03166025
+      },
+      "replay": {
+        "best_cv": 0.666641996168645,
+        "calls": 9,
+        "budget_usd": 0.025064,
+        "hit": true
+      },
+      "status": "completed"
+    }
+  ],
+  "totals": {
+    "budget_usd": 0.7191105000000001,
+    "usage_usd": 0.64895355,
+    "calls": 246,
+    "ml_slots": 216,
+    "unknown_hold_usd": 0.02900175,
+    "unknown_requests": 3
+  },
+  "all_stage_budget_usd": 4.28956925,
+  "all_stage_usage_usd": 3.9965867,
+  "source_sha256": {
+    "artifacts/budget_repair_v4/final_validation/sessions/1462_42/state.json": "7edc985324e51b033f9bca3708fc1cba85a4e0efcf5432e78b515a3cc8dbb1d0",
+    "artifacts/budget_repair_v4/final_validation/sessions/1462_42/ledger.jsonl": "72163b4d5101b171238757a2e061cdcf133d7757d47713e8149621f8fdde5e30",
+    "artifacts/budget_repair_v4/final_validation/sessions/1462_42/complete.json": "86cd1cd92a23506fc47b7fe408da527e582d70fe3da8f54e3aba7ad31303ce3c",
+    "artifacts/budget_repair_v4/final_validation/sessions/1462_137/state.json": "04c95e3a43428b59cdf1c45806f04338bac61f963c57580ee6d095e8a19e2b31",
+    "artifacts/budget_repair_v4/final_validation/sessions/1462_137/ledger.jsonl": "cfffc5cfd5d939b4afc69902d221b469a786336fe6d242d7018974dba8ec5165",
+    "artifacts/budget_repair_v4/final_validation/sessions/1462_137/complete.json": "a275b10a8cb239edc83f0b09cfdd5f195e79c76d8d8bc5ed1745f36924ccefe8",
+    "artifacts/budget_repair_v4/final_validation/sessions/1462_2026/state.json": "0b95b14db8b68f7c104dabfa55042d7420ec6d019a9d5557bfe6c6a181739ae3",
+    "artifacts/budget_repair_v4/final_validation/sessions/1462_2026/ledger.jsonl": "e29bd387ce39e095326aee750a855b37f6c27abd3e72db84e09f5a411afd690d",
+    "artifacts/budget_repair_v4/final_validation/sessions/1462_2026/complete.json": "0d5c2e1239a1a9f0a60fb2b84a5a98be18f61570127ecfc361e2fba89877a3da",
+    "artifacts/budget_repair_v4/final_validation/sessions/53_42/state.json": "c87af0c7a943794848ff47d62c1eeac5719744762984a91110237fa3022b2a89",
+    "artifacts/budget_repair_v4/final_validation/sessions/53_42/ledger.jsonl": "2d799c18ec29d60c17d90f6ed384b49feedf1158d55a920c45bd7230ca99fd56",
+    "artifacts/budget_repair_v4/final_validation/sessions/53_42/last_api_error.json": "b565da39a81a58d18bb453e13b484b268dafdfe0553d2933323be001db92d104",
+    "artifacts/budget_repair_v4/final_validation/timeout_continuations/contract.json": "d21183341f8c73161e1adb17738315987e7e5f8ce82e7f2b916ad3443318ab94",
+    "artifacts/budget_repair_v4/final_validation/timeout_continuations/sessions/53_42/state.json": "c7a2ebfede823c9e48fd69898782d75d60716c9fbb5109150dbed8eefb9347ed",
+    "artifacts/budget_repair_v4/final_validation/timeout_continuations/sessions/53_42/ledger.jsonl": "10752c00cf53c1e2e0b2fa643ac2b0dce428657b74c9d41d48175b89e86537ed",
+    "artifacts/budget_repair_v4/final_validation/timeout_continuations/sessions/53_42/complete.json": "d0543a6d57b4abda5b44a04a14e2edfeb51acb8e91638a3ae3fd64f386565543",
+    "artifacts/budget_repair_v4/final_validation/sessions/53_137/state.json": "11d7f5717a183489124149ff2b1477fec67c4f10672270544491cbbe26c5a136",
+    "artifacts/budget_repair_v4/final_validation/sessions/53_137/ledger.jsonl": "c256a3ed70ccd4ad1cbb1d1c24d662df9f048b7805a564971c62db30a79ced24",
+    "artifacts/budget_repair_v4/final_validation/sessions/53_137/last_api_error.json": "b565da39a81a58d18bb453e13b484b268dafdfe0553d2933323be001db92d104",
+    "artifacts/budget_repair_v4/final_validation/timeout_continuations/sessions/53_137/state.json": "16a29c1323d2f91806833168e2c5b509f7903b4795cb7e20b6a301804101a1ae",
+    "artifacts/budget_repair_v4/final_validation/timeout_continuations/sessions/53_137/ledger.jsonl": "a9c4e29a2c6e1cf733faf287222cef25ba42d10f7428d2221bfd909afebc7d84",
+    "artifacts/budget_repair_v4/final_validation/timeout_continuations/sessions/53_137/complete.json": "209c14e76e36ecf7596c4d4948520390bf809946affe5d8adc5124bf9c3690a0",
+    "artifacts/budget_repair_v4/final_validation/sessions/53_2026/state.json": "400b877f74ea6c05f9602b24ccc4d0623a3343de72ddfffd872ab2a021cf4bbb",
+    "artifacts/budget_repair_v4/final_validation/sessions/53_2026/ledger.jsonl": "719ea01ff481ec1dd4e692be1b5780d356965851d61dee8fef4a65269b421391",
+    "artifacts/budget_repair_v4/final_validation/sessions/53_2026/last_api_error.json": "b565da39a81a58d18bb453e13b484b268dafdfe0553d2933323be001db92d104",
+    "artifacts/budget_repair_v4/final_validation/timeout_continuations/sessions/53_2026/state.json": "2d84d4f521093b23b86d354f4e82c6d305a29d62db5e8f4f48b8a93cd931ad2b",
+    "artifacts/budget_repair_v4/final_validation/timeout_continuations/sessions/53_2026/ledger.jsonl": "e9c0b532c4fc0237651218fde5277885e13eebf189fe4eca4c3151d7135e568e",
+    "artifacts/budget_repair_v4/final_validation/timeout_continuations/sessions/53_2026/complete.json": "bdaa977c1ca99570576b9054291875ac8872e7d2295312fcc17d5f9c2c6770d3",
+    "artifacts/budget_repair_v4/final_validation/sessions/1467_42/state.json": "b61af9ff0500caa5266ae218e8d7546b0b715c15db70ec9c5a8b0534807f3db3",
+    "artifacts/budget_repair_v4/final_validation/sessions/1467_42/ledger.jsonl": "c84713ef050c6bade36563af2429aa72c115ab860dc6a9fb09a8416a649cc44b",
+    "artifacts/budget_repair_v4/final_validation/sessions/1467_42/complete.json": "37f330fe47de53f9dbbace2bf610a13dddedb5e609fee8b7d3a114376208625d",
+    "artifacts/budget_repair_v4/final_validation/sessions/1467_137/state.json": "b5d6328d7d753da1945ea39f7c260c46c80870c0b3f6de6472e19a87c9e629b2",
+    "artifacts/budget_repair_v4/final_validation/sessions/1467_137/ledger.jsonl": "48fa8842f1d675ccf411f02a966cf75e228353b34a21941cbd77901269caea51",
+    "artifacts/budget_repair_v4/final_validation/sessions/1467_137/complete.json": "806fef2abc48b788b24f9755e583611650a4252dc486e716af4c6a5d266bde6d",
+    "artifacts/budget_repair_v4/final_validation/sessions/1467_2026/state.json": "6457de7706ce1cbef9f926988da22d169b93163f36ace5b9663d81dda58948cf",
+    "artifacts/budget_repair_v4/final_validation/sessions/1467_2026/ledger.jsonl": "5c1f471cc34d12043a6f542e23a5ea6316df9579f3fab56aa25b95a0887bb252",
+    "artifacts/budget_repair_v4/final_validation/sessions/1467_2026/complete.json": "3204542f235aa48d659e219b7f9dcc7a5f7ae62d7be5cc00802d82717e9cc30a"
+  },
+  "revised_caps_sha256": "101a68da20b660a73b928eab70e39289f90f915e7c205943265d126090855d6f",
+  "new_policy_activated": false
+}
