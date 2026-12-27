@@ -1,12 +1,26 @@
 # Thiết kế Agent và không gian hành động
 
-[Bản 079 trong sản phẩm](RELEASE.md) · [Chấm quyết định sau lượt 16](REASONING_RUBRIC_079.md) · [Đánh giá và giới hạn](../reports/088-project-handoff.md)
+[Cách dùng Studio](RELEASE.md) · [Agent từng lượt](../reports/094-studio-default.md) · [Chấm quyết định sau lượt 16](REASONING_RUBRIC_079.md) · [Đánh giá và giới hạn](../reports/088-project-handoff.md)
 
 ## Agent trong ML Studio hiện nay
 
-Từ 12/12/2026, [máy chủ Studio](../scripts/studio_web.py) nạp GPT‑5.4 nano low cùng hồ sơ đếm token tương ứng cho các phiên mới. Thuật toán 079 và sáu trần v4 được giữ nguyên. Phiên bản nghiên cứu cho GPT chọn bốn họ để kết hợp bằng stacking sau lượt 16 đã được chạy riêng. [Báo cáo 085 và điều kiện triển khai](../reports/085-feedback-and-stacking.md)
+**Từ 15/12/2026**, [máy chủ](../scripts/studio_web.py) mặc định dùng [Agent kiểm chứng từng lượt](../scripts/studio_hypothesis.py) với GPT‑5.4 nano low. Cả hai chế độ đều dùng sáu trần v4, tối đa 24 cấu hình và cùng quy tắc lựa chọn bằng CV. Có thể dừng sớm khi đạt mục tiêu hoặc trước yêu cầu có thể vượt trần.
 
-Python đo các cấu hình ML và ghi kết quả trên tập phát triển. Trong một phiên đủ 24 cấu hình, GPT chọn cấu hình làm mốc sau lượt 8 và 16 dựa trên các số đo đã có. Python phân bổ lượt thử biến thể. Ở cuối phiên, GPT chọn ngưỡng phân loại trong danh sách do Python lọc. Hệ thống lưu đề xuất và số đo đi kèm, khóa cấu hình cùng ngưỡng rồi mới đánh giá trên tập test. Phiên đạt mục tiêu sớm có thể kết thúc ngay sau Logistic Regression. [Bộ chạy Studio](../scripts/studio_engine.py) · [Kết quả kiểm tra web](../reports/073-interactive-ml-studio.md)
+Từ 17/12/2026, [luồng CSV mới](../scripts/studio_training.py) dùng toàn bộ dữ liệu cho ba lần CV, mỗi lần ba phần. Python xếp những dòng trùng đặc trưng vào cùng một phần. Điểm hồi quy logistic tại ngưỡng 0,50 dùng để phân nhóm ngân sách. Ngưỡng để sử dụng được chọn theo CV, kể cả khi đạt mục tiêu ngay ở lượt đầu. Sau khi chốt lựa chọn, [bộ xuất](../scripts/studio_export.py) huấn luyện lại trên mọi dòng và giữ nguyên ngưỡng. [Báo cáo 103](../reports/103-studio-full-data-training.md) phân biệt quy trình này với benchmark giữ riêng tập kiểm tra.
+
+### Kiểm chứng từng lượt
+
+Tám lượt đầu đo tám họ mô hình. Trước mỗi lượt 9–24, Python lấy cấu hình tốt nhất của tối đa bốn họ còn phương án hợp lệ, tạo danh sách thay đổi một tham số và loại cấu hình tương đương. GPT nhận kết quả mới nhất, các lỗi dự đoán, lịch sử gần đây và danh sách này. Agent chọn một thay đổi, nêu giả thuyết và dự báo một chỉ số sẽ tăng. Studio lưu đề xuất trước khi đo.
+
+Mỗi phép thử có hai kết quả. Để kiểm tra dự báo, Studio so cấu hình mới với cấu hình gốc tại cùng ngưỡng và cùng các phần chia CV. Để chọn mô hình, Studio tìm ngưỡng của từng cấu hình theo mục tiêu và điều kiện phụ. Kết quả đo quay lại lần chọn tiếp theo. GPT có thể chọn một mốc cũ hơn lượt vừa chạy. Văn bản về nguyên nhân vẫn là giả thuyết. [Phiên mẫu ở lượt 18](http://127.0.0.1:8765/#demo-steps/18) · [Thực nghiệm ba bộ](../reports/093-studio-three-datasets.md)
+
+[Thử nghiệm v2](../reports/095-studio-adaptive-feedback.md) tạm chuyển họ mô hình sau ba lần không đổi ngôi và yêu cầu dự báo một loại lỗi. Điểm test trung bình giảm nên Studio tiếp tục dùng v1. [Giao diện cập nhật](../reports/096-studio-cutoff-and-error-checks.md) ghép các thay đổi cùng cấu hình gốc và tham số, hiển thị số báo nhầm và bỏ sót tại cùng ngưỡng. Phần so sánh này được tính khi đọc phiên, tách khỏi lời GPT đã ghi trước phép đo.
+
+Phiên mới trên web kiểm tra ngân sách với mức tối đa 1.200 token đầu ra, xét mức 600 nếu cần và gửi tối đa một yêu cầu mỗi lượt. Các lần chạy nghiên cứu đã lưu vẫn dùng giới hạn ghi tại thời điểm đo.
+
+### Theo nhóm · 079
+
+Python đo các cấu hình ML bằng CV. Trong một phiên đủ 24 cấu hình, GPT chọn cấu hình làm mốc sau lượt 8 và 16 dựa trên các số đo đã có. Python phân bổ lượt thử biến thể. Cuối phiên mới, GPT chỉ có thể chọn trong các ngưỡng đồng hạng tốt nhất theo tiêu chí CV. Trong benchmark 079 đã lưu, GPT được chọn trong dải điểm cách mức cao nhất tối đa 0,002 khi đạt điều kiện phụ. Bộ chạy nghiên cứu dùng tập kiểm tra sau khi khóa cấu hình và ngưỡng. Phiên đạt mục tiêu sớm có thể kết thúc ngay sau Logistic Regression. [Bộ chạy nghiên cứu 079](../scripts/studio_engine.py) · [Kết quả kiểm tra web](../reports/073-interactive-ml-studio.md)
 
 Sau mỗi nhóm cấu hình, Python xác định cấu hình dẫn đầu toàn phiên, cấu hình tốt nhất vừa đo và kết quả của kỳ vọng trước. Ví dụ, nếu GPT dự báo một biến thể Decision Tree đạt macro-F1 ≥ 0,725 thì chỉ các biến thể Decision Tree mới thử trong nhóm kế tiếp được dùng để kiểm tra dự báo. Điểm Random Forest vẫn được dùng để chọn hướng tiếp theo. Trước khi chạy tiếp, Studio kiểm tra xem GPT có nhận định đúng thứ hạng của phương án đã chọn và kết quả của kỳ vọng trước hay không. Người dùng có thể mở lại quyết định cùng số đo trong lịch sử phiên. [Mã đối chiếu](../scripts/studio_feedback.py) · [Hai quyết định đã kiểm tra](../reports/078-studio-verified-feedback.md)
 

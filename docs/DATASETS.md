@@ -1,6 +1,21 @@
 # Lựa chọn dataset
 
-**Ngày cập nhật:** 05/11/2026  
+**Cập nhật ngày 26/12/2026**
+
+<a id="demo-2412"></a>
+## Hai tệp cho buổi demo Project III
+
+Hai CSV UTF-8, phân tách bằng dấu phẩy, có hàng tiêu đề và cột nhãn ở cuối. Giữ tất cả mẫu, thứ tự và nhãn gốc. Các tệp dùng để trình diễn quy trình chọn mô hình trên web. [Báo cáo 104](../reports/104-live-demo-datasets.md) ghi kết quả sàng lọc tám bộ và hai lần chạy trực tiếp. [Báo cáo 105](../reports/105-live-demo-check.md) đối chiếu 48 lượt chạy lại ngày 26/12. [Kịch bản](defense/bao-ve/DEMO.md) có thao tác và lời trình bày.
+
+| Tệp | Nguồn và cách chuẩn bị | Mục tiêu trên web |
+| --- | --- | --- |
+| [01-Sonar.csv](defense/bao-ve/du-lieu-demo/01-Sonar.csv) | T. Sejnowski và R. Gorman (1988), [UCI Sonar](https://doi.org/10.24432/C5T01Q). Chuyển ARFF từ [OpenML 40](https://www.openml.org/d/40) sang CSV. Giữ đủ 60 đặc trưng và 208 mẫu. | Class, lớp Mine (111 mẫu), tối đa Macro-F1. |
+| [02-Churn.csv](defense/bao-ve/du-lieu-demo/02-Churn.csv) | [UCI Iranian Churn (2020)](https://doi.org/10.24432/C5JW3Z). Trong Customer Churn.csv, bỏ Status và Customer Value theo [quyết định 068](../reports/068-feedback-customer-data-confirmation.md) để tránh phụ thuộc vào trạng thái tài khoản và giá trị tổng hợp. Đổi khoảng trắng trong tên cột thành dấu gạch dưới. Giữ 11 đặc trưng và 3.150 mẫu. | Churn, lớp 1 (495 mẫu), tối đa Recall với Precision tối thiểu 0,85. |
+
+Cả hai nguồn UCI áp dụng [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Bằng chứng](../reports/evidence/104-live-demo.json) lưu đường dẫn nguồn, mã SHA-256 trước và sau chuyển đổi. Churn ở đây là dữ liệu viễn thông Iran, tách biệt với bộ PMLB cùng tên trong các nghiên cứu trước.
+
+## Kế hoạch dữ liệu ngày 05/11/2026
+
 **Trạng thái:** đã tải đủ bốn dataset, kiểm tra file và chia tập. Breast Cancer dùng phát triển; Adult đã được chạy pilot tuần 2–3 và xem performance CV. Adult là benchmark đã khảo sát, cần ghi rõ khi phân tích; không dùng tiếp để chỉnh prompt. Chi tiết [giao thức hiện hành](EVALUATION_PROTOCOL.md) và [review 007](../reports/007-week2-week3-code-review.md).
 
 ## Quyết định
@@ -134,3 +149,17 @@ Mỗi bài toán có ba phần test rời nhau. Cùng một hàng chỉ được
 | [Xác nhận stacking](../artifacts/feedback_stack_validation/protocol.json) | Tám bài toán khác từ PMLB và bốn bài toán do [scikit-learn](https://scikit-learn.org/stable/datasets/sample_generators.html) sinh. | Nguồn PMLB có cả dữ liệu mô phỏng. Đọc Git LFS và so SHA-256 của từng tệp. [Mã tải dữ liệu đã lưu, tạo dữ liệu và chia fold](../scripts/stack_confirmation_data.py) |
 
 Đợt cuối dùng đủ 841 hàng của Authorship và chọn ngẫu nhiên 1.500 hàng mỗi bộ PMLB lớn hơn với seed 29172. Churn bỏ số điện thoại, bang và mã vùng. Nhãn dương là 1 trên Churn và Twonorm. Với bộ nhiều lớp, lấy lớp mang mã nhỏ nhất so với phần còn lại, gồm Authorship, Mfeat Fourier, Segmentation (0), Page Blocks, Satimage (1) và Texture (2). Bốn bộ sinh riêng gồm phân loại có nhiễu, Hastie 10-2, hai cung trăng và hai vòng tròn. Mỗi bộ có 1.500 hàng, seed 29172. Kết quả chỉ xét phân loại nhị phân. Không có đủ ID tác giả con, người viết, trang, ảnh gốc hoặc nhóm không gian để tuyên bố khả năng khái quát sang nguồn thu thập mới.
+
+## Kiểm chứng từng lượt trên ba bộ bổ sung · 15/12/2026
+
+Ba bài toán phân loại nhị phân dùng toàn bộ hàng và đặc trưng gốc, giữ nhãn riêng, không lấy mẫu. Mục tiêu là tối đa Macro-F1. Cả ba nhánh của mỗi bài toán dùng chung tập phát triển, các phần chia CV và tập test. Studio giữ các dòng có cùng đặc trưng trong cùng nhóm khi chia. Seed của Studio là 42.
+
+| Nguồn | Bài toán và nhãn dương | Hàng × đặc trưng | Số dương | Test (dương) |
+|---|---|---:|---:|---:|
+| [Pumpkin Seeds, Köklü và cộng sự](https://www.muratkoklu.com/datasets/) · [Bài báo năm 2021](https://doi.org/10.1007/s10722-021-01226-0) | Phân biệt hai giống hạt bí bằng số đo hình thái, `Class = URGUP_SIVRISI` | 2.500 × 12 | 1.200 | 500 (240) |
+| [PC4, OpenML 1049](https://www.openml.org/d/1049) · [Thông tin nguồn](https://www.openml.org/api/v1/json/data/1049) | Phân loại mô-đun phần mềm có lỗi, `c = TRUE` | 1.458 × 37 | 178 | 292 (36) |
+| [Taiwanese Bankruptcy Prediction, UCI 572](https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction) | Phân loại doanh nghiệp theo nhãn phá sản, `Bankrupt? = 1` | 6.819 × 95 | 220 | 1.364 (44) |
+
+Pumpkin Seeds và PC4 được chuyển từ ARFF sang CSV, đối chiếu tệp PC4 với MD5 của OpenML. Taiwanese Bankruptcy giữ nguyên CSV của UCI. [Báo cáo 069](../reports/069-feedback-threshold-confirmation.md) từng dùng 4.000 dòng của bộ này để kiểm tra chọn ngưỡng. Khi đánh giá phương pháp mới, thống kê riêng hai bộ còn lại. Phép chia của Studio đánh giá phân loại trên bảng, chưa kiểm tra tổng quát hóa theo thời gian hoặc sang dự án phần mềm khác.
+
+[Tệp nguồn, SHA-256 và mã chia dữ liệu](../scripts/studio_hypothesis_study.py) · [Báo cáo 093](../reports/093-studio-three-datasets.md)

@@ -1,8 +1,12 @@
 # Kết quả so sánh năm phương pháp
 
-[Tổng kết hiện hành](../reports/088-project-handoff.md) · [Đối chiếu 108 quyết định](../reports/086-review-studio-079.md) · [Phiên web thật và mô hình tải về](../reports/087-studio-release.md)
+**17/12/2026 · [Năm phương pháp trên ba bộ của ML Studio](../reports/102-targets-and-five-methods.md).** Macro-F1 trung bình trên tập kiểm tra với seed 42 của ML Studio từng lượt đạt 0,82732, theo luật 0,81842, Agent theo nhóm 0,81760, Random Search 0,80900 và Optuna TPE 0,80626. ML Studio dẫn đầu trên PC4 và Taiwanese Bankruptcy. Random Search dẫn đầu trên Pumpkin Seeds. [Bảng kết quả](../reports/evidence/102-results.csv)
 
-**12/12/2026 · 36 ca, thêm 079 làm mốc so trực tiếp.** Stacking có feedback 0,95074, 079 và theo luật 0,95016, Optuna TPE 0,94984, stacking ẩn feedback 0,94808, Random Search 0,94770. Điểm là macro-F1 test trung bình trên 12 bài toán mới, cả ba nhánh GPT dùng GPT‑5.4 nano low. Tách riêng tám bộ PMLB, 079 đạt 0,96381 và stacking có feedback đạt 0,96062. Giữ 079 làm mặc định. [Báo cáo 085](../reports/085-feedback-and-stacking.md) · [Kết quả từng bộ](../artifacts/feedback_stack_validation/study_summary.json)
+[Tổng kết ngày 12/12](../reports/088-project-handoff.md) · [Đối chiếu 108 quyết định](../reports/086-review-studio-079.md) · [Phiên web thật và mô hình tải về](../reports/087-studio-release.md)
+
+**15/12/2026 · Thay đổi trên web.** [Studio mặc định kiểm chứng từng lượt](../reports/094-studio-default.md). [Đối chứng ba bộ dữ liệu](../reports/093-studio-three-datasets.md) dùng 079 và một luật chọn thay đổi làm mốc. Các bảng năm và sáu phương pháp dưới đây giữ kết quả của đúng phiên bản đã chạy.
+
+**12/12/2026 · 36 ca, thêm 079 làm mốc so trực tiếp.** Stacking có feedback 0,95074, 079 và theo luật 0,95016, Optuna TPE 0,94984, stacking ẩn feedback 0,94808, Random Search 0,94770. Điểm là macro-F1 test trung bình trên 12 bài toán mới, cả ba nhánh GPT dùng GPT‑5.4 nano low. Tách riêng tám bộ PMLB, 079 đạt 0,96381 và stacking có feedback đạt 0,96062. Ở mốc này, dự án giữ 079. [Báo cáo 085](../reports/085-feedback-and-stacking.md) · [Kết quả từng bộ](../artifacts/feedback_stack_validation/study_summary.json)
 
 **09/12/2026.** Trên ba bộ dữ liệu mới, 45 phiên dùng cùng quy tắc chọn ngưỡng CV. GPT có feedback đạt macro-F1 test 0,7912, bằng phương pháp theo luật và thấp hơn nhánh ẩn feedback 0,00535. [Bảng mới và phân tích từng ca](../reports/079-five-methods-studio-holdout.md) · [Giao thức đã khóa](STUDIO_FIVE_METHODS.md)
 

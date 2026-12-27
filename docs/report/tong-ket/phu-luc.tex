@@ -1,0 +1,64 @@
+\appendix
+\section{Nhật ký 24 lượt của phiên minh họa}\label{app:trace}
+\noindent Điểm CV ở ngưỡng riêng của từng cấu hình. Cột gốc chỉ lượt được dùng làm mốc. HGB là Histogram Gradient Boosting, ET là Extra Trees.
+\input{do-thi-phien}
+\begingroup
+\renewcommand{\baselinestretch}{1.00}\small\renewcommand{\arraystretch}{1.02}\setlength{\tabcolsep}{4pt}
+\ct{\begin{tabularx}{\linewidth}{@{}rrYrrrrr@{}}\toprule
+\textbf{Lượt} & \textbf{Gốc} & \textbf{Họ và thay đổi} & \textbf{Ngưỡng} & \textbf{Macro-F1} & \textbf{Precision} & \textbf{Recall} & \textbf{Accuracy}\\\midrule
+1 & --- & Hồi quy logistic & 0,16 & 0,68559 & 0,33034 & 0,49621 & 0,95130\\
+2 & --- & Cây quyết định & 0,50 & 0,62991 & 0,26242 & 0,31439 & 0,94940\\
+3 & --- & Random Forest & 0,28 & 0,70697 & 0,41069 & 0,46023 & 0,96126\\
+4 & --- & Extra Trees & 0,24 & 0,71503 & 0,41239 & 0,49621 & 0,96089\\
+5 & --- & HGB & 0,05 & 0,72845 & 0,48928 & 0,46023 & 0,96700\\
+6 & --- & SVC & 0,28 & 0,63486 & 0,22905 & 0,45644 & 0,93284\\
+7 & --- & KNN & 0,40 & 0,65323 & 0,34974 & 0,30871 & 0,95924\\
+8 & --- & Gaussian NB & 0,70 & 0,25952 & 0,04106 & 0,91098 & 0,30645\\
+\midrule
+9 & 5 & HGB, L2 0,1 & 0,03 & 0,73474 & 0,42782 & 0,57197 & 0,96150\\
+10 & 9 & HGB, L2 1 & 0,05 & 0,73277 & 0,41355 & 0,59091 & 0,95973\\
+11 & 9 & HGB, số vòng 200 & 0,05 & 0,73410 & 0,50316 & 0,46780 & 0,96792\\
+12 & 9 & HGB, cân bằng lớp & 0,20 & 0,72458 & 0,43889 & 0,50189 & 0,96321\\
+13 & 9 & HGB, số lá 15 & 0,08 & 0,72714 & 0,43561 & 0,51894 & 0,96279\\
+14 & 9 & HGB, số vòng 400 & 0,03 & 0,73196 & 0,49463 & 0,46780 & 0,96743\\
+15 & 9 & HGB, tốc độ học 0,01 & 0,13 & 0,70934 & 0,40170 & 0,48485 & 0,96010\\
+16 & 9 & HGB, L2 10 & 0,13 & 0,72014 & 0,40583 & 0,53409 & 0,95973\\
+17 & 9 & HGB, số lá 7 & 0,13 & 0,71607 & 0,38989 & 0,54356 & 0,95784\\
+18 & 9 & HGB, số lá 63 & 0,03 & 0,73676 & 0,43460 & 0,57008 & 0,96218\\
+19 & 18 & HGB, số vòng 200 & 0,03 & 0,73882 & 0,48299 & 0,50758 & 0,96658\\
+20 & 19 & HGB, L2 1 & 0,05 & 0,73679 & 0,45761 & 0,53220 & 0,96456\\
+21 & 19 & HGB, số lá 15 & 0,05 & 0,73157 & 0,47006 & 0,49242 & 0,96566\\
+22 & 19 & HGB, số vòng 400 & 0,03 & 0,73208 & 0,49106 & 0,47159 & 0,96719\\
+23 & 19 & HGB, cân bằng lớp & 0,13 & 0,72734 & 0,48216 & 0,46212 & 0,96664\\
+24 & 4 & ET, cân bằng lớp & 0,24 & 0,71181 & 0,42855 & 0,45833 & 0,96279\\
+\bottomrule
+\end{tabularx}\scap{Nhật ký tìm kiếm trên Taiwanese Bankruptcy. Điểm cao nhất ở lượt 19.}}
+\endgroup
+\source{Nguồn dữ liệu tại \vc{web/studio/demo-steps.json}. Các cột điểm là trung bình ba lần lặp kiểm định chéo trên tập phát triển. Bảng số liệu kèm theo giữ đủ chữ số khi tính chênh lệch.}
+\clearpage
+\section{Cài đặt và kiểm tra kết quả}\label{app:run}
+\subsubsection*{B.1. Chạy ứng dụng tại máy cá nhân}
+\href{\repo/archive/d19febd749d0c5b8f604b39602e7a5325b8a1ac6.zip}{Tải mã nguồn ML Studio phiên bản \vc{d19febd7}} và giải nén. Trên macOS hoặc Linux có Python 3.11 và \vc{uv}, mở thư mục gốc của dự án rồi chạy hai lệnh sau.
+\cmd{uv sync --project web/studio --frozen}
+\cmd{web/studio/.venv/bin/python -m scripts.studio\_web}
+Để xem lại lượt 18 của phiên mẫu mà không gọi API, mở địa chỉ
+\cmd{http://127.0.0.1:8765/\#demo-steps/18}
+Để tạo phiên mới, tạo tệp \vc{.env} theo mẫu \vc{.env.example} và đặt biến \vc{OPENAI\_API\_KEY} trên máy. Không đưa tệp chứa khóa vào Git.
+
+\subsubsection*{B.2. Dự đoán bằng gói mô hình}
+Giải nén gói mô hình rồi chạy các lệnh sau trong thư mục vừa giải nén
+\cmd{python3.11 -m venv .venv}
+\cmd{.venv/bin/python -m pip install -r requirements.txt}
+\cmd{.venv/bin/python predict.py du\_lieu\_moi.csv du\_doan.csv}
+Tệp mới cần đủ cột trong \vc{columns.csv}, có thể đổi thứ tự và bỏ nhãn. Chọn tên tệp đầu ra chưa tồn tại. Cột \vc{prediction} lưu nhãn dự đoán, \vc{score} lưu điểm lớp dương. Với SVC, điểm này chưa được hiệu chỉnh thành xác suất. Dự đoán không gọi GPT.
+
+\subsubsection*{B.3. Kiểm tra số liệu từ bản ghi đã lưu}
+Các tệp CSV trong thư mục \vc{minh-chung/} của gói LaTeX dùng dấu chấm thập phân. Chạy \vc{python3 minh-chung/kiem-tra.py} để tính lại các chỉ số chính mà không gọi GPT.
+
+\lead{Kết quả chính.} Tệp \vc{ket-qua.csv} ghi 15 kết quả của Bảng~\ref{tab:five}, gồm số ca TP, FP, FN và TN. Tính Macro-F1 cho từng dòng, sau đó lấy trung bình ba dòng của mỗi phương pháp trước khi làm tròn. Các khoảng bootstrap đã tính nằm trong \vc{bootstrap.csv}.
+
+\lead{Đề xuất của Agent.} Tệp \vc{de-xuat.csv} lưu 48 phép so sánh ở ngưỡng gốc và điểm sau khi chọn lại ngưỡng. Tệp \vc{nhat-ky.csv} ghi đủ 24 lượt trong Phụ lục~\ref{app:trace}. Lượt 18 ứng với quyết định thứ 10 sau tám lượt khởi tạo.
+
+\lead{Ngân sách và lựa chọn GPT.} Tệp \vc{phan-nhom.csv} chứa 18 tỷ lệ dùng để xác lập hai mốc. Tệp \vc{muc-tieu.csv} ghi 39 mục tiêu khi chấm ba mô hình ngôn ngữ. Danh sách tám bộ gồm Breast-w, Madelon, QSAR, MAGIC, Phoneme, Blood Transfusion, Sonar và Spambase. Tệp \vc{diem-gpt.csv} ghi các thành phần điểm trước khi làm tròn.
+
+\source{Đối chứng CPU sử dụng scikit-learn 1.9.1, NumPy 2.4.6 và Optuna 4.9.0. Các phiên của Agent từng lượt dùng \vc{gpt-5.4-nano-2026-03-17}. Khi gọi lại API, chuỗi cấu hình có thể thay đổi.}

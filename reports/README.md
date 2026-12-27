@@ -1,6 +1,22 @@
 # Báo cáo tiến độ
 
-**Bản bàn giao 12/12/2026** · [Báo cáo tổng kết](088-project-handoff.md) · [Slide](../docs/defense/ML-Studio.pptx) · [Video demo](../docs/defense/ML-Studio-demo.mp4) · [Hỏi đáp bảo vệ](../docs/defense/DEMO.md)
+**27/12/2026** · [107 · Bàn giao mã ML Studio và báo cáo Project III](107-studio-release.md) · [Mã nguồn đã kiểm tra](https://github.com/quangdao2k5/AI-Agent-for-Automated-Machine-Learning-Experiment-Planning-and-Optimization/tree/d19febd749d0c5b8f604b39602e7a5325b8a1ac6) · [Kết quả kiểm tra và mã băm](evidence/107-studio-release.json)
+
+**27/12/2026** · [106 · Rà soát báo cáo tổng Project III](106-project-iii-final-review.md) · [Bản nộp 27 trang](../output/pdf/Project3_DKTQuang_20235202_DoiChung.pdf) · [LaTeX và số liệu](../output/pdf/Project3_DKTQuang_20235202_DoiChung_LaTeX.zip) · [Bằng chứng kiểm tra](evidence/106-project-iii-review.json)
+
+**26/12/2026** · [105 · Kiểm tra hai phiên demo Sonar và Churn](105-live-demo-check.md) · [48 lượt và kiểm tra mô hình](evidence/105-live-demo.json) · [Kịch bản trực tiếp](../docs/defense/bao-ve/Kich-ban-demo.pdf)
+
+**24/12/2026** · [104 · Chạy thử Sonar và Churn trên web](104-live-demo-datasets.md) · [Hai CSV](../docs/defense/bao-ve/du-lieu-demo/) · [Kịch bản PDF](../docs/defense/bao-ve/Kich-ban-demo.pdf) · [Xem lại ngoại tuyến](../docs/defense/bao-ve/Xem-lai-demo.html) · [Kết quả đo](evidence/104-live-demo.json)
+
+**17/12/2026** · [103 · Chọn bằng CV và huấn luyện lại trên toàn bộ CSV](103-studio-full-data-training.md) · [Kiểm tra phần mềm](evidence/103-studio-full-data.json)
+
+**Bản tổng kết 17/12/2026** · [Slide PDF](../docs/defense/bao-ve/ML-Studio-Bao-cao-18-slide.pdf) · [PowerPoint](../docs/defense/bao-ve/ML-Studio-Bao-cao-18-slide.pptx) · [Báo cáo cuối kỳ](../output/pdf/Project3_DKTQuang_20235202_DoiChung.pdf) · [Lời trình bày](../docs/defense/bao-ve/Loi-trinh-bay-18-slide.pdf) · [Demo trực tiếp](../docs/defense/bao-ve/Kich-ban-demo.pdf) · [Benchmark và năm phương pháp](102-targets-and-five-methods.md)
+
+**Cập nhật 16/12/2026** · [Thực nghiệm Agent v2](095-studio-adaptive-feedback.md) · [Kiểm tra số lỗi từng lượt trên web](096-studio-cutoff-and-error-checks.md) · [Ảnh lượt 18](evidence/096-turn18.png)
+
+**Bản bàn giao 12/12/2026** · [Báo cáo tổng kết](088-project-handoff.md) · Slide bản Git `d6326663` · [Video demo](../docs/defense/ML-Studio-demo.mp4) · [Hỏi đáp bảo vệ](https://github.com/quangdao2k5/AI-Agent-for-Automated-Machine-Learning-Experiment-Planning-and-Optimization/blob/d63266630c015e35daa2da7363944365441153e3/docs/defense/DEMO.md)
+
+**Cập nhật sản phẩm 15/12/2026** · [Studio mặc định kiểm chứng từng lượt](094-studio-default.md) · [Mở ví dụ đổi hướng sau lượt 17](http://127.0.0.1:8765/#demo-steps/18)
 
 ## Báo cáo hàng tuần
 
@@ -23,6 +39,7 @@ Kết quả chỉ tính công việc thực hiện trong tuần, không lặp l�
 | 8 | [Báo cáo tuần 8](weekly/WEEK_08.md) | So sánh 5 phương pháp trên 45 phiên và rà soát 64 mẫu reasoning |
 | 9 | [Báo cáo tuần 9](weekly/WEEK_09.md) | Kiểm chứng sáu trần v4, so sánh ba LLM và chốt GPT-5 mini sau kiểm chứng trên Raisin |
 | 10 | [Báo cáo tuần 10](weekly/WEEK_10.md) | Kiểm chứng tác dụng của feedback và đưa quy trình thực nghiệm lên ML Studio |
+| 11 | [Bản gửi giảng viên](weekly/WEEK_11.md) · [Bản trình bày](089-week-11-presentation.md) | Hoàn thiện demo, so sánh các cách dùng feedback và giải thích quyết định giữ 079 |
 
 ## Báo cáo các đầu việc lớn
 
@@ -161,3 +178,18 @@ Cập nhật báo cáo [016](016-focused-demo-and-positioning.md): demo có chu�
 - [086 · Đánh giá cách 079 sử dụng phản hồi](086-review-studio-079.md) đối chiếu 108 quyết định và chấm 36 giải thích ở lượt 16.
 - [087 · Nghiệm thu Studio và tải mô hình](087-studio-release.md) ghi phiên thật, đồ thị CV, bản phát lại và kiểm tra dự đoán CSV mới.
 - [088 · Tổng kết và bàn giao Project 3](088-project-handoff.md) tổng hợp phương pháp, chi phí, benchmark, sản phẩm và tài liệu bảo vệ.
+- [089 · Trình bày tuần 11](089-week-11-presentation.md) nối kết quả tuần 10 với demo ML Studio, các hướng cải thiện và kết quả kiểm chứng trên 12 bài toán.
+- [090 · Báo cáo Project III bằng LaTeX](090-project-iii-latex.md)
+- [091 · Giải thích từng lượt và trần API](091-studio-trial-explanations.md) đối chiếu quyết định GPT với lịch Python, kết quả Banknote và phiên mẫu Breast Cancer.
+- [092 · Kiểm chứng từng đề xuất trên Phoneme](092-studio-hypotheses.md) so sánh 079, GPT chọn từng thay đổi và luật chọn thay đổi đầu tiên. [Đề xuất gốc, kết quả và số liệu đối chứng](evidence/092-phoneme.json)
+- [093 · Đối chiếu trên ba bộ dữ liệu bổ sung](093-studio-three-datasets.md) ghi nhận hai thắng và một hòa so với 079 trên Macro-F1 test. [Chín phiên](evidence/093-three-datasets.json) · [96 thay đổi](evidence/093-moves.csv) · [Đối chiếu theo mẫu test](evidence/093-paired-test.json)
+- [094 · Studio mặc định kiểm chứng từng lượt](094-studio-default.md) giữ 079 để đối chiếu, thêm phiên mẫu Taiwanese Bankruptcy, cảnh báo nhầm chiều và tải mô hình khi dừng theo trần.
+- [095 · Đổi hướng sau ba lần thử không cải thiện](095-studio-adaptive-feedback.md) so sánh v2 với v1 trên ba bộ. Giữ v1 sau hai lần giảm điểm và một lần hòa.
+- [096 · Kiểm tra từng giả thuyết bằng số lỗi và thử tinh chỉnh ngưỡng](096-studio-cutoff-and-error-checks.md) đối chiếu 64 lượt, thử 99 ngưỡng trên bốn phiên hiện tại và 36 phiên lưu trữ, cập nhật Studio.
+- [097 · Báo cáo và slide theo phiên kiểm chứng từng lượt](097-defense-alignment.md)
+- [098 · Bảo vệ toàn bộ Project III](098-project-iii-defense.md)
+- [099 · Tổng kết Project III với giải pháp kiểm chứng từng lượt](099-project-iii-final.md)
+- [100 · Tách slide báo cáo và demo trực tiếp](100-presentation-and-live-demo.md)
+- [101 · Cách chấm điểm và kết quả của ba mô hình lập kế hoạch](101-llm-benchmark-defense.md)
+- [102 · Nguồn của 39 mục tiêu và đối chứng năm phương pháp](102-targets-and-five-methods.md) · [18 slide](../docs/defense/bao-ve/ML-Studio-Bao-cao-18-slide.pptx) · [Bảng kết quả](evidence/102-results.csv) · [Tài liệu bảo vệ](../output/ML-Studio-Bao-ve-18-slide.zip)
+- [103 · Huấn luyện mô hình trên toàn bộ CSV mới](103-studio-full-data-training.md)

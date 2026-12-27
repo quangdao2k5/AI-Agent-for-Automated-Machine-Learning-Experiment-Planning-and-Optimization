@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-27",
+  "scope": "Project III report. Local offline replay using saved actions and original research splits. No new OpenAI requests.",
+  "build": {
+    "pages": 27,
+    "figures": 6,
+    "tables": 18,
+    "links_resolved": 80,
+    "external_urls": 24,
+    "historical_files": 6,
+    "zip_local_text_matches": true
+  },
+  "tests": {
+    "studio_unit": 44,
+    "http_fixture": 8,
+    "api_calls": 0
+  },
+  "source_check": {
+    "archived_hashes": {
+      "studio_engine.py": "2778f847fe49249cd5abacc6fb9c78324577b3362b9c6e9598add9e4cfae3500",
+      "studio_hypothesis.py": "05a7a728224fd5a68c2080341fd9259512e050fdac3a6a359fff9e4b0ea15eaa",
+      "studio_feedback.py": "b3a395f28afe9dcc47a18b6c80b584a2f56d40ea190c097087d567c89daf5339",
+      "selected_llm_v4.json": "12227f094493838ab1f5b23f3882b51dc86b3cac13e3e96c38a90779beeaed0e",
+      "grounded_cost_policy_v4.json": "88ff48e6ec1c152262c5223eded18f382f5aaaa9821a65faf23da22c46123332",
+      "experiment_space.json": "ac17e845d8a7d5011f4cc5eeb1ceabd4a9f6e12ff7d03e0534eaccfc6cfb09d6"
+    },
+    "current_hashes": {
+      "studio_engine.py": "2778f847fe49249cd5abacc6fb9c78324577b3362b9c6e9598add9e4cfae3500",
+      "studio_hypothesis.py": "2c592092f1b5e21ee93d236624373077a36b267f3402183da997b51e8aaf7b78",
+      "studio_feedback.py": "b3a395f28afe9dcc47a18b6c80b584a2f56d40ea190c097087d567c89daf5339",
+      "selected_llm_v4.json": "12227f094493838ab1f5b23f3882b51dc86b3cac13e3e96c38a90779beeaed0e",
+      "grounded_cost_policy_v4.json": "88ff48e6ec1c152262c5223eded18f382f5aaaa9821a65faf23da22c46123332",
+      "experiment_space.json": "ac17e845d8a7d5011f4cc5eeb1ceabd4a9f6e12ff7d03e0534eaccfc6cfb09d6"
+    },
+    "original_audit_command": "Stopped at Metadata changed. Original protocol unchanged.",
+    "alternative": "Compared all non-hash fields and the historical aggregates before replay. Re-evaluated measurements and request digests independently. Used stored GPT decisions, recomputed test predictions and paired bootstrap."
+  },
+  "independent_replay": {
+    "changed": [
+      "studio_hypothesis.py"
+    ],
+    "measures": {
+      "bankruptcy": {
+        "hypothesis-v1": {
+          "warmup": true,
+          "measurements": true,
+          "matched_requests": 16,
+          "requests": 16,
+          "outcomes": true,
+          "text_checks": true
+        },
+        "079": {
+          "warmup": true,
+          "measurements": true,
+          "matched_requests": 3,
+          "requests": 3
+        },
+        "first_valid": {
+          "warmup": true,
+          "measurements": true,
+          "matched_requests": 0,
+          "requests": 0
+        },
+        "bootstrap": true
+      },
+      "pc4": {
+        "hypothesis-v1": {
+          "warmup": true,
+          "measurements": true,
+          "matched_requests": 16,
+          "requests": 16,
+          "outcomes": true,
+          "text_checks": true
+        },
+        "079": {
+          "warmup": true,
+          "measurements": true,
+          "matched_requests": 3,
+          "requests": 3
+        },
+        "first_valid": {
+          "warmup": true,
+          "measurements": true,
+          "matched_requests": 0,
+          "requests": 0
+        },
+        "bootstrap": true
+      },
+      "pumpkin": {
+        "hypothesis-v1": {
+          "warmup": true,
+          "measurements": true,
+          "matched_requests": 16,
+          "requests": 16,
+          "outcomes": true,
+          "text_checks": true
+        },
+        "079": {
+          "warmup": true,
+          "measurements": true,
+          "matched_requests": 3,
+          "requests": 3
+        },
+        "first_valid": {
+          "warmup": true,
+          "measurements": true,
+          "matched_requests": 0,
+          "requests": 0
+        },
+        "bootstrap": true
+      }
+    }
+  },
+  "cpu_reference": "102-five-methods.json",
+  "test_macro_f1": {
+    "random": 0.8090005740985574,
+    "tpe": 0.8062647124008051,
+    "hypothesis-v1": 0.8273226206775841,
+    "079": 0.8176044497079975,
+    "first_valid": 0.8184152809475661
+  },
+  "cpu_arms_recomputed": 6,
+  "final_models_refitted": 15,
+  "comparison_session_trials": 216,
+  "model_selection_targets": 39,
+  "calibration_ratios": 18,
+  "verified_api_request_digests": 57,
+  "summary": [
+    "Macro-F1 trung bình trên tập kiểm tra",
+    "  ML Studio từng lượt     0.82732",
+    "  Theo luật               0.81842",
+    "  Agent theo nhóm         0.81760",
+    "  Random Search           0.80900",
+    "  Optuna TPE              0.80626",
+    "Chênh lệch so với luật +0.00891",
+    "Thử nghiệm đổi hướng 0.81560",
+    "Tổng chi phí API của ba phiên 0.03722640 USD",
+    "Macro-F1 tại ngưỡng gốc, số lượt tăng, hòa, giảm 8 3 37",
+    "Lượt được chọn trên Taiwanese Bankruptcy 19",
+    "Mốc nhóm A 40.96%",
+    "Mốc nhóm B 24.87%",
+    "gpt_5_4_nano đạt 33/39, tổng điểm 74.33/100",
+    "gpt_5_mini đạt 34/39, tổng điểm 73.73/100",
+    "gpt_4_1_mini đạt 32/39, tổng điểm 72.53/100",
+    "01-Sonar.csv chọn lượt 13, macro_f1 0.86836",
+    "02-Churn.csv chọn lượt 22, recall 0.90505"
+  ],
+  "other_archive_entries_unchanged": 12,
+  "files_sha256": {
+    "Project3_DKTQuang_20235202_DoiChung.pdf": "bc245534d9bbe0a138e6892f10e09f1d5026b727c52f78ed4dcbe1eda565bb18",
+    "Project3_DKTQuang_20235202_DoiChung_LaTeX.zip": "9ed083f53cbb8d61a2abb9b157c8b5337713ce8fdf57cf90849d3af99098e3b8"
+  }
+}

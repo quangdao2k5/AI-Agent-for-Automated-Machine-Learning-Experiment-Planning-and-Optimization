@@ -4,7 +4,7 @@ Ngày 12/12/2026 · Báo cáo tổng kết Project 3
 
 **Bản bàn giao dùng thuật toán 079 với GPT‑5.4 nano.** Người dùng có thể tải CSV, chọn mục tiêu, kiểm tra quyết định sau từng nhóm thí nghiệm rồi tải mô hình để dự đoán dữ liệu mới. Trên 36 phiên kiểm chứng gần nhất, 079 đạt **0,95016 macro-F1 test**, bằng phương pháp theo luật. Người dùng có thể truy vết cách Agent sử dụng phản hồi. Thực nghiệm chưa chứng minh GPT giúp 079 vượt luật.
 
-[Slide bảo vệ](../docs/defense/ML-Studio.pptx) · [Video 60 giây](../docs/defense/ML-Studio-demo.mp4) · [Kịch bản và hỏi đáp](../docs/defense/DEMO.md) · [Cài đặt và kiểm tra](../docs/RELEASE.md)
+[Slide bảo vệ](https://github.com/quangdao2k5/AI-Agent-for-Automated-Machine-Learning-Experiment-Planning-and-Optimization/blob/d63266630c015e35daa2da7363944365441153e3/docs/defense/ML-Studio.pptx) · [Video 60 giây](../docs/defense/ML-Studio-demo.mp4) · [Kịch bản và hỏi đáp](https://github.com/quangdao2k5/AI-Agent-for-Automated-Machine-Learning-Experiment-Planning-and-Optimization/blob/d63266630c015e35daa2da7363944365441153e3/docs/defense/DEMO.md) · [Cài đặt và kiểm tra](../docs/RELEASE.md)
 
 ## 1. Bài toán và đóng góp
 

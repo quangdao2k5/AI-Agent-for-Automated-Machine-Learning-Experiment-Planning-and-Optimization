@@ -1,5 +1,21 @@
 # Roadmap 10 tuần
 
+**27/12/2026** · [Bàn giao mã ML Studio và báo cáo Project III](reports/107-studio-release.md). Đã xác nhận phiên bản `d19febd7` trên GitHub và kiểm tra 44 bài kiểm thử Studio cùng 8 tình huống HTTP từ bản sao sạch. Phụ lục B.1 có liên kết tải đúng phiên bản.
+
+**27/12/2026** · [Rà soát báo cáo tổng Project III](reports/106-project-iii-final-review.md). Đã phát lại 216 lượt từ chín phiên, chạy lại hai đối chứng CPU trên ba bộ dữ liệu, đối chiếu 15 kết quả và kiểm tra bản PDF biên dịch từ gói LaTeX. [Báo cáo 27 trang](output/pdf/Project3_DKTQuang_20235202_DoiChung.pdf) · [Nguồn và số liệu](output/pdf/Project3_DKTQuang_20235202_DoiChung_LaTeX.zip).
+
+**26/12/2026** · [Kiểm tra trực tiếp Sonar và Churn](reports/105-live-demo-check.md). Hai phiên hoàn tất 48 lượt, đã đo lại điểm, kiểm tra mô hình tải về và đối chiếu giao diện trên Chromium và WebKit. [Kịch bản 5 phút](docs/defense/bao-ve/Kich-ban-demo.pdf) · [Bằng chứng](reports/evidence/105-live-demo.json)
+
+**24/12/2026** · [Demo Sonar và Churn](reports/104-live-demo-datasets.md). Đã tải hai CSV qua web, chạy 48 lượt, kiểm tra mô hình và bản xem lại ngoại tuyến. [Tệp để tải lên](docs/defense/bao-ve/du-lieu-demo/) · [Kịch bản 5 phút và 3 phút](docs/defense/bao-ve/Kich-ban-demo.pdf)
+
+**17/12/2026** · [Huấn luyện mô hình trên toàn bộ CSV mới](reports/103-studio-full-data-training.md). Đã cập nhật hai chế độ web, gói tải về, slide và báo cáo. Các phiên nghiên cứu giữ nguyên cách chia và kết quả.
+
+**Bảo vệ Project III · 17/12/2026.** [18 slide báo cáo](docs/defense/bao-ve/ML-Studio-Bao-cao-18-slide.pptx) · [Lời trình bày](docs/defense/bao-ve/Loi-trinh-bay-18-slide.pdf) · [Kịch bản demo trực tiếp](docs/defense/bao-ve/Kich-ban-demo.pdf) · [Tải trọn bộ](output/ML-Studio-Bao-ve-18-slide.zip) · [Báo cáo 102](reports/102-targets-and-five-methods.md)
+
+**Cập nhật 16/12/2026.** [Thử thay đổi cách dùng feedback](reports/095-studio-adaptive-feedback.md) cho Macro-F1 test trung bình 0,81560 so với 0,82732 của v1 trên ba bộ. Giữ v1 và cách chọn ngưỡng cũ. [Đã kiểm tra 64 lượt và bổ sung số lỗi trên web](reports/096-studio-cutoff-and-error-checks.md). Còn cần dữ liệu độc lập để đánh giá riêng đóng góp của feedback.
+
+**Cập nhật 15/12/2026.** [Studio mặc định kiểm chứng từng lượt](reports/094-studio-default.md). Cách chạy theo nhóm 079 vẫn có trong cấu hình phiên.
+
 **Bản bàn giao 12/12/2026.** Đã chốt Studio 079 với GPT‑5.4 nano. [Tổng kết và tài liệu trình bày](reports/088-project-handoff.md) · [Cài đặt](docs/RELEASE.md). Các mốc cũ bên dưới ghi lịch sử thay đổi giao thức.
 
 **Đề tài:** AI Agent for Automated Machine Learning Experiment Planning and Optimization  
@@ -323,7 +339,8 @@ Bằng chứng ban đầu: [báo cáo 006](reports/006-baseline-and-pilot.md). P
 - [x] Đối chiếu số liệu giữa báo cáo, slide, dashboard và artifact.
 - [x] Hoàn thiện báo cáo, trích dẫn, slide và danh sách giới hạn của nghiên cứu.
 - [x] Quay video demo dự phòng, giữ một phiên kết quả có thể xem offline.
-- [ ] Tập trả lời trực tiếp với giảng viên theo [kịch bản và hỏi đáp](docs/defense/DEMO.md), gồm các câu hỏi tại sao dùng Agent, so sánh có công bằng không, feedback giúp gì, vì sao Agent có thể thua Optuna và chi phí API có đáng không.
+- [x] Chọn và chạy thử hai CSV cho buổi bảo vệ. Đã kiểm tra cả hai gói mô hình và [48 lượt xem lại](docs/defense/bao-ve/Xem-lai-demo.html). [Báo cáo 104](reports/104-live-demo-datasets.md)
+- [ ] Tập trả lời trực tiếp với giảng viên theo [kịch bản và hỏi đáp](docs/defense/bao-ve/DEMO.md), gồm các câu hỏi tại sao dùng Agent, so sánh có công bằng không, feedback giúp gì, vì sao Agent có thể thua Optuna và chi phí API có đáng không.
 - [x] Rà soát repo trước bàn giao; giữ API key và dữ liệu không được phép công khai ngoài repo.
 
 **Đầu ra:** repo, báo cáo, slide, video và demo sẵn sàng bàn giao.
@@ -743,5 +760,28 @@ Sao chép mẫu này mỗi cuối tuần. Liên kết đến file, kết quả h
 
 - [x] Chấm 36 mốc có kế hoạch trước và đối chiếu 108 quyết định khóa sẵn. [Báo cáo 086](reports/086-review-studio-079.md)
 - [x] Chạy phiên thật bằng GPT‑5.4 nano và baseline trên cùng dữ liệu. Kiểm tra ZIP bằng CSV không có nhãn, đảo cột. Bổ sung đồ thị và xem lại miễn phí. [Báo cáo 087](reports/087-studio-release.md)
-- [x] Chạy lại từ bản sao Git sạch, kiểm tra HTTP, trình duyệt, bảng 079, 085 và hồ sơ rubric. Hoàn thành [tổng kết 088](reports/088-project-handoff.md), [slide](docs/defense/ML-Studio.pptx), [video](docs/defense/ML-Studio-demo.mp4) và [hỏi đáp](docs/defense/DEMO.md).
+- [x] Chạy lại từ bản sao Git sạch, kiểm tra HTTP, trình duyệt, bảng 079, 085 và hồ sơ rubric. Hoàn thành [tổng kết 088](reports/088-project-handoff.md), slide bản Git `d6326663`, [video](docs/defense/ML-Studio-demo.mp4) và [hỏi đáp](https://github.com/quangdao2k5/AI-Agent-for-Automated-Machine-Learning-Experiment-Planning-and-Optimization/blob/d63266630c015e35daa2da7363944365441153e3/docs/defense/DEMO.md).
 - [ ] Ghi nhận trải nghiệm từ người dùng lần đầu. Phần tối ưu tiếp để sau theo quyết định giữ 079.
+
+### Tuần 11 · 07–13/12/2026 · Chuẩn bị báo cáo tiến độ sau tuần 10
+
+- [x] Tổng hợp kết quả demo và các lần thử cải thiện feedback, tách đối chứng có và ẩn feedback khỏi quyết định có thay 079 hay không. [Bản trình bày 089](reports/089-week-11-presentation.md) · [Bản ngắn gửi giảng viên](reports/weekly/WEEK_11.md)
+- [ ] Rà lại slide và demo sau khi dùng thử, diễn tập trước buổi báo cáo cuối dự kiến tuần sau.
+
+### 14/12/2026 · Báo cáo cuối học phần
+
+- [x] Hoàn tất báo cáo Project III, biên dịch từ gói nguồn XeLaTeX và kiểm tra bản PDF 31 trang. [Biên bản 090 và tệp bàn giao](reports/090-project-iii-latex.md)
+
+### 15/12/2026 · Phản hồi khi dùng thử ML Studio
+
+- [x] Giải thích trần API, cho phép chọn điểm trên biểu đồ và truy lại căn cứ từng lượt. Kiểm tra trên Banknote, Breast Cancer và các phiên cũ. [Báo cáo 091](reports/091-studio-trial-explanations.md)
+- [x] Thêm lựa chọn kiểm chứng từng lượt, đo trên Phoneme và phát lại cả 72 lượt của ba nhánh. GPT tìm được cấu hình tốt nhất ở lượt 17, luật ở lượt 23, cùng Macro-F1 test 0,88479. Giữ 079 mặc định. [Báo cáo 092](reports/092-studio-hypotheses.md)
+- [x] So sánh thêm Pumpkin Seeds, PC4 và Taiwanese Bankruptcy trên seed 42. Đã phát lại đủ 216 lượt. Macro-F1 test trung bình của Agent từng lượt đạt 0,82732, 079 đạt 0,81760, luật đạt 0,81842. Giữ 079 mặc định trong khi chờ kiểm tra nhiều seed. [Báo cáo 093](reports/093-studio-three-datasets.md)
+- [x] Sau khi xem kết quả 093, chuyển mặc định web và API sang kiểm chứng từng lượt. Giữ nguyên sáu mức trần và tùy chọn 079. Kiểm tra phiên mẫu, hai cách chạy và xuất mô hình khi dừng theo ngân sách. [Báo cáo 094](reports/094-studio-default.md)
+- [x] Đồng nhất báo cáo, PowerPoint, PDF slide và kịch bản 7 phút theo phiên Taiwanese Bankruptcy của v1. [Báo cáo 097](reports/097-defense-alignment.md)
+- [x] Trình bày toàn bộ Project III từ bài toán, thiết kế, ngân sách và chọn LLM đến so sánh, cải tiến, demo và giới hạn. [Báo cáo 098](reports/098-project-iii-defense.md)
+- [x] Tổng kết phiên bản ML Studio đã chọn, làm rõ logic kiểm chứng từng lượt và kết quả trên ba bộ. [Báo cáo 099](reports/099-project-iii-final.md)
+- [x] Tách slide báo cáo và kịch bản demo trực tiếp. Kiểm tra trình tự chuyển lượt 17–19 trên web. [Báo cáo 100](reports/100-presentation-and-live-demo.md)
+- [x] Đối chiếu công thức và điểm của ba LLM, giải thích lựa chọn sau kiểm chứng trên Raisin ở slide 10–11 và mục 4.4. [Báo cáo 101](reports/101-llm-benchmark-defense.md)
+- [x] Đối chiếu 39 mục tiêu, bổ sung Random Search và Optuna TPE trên ba bộ của 093, so sánh năm phương pháp và đồng bộ slide 10, 15–16 với báo cáo cuối kỳ. [Báo cáo 102](reports/102-targets-and-five-methods.md)
+- [ ] Để kết luận riêng về tác dụng của phản hồi, đối chứng có và ẩn phản hồi trên dữ liệu mới với nhiều seed, cùng cách tạo cấu hình và chọn ngưỡng.

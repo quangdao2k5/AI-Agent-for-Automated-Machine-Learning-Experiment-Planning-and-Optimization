@@ -1,0 +1,175 @@
+\section{Đặt vấn đề}
+\subsection{Quyết định sau mỗi lần thử}
+Để giải một bài toán phân loại trên dữ liệu bảng, người làm học máy cần chọn thuật toán, đặt tham số và đánh giá kết quả. Sau mỗi thí nghiệm, họ phải quyết định nên tinh chỉnh mô hình đang dẫn đầu hay dành lượt thử cho một họ mô hình khác. Khi giới hạn số lượt và chi phí, mỗi lựa chọn đều ảnh hưởng đến những phương án còn có thể kiểm tra.
+
+Một bảng điểm cuối phiên cho biết mô hình nào được chọn. Để hiểu quá trình tìm kiếm, người dùng còn cần biết tác tử đã quan sát điều gì, vì sao đề xuất thay đổi và kết quả có ủng hộ dự báo hay không. Đề tài xây dựng ML Studio để tự động hóa các bước này và cho phép người dùng xem lại từng quyết định.
+
+\subsection{Mục tiêu của đề tài}
+\lead{Tìm mô hình phù hợp với yêu cầu.} Người dùng chọn chỉ số cần tối ưu và có thể thêm điều kiện cho một chỉ số khác. Hệ thống tìm trong tám họ mô hình và trả về mô hình đã học trên toàn bộ tệp cùng ngưỡng phân loại.
+
+\lead{Giải thích cách dùng phản hồi.} Với mỗi đề xuất, tác tử chọn một cấu hình đã đo làm mốc, nêu lý do thay đổi một tham số và dự báo tác động. Sau khi chạy, hệ thống đối chiếu kết quả với dự báo và chuyển thông tin đó vào quyết định kế tiếp.
+
+\lead{Giới hạn nguồn lực.} Một phiên có tối đa 24 lượt thí nghiệm. ML Studio phân loại yêu cầu trước khi gọi mô hình ngôn ngữ để xác định trần chi phí API cho cả phiên.
+
+\subsection{Câu hỏi đánh giá}
+Đề tài xem xét hai câu hỏi. Với cùng 24 lượt thử, cấu hình do ML Studio chọn đạt Macro-F1 trên dữ liệu giữ riêng như thế nào so với các phương pháp đối chứng? Trong quá trình tìm kiếm, bao nhiêu dự báo tăng điểm của tác tử được xác nhận khi giữ nguyên ngưỡng phân loại? Câu hỏi thứ nhất xét kết quả cuối phiên. Câu hỏi thứ hai xét từng quyết định.
+
+\subsection{Phạm vi đề tài}
+Dự án xử lý phân loại nhị phân trên dữ liệu bảng có đặc trưng số. Người dùng chọn một trong bốn chỉ số và có thể đặt thêm một ràng buộc. Thực nghiệm chính tập trung vào tối đa hóa Macro-F1. Bài toán hồi quy, phân loại nhiều lớp trực tiếp, xử lý văn bản thô và tìm kiếm kiến trúc mạng nơ-ron nằm ngoài phạm vi đánh giá.
+
+\clearpage
+\section{Cơ sở nghiên cứu và phương pháp đánh giá}
+\subsection{Cơ sở của vòng lặp thực nghiệm}
+\lead{Tìm kiếm cấu hình.} Một cấu hình gồm họ mô hình, siêu tham số, cách xử lý dữ liệu và tùy chọn trọng số lớp. Một bộ điều phối có thể sử dụng kết quả đã đo để thu hẹp phạm vi tìm kiếm cho lần thử tiếp theo \cite{tpe}. Random Search lấy mẫu cấu hình mà không dùng điểm của các lượt trước \cite{random}. TPE dùng các lần đo để ước lượng phân bố siêu tham số của nhóm có điểm tốt và nhóm còn lại, rồi ưu tiên ứng viên có triển vọng. Dự án dùng Optuna \cite{optuna} để triển khai đối chứng TPE. Trong ML Studio, Python lọc theo thứ hạng kiểm định chéo trước khi tác tử chọn thay đổi.
+
+\lead{Lập kế hoạch dựa trên quan sát.} ReAct mô tả cách tác tử xen kẽ quyết định, hành động và quan sát \cite{react}. Trong ứng dụng này, hành động là một thay đổi cấu hình. Quan sát gồm điểm số và các loại lỗi đo được sau khi chạy. Tác tử dùng những thông tin đó để chọn bước tiếp theo.
+
+\lead{Kiểm tra một quyết định.} Các nghiên cứu về tác tử học máy xem xét quá trình thực hiện thí nghiệm cùng kết quả cuối \cite{mlagent}. Đề tài lưu dự báo trước khi huấn luyện để người dùng có thể kiểm tra xem kết quả có diễn ra theo hướng tác tử dự kiến hay không.
+
+\subsection{Đóng góp của dự án}
+ML Studio gắn mỗi đề xuất từ lượt 9 với một phép so sánh cụ thể. Tác tử chỉ thay một tham số của cấu hình đã đo và dự báo chiều thay đổi của một chỉ số. Python giữ nguyên cách chia dữ liệu và ngưỡng phân loại khi kiểm tra dự báo, rồi đánh giá riêng cấu hình sau khi chọn ngưỡng. Cách tách này giúp người đọc xác định phần cải thiện nào xuất hiện trước khi chỉnh ngưỡng.
+
+Chẳng hạn, khi tác tử cho rằng tăng số lá sẽ giúp giảm bỏ sót và nâng Macro-F1, người dùng có thể kiểm tra hai nhận định riêng biệt. Điểm tăng xác nhận chiều thay đổi của chỉ số. Số bỏ sót cho biết dữ liệu có ủng hộ lời giải thích về loại lỗi hay không.
+
+Bên cạnh cơ chế đối chiếu này, dự án xây dựng bộ điều phối, giới hạn chi phí, nhật ký quyết định và giao diện xem lại. Các thuật toán phân loại và nhiều thành phần tiền xử lý được dùng từ scikit-learn \cite{sklearn}. Mô hình ngôn ngữ được gọi qua API.
+
+\clearpage
+\subsection{Tách dữ liệu và kiểm soát rò rỉ}
+Python gom các dòng trùng đặc trưng vào cùng một nhóm để chúng luôn ở cùng phía khi chia dữ liệu. Với CSV mới, hệ thống dùng toàn bộ số mẫu để tìm cấu hình. Riêng trong thí nghiệm so sánh, mỗi phương pháp dùng khoảng 80\% để tìm kiếm và giữ riêng 20\% cho lần đánh giá cuối.
+
+\ct{\begin{tikzpicture}[x=1cm,y=1cm]
+\node[block,minimum width=14.6cm,minimum height=.95cm] (a) at (0,0) {Dữ liệu đã chọn nhãn và nhóm các dòng trùng đặc trưng};
+\node[block,minimum width=10.1cm] (d) at (-2.25,-1.85) {\textbf{Tập phát triển, khoảng 80\%}\\Huấn luyện, kiểm định chéo và chọn cấu hình};
+\node[block,minimum width=4.0cm,fill=white] (t) at (5.3,-1.85) {\textbf{Tập kiểm tra}\\Khoảng 20\%, giữ riêng};
+\draw[arr] (-2.25,-.48) -- (d); \draw[arr] (5.3,-.48) -- (t);
+\foreach \i in {0,1,2}{
+ \node[anchor=east,font=\small] at (-5.55,-3.2-.60*\i) {Fold \the\numexpr\i+1\relax};
+ \foreach \j in {0,1,2}{
+ \ifnum\i=\j \def\bg{Teal}\def\fg{white}\def\lab{Đánh giá}\else\def\bg{Pale}\def\fg{black}\def\lab{Học}\fi
+ \node[fill=\bg,text=\fg,minimum height=.54cm,minimum width=2.59cm,font=\small] at (-4.05+2.67*\j,-3.2-.60*\i) {\lab};}}
+\node[align=center,font=\small] at (-2.25,-5.12) {Lặp lại quy trình ba phần với ba cách chia};
+\node[block,minimum width=4.0cm,fill=white] (z) at (5.3,-5.15) {Chấm mô hình\\đã khóa};
+\draw[arr] (t)--(z);
+\draw[arr] (2.6,-5.15)--(z);
+\end{tikzpicture}
+\fcap{Cách chia dữ liệu trong thí nghiệm so sánh năm phương pháp.}}
+Với mỗi cấu hình, Python chia dữ liệu tìm kiếm thành ba phần (fold). Mô hình học từ hai phần rồi dự đoán phần còn lại. Sau khi lần lượt giữ lại cả ba phần, mỗi dòng có một dự đoán từ mô hình chưa học dòng đó. Hệ thống ghép các dự đoán ngoài mẫu (OOF) để tính điểm cho mỗi cách chia. Python lấy trung bình ba điểm này tại cùng một ngưỡng. Như vậy một cấu hình cần chín lần huấn luyện để tính CV.
+
+Với tệp người dùng, ba cách chia dùng các hạt giống 42, 731 và 991. Mỗi lần học, Python chỉ dùng phần huấn luyện để tính trung vị điền thiếu và các tham số chuẩn hóa. Các cấu hình dùng chung cách chia. Với CSV mới, Python huấn luyện lại trên toàn bộ tệp sau khi chọn cấu hình và ngưỡng. Điểm CV đã dùng để lựa chọn nên có thể cao hơn kết quả trên dữ liệu mới.
+
+\lead{Giới hạn.} Gom dòng trùng không tự phát hiện được cột chứa thông tin tương lai hay nhiều quan sát khác nhau của cùng một người. Người dùng vẫn cần loại các cột làm lộ nhãn. Dữ liệu có thứ tự thời gian cần cách chia phù hợp riêng.
+
+\clearpage
+\subsection{Chỉ số và quy tắc chọn mô hình}
+Gọi TP và TN lần lượt là số mẫu dương và âm được phân loại đúng. FP là số mẫu âm bị dự đoán dương, FN là số mẫu dương bị bỏ sót. Với lớp dương do người dùng chọn, hệ thống tính
+\begin{align*}
+\m{Accuracy}&=\frac{TP+TN}{TP+TN+FP+FN},\\[3pt]
+\m{Precision}&=\frac{TP}{TP+FP},\qquad
+\m{Recall}=\frac{TP}{TP+FN},\\[3pt]
+F_{1,+}&=\frac{2TP}{2TP+FP+FN},\qquad
+F_{1,-}=\frac{2TN}{2TN+FP+FN},\\[3pt]
+\m{Macro\text{-}F1}&=\frac{F_{1,+}+F_{1,-}}{2}.
+\end{align*}
+Nếu mẫu số bằng 0, chương trình gán tỷ số đó bằng 0. Khi dữ liệu lệch lớp, Accuracy có thể cao dù mô hình bỏ sót nhiều mẫu của lớp nhỏ. Macro-F1 cho hai lớp trọng số bằng nhau trong bước lấy trung bình. Vì vậy đề tài dùng Macro-F1 cho thực nghiệm chính. Nếu chi phí bỏ sót là mối quan tâm chính, người dùng có thể chọn recall và đặt mức precision tối thiểu.
+
+\subsubsection*{Mục tiêu, ngưỡng phân loại và dự báo}
+\ct{\begin{tabularx}{\linewidth}{@{}L{3.7cm}Y@{}}\toprule
+\textbf{Khái niệm} & \textbf{Cách sử dụng trong hệ thống}\\\midrule
+Mục tiêu người dùng & Mức chỉ số CV cần đạt để dừng sớm. Ở chế độ tối đa hóa, hệ thống tiếp tục tìm kiếm trong giới hạn của phiên.\\
+Ngưỡng phân loại & Điểm cắt trên đầu ra của mô hình để gán mỗi dòng vào lớp dương hoặc âm. Thay đổi điểm cắt có thể thay đổi cả precision và recall.\\
+Kỳ vọng của tác tử & Chỉ số mà tác tử dự báo sẽ tăng so với cấu hình gốc khi giữ nguyên ngưỡng phân loại.\\\bottomrule
+\end{tabularx}\scap{Ba đại lượng có vai trò khác nhau khi ra quyết định.}}
+Hệ thống xếp các cặp cấu hình và ngưỡng thỏa điều kiện phụ lên trước, rồi so chỉ số chính. Nếu hòa, chỉ số phụ cao hơn được ưu tiên. Nếu chưa có cặp nào thỏa, hệ thống báo rõ và ưu tiên chỉ số phụ, sau đó mới xét chỉ số chính. Các điều kiện áp dụng cho điểm trung bình CV.
+\clearpage
+\section{Thiết kế và triển khai ML Studio}
+\subsection{Kiến trúc hệ thống}
+ML Studio chạy cục bộ. Trình duyệt quản lý thao tác tải dữ liệu, cấu hình yêu cầu và xem lịch sử. Tiến trình Python điều phối huấn luyện trên CPU, quản lý ngân sách và lưu kết quả. Khi cần quyết định, Python gửi cho mô hình ngôn ngữ một bản tóm tắt có cấu trúc. Dữ liệu CSV gốc được xử lý trên máy người dùng.
+
+\ct{\begin{tikzpicture}
+\node[block,minimum width=4.2cm] (web) at (-5,0) {\textbf{Giao diện web}\\CSV và mục tiêu};
+\node[block,minimum width=4.4cm] (ctl) at (0,0) {\textbf{Bộ điều phối}\\Trạng thái và chi phí};
+\node[block,minimum width=4.2cm] (llm) at (5,0) {\textbf{API mô hình ngôn ngữ}\\Chọn hướng và dự báo};
+\node[block,minimum width=4.2cm,fill=white] (store) at (-5,-2.35) {\textbf{Lịch sử và gói tải}\\JSON và mô hình};
+\node[block,minimum width=4.4cm,fill=white] (run) at (0,-2.35) {\textbf{Thực thi học máy}\\Huấn luyện và đo CV};
+\node[block,minimum width=4.2cm,fill=white] (check) at (5,-2.35) {\textbf{Kiểm tra đề xuất}\\Mã và trạng thái cũ};
+\draw[arr] (web)--(ctl);\draw[arr] (ctl)--(llm);\draw[arr] (llm)--(check);\draw[arr] (check)--(run);\draw[arr] (run)--(store);\draw[arr] (store)--(web);
+\draw[arr] (run)--node[right,font=\footnotesize]{Phản hồi}(ctl);
+\end{tikzpicture}
+\fcap{Một lượt đề xuất, đo kiểm và cập nhật phản hồi.}}
+\ct{\begin{tabularx}{\linewidth}{@{}L{4.4cm}Y@{}}\toprule
+\textbf{Thành phần} & \textbf{Trách nhiệm}\\\midrule
+\vc{web/studio/} & Hiển thị biểu mẫu, lịch sử, đồ thị CV và các quyết định theo thứ tự thời gian.\\
+\vc{studio\_web.py} & Kiểm tra tệp tải lên, tạo phiên, trả trạng thái và các tệp kết quả qua HTTP.\\
+\vc{studio\_training.py} và \vc{studio\_engine.py} & Chia dữ liệu, huấn luyện từng lượt và tính điểm CV cho 18 ngưỡng phân loại.\\
+\vc{studio\_hypothesis.py} & Tạo phương án, kiểm tra đề xuất, ghi dự báo và đối chiếu với cấu hình gốc sau từng lượt.\\
+\vc{studio\_export.py} và \vc{studio\_predict.py} & Đóng gói mô hình, kiểm tra khả năng phục hồi và dự đoán trên dữ liệu mới.\\\bottomrule
+\end{tabularx}\scap{Các thành phần chính. Các tệp Python trong bảng thuộc thư mục scripts.}}
+Mã giao diện dùng HTML, CSS và JavaScript. Python sử dụng pandas và NumPy để xử lý dữ liệu, scikit-learn để huấn luyện và đánh giá. Mô hình ngôn ngữ chọn trong danh sách được phép. Python chỉ thực thi cấu hình qua bộ huấn luyện đã đăng ký. Phần giải thích của GPT chỉ được xử lý như văn bản.
+
+\clearpage
+\subsection{Cấu hình khởi tạo và ngưỡng phân loại}
+\lead{Điểm xuất phát.} Dự án chọn tám họ có thể huấn luyện trên CPU, bao gồm mô hình tuyến tính, mô hình dựa trên khoảng cách, mô hình xác suất và các phương pháp dùng cây. Mỗi họ có một cấu hình khởi tạo cố định. Các giá trị này giúp những phương pháp tìm kiếm khác nhau xuất phát từ cùng một mốc.
+
+\ct{\begin{tabularx}{\linewidth}{@{}rL{4.15cm}Y@{}}\toprule
+\textbf{Lượt} & \textbf{Họ mô hình} & \textbf{Siêu tham số khởi tạo}\\\midrule
+1 & Logistic Regression & $C=1$.\\
+2 & Decision Tree & Không giới hạn độ sâu, tối thiểu 1 mẫu mỗi lá.\\
+3 & Random Forest & 100 cây, không giới hạn độ sâu, tối thiểu 1 mẫu mỗi lá, số đặc trưng xét tại mỗi nút theo \vc{sqrt}.\\
+4 & Extra Trees & Cùng các giá trị khởi tạo như Random Forest.\\
+5 & Histogram Gradient Boosting & Tốc độ học 0,1, tối đa 100 vòng, tối đa 31 lá mỗi cây, hệ số phạt L2 bằng 0.\\
+6 & SVC & $C=1$, \vc{gamma=scale}.\\
+7 & K-Nearest Neighbors & 5 láng giềng, trọng số bằng nhau, khoảng cách Euclid.\\
+8 & Gaussian Naive Bayes & Hệ số làm trơn phương sai $10^{-9}$.\\\bottomrule
+\end{tabularx}\scap{Các giá trị ban đầu của những tham số có thể điều chỉnh.}}
+Ban đầu, Python điền thiếu bằng trung vị, chuẩn hóa đặc trưng và không đặt trọng số lớp. Hai giá trị \vc{sqrt} và \vc{scale} là quy tắc cố định. Chẳng hạn, với 60 đặc trưng, \vc{sqrt} cho $\lfloor\sqrt{60}\rfloor=7$ đặc trưng tại một nút. Tệp \vc{configs/experiment\_space.json} phân biệt giá trị khởi tạo (\vc{defaults}) và miền được phép (\vc{parameters}). Bộ kiểm tra còn xét tính hợp lệ trên dữ liệu thực tế.
+
+\lead{Từ điểm đến nhãn.} Với điểm đầu ra $s$ và ngưỡng $u$, dự đoán là lớp dương khi $s\geq u$. Chẳng hạn, $s=0{,}42$ cho nhãn dương ở $u=0{,}40$ và nhãn âm ở $u=0{,}50$. Với SVC, hệ thống biến đổi điểm quyết định qua hàm sigmoid. Điểm này chưa được hiệu chỉnh thành xác suất.
+
+\lead{Chọn ngưỡng.} Với mỗi cấu hình, Python dùng lại các dự đoán ngoài mẫu để chấm 18 ngưỡng. Việc này không cần huấn luyện thêm mô hình hay gọi GPT.
+\ct{\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}rrrrrrrrr@{}}\toprule
+0,03 & 0,05 & 0,08 & 0,10 & 0,13 & 0,16 & 0,20 & 0,24 & 0,28\\
+0,32 & 0,36 & 0,40 & 0,45 & 0,50 & 0,55 & 0,60 & 0,65 & 0,70\\\bottomrule
+\end{tabular*}}
+\clearpage
+\subsection{Cách phân bổ tối đa 24 lượt}\label{sec:menu}
+\lead{Lượt 1 đến 8.} Python lấy tám cấu hình hợp lệ đầu tiên. Trên ba bộ đánh giá, mỗi họ đóng góp một cấu hình. Nếu một phần huấn luyện có ít hơn $k$ mẫu, Python loại cấu hình KNN có $k$ láng giềng. Hồi quy logistic chạy đầu tiên và tính vào giới hạn 24 lượt. Điểm LR ở ngưỡng 0,50 dùng để xác định nhóm ngân sách. Khi xếp hạng, LR cũng được chọn ngưỡng như các mô hình khác. Nếu người dùng đặt mục tiêu và cấu hình đã đủ điều kiện, phiên có thể dừng sớm.
+
+\ct{\begin{tabularx}{\linewidth}{@{}rYlrr@{}}\toprule
+\textbf{Lượt} & \textbf{Họ mô hình} & \textbf{Tham số có thể chỉnh} & \textbf{Ngưỡng} & \textbf{Macro-F1}\\\midrule
+1 & Logistic Regression & Hệ số $C$ & 0,16 & 0,68559\\
+2 & Decision Tree & Độ sâu tối đa & 0,50 & 0,62991\\
+3 & Random Forest & Số mẫu tối thiểu ở lá & 0,28 & 0,70697\\
+4 & Extra Trees & Số đặc trưng xét khi chia & 0,24 & 0,71503\\
+5 & \key{Histogram Gradient Boosting} & Số lá tối đa & 0,05 & \key{0,72845}\\
+6 & SVC & Hệ số $C$, gamma & 0,28 & 0,63486\\
+7 & K-Nearest Neighbors & Số láng giềng & 0,40 & 0,65323\\
+8 & Gaussian Naive Bayes & Hệ số làm trơn & 0,70 & 0,25952\\\bottomrule
+\end{tabularx}\scap{Tám lượt đầu trên Taiwanese Bankruptcy, xếp theo thứ tự chạy. Điểm là trung bình CV tại ngưỡng đã chọn của từng cấu hình.}}
+\lead{Lượt 9 đến 24.} Trước mỗi lượt, Python duyệt các cấu hình theo thứ hạng CV, có xét điều kiện phụ. Với mỗi họ, chương trình lấy cấu hình xếp cao nhất còn ít nhất một thay đổi hợp lệ. Khi đã tìm được bốn họ như vậy, chương trình dừng lập danh sách. Nếu một họ hết lựa chọn ở cấu hình tốt nhất, chương trình vẫn có thể xét một cấu hình khác của họ đó.
+
+Mỗi lựa chọn thay đúng một siêu tham số hoặc trọng số lớp. Python giữ nguyên tiền xử lý, kiểm tra miền giá trị và loại các cấu hình đã thử hoặc tương đương khi thực thi. Từ lượt 9 đến 24, sau mỗi lần đo, Python cập nhật danh sách. Quy tắc này áp dụng xuyên suốt, kể cả khi chuyển từ lượt 16 sang lượt 17. Nếu hết lựa chọn hoặc không đủ ngân sách cho lần gọi tiếp theo, phiên dừng.
+
+\lead{Ví dụ ở lượt 9.} Python đưa ra 40 thay đổi từ bốn mốc theo thứ tự điểm giảm dần là lượt 5, 4, 3 và 1. GPT chọn mốc 5 và tăng hệ số phạt L2 từ 0 lên 0,1. Lượt 9 trở thành mốc cho lượt 10. Khi tăng tiếp L2 lên 1, điểm sau chọn ngưỡng giảm từ 0,73474 xuống 0,73277. Ở lượt 11, GPT quay lại lượt 9 và tăng số vòng lặp. Đến lượt 24, GPT chọn Extra Trees từ lượt 4. Vị trí dẫn đầu giúp một họ tiếp tục có mặt trong danh sách, còn quyết định chọn họ nào thuộc về tác tử.
+
+\clearpage
+\subsection{Thông tin GPT nhận và cách kiểm tra đề xuất}
+GPT nhận mục tiêu, số đặc trưng, cấu hình dẫn đầu, kết quả gần nhất, các mốc có thể sửa và danh sách thay đổi. Mỗi mốc có tham số, ngưỡng, điểm CV, số ca báo nhầm và bỏ sót. Lịch sử gồm tối đa năm thay đổi gần nhất cùng kết quả kiểm tra chi tiết của lượt liền trước. Python giữ dữ liệu gốc trên máy. Trong thí nghiệm đối chứng, tác tử không được xem tập kiểm tra.
+
+\ct{\begin{tabularx}{\linewidth}{@{}L{3.8cm}L{3.6cm}Y@{}}\toprule
+\textbf{Trường JSON} & \textbf{Ví dụ lượt 18} & \textbf{Ý nghĩa}\\\midrule
+\vc{move} & \vc{m2} & Chọn phương án tăng số lá tối đa từ 31 lên 63 ở cấu hình lượt 9.\\
+\vc{signal} & \vc{macro\_f1} & Dự báo Macro-F1 tăng ở cùng ngưỡng.\\
+\vc{previous\_result} & \vc{missed} & Lượt 17 cho điểm thấp hơn mốc gốc, trái với dự báo.\\
+\vc{update} & Thử tăng số lá & Nhận xét về kết quả cũ và hướng thử tiếp.\\
+\vc{mechanism} & Kỳ vọng giảm bỏ sót & Giả thuyết về tác dụng của thay đổi và rủi ro đi kèm.\\\bottomrule
+\end{tabularx}\scap{Câu trả lời tại lượt 18. Hai dòng văn bản cuối đã rút gọn.}}
+\lead{Trước khi chạy.} Python kiểm tra đủ trường, đúng kiểu, mã lựa chọn thuộc danh sách và trạng thái cũ khớp kết quả đã đo. Chương trình ghi đề xuất trước khi huấn luyện. Giao diện hiển thị dự báo từ các trường có cấu trúc. Người dùng có thể mở đề xuất gốc để đối chiếu lời giải thích tự do của GPT với kết quả đo.
+
+\lead{Sau khi chạy.} Gọi $g$ là cấu hình gốc, $c$ là cấu hình mới, $u_g$ là ngưỡng gốc và $S$ là chỉ số dự báo trên CV. Dự báo tăng đúng khi
+\[
+ \Delta_{\text{gốc}}=S(c,u_g)-S(g,u_g)>0.
+\]
+Nếu hiệu bằng 0, chỉ số giữ nguyên. Nếu hiệu âm, chỉ số giảm. Dựa trên phản hồi, GPT có thể tiếp tục chỉnh cấu hình mới, quay lại mốc cũ để thử hướng khác hoặc đổi họ mô hình.
+
+\lead{Chọn mô hình.} Khi xếp hạng, Python dùng ngưỡng tốt nhất của từng cấu hình theo yêu cầu của người dùng. Nếu điểm xếp hạng bằng nhau, chương trình ưu tiên ngưỡng gần 0,50 hơn. Nếu hai cấu hình vẫn đồng hạng, hệ thống giữ cấu hình thử trước. Đồ thị trên web dùng điểm sau khi chọn ngưỡng. Với CSV mới, Python giữ ngưỡng đã chọn và huấn luyện lại cấu hình tốt nhất trên toàn bộ số mẫu để xuất mô hình.
+\clearpage

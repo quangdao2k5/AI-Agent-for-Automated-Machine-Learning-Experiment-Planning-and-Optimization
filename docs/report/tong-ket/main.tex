@@ -1,0 +1,132 @@
+% !TeX program = xelatex
+% Biên dịch từ thư mục chứa main.tex. Cần ít nhất hai lượt để cập nhật mục lục.
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=25mm,left=29mm,right=23mm,top=26mm,bottom=25mm,headheight=25pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=.90]
+\setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=.90]
+\usepackage{amsmath,amssymb,graphicx,array,booktabs,tabularx,xcolor,caption,fancyhdr,tikz,hyperref}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\definecolor{Ink}{HTML}{173C40}
+\definecolor{Teal}{HTML}{00695E}
+\definecolor{Pale}{HTML}{E9F3EF}
+\definecolor{Gray}{HTML}{42555B}
+\definecolor{Rule}{HTML}{A1B8B4}
+\definecolor{Brick}{HTML}{A4422C}
+\hypersetup{pdftitle={ML Studio - Tác tử AI lập kế hoạch và tối ưu thực nghiệm học máy},pdfauthor={Đào Kiều Thịnh Quang},pdfsubject={Báo cáo Project III - Khoa học máy tính},pdfkeywords={ML Studio, AutoML, LLM, feedback, macro-F1},unicode=true,colorlinks=true,linkcolor=black,citecolor=Teal,urlcolor=Teal,bookmarksnumbered=true,bookmarksopen=true,bookmarksopenlevel=1,pdfdisplaydoctitle=true}
+\urlstyle{same}
+\newcommand{\repo}{https://github.com/quangdao2k5/AI-Agent-for-Automated-Machine-Learning-Experiment-Planning-and-Optimization}
+\newcommand{\src}[2]{\href{\repo/blob/d63266630c015e35daa2da7363944365441153e3/#1}{#2}}
+\graphicspath{{figures/}{../figures/}}
+\renewcommand{\contentsname}{Mục lục}
+\renewcommand{\listtablename}{Danh mục bảng}
+\renewcommand{\listfigurename}{Danh mục hình}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\renewcommand{\refname}{Tài liệu tham khảo}
+\captionsetup{labelfont=bf,labelsep=period,hypcap=false,font=small,skip=6pt}
+\setlength{\parindent}{6mm}
+\setlength{\parskip}{4.5pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\baselinestretch}{1.18}
+\setcounter{tocdepth}{2}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.22}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\renewcommand{\subsectionmark}[1]{}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+\fancyhf{}
+\fancyhead[L]{\small\color{Gray}Báo cáo Project III}
+\fancyhead[R]{\small\itshape\color{Gray}\nouppercase{\rightmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{Rule}\leaders\hrule height .45pt\hfill}}
+\raggedbottom
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{-2.4ex}{1.1ex}{\normalfont\LARGE\bfseries\color{Ink}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-2ex}{.75ex}{\normalfont\large\bfseries}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{0pt}{-1.6ex}{.3ex}{\normalfont\normalsize\bfseries}}
+\makeatother
+\newcommand{\lead}[1]{\par\noindent\textbf{#1}\enspace}
+\newcommand{\source}[1]{\par\begingroup\small\color{Gray}\noindent #1\par\endgroup}
+\newcommand{\scap}[1]{\captionof{table}{#1}}
+\newcommand{\fcap}[1]{\captionof{figure}{#1}}
+\newcommand{\ct}[1]{\par\smallskip\begingroup\centering\small #1\par\endgroup\smallskip}
+\newcommand{\fig}[3]{\ct{\includegraphics[width=#1\linewidth]{#2}\fcap{#3}}}
+\newcommand{\key}[1]{\textbf{\color{Teal}#1}}
+\newcommand{\m}[1]{\mathrm{#1}}
+\newcommand{\vc}[1]{\texttt{#1}}
+\newcommand{\cmd}[1]{\par\begingroup\setlength{\parskip}{1pt}\small\noindent\texttt{#1}\par\endgroup}
+\tikzset{block/.style={draw=Teal,fill=Pale,line width=.55pt,align=center,inner sep=5pt,font=\small,minimum height=13mm},arr/.style={-{Stealth[length=2mm]},draw=Teal,thick}}
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\centering
+\setlength{\parskip}{0pt}
+{\fontsize{17}{22}\selectfont\bfseries ĐẠI HỌC BÁCH KHOA HÀ NỘI\par}
+\vspace{4mm}
+{\fontsize{14}{19}\selectfont\bfseries TRƯỜNG CÔNG NGHỆ THÔNG TIN VÀ TRUYỀN THÔNG\par}
+\vspace{13mm}
+\includegraphics[height=44mm]{bach-khoa.png}\par
+\vspace{12mm}
+{\fontsize{22}{27}\selectfont\bfseries BÁO CÁO PROJECT III\par}
+\vspace{6mm}
+{\fontsize{18}{24}\selectfont\bfseries Xây dựng tác tử AI lập kế hoạch\\và tối ưu thực nghiệm học máy\par}
+\vspace{3mm}
+{\large\itshape AI Agent for Automated Machine Learning\\Experiment Planning and Optimization\par}
+\vspace{14mm}
+{\fontsize{17}{21}\selectfont\bfseries Đào Kiều Thịnh Quang\par}
+\vspace{2mm}
+{\large MSSV: 20235202\\Ngành: Khoa học máy tính\par}
+\vspace{10mm}
+{\large\textbf{Giảng viên hướng dẫn:} TS. Ngô Văn Linh\\[2mm]\textbf{Lớp:} 767773\par}
+\vfill
+{\large Hà Nội, 12/2026\par}
+\end{titlepage}
+\pagenumbering{roman}\hypersetup{pageanchor=true}
+\pagestyle{plain}
+\pdfbookmark[1]{Tóm tắt nội dung}{abstract}
+\section*{Tóm tắt nội dung}
+Khi một mô hình cho điểm cao ở lần thử đầu, người thực nghiệm nên tiếp tục chỉnh mô hình đó hay dành lượt cho hướng khác? Đề tài xây dựng \textbf{ML Studio} để lựa chọn cấu hình phân loại nhị phân trên dữ liệu bảng và giúp người dùng kiểm tra căn cứ của từng quyết định.
+
+Người dùng tải tệp CSV, chọn chỉ số chính và yêu cầu tìm điểm cao nhất hoặc đạt một mức cụ thể. Với CSV mới, Python chọn cấu hình và ngưỡng bằng kiểm định chéo, rồi huấn luyện lại trên 100\% dữ liệu. Phiên có tối đa 24 cấu hình. Trong một phiên đầy đủ, tám lượt đầu khảo sát tám họ mô hình. Từ lượt 9 trong chế độ kiểm chứng từng lượt, Python xếp hạng các cấu hình và tạo danh sách thay đổi hợp lệ từ tối đa bốn họ. GPT-5.4 nano chọn một thay đổi, giải thích lý do và dự báo một chỉ số sẽ tăng. Kết quả đo của lượt vừa thử trở thành dữ liệu cho quyết định tiếp theo.
+
+ML Studio kiểm tra dự báo tại ngưỡng phân loại của cấu hình gốc, sau đó chọn ngưỡng phù hợp cho từng cấu hình để xếp hạng. Ví dụ trên bộ Taiwanese Bankruptcy, tăng số lá tối đa từ 31 lên 63 giúp Macro-F1 tăng 0,00202 trên kiểm định chéo. Tuy vậy, số ca bỏ sót tăng nhẹ, trái với kỳ vọng của tác tử. Trên cả ba bộ đánh giá, 8 trong 48 đề xuất làm tăng Macro-F1 tại ngưỡng gốc. Người dùng có thể xem cả hai kết quả và truy lại các lần thử trước.
+
+Trong đợt đánh giá trên Pumpkin Seeds, PC4 và Taiwanese Bankruptcy, ML Studio đạt Macro-F1 trung bình \textbf{0,82732} trên tập kiểm tra. Với cách chia dùng hạt giống 42, ML Studio đứng đầu trong năm phương pháp về điểm trung bình và dẫn đầu trên hai bộ. Random Search đạt điểm cao nhất trên Pumpkin Seeds. ML Studio cao hơn phương pháp theo luật trung bình 0,00891 điểm. Mỗi bộ mới được đánh giá với một cách chia nên chưa thể khẳng định ưu thế trên dữ liệu khác. Cả ba phiên của ML Studio đều hoàn thành 24 lượt trong trần ngân sách. Tổng chi phí API tính vào ngân sách là 0,03722640 USD.
+
+\lead{Từ khóa} Tác tử AI, học máy tự động, lập kế hoạch thực nghiệm, phản hồi, phân loại nhị phân, kiểm định chéo.
+\vfill
+\subsection*{Mã nguồn và minh chứng}
+\noindent\href{\repo}{github.com/quangdao2k5/AI-Agent-for-Automated-Machine-Learning-\\Experiment-Planning-and-Optimization}\par
+\noindent Phiên bản \href{\repo/tree/d19febd749d0c5b8f604b39602e7a5325b8a1ac6}{\vc{d19febd7}} ngày 27/12/2026 hỗ trợ kiểm chứng từng lượt và huấn luyện lại trên toàn bộ dữ liệu người dùng. Các bảng trong gói LaTeX cho phép đối chiếu kết quả ở Mục~\ref{sec:paired} theo hướng dẫn tại Phụ lục~\ref{app:run}.
+\clearpage
+\begingroup
+\setlength{\parskip}{0pt}\renewcommand{\baselinestretch}{1.00}\fontsize{12}{13.3}\selectfont
+\pdfbookmark[1]{Mục lục}{toc}\tableofcontents
+\clearpage
+\pdfbookmark[1]{Danh mục bảng và hình}{lists}
+\renewcommand{\baselinestretch}{1.06}\small\listoftables
+\bigskip\listoffigures
+\bigskip
+\subsection*{Chữ viết tắt}
+\begin{tabularx}{\textwidth}{@{}lY@{}}
+AI, ML & Trí tuệ nhân tạo, học máy.\\
+LLM & Mô hình ngôn ngữ lớn, dùng để lập kế hoạch.\\
+CV, OOF & Kiểm định chéo (cross-validation) và dự đoán ngoài mẫu (out-of-fold).\\
+LR, SVC & Hồi quy logistic và bộ phân loại dùng máy véc-tơ hỗ trợ.\\
+KNN, ET & K láng giềng gần nhất và tập hợp cây ngẫu nhiên Extra Trees.\\
+TPE & Tree-structured Parzen Estimator, phương pháp tìm siêu tham số.\\
+HGB & Histogram Gradient Boosting, mô hình tăng cường dựa trên cây quyết định.\\
+API & Giao diện lập trình ứng dụng.\\
+\end{tabularx}
+\endgroup
+\clearpage\pagenumbering{arabic}\pagestyle{fancy}
+\input{phuong-phap}
+\input{thuc-nghiem}
+\input{san-pham}
+\input{tai-lieu}
+\input{phu-luc}
+\end{document}
