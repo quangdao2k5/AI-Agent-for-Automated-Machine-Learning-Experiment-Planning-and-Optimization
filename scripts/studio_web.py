@@ -15,9 +15,14 @@ import pandas as pd
 from sklearn.datasets import load_breast_cancer
 
 from scripts.build_session_replay import OUTPUT as REPLAY
-from scripts import studio_engine
-from scripts.studio_engine import ROOT, optimize, prepare
-from scripts.studio_export import export_model
+from scripts import studio_engine, studio_hypothesis
+from scripts.grounded_runtime.budget import amount, spend
+from scripts.run_budget_calibration import read_rows
+from scripts.selection_v2.guard import quote
+from scripts.studio_diagnostics import fixed_errors
+from scripts.studio_engine import ROOT
+from scripts.studio_training import FULL_CV, optimize, prepare
+from scripts.studio_export import can_export, export_model
 from src.storage import write_json_atomic
 
 DATA = ROOT/'results/studio'
@@ -85,12 +90,17 @@ def upload_info(frame):
 
 def read(path, *, startup=False):
     state = json.loads(path.read_text())
-    if state.get('status') == 'done' and state.get('export') == 'pending':
+    if can_export(state) and state.get('export') == 'pending':
         if startup:
             state['export'] = 'ready' if (path.parent/'model.zip').is_file() else 'failed'
+            if state.get('evaluation') == FULL_CV:
+                if state['export'] == 'ready':
+                    state.update(train_rows=state['rows'], activity=state['stop'])
+                else:
+                    state.update(activity='Quá trình đóng gói mô hình bị gián đoạn.')
             write_json_atomic(path, state)
         else:
-            state.update(status='running', activity='Đang kiểm tra gói mô hình')
+            state.update(status='running', activity='Đang huấn luyện và kiểm tra gói mô hình')
     if state.get('export') == 'ready' and not (path.parent/'model.zip').is_file():
         state['export'] = 'failed'
     # Older sessions recorded a partial result as done. Project it accurately
@@ -101,18 +111,70 @@ def read(path, *, startup=False):
             state.update(status='budget_exhausted', activity=reason)
         elif reason.startswith(('Dừng gọi GPT (', 'Dừng khi đánh giá ')):
             state.update(status='error', activity=reason)
+    if not startup and state.get("strategy") == studio_hypothesis.VERSION:
+        trials = state['trials']
+        by_id = {t['id']: t for t in trials}
+        for event in state["decisions"]:
+            event.pop('hidden', None)  # Old numeric filter also flagged F1 and L2.
+            event["warnings"] = display_warnings(event)
+            event.pop('error_check', None)
+            i = event['after']
+            if event.get('outcome') and 0 <= i < len(trials):
+                errors = fixed_errors(by_id.get(event['parent']), trials[i], event['outcome'])
+                if errors:
+                    event['error_check'] = errors
     return state
+
+
+def display_warnings(event):
+    """Annotate potentially misleading prose without modifying the stored plan."""
+    # The UI can render the structured prediction instead of quoting a number.
+    # Archived experiment checks keep their original diagnostic text.
+    warnings = studio_hypothesis.text_warnings(event, numeric_warning='unverified_number')
+    old, new = event['old'], event['new']
+    if not (isinstance(old, (int, float)) and isinstance(new, (int, float))) or old == new:
+        return warnings
+    # Test only explicit direction claims about the edited numerical parameter.
+    # e.g. "giảm max_iter" for 100 -> 200. A decrease in *error* is unrelated.
+    wrong = 'giảm|hạ' if new > old else 'tăng|nâng'
+    key = re.escape(event['parameter'])
+    contrary = rf'\b(?:(?:{wrong}) (?:nhẹ |mạnh )?{key}|{key} (?:{wrong}))\b'
+    for field in ('update', 'mechanism'):
+        if re.search(contrary, event['plan'][field], re.IGNORECASE):
+            warnings[field] = 'Lời giải thích có thể nhầm chiều thay đổi so với cấu hình gốc.'
+    return warnings
+
+
+def web_plan(folder, state, messages, schema):
+    """Choose the output limit before sending one request. Do not retry or change the cap."""
+    policy, cap = studio_engine.POLICY, state['cap']
+    ledger = folder/'ledger.jsonl'
+    config = dict(model=policy['model'], max_output_tokens=1200, stage_cap_usd=cap, shared_cap_usd=cap,
+                  max_stage_api_attempts=studio_hypothesis.MAX_TRIALS-studio_hypothesis.WARMUP,
+                  prior_ledgers=[], api_timeout_seconds=60)
+    profile = policy['input_profile']
+    reservation = quote(messages, schema, config, profile)
+    if spend(read_rows(ledger)) + amount(reservation['reserved_usd']) > amount(cap):
+        # Preserve the original 600-token option near the limit. Both paths
+        # still require full client admission, including unresolved requests.
+        return studio_hypothesis.ask(folder, state, messages, schema)
+    client = studio_engine.RequestBudgetClient(ROOT, config, ledger, folder.name, profile=profile, case_cap=cap)
+    try:
+        return json.loads(client.chat(messages, response_schema=schema).text)
+    finally:
+        rows = read_rows(ledger)
+        state.update(usage=float(spend(rows, False)), charged=float(spend(rows)), calls=len(rows))
 
 
 def work(prepared, folder, state, negative):
     try:
-        optimize(prepared,folder,state)
-        if state['status'] == 'done':
+        optimize(prepared, folder, state, planner=web_plan)
+        if can_export(state):
             try:
                 export_model(prepared, folder, state, negative)
-                state['export'] = 'ready'
+                state.update(export='ready', train_rows=len(prepared[1]), activity=state['stop'])
             except Exception as exc:
-                state.update(export='failed', export_error=type(exc).__name__)
+                state.update(export='failed', export_error=type(exc).__name__, activity='Không thể đóng gói mô hình.')
         else:
             state['export'] = 'unavailable'
         write_json_atomic(folder/'state.json', state)
@@ -145,7 +207,8 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self.local():
             return self.reply({'error':'Chỉ truy cập từ localhost.'},403)
-        assets = {'/':('index.html','text/html; charset=utf-8'),'/app.js':('app.js','text/javascript'),'/app.css':('app.css','text/css')}
+        assets = {'/':('index.html','text/html; charset=utf-8'),'/app.js':('app.js','text/javascript'),
+                  '/hypothesis.js':('hypothesis.js','text/javascript'),'/app.css':('app.css','text/css')}
         if self.path in assets:
             name,mime=assets[self.path]
             return self.send_data(200,(ASSETS/name).read_bytes(),mime)
@@ -156,14 +219,20 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_data(200,frame.to_csv(index=False).encode(),'text/csv')
         if self.path == '/api/demo':
             return self.reply(read(ROOT/'artifacts/studio_release/demo.json'))
+        if self.path == '/api/demo-steps':
+            return self.reply(read(ASSETS/'demo-steps.json'))
         if self.path=='/api/history':
             paths=sorted(DATA.glob('runs/*/state.json'),key=lambda p:p.stat().st_mtime,reverse=True)
             items = []
             for path in paths:
                 state = read(path)
                 item = {k: state[k] for k in ('id','name','status','goal')}
-                item.update(updated_at=path.stat().st_mtime, trials=len(state['trials']),
-                            test_score=state.get('test', {}).get(state['goal']['metric']))
+                item.update(strategy=state.get('strategy','079'),updated_at=path.stat().st_mtime, trials=len(state['trials']))
+                metric = state['goal']['metric']
+                if state.get('evaluation') == FULL_CV:
+                    item.update(evaluation=FULL_CV, cv_score=state.get('selected', {}).get('values', {}).get(metric))
+                else:
+                    item.update(test_score=state.get('test', {}).get(metric))
                 items.append(item)
             return self.reply(items)
         match=re.fullmatch('/api/runs/([a-f0-9]{32})',self.path)
@@ -174,7 +243,7 @@ class Handler(BaseHTTPRequestHandler):
             folder = DATA/'runs'/download[1]
             if (folder/'state.json').is_file():
                 state = read(folder/'state.json')
-                if state['status'] == 'done' and state.get('export') == 'ready':
+                if can_export(state) and state.get('export') == 'ready':
                     with (folder/'model.zip').open('rb') as stream:
                         self.send_response(200)
                         self.send_header('Content-Type', 'application/zip')
@@ -211,6 +280,9 @@ class Handler(BaseHTTPRequestHandler):
             opts=json.loads(raw)
             if not isinstance(opts,dict) or not re.fullmatch('[a-f0-9]{32}',opts.get('upload','')):
                 raise ValueError('Cần tải lại tệp CSV.')
+            strategy = opts.setdefault('strategy', studio_hypothesis.VERSION)
+            if strategy not in ('079', studio_hypothesis.VERSION):
+                raise ValueError('Cách lập kế hoạch không hợp lệ.')
             path=DATA/'uploads'/opts['upload']
             if not path.exists():
                 raise ValueError('Không tìm thấy dữ liệu đã tải.')
@@ -218,12 +290,13 @@ class Handler(BaseHTTPRequestHandler):
                 return self.reply({'error':'Đang có một phiên chạy. Xem tiến độ trong Lịch sử phiên.'},409)
             try:
                 frame=upload_frame(path.read_bytes())
+                opts['evaluation'] = FULL_CV
                 prepared=prepare(frame,opts)
                 negative=next(v for v in frame[opts['label']].unique() if v != opts['positive'])
                 uid=uuid.uuid4().hex
                 folder=DATA/'runs'/uid
                 state=dict(id=uid,name=str(opts.get('name','CSV'))[:180],status='running',activity='Đo Logistic Regression khởi tạo',
-                           agent_model=studio_engine.POLICY['model']['id'], export='pending',
+                           strategy=strategy, evaluation=FULL_CV, agent_model=studio_engine.POLICY['model']['id'], export='pending',
                            goal=prepared[-1],label=opts['label'],positive=opts['positive'],usage=0.,charged=0.,calls=0,
                            trials=[],decisions=[],rows=len(prepared[1]),features=prepared[0].shape[1])
                 write_json_atomic(folder/'request.json',opts)
@@ -247,8 +320,6 @@ def main():
     import fcntl
     lock=(DATA/'server.lock').open('a')
     fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
-    from scripts.grounded_runtime.budget import spend
-    from scripts.run_budget_calibration import read_rows
     for p in DATA.glob('runs/*/state.json'):
         s=read(p, startup=True)
         if s['status']=='running':

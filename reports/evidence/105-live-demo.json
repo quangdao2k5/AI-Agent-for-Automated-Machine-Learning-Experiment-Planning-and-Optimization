@@ -1,0 +1,1108 @@
+{
+  "date": "2026-12-26",
+  "scope": "Live web, two real GPT sessions. Validation on reused training features checks export integrity, not performance on unseen data.",
+  "versions": {
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6"
+  },
+  "browser": {
+    "browser": "151.0.7922.34",
+    "errors": [],
+    "runs": [
+      {
+        "name": "01-Sonar.csv",
+        "points": 24,
+        "widthChecks": [
+          1440,
+          1280,
+          375
+        ],
+        "states": 24,
+        "manualSelection": true,
+        "sourceVerified": 16,
+        "settingsVerified": 24,
+        "history": true,
+        "form": true,
+        "deepLink": 10,
+        "winningTurn": 13,
+        "compared": true
+      },
+      {
+        "name": "02-Churn.csv",
+        "points": 24,
+        "widthChecks": [
+          1440,
+          1280,
+          375
+        ],
+        "states": 24,
+        "manualSelection": true,
+        "sourceVerified": 16,
+        "settingsVerified": 24,
+        "history": true,
+        "form": true,
+        "deepLink": 8,
+        "winningTurn": 22,
+        "compared": true
+      }
+    ]
+  },
+  "runs": [
+    {
+      "name": "01-Sonar.csv",
+      "sha256": "f6f1b4fb6426191fa8719ec7bc6df9abfda72269343e691c3ffc3927a29ee2c6",
+      "rows": 208,
+      "unique_features_rows": 208,
+      "conflicting_groups": 0,
+      "missing": 0,
+      "positive_count": 111,
+      "fold_groups_disjoint": true,
+      "thresholds": [
+        0.03,
+        0.05,
+        0.08,
+        0.1,
+        0.13,
+        0.16,
+        0.2,
+        0.24,
+        0.28,
+        0.32,
+        0.36,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7
+      ],
+      "verified_predictions_per_order": 208,
+      "reversed_columns": true,
+      "missing_column_rejected": true,
+      "archive_sha256": "c7cf76c2683ee5e5c164f61692551684dcaef21c1c36fef8186b2e31c9e7d87e",
+      "seconds": {
+        "warmup": 1.9,
+        "agent": 6.2,
+        "finished": 58.4,
+        "shown": 59.7
+      },
+      "warmup": "extra_trees_0",
+      "turns": [
+        {
+          "turn": 1,
+          "id": "initial_lr",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.7861837773502359,
+            "recall": 0.7897897897897898,
+            "precision": 0.8065751858204688,
+            "accuracy": 0.7868589743589743
+          },
+          "eligible": true
+        },
+        {
+          "turn": 2,
+          "id": "decision_tree_0",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.7124031181555059,
+            "recall": 0.7117117117117117,
+            "precision": 0.7405980681358089,
+            "accuracy": 0.7131410256410255
+          },
+          "eligible": true
+        },
+        {
+          "turn": 3,
+          "id": "random_forest_0",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8296512513890987,
+            "recall": 0.8258258258258259,
+            "precision": 0.8515610961365678,
+            "accuracy": 0.8301282051282052
+          },
+          "eligible": true
+        },
+        {
+          "turn": 4,
+          "id": "extra_trees_0",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8553509290772258,
+            "recall": 0.8468468468468467,
+            "precision": 0.8795457279424942,
+            "accuracy": 0.8557692307692308
+          },
+          "eligible": true
+        },
+        {
+          "turn": 5,
+          "id": "hist_gradient_boosting_0",
+          "cutoff": 0.45,
+          "values": {
+            "macro_f1": 0.8431412443693728,
+            "recall": 0.8798798798798799,
+            "precision": 0.8371941669155292,
+            "accuracy": 0.844551282051282
+          },
+          "eligible": true
+        },
+        {
+          "turn": 6,
+          "id": "svc_0",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8252150390317964,
+            "recall": 0.7807807807807808,
+            "precision": 0.880345596432553,
+            "accuracy": 0.8253205128205128
+          },
+          "eligible": true
+        },
+        {
+          "turn": 7,
+          "id": "knn_0",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.7805833907364427,
+            "recall": 0.8708708708708709,
+            "precision": 0.7616305117946153,
+            "accuracy": 0.7852564102564102
+          },
+          "eligible": true
+        },
+        {
+          "turn": 8,
+          "id": "gaussian_nb_0",
+          "cutoff": 0.1,
+          "values": {
+            "macro_f1": 0.6953796372054232,
+            "recall": 0.6576576576576576,
+            "precision": 0.7423348293879112,
+            "accuracy": 0.6955128205128206
+          },
+          "eligible": true
+        },
+        {
+          "turn": 9,
+          "id": "extra_trees_step_9",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8586040367687078,
+            "recall": 0.8438438438438438,
+            "precision": 0.8881023881023881,
+            "accuracy": 0.8589743589743589
+          },
+          "eligible": true,
+          "parent": "extra_trees_0",
+          "parameter": "min_samples_leaf",
+          "old": 1,
+          "new": 2,
+          "fixed_delta": 0.0032531076914820156,
+          "signal": "macro_f1",
+          "status": "met",
+          "review_fields": []
+        },
+        {
+          "turn": 10,
+          "id": "extra_trees_step_10",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.842677812458314,
+            "recall": 0.8258258258258259,
+            "precision": 0.8732904059636732,
+            "accuracy": 0.8429487179487181
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_9",
+          "parameter": "max_features",
+          "old": "sqrt",
+          "new": "log2",
+          "fixed_delta": -0.01592622431039381,
+          "signal": "macro_f1",
+          "status": "missed",
+          "review_fields": []
+        },
+        {
+          "turn": 11,
+          "id": "extra_trees_step_11",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8667658808606838,
+            "recall": 0.846846846846847,
+            "precision": 0.8985088985088985,
+            "accuracy": 0.8669871794871794
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_9",
+          "parameter": "max_features",
+          "old": "sqrt",
+          "new": 1.0,
+          "fixed_delta": 0.008161844091976067,
+          "signal": "macro_f1",
+          "status": "met",
+          "review_fields": [
+            "update"
+          ]
+        },
+        {
+          "turn": 12,
+          "id": "extra_trees_step_12",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8666428852283504,
+            "recall": 0.8588588588588588,
+            "precision": 0.8882914544095472,
+            "accuracy": 0.8669871794871794
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_11",
+          "parameter": "n_estimators",
+          "old": 100,
+          "new": 200,
+          "fixed_delta": -0.00012299563233342248,
+          "signal": "macro_f1",
+          "status": "missed",
+          "review_fields": [
+            "update"
+          ]
+        },
+        {
+          "turn": 13,
+          "id": "extra_trees_step_13",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8683639615620278,
+            "recall": 0.8498498498498499,
+            "precision": 0.8987445887445887,
+            "accuracy": 0.8685897435897436
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_11",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 10,
+          "fixed_delta": 0.001598080701343929,
+          "signal": "macro_f1",
+          "status": "met",
+          "review_fields": []
+        },
+        {
+          "turn": 14,
+          "id": "extra_trees_step_14",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.8620617942202333,
+            "recall": 0.9129129129129128,
+            "precision": 0.844679460241864,
+            "accuracy": 0.8637820512820512
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_13",
+          "parameter": "n_estimators",
+          "old": 100,
+          "new": 400,
+          "fixed_delta": -0.008047877385764401,
+          "signal": "macro_f1",
+          "status": "missed",
+          "review_fields": [
+            "update"
+          ]
+        },
+        {
+          "turn": 15,
+          "id": "extra_trees_step_15",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8471878830993363,
+            "recall": 0.8438438438438438,
+            "precision": 0.8688797156289416,
+            "accuracy": 0.8477564102564102
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_13",
+          "parameter": "min_samples_leaf",
+          "old": 2,
+          "new": 5,
+          "fixed_delta": -0.021176078462691428,
+          "signal": "macro_f1",
+          "status": "missed",
+          "review_fields": []
+        },
+        {
+          "turn": 16,
+          "id": "extra_trees_step_16",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.8385335948111278,
+            "recall": 0.903903903903904,
+            "precision": 0.819845135099306,
+            "accuracy": 0.8413461538461539
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_13",
+          "parameter": "max_features",
+          "old": 1.0,
+          "new": "log2",
+          "fixed_delta": -0.033727164417584166,
+          "signal": "macro_f1",
+          "status": "missed",
+          "review_fields": []
+        },
+        {
+          "turn": 17,
+          "id": "extra_trees_step_17",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8522589430100173,
+            "recall": 0.8408408408408409,
+            "precision": 0.8777004335348355,
+            "accuracy": 0.8525641025641025
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_13",
+          "parameter": "max_depth",
+          "old": 10,
+          "new": 5,
+          "fixed_delta": -0.01610501855201052,
+          "signal": "macro_f1",
+          "status": "missed",
+          "review_fields": []
+        },
+        {
+          "turn": 18,
+          "id": "extra_trees_step_18",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8666428852283504,
+            "recall": 0.8588588588588588,
+            "precision": 0.8882914544095472,
+            "accuracy": 0.8669871794871794
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_13",
+          "parameter": "n_estimators",
+          "old": 100,
+          "new": 200,
+          "fixed_delta": -0.0017210763336773516,
+          "signal": "macro_f1",
+          "status": "missed",
+          "review_fields": [
+            "mechanism",
+            "update"
+          ]
+        },
+        {
+          "turn": 19,
+          "id": "extra_trees_step_19",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8666769455776261,
+            "recall": 0.8558558558558559,
+            "precision": 0.8909324622690016,
+            "accuracy": 0.8669871794871794
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_13",
+          "parameter": "class_weight",
+          "old": null,
+          "new": "balanced",
+          "fixed_delta": -0.0016870159844016852,
+          "signal": "macro_f1",
+          "status": "missed",
+          "review_fields": []
+        },
+        {
+          "turn": 20,
+          "id": "extra_trees_step_20",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8554113162222688,
+            "recall": 0.8438438438438438,
+            "precision": 0.8817448411507818,
+            "accuracy": 0.8557692307692308
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_13",
+          "parameter": "max_features",
+          "old": 1.0,
+          "new": "sqrt",
+          "fixed_delta": -0.012952645339758928,
+          "signal": "macro_f1",
+          "status": "missed",
+          "review_fields": []
+        },
+        {
+          "turn": 21,
+          "id": "extra_trees_step_21",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.7976930229559583,
+            "recall": 0.7837837837837838,
+            "precision": 0.8297329601898591,
+            "accuracy": 0.798076923076923
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_13",
+          "parameter": "min_samples_leaf",
+          "old": 2,
+          "new": 10,
+          "fixed_delta": -0.07067093860606943,
+          "signal": "macro_f1",
+          "status": "missed",
+          "review_fields": []
+        },
+        {
+          "turn": 22,
+          "id": "extra_trees_step_22",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8585805396853177,
+            "recall": 0.8498498498498499,
+            "precision": 0.8825154521403045,
+            "accuracy": 0.8589743589743589
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_13",
+          "parameter": "min_samples_leaf",
+          "old": 2,
+          "new": 1,
+          "fixed_delta": -0.009783421876710108,
+          "signal": "macro_f1",
+          "status": "missed",
+          "review_fields": [
+            "update"
+          ]
+        },
+        {
+          "turn": 23,
+          "id": "extra_trees_step_23",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8667658808606838,
+            "recall": 0.846846846846847,
+            "precision": 0.8985088985088985,
+            "accuracy": 0.8669871794871794
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_13",
+          "parameter": "max_depth",
+          "old": 10,
+          "new": 20,
+          "fixed_delta": -0.001598080701343929,
+          "signal": "macro_f1",
+          "status": "missed",
+          "review_fields": []
+        },
+        {
+          "turn": 24,
+          "id": "hist_gradient_boosting_step_24",
+          "cutoff": 0.65,
+          "values": {
+            "macro_f1": 0.8475772413698078,
+            "recall": 0.8258258258258259,
+            "precision": 0.8815569543724884,
+            "accuracy": 0.8477564102564102
+          },
+          "eligible": true,
+          "parent": "hist_gradient_boosting_0",
+          "parameter": "l2_regularization",
+          "old": 0,
+          "new": 0.1,
+          "fixed_delta": -2.624045803223396e-05,
+          "signal": "macro_f1",
+          "status": "missed",
+          "review_fields": []
+        }
+      ],
+      "id": "eeb4d0d85e40430388395d49c7477c36",
+      "label": "Class",
+      "positive": "Mine",
+      "features": 60,
+      "agent_model": "gpt-5.4-nano-2026-03-17",
+      "group": "maximize__structured",
+      "goal": {
+        "metric": "macro_f1",
+        "secondary": null,
+        "minimum": null,
+        "mode": "maximize",
+        "target": null
+      },
+      "calls": 16,
+      "usage": 0.01247005,
+      "charged": 0.01247005,
+      "cap": 0.066,
+      "winner": "extra_trees_step_13",
+      "stop_code": "search_complete",
+      "cv_rows": 208,
+      "train_rows": 208,
+      "source": "artifacts/week7/grounded_extension_v1/sources/data_40.arff",
+      "source_sha256": "bfd26fdabb55f092db0ad81642bd171b511b1cd48e3179a1c2262fb5dc87b944",
+      "same_csv_as_transformed_source": true,
+      "tp_gain_over_warmup_by_repeat": [
+        -3,
+        1,
+        3
+      ],
+      "forecast_met": 3,
+      "ledger_count": 16,
+      "raw_direction_checks": [
+        18,
+        22
+      ],
+      "raw_numeric_checks": [
+        11,
+        12,
+        14,
+        18
+      ]
+    },
+    {
+      "name": "02-Churn.csv",
+      "sha256": "b37b48e92a2cc7a0a9ba7c18bacb32548e3123935f053cb4a5d723a56f4a77d0",
+      "rows": 3150,
+      "unique_features_rows": 2826,
+      "conflicting_groups": 22,
+      "missing": 0,
+      "positive_count": 495,
+      "fold_groups_disjoint": true,
+      "thresholds": [
+        0.03,
+        0.05,
+        0.08,
+        0.1,
+        0.13,
+        0.16,
+        0.2,
+        0.24,
+        0.28,
+        0.32,
+        0.36,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7
+      ],
+      "verified_predictions_per_order": 3150,
+      "reversed_columns": true,
+      "missing_column_rejected": true,
+      "archive_sha256": "f0cb2c9bac1b5a76cf85ab694a33be59edb92c5ec950731cde20d0f0db78e5c8",
+      "seconds": {
+        "warmup": 3.9,
+        "agent": 7.5,
+        "finished": 93.7,
+        "shown": 93.8
+      },
+      "warmup": "extra_trees_0",
+      "turns": [
+        {
+          "turn": 1,
+          "id": "initial_lr",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.7581233238031153,
+            "recall": 0.42962962962962964,
+            "precision": 0.8609995611147685,
+            "accuracy": 0.8994708994708995
+          },
+          "eligible": true
+        },
+        {
+          "turn": 2,
+          "id": "decision_tree_0",
+          "cutoff": 0.7,
+          "values": {
+            "macro_f1": 0.8636917459102063,
+            "recall": 0.7353535353535353,
+            "precision": 0.8048266561824655,
+            "accuracy": 0.9303703703703704
+          },
+          "eligible": false
+        },
+        {
+          "turn": 3,
+          "id": "random_forest_0",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9129461504322144,
+            "recall": 0.8538720538720539,
+            "precision": 0.8526974811310682,
+            "accuracy": 0.9538624338624339
+          },
+          "eligible": true
+        },
+        {
+          "turn": 4,
+          "id": "extra_trees_0",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9219306687984256,
+            "recall": 0.8828282828282829,
+            "precision": 0.8553375430236589,
+            "accuracy": 0.958095238095238
+          },
+          "eligible": true
+        },
+        {
+          "turn": 5,
+          "id": "hist_gradient_boosting_0",
+          "cutoff": 0.36,
+          "values": {
+            "macro_f1": 0.917526142797621,
+            "recall": 0.8666666666666666,
+            "precision": 0.8557222360153759,
+            "accuracy": 0.9560846560846561
+          },
+          "eligible": true
+        },
+        {
+          "turn": 6,
+          "id": "svc_0",
+          "cutoff": 0.36,
+          "values": {
+            "macro_f1": 0.8313512593783582,
+            "recall": 0.5865319865319866,
+            "precision": 0.8887843223880368,
+            "accuracy": 0.9234920634920636
+          },
+          "eligible": true
+        },
+        {
+          "turn": 7,
+          "id": "knn_0",
+          "cutoff": 0.65,
+          "values": {
+            "macro_f1": 0.850924428472204,
+            "recall": 0.6242424242424242,
+            "precision": 0.9127134289708128,
+            "accuracy": 0.9315343915343915
+          },
+          "eligible": true
+        },
+        {
+          "turn": 8,
+          "id": "gaussian_nb_0",
+          "cutoff": 0.7,
+          "values": {
+            "macro_f1": 0.684923397511502,
+            "recall": 0.907070707070707,
+            "precision": 0.3814927171909754,
+            "accuracy": 0.7542857142857141
+          },
+          "eligible": false
+        },
+        {
+          "turn": 9,
+          "id": "extra_trees_step_9",
+          "cutoff": 0.45,
+          "values": {
+            "macro_f1": 0.9014335237029648,
+            "recall": 0.8114478114478114,
+            "precision": 0.8559508873242395,
+            "accuracy": 0.9488888888888889
+          },
+          "eligible": true,
+          "parent": "extra_trees_0",
+          "parameter": "min_samples_leaf",
+          "old": 1,
+          "new": 2,
+          "fixed_delta": -0.015488215488215551,
+          "signal": "recall",
+          "status": "missed",
+          "review_fields": []
+        },
+        {
+          "turn": 10,
+          "id": "extra_trees_step_10",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9208368156370765,
+            "recall": 0.8740740740740742,
+            "precision": 0.8596617338354716,
+            "accuracy": 0.9577777777777778
+          },
+          "eligible": true,
+          "parent": "extra_trees_0",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 20,
+          "fixed_delta": -0.008754208754208626,
+          "signal": "recall",
+          "status": "missed",
+          "review_fields": [
+            "mechanism",
+            "update"
+          ]
+        },
+        {
+          "turn": 11,
+          "id": "extra_trees_step_11",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.800784358595063,
+            "recall": 0.5131313131313132,
+            "precision": 0.8909023325491323,
+            "accuracy": 0.9135449735449735
+          },
+          "eligible": true,
+          "parent": "extra_trees_0",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 10,
+          "fixed_delta": -0.19461279461279468,
+          "signal": "recall",
+          "status": "missed",
+          "review_fields": [
+            "update"
+          ]
+        },
+        {
+          "turn": 12,
+          "id": "extra_trees_step_12",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9272720049346278,
+            "recall": 0.8956228956228957,
+            "precision": 0.8608814761611229,
+            "accuracy": 0.9608465608465608
+          },
+          "eligible": true,
+          "parent": "extra_trees_0",
+          "parameter": "max_features",
+          "old": "sqrt",
+          "new": 1.0,
+          "fixed_delta": 0.012794612794612803,
+          "signal": "recall",
+          "status": "met",
+          "review_fields": []
+        },
+        {
+          "turn": 13,
+          "id": "extra_trees_step_13",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.927928343815101,
+            "recall": 0.8976430976430976,
+            "precision": 0.861172154552767,
+            "accuracy": 0.9611640211640212
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_12",
+          "parameter": "n_estimators",
+          "old": 100,
+          "new": 400,
+          "fixed_delta": 0.002020202020201922,
+          "signal": "recall",
+          "status": "met",
+          "review_fields": []
+        },
+        {
+          "turn": 14,
+          "id": "extra_trees_step_14",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.7685164052006845,
+            "recall": 0.4457912457912458,
+            "precision": 0.8811242128226929,
+            "accuracy": 0.9033862433862433
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_13",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 5,
+          "fixed_delta": -0.3171717171717171,
+          "signal": "recall",
+          "status": "missed",
+          "review_fields": [
+            "update"
+          ]
+        },
+        {
+          "turn": 15,
+          "id": "extra_trees_step_15",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9253811108103159,
+            "recall": 0.8962962962962964,
+            "precision": 0.8543081452277262,
+            "accuracy": 0.9596825396825396
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_13",
+          "parameter": "min_samples_leaf",
+          "old": 1,
+          "new": 2,
+          "fixed_delta": -0.0013468013468012074,
+          "signal": "recall",
+          "status": "missed",
+          "review_fields": []
+        },
+        {
+          "turn": 16,
+          "id": "hist_gradient_boosting_step_16",
+          "cutoff": 0.65,
+          "values": {
+            "macro_f1": 0.9168293177881762,
+            "recall": 0.863973063973064,
+            "precision": 0.8559582459392224,
+            "accuracy": 0.9557671957671957
+          },
+          "eligible": true,
+          "parent": "hist_gradient_boosting_0",
+          "parameter": "class_weight",
+          "old": null,
+          "new": "balanced",
+          "fixed_delta": 0.04040404040404044,
+          "signal": "recall",
+          "status": "met",
+          "review_fields": []
+        },
+        {
+          "turn": 17,
+          "id": "extra_trees_step_17",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9277100040506241,
+            "recall": 0.903030303030303,
+            "precision": 0.855775353138787,
+            "accuracy": 0.9608465608465608
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_13",
+          "parameter": "class_weight",
+          "old": null,
+          "new": "balanced",
+          "fixed_delta": 0.005387205387205385,
+          "signal": "recall",
+          "status": "met",
+          "review_fields": []
+        },
+        {
+          "turn": 18,
+          "id": "extra_trees_step_18",
+          "cutoff": 0.7,
+          "values": {
+            "macro_f1": 0.7519662831794204,
+            "recall": 0.4033670033670034,
+            "precision": 0.9159021406727829,
+            "accuracy": 0.9004232804232805
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_17",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 3,
+          "fixed_delta": -0.041077441077441046,
+          "signal": "recall",
+          "status": "missed",
+          "review_fields": [
+            "update"
+          ]
+        },
+        {
+          "turn": 19,
+          "id": "extra_trees_step_19",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9277084394624097,
+            "recall": 0.903030303030303,
+            "precision": 0.8557936784904155,
+            "accuracy": 0.9608465608465608
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_17",
+          "parameter": "n_estimators",
+          "old": 400,
+          "new": 200,
+          "fixed_delta": 0.0,
+          "signal": "recall",
+          "status": "tied",
+          "review_fields": [
+            "mechanism",
+            "update"
+          ]
+        },
+        {
+          "turn": 20,
+          "id": "extra_trees_step_20",
+          "cutoff": 0.7,
+          "values": {
+            "macro_f1": 0.8126443505019457,
+            "recall": 0.6457912457912459,
+            "precision": 0.7205456799794225,
+            "accuracy": 0.904973544973545
+          },
+          "eligible": false,
+          "parent": "extra_trees_step_19",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 5,
+          "fixed_delta": 0.008754208754208959,
+          "signal": "recall",
+          "status": "met",
+          "review_fields": [
+            "mechanism"
+          ]
+        },
+        {
+          "turn": 21,
+          "id": "extra_trees_step_21",
+          "cutoff": 0.7,
+          "values": {
+            "macro_f1": 0.8826761511878276,
+            "recall": 0.7582491582491583,
+            "precision": 0.8472793867063472,
+            "accuracy": 0.9405291005291004
+          },
+          "eligible": false,
+          "parent": "extra_trees_step_19",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 10,
+          "fixed_delta": 0.06060606060606055,
+          "signal": "recall",
+          "status": "met",
+          "review_fields": [
+            "mechanism",
+            "update"
+          ]
+        },
+        {
+          "turn": 22,
+          "id": "extra_trees_step_22",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.928355996924522,
+            "recall": 0.9050505050505051,
+            "precision": 0.8560729551607423,
+            "accuracy": 0.9611640211640212
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_19",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 20,
+          "fixed_delta": 0.0020202020202021442,
+          "signal": "recall",
+          "status": "met",
+          "review_fields": [
+            "mechanism"
+          ]
+        },
+        {
+          "turn": 23,
+          "id": "extra_trees_step_23",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9283147414144031,
+            "recall": 0.9043771043771045,
+            "precision": 0.8565078081043666,
+            "accuracy": 0.9611640211640212
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_22",
+          "parameter": "n_estimators",
+          "old": 200,
+          "new": 400,
+          "fixed_delta": -0.0006734006734006037,
+          "signal": "recall",
+          "status": "missed",
+          "review_fields": []
+        },
+        {
+          "turn": 24,
+          "id": "extra_trees_step_24",
+          "cutoff": 0.7,
+          "values": {
+            "macro_f1": 0.7518038204834193,
+            "recall": 0.4033670033670034,
+            "precision": 0.9145057461634062,
+            "accuracy": 0.9003174603174603
+          },
+          "eligible": true,
+          "parent": "extra_trees_step_22",
+          "parameter": "max_depth",
+          "old": 20,
+          "new": 3,
+          "fixed_delta": -0.03973063973063973,
+          "signal": "recall",
+          "status": "missed",
+          "review_fields": []
+        }
+      ],
+      "id": "620bbc025173422ba9574273c83547dc",
+      "label": "Churn",
+      "positive": "1",
+      "features": 11,
+      "agent_model": "gpt-5.4-nano-2026-03-17",
+      "group": "maximize__structured",
+      "goal": {
+        "metric": "recall",
+        "secondary": "precision",
+        "minimum": 0.85,
+        "mode": "maximize",
+        "target": null
+      },
+      "calls": 16,
+      "usage": 0.01311835,
+      "charged": 0.01311835,
+      "cap": 0.066,
+      "winner": "extra_trees_step_22",
+      "stop_code": "search_complete",
+      "cv_rows": 3150,
+      "train_rows": 3150,
+      "source": "artifacts/feedback_adaptive_confirmation/sources/churn.zip",
+      "source_sha256": "696c3a1812267980751f30d19193a1b430ac4ad76172bb089e664c96813ead66",
+      "same_csv_as_transformed_source": true,
+      "tp_gain_over_warmup_by_repeat": [
+        13,
+        7,
+        13
+      ],
+      "forecast_met": 7,
+      "ledger_count": 16,
+      "raw_direction_checks": [
+        10,
+        11,
+        14,
+        19,
+        20,
+        21,
+        22
+      ],
+      "raw_numeric_checks": [
+        18
+      ]
+    }
+  ],
+  "total_charged_usd": 0.0255884,
+  "webkit": {
+    "engine": "AppleWebKit/605.1.15",
+    "environment": "macOS WKWebView, nonpersistent",
+    "viewport_width": 1512,
+    "points_checked": 48,
+    "decimal_input": true,
+    "download_links": true
+  },
+  "verification": {
+    "cv_repeats": 3,
+    "folds_per_repeat": 3,
+    "distinct_cutoffs_per_turn": 18,
+    "cv_refits": 432,
+    "selected_metric_atol": 1e-10,
+    "export_score_rtol": 1e-06,
+    "export_score_atol": 1e-09,
+    "matched_fixed_errors": 32,
+    "unit_tests": 41,
+    "report_pages": 4,
+    "archive_entries": 14,
+    "guide_sha256": "ae49dc1c648a6aee8bba75db178edff9bf1d1924c8080c64c22ecd18634282fa"
+  }
+}

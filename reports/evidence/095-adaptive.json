@@ -1,0 +1,3299 @@
+{
+  "protocol": {
+    "reference": "e6a30b6487bb3d8141c6b84da3f826c1927a9c87187728903f397da8637cae5b",
+    "strategy": "hypothesis-v2",
+    "method": "9a829c446c650c50c106323eda49e08d2a21bcf45bcc389d9f61d9488f9b7bbe",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "seed": 42,
+    "datasets": {
+      "pumpkin": {
+        "source": "https://www.muratkoklu.com/datasets/vtdhnd05.php",
+        "sha256": "b72738d3645c2a5816c8d884502d2a7ba0bd4028a237d31c6cf3e9741059d38e",
+        "csv_sha256": "4c96b87cd07a66d5a083cf9e0626aadd5a7cde279a11a8ec38e0d35b54710f61",
+        "rows": 2500,
+        "features": 12,
+        "positive_rows": 1200,
+        "test_rows": 500,
+        "positive_test": 240,
+        "options": {
+          "name": "pumpkin.csv",
+          "metric": "macro_f1",
+          "mode": "maximize",
+          "label": "Class",
+          "positive": "URGUP_SIVRISI",
+          "exclude": []
+        },
+        "cap": 0.036,
+        "seed": 42,
+        "partitions_sha256": "6de791aab5cccad39cbff22550a4eeaf67cb878993a6c61733dd5bf214952956"
+      },
+      "pc4": {
+        "source": "https://openml.org/data/v1/download/53932/pc4.arff",
+        "sha256": "a257bbf9d05df9b6a12675e5a74da2b138c59591f24bc3866c68f8abc67624c1",
+        "csv_sha256": "080d4c5581f0564636f36b6ee4586c76349f5d09ceb800f31438711e0ae01a3c",
+        "rows": 1458,
+        "features": 37,
+        "positive_rows": 178,
+        "test_rows": 292,
+        "positive_test": 36,
+        "options": {
+          "name": "pc4.csv",
+          "metric": "macro_f1",
+          "mode": "maximize",
+          "label": "c",
+          "positive": "TRUE",
+          "exclude": []
+        },
+        "cap": 0.066,
+        "seed": 42,
+        "partitions_sha256": "a43e101cfd5a432387b407d856fad017162ffec983218ee994f5a20ad52b65f0"
+      },
+      "bankruptcy": {
+        "source": "https://archive.ics.uci.edu/static/public/572/taiwanese+bankruptcy+prediction.zip",
+        "sha256": "c346f5ad2618cb198e7ed8306cf2f31fe3bb2ec60acdbbe1736788d50f269aac",
+        "csv_sha256": "67bf2e7c75490f7ad3f76bbce57d49cdc25967cdab607527b94f944863fa14d8",
+        "rows": 6819,
+        "features": 95,
+        "positive_rows": 220,
+        "test_rows": 1364,
+        "positive_test": 44,
+        "options": {
+          "name": "bankruptcy.csv",
+          "metric": "macro_f1",
+          "mode": "maximize",
+          "label": "Bankrupt?",
+          "positive": "1",
+          "exclude": []
+        },
+        "cap": 0.066,
+        "seed": 42,
+        "partitions_sha256": "8389762154d3f448d8916fe9a74abe0775ff79e01e387764b51152cd9bab582d"
+      }
+    },
+    "primary": "unweighted mean test macro-F1 at 24 trials against hypothesis-v1 in 093",
+    "secondary": "fixed-cutoff primary improvements and error prediction checks",
+    "gate": "higher mean, no dataset loss, at least 8 fixed primary gains, all sessions within cap",
+    "scope": "development comparison on reused datasets, not a fresh holdout"
+  },
+  "runs": {
+    "pumpkin": {
+      "result": {
+        "trials_sha256": "c4bf6da976b66d90e3f67170eb179342a7698109f9d28157383e98a7ba824b98",
+        "trial_count": 24,
+        "winning_trial": 10,
+        "config": {
+          "model_id": "svc",
+          "hyperparameters": {
+            "C": 10.0,
+            "gamma": "scale"
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": "balanced",
+          "dataset": "upload",
+          "seed": 42,
+          "experiment_id": "svc_step_10"
+        },
+        "cv": {
+          "macro_f1": 0.8836252058451523,
+          "recall": 0.85,
+          "precision": 0.9029823684135637,
+          "accuracy": 0.8841666666666667
+        },
+        "cutoff": 0.5,
+        "test": {
+          "macro_f1": 0.8917505933671178,
+          "recall": 0.8791666666666667,
+          "precision": 0.8940677966101694,
+          "accuracy": 0.892,
+          "TP": 211,
+          "FP": 25,
+          "FN": 29,
+          "TN": 235
+        },
+        "test_rows": 500,
+        "cv_trajectory": [
+          0.8754519475372513,
+          0.8388067058710164,
+          0.8801552339616575,
+          0.8746191580880005,
+          0.8753346985173063,
+          0.8814600375636014,
+          0.8719957826337129,
+          0.8631812424120349,
+          0.8830258784078713,
+          0.8836252058451523,
+          0.878289732231265,
+          0.8815603608089919,
+          0.8832965989596596,
+          0.8807311308383792,
+          0.880311134963382,
+          0.8812710727290144,
+          0.8743989737596648,
+          0.8779045246918643,
+          0.8836252058451523,
+          0.8823840921698812,
+          0.8803637799402332,
+          0.8791760904850555,
+          0.8802312888822494,
+          0.8827085480849397
+        ]
+      },
+      "strategy": "hypothesis-v2",
+      "usage": 0.01314335,
+      "charged": 0.01314335,
+      "cap": 0.036,
+      "decisions": [
+        {
+          "after": 8,
+          "parent": "svc_0",
+          "family": "svc",
+          "parameter": "C",
+          "old": 1.0,
+          "new": 10.0,
+          "plan": {
+            "move": "m3",
+            "basis": "leader",
+            "reduce": "FN",
+            "mechanism": "Tăng C để giảm underfitting/siết biên quyết định, kỳ vọng bắt được thêm mẫu lớp dương bị bỏ sót (giảm FN). Tradeoff: có thể làm tăng FP nếu mô hình nhạy quá mức."
+          },
+          "outcome": {
+            "status": "met",
+            "signal": "macro_f1",
+            "delta": 0.0015658408442699168,
+            "paired": [
+              0.0010737928436137523,
+              0.004535576636859107,
+              -0.0009118469476635527
+            ],
+            "fixed_cutoff": 0.5,
+            "before": {
+              "macro_f1": 0.8814600375636014,
+              "recall": 0.8385416666666666,
+              "precision": 0.9089157577757904,
+              "accuracy": 0.8821666666666667
+            },
+            "after": {
+              "macro_f1": 0.8830258784078713,
+              "recall": 0.8434027777777778,
+              "precision": 0.9077108531078849,
+              "accuracy": 0.8836666666666666
+            },
+            "primary_delta": 0.0015658408442699168,
+            "tuned_delta": 0.0015658408442699168,
+            "feasible": true,
+            "new_leader": true,
+            "errors": {
+              "before": {
+                "FP": 80.66666666666667,
+                "FN": 155
+              },
+              "after": {
+                "FP": 82.33333333333333,
+                "FN": 150.33333333333334
+              },
+              "predicted": "FN",
+              "status": "met"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 9,
+          "parent": "svc_step_9",
+          "family": "svc",
+          "parameter": "class_weight",
+          "old": null,
+          "new": "balanced",
+          "plan": {
+            "move": "m1",
+            "basis": "leader",
+            "reduce": "FN",
+            "mechanism": "Tăng `class_weight` sang balanced giúp SVC phạt mạnh hơn cho lớp bị bỏ sót, tăng nhạy (recall) và giảm FN; đổi lại có thể làm tăng FP do mô hình thận trọng ít hơn với lớp đa số."
+          },
+          "outcome": {
+            "status": "met",
+            "signal": "macro_f1",
+            "delta": 0.000599327437280972,
+            "paired": [
+              -0.0004302023577205105,
+              0.00014732955119212132,
+              0.0020808551183714163
+            ],
+            "fixed_cutoff": 0.5,
+            "before": {
+              "macro_f1": 0.8830258784078713,
+              "recall": 0.8434027777777778,
+              "precision": 0.9077108531078849,
+              "accuracy": 0.8836666666666666
+            },
+            "after": {
+              "macro_f1": 0.8836252058451523,
+              "recall": 0.85,
+              "precision": 0.9029823684135637,
+              "accuracy": 0.8841666666666667
+            },
+            "primary_delta": 0.000599327437280972,
+            "tuned_delta": 0.000599327437280972,
+            "feasible": true,
+            "new_leader": true,
+            "errors": {
+              "before": {
+                "FP": 82.33333333333333,
+                "FN": 150.33333333333334
+              },
+              "after": {
+                "FP": 87.66666666666667,
+                "FN": 144
+              },
+              "predicted": "FN",
+              "status": "met"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 10,
+          "parent": "svc_step_10",
+          "family": "svc",
+          "parameter": "gamma",
+          "old": "scale",
+          "new": 0.001,
+          "plan": {
+            "move": "m4",
+            "basis": "last_edit",
+            "reduce": "FN",
+            "mechanism": "Giảm gamma của SVC làm mô hình mượt hơn, giảm độ nhạy với nhiễu cục bộ; kỳ vọng bắt được nhiều mẫu bị bỏ sót (giảm FN) và cải thiện F1 vĩ mô, đổi lại có thể tăng FP do ranh giới kém linh hoạt."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.005335473613887198,
+            "paired": [
+              -0.004050706462557563,
+              -0.008036616835456534,
+              -0.003919097543647387
+            ],
+            "fixed_cutoff": 0.5,
+            "before": {
+              "macro_f1": 0.8836252058451523,
+              "recall": 0.85,
+              "precision": 0.9029823684135637,
+              "accuracy": 0.8841666666666667
+            },
+            "after": {
+              "macro_f1": 0.878289732231265,
+              "recall": 0.8458333333333333,
+              "precision": 0.895936725247926,
+              "accuracy": 0.8788333333333332
+            },
+            "primary_delta": -0.005335473613887198,
+            "tuned_delta": -0.005335473613887198,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 87.66666666666667,
+                "FN": 144
+              },
+              "after": {
+                "FP": 94.33333333333333,
+                "FN": 148
+              },
+              "predicted": "FN",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 11,
+          "parent": "svc_step_10",
+          "family": "svc",
+          "parameter": "C",
+          "old": 10.0,
+          "new": 100,
+          "plan": {
+            "move": "m2",
+            "basis": "last_edit",
+            "reduce": "FN",
+            "mechanism": "Điều chỉnh SVC tăng C (giảm regularization) để biên quyết định bám dữ liệu hơn, qua đó kỳ vọng giảm bỏ sót (FN). Tradeoff: có thể tăng báo động giả (FP) và làm giảm precision."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.005457680346492966,
+            "paired": [
+              6.030901916798115e-05,
+              -0.008020323877417579,
+              -0.008413026181229188
+            ],
+            "fixed_cutoff": 0.5,
+            "before": {
+              "macro_f1": 0.8836252058451523,
+              "recall": 0.85,
+              "precision": 0.9029823684135637,
+              "accuracy": 0.8841666666666667
+            },
+            "after": {
+              "macro_f1": 0.8781675254986593,
+              "recall": 0.8486111111111111,
+              "precision": 0.8932860606917603,
+              "accuracy": 0.8786666666666667
+            },
+            "primary_delta": -0.005457680346492966,
+            "tuned_delta": -0.0020648450361603343,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 87.66666666666667,
+                "FN": 144
+              },
+              "after": {
+                "FP": 97.33333333333333,
+                "FN": 145.33333333333334
+              },
+              "predicted": "FN",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 12,
+          "parent": "svc_step_10",
+          "family": "svc",
+          "parameter": "gamma",
+          "old": "scale",
+          "new": 0.1,
+          "plan": {
+            "move": "m4",
+            "basis": "last_edit",
+            "reduce": "FN",
+            "mechanism": "Tăng gamma từ mức quá thấp lên 0.1 để mô hình SVC học biên phân tách chi tiết hơn, tăng nhận diện lớp hiếm, từ đó giảm FN. Tradeoff: có thể làm tăng FP và giảm precision nhẹ."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.00032860688549263273,
+            "paired": [
+              -0.0009889438706442988,
+              0.0014683460152643546,
+              -0.001465222801098065
+            ],
+            "fixed_cutoff": 0.5,
+            "before": {
+              "macro_f1": 0.8836252058451523,
+              "recall": 0.85,
+              "precision": 0.9029823684135637,
+              "accuracy": 0.8841666666666667
+            },
+            "after": {
+              "macro_f1": 0.8832965989596596,
+              "recall": 0.85,
+              "precision": 0.9023378846512684,
+              "accuracy": 0.8838333333333334
+            },
+            "primary_delta": -0.00032860688549263273,
+            "tuned_delta": -0.00032860688549263273,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 87.66666666666667,
+                "FN": 144
+              },
+              "after": {
+                "FP": 88.33333333333333,
+                "FN": 144
+              },
+              "predicted": "FN",
+              "status": "tied"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 13,
+          "parent": "random_forest_0",
+          "family": "random_forest",
+          "parameter": "class_weight",
+          "old": null,
+          "new": "balanced",
+          "plan": {
+            "move": "m5",
+            "basis": "leader",
+            "reduce": "FN",
+            "mechanism": "Python lấy thay đổi hợp lệ đầu tiên vì phản hồi bị cắt. Không có dự báo của GPT."
+          },
+          "outcome": {
+            "status": "met",
+            "signal": "macro_f1",
+            "delta": 0.0005758968767216599,
+            "paired": [
+              0.0015651787744863643,
+              -0.0028718387554569347,
+              0.003034350611135439
+            ],
+            "fixed_cutoff": 0.55,
+            "before": {
+              "macro_f1": 0.8801552339616575,
+              "recall": 0.8392361111111111,
+              "precision": 0.9056074629980005,
+              "accuracy": 0.8808333333333334
+            },
+            "after": {
+              "macro_f1": 0.8807311308383792,
+              "recall": 0.8440972222222222,
+              "precision": 0.9023731426164906,
+              "accuracy": 0.8813333333333332
+            },
+            "primary_delta": 0.0005758968767216599,
+            "tuned_delta": 0.0005758968767216599,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 84,
+                "FN": 154.33333333333334
+              },
+              "after": {
+                "FP": 87.66666666666667,
+                "FN": 149.66666666666666
+              },
+              "predicted": "FN",
+              "status": "met"
+            }
+          },
+          "resting": "svc",
+          "source": "rule"
+        },
+        {
+          "after": 14,
+          "parent": "random_forest_step_14",
+          "family": "random_forest",
+          "parameter": "n_estimators",
+          "old": 100,
+          "new": 400,
+          "plan": {
+            "move": "m6",
+            "basis": "last_edit",
+            "reduce": "FN",
+            "mechanism": "Tăng số cây trong RandomForest có thể học thêm các mẫu hiếm gây FN, giảm lỗi bỏ sót. Tradeoff: dễ tăng FP/overfitting nếu mô hình bắt nhiễu ở các lớp nhỏ."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.0005287429722624637,
+            "paired": [
+              0.00047823510509337197,
+              -7.162637288526952e-05,
+              -0.0019928376489957156
+            ],
+            "fixed_cutoff": 0.55,
+            "before": {
+              "macro_f1": 0.8807311308383792,
+              "recall": 0.8440972222222222,
+              "precision": 0.9023731426164906,
+              "accuracy": 0.8813333333333332
+            },
+            "after": {
+              "macro_f1": 0.8802023878661167,
+              "recall": 0.842013888888889,
+              "precision": 0.9031653595383909,
+              "accuracy": 0.8808333333333334
+            },
+            "primary_delta": -0.0005287429722624637,
+            "tuned_delta": -0.00041999587499719215,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 87.66666666666667,
+                "FN": 149.66666666666666
+              },
+              "after": {
+                "FP": 86.66666666666667,
+                "FN": 151.66666666666666
+              },
+              "predicted": "FN",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 15,
+          "parent": "random_forest_step_14",
+          "family": "random_forest",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 5,
+          "plan": {
+            "move": "m7",
+            "basis": "last_edit",
+            "reduce": "FN",
+            "mechanism": "Tăng max_depth của random_forest để mô hình bắt được nhiều mẫu dương hơn, giảm FN như lần trước dự đoán. Tradeoff: có thể làm tăng FP do mô hình phù hợp hơn với nhiễu."
+          },
+          "outcome": {
+            "status": "met",
+            "signal": "macro_f1",
+            "delta": 0.00014746409072863287,
+            "paired": [
+              -0.0042545465560721585,
+              0.004353089189359505,
+              0.00034384963889855236
+            ],
+            "fixed_cutoff": 0.55,
+            "before": {
+              "macro_f1": 0.8807311308383792,
+              "recall": 0.8440972222222222,
+              "precision": 0.9023731426164906,
+              "accuracy": 0.8813333333333332
+            },
+            "after": {
+              "macro_f1": 0.8808785949291078,
+              "recall": 0.8336805555555555,
+              "precision": 0.9122331514299887,
+              "accuracy": 0.8816666666666667
+            },
+            "primary_delta": 0.00014746409072863287,
+            "tuned_delta": 0.0005399418906352205,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 87.66666666666667,
+                "FN": 149.66666666666666
+              },
+              "after": {
+                "FP": 77,
+                "FN": 159.66666666666666
+              },
+              "predicted": "FN",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 16,
+          "parent": "initial_lr",
+          "family": "logistic_regression",
+          "parameter": "class_weight",
+          "old": null,
+          "new": "balanced",
+          "plan": {
+            "move": "m16",
+            "basis": "last_edit",
+            "reduce": "FN",
+            "mechanism": "Giữ ngưỡng cắt không đổi, đổi class_weight sang balanced để tăng trọng số cho lớp ít hơn. Mục tiêu là giảm FN bằng cách khuyến khích mô hình dự đoán lớp hiếm hơn, đổi lại có thể tăng FP."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.0024016107639766027,
+            "paired": [
+              -0.002437894413020558,
+              -0.0008789594451555915,
+              -0.003887978433753436
+            ],
+            "fixed_cutoff": 0.5,
+            "before": {
+              "macro_f1": 0.8754519475372513,
+              "recall": 0.8434027777777778,
+              "precision": 0.8923597051688784,
+              "accuracy": 0.8759999999999999
+            },
+            "after": {
+              "macro_f1": 0.8730503367732747,
+              "recall": 0.8479166666666668,
+              "precision": 0.8838224762347183,
+              "accuracy": 0.8734999999999999
+            },
+            "primary_delta": -0.0024016107639766027,
+            "tuned_delta": -0.0010529737775865078,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 97.66666666666667,
+                "FN": 150.33333333333334
+              },
+              "after": {
+                "FP": 107,
+                "FN": 146
+              },
+              "predicted": "FN",
+              "status": "met"
+            }
+          },
+          "resting": "random_forest",
+          "source": "gpt"
+        },
+        {
+          "after": 17,
+          "parent": "initial_lr",
+          "family": "logistic_regression",
+          "parameter": "C",
+          "old": 1.0,
+          "new": 10.0,
+          "plan": {
+            "move": "m17",
+            "basis": "last_edit",
+            "reduce": "FN",
+            "mechanism": "Dựa trên lần trước logistic_regression bị “missed” với FN còn cao; tăng C (giảm regularization) có thể tăng bắt điểm dương, giảm FN. Đổi lại có thể làm FP tăng."
+          },
+          "outcome": {
+            "status": "met",
+            "signal": "macro_f1",
+            "delta": 0.0024525771546130004,
+            "paired": [
+              0.0029467136874978817,
+              0.0029293822183198426,
+              0.001481635558021277
+            ],
+            "fixed_cutoff": 0.5,
+            "before": {
+              "macro_f1": 0.8754519475372513,
+              "recall": 0.8434027777777778,
+              "precision": 0.8923597051688784,
+              "accuracy": 0.8759999999999999
+            },
+            "after": {
+              "macro_f1": 0.8779045246918643,
+              "recall": 0.842361111111111,
+              "precision": 0.8981913860236901,
+              "accuracy": 0.8785
+            },
+            "primary_delta": 0.0024525771546130004,
+            "tuned_delta": 0.0024525771546130004,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 97.66666666666667,
+                "FN": 150.33333333333334
+              },
+              "after": {
+                "FP": 91.66666666666667,
+                "FN": 151.33333333333334
+              },
+              "predicted": "FN",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 18,
+          "parent": "svc_step_10",
+          "family": "svc",
+          "parameter": "gamma",
+          "old": "scale",
+          "new": "auto",
+          "plan": {
+            "move": "m2",
+            "basis": "leader",
+            "reduce": "FN",
+            "mechanism": "Đổi SVC gamma sang auto để tăng độ linh hoạt biên phân tách phi tuyến; kỳ vọng bắt được nhiều mẫu bị dự đoán thiếu (giảm FN). Tradeoff: có thể làm tăng FP do biên nhạy hơn."
+          },
+          "outcome": {
+            "status": "tied",
+            "signal": "macro_f1",
+            "delta": 0.0,
+            "paired": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fixed_cutoff": 0.5,
+            "before": {
+              "macro_f1": 0.8836252058451523,
+              "recall": 0.85,
+              "precision": 0.9029823684135637,
+              "accuracy": 0.8841666666666667
+            },
+            "after": {
+              "macro_f1": 0.8836252058451523,
+              "recall": 0.85,
+              "precision": 0.9029823684135637,
+              "accuracy": 0.8841666666666667
+            },
+            "primary_delta": 0.0,
+            "tuned_delta": 0.0,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 87.66666666666667,
+                "FN": 144
+              },
+              "after": {
+                "FP": 87.66666666666667,
+                "FN": 144
+              },
+              "predicted": "FN",
+              "status": "tied"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 19,
+          "parent": "svc_step_10",
+          "family": "svc",
+          "parameter": "C",
+          "old": 10.0,
+          "new": 1.0,
+          "plan": {
+            "move": "m1",
+            "basis": "last_edit",
+            "reduce": "FN",
+            "mechanism": "Giảm C của SVC (từ 10 xuống 1) để tăng regularization, giảm xu hướng dự đoán quá tự tin cho lớp hiếm; kỳ vọng hạ FN (tăng recall) dù có thể đổi precision/FP."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.0012411136752710217,
+            "paired": [
+              -8.070376950697344e-05,
+              -0.0035727944413080914,
+              -6.984281499811118e-05
+            ],
+            "fixed_cutoff": 0.5,
+            "before": {
+              "macro_f1": 0.8836252058451523,
+              "recall": 0.85,
+              "precision": 0.9029823684135637,
+              "accuracy": 0.8841666666666667
+            },
+            "after": {
+              "macro_f1": 0.8823840921698812,
+              "recall": 0.8444444444444444,
+              "precision": 0.9054329089853507,
+              "accuracy": 0.883
+            },
+            "primary_delta": -0.0012411136752710217,
+            "tuned_delta": -0.0012411136752710217,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 87.66666666666667,
+                "FN": 144
+              },
+              "after": {
+                "FP": 84.66666666666667,
+                "FN": 149.33333333333334
+              },
+              "predicted": "FN",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 20,
+          "parent": "svc_step_10",
+          "family": "svc",
+          "parameter": "gamma",
+          "old": "scale",
+          "new": 0.01,
+          "plan": {
+            "move": "m1",
+            "basis": "leader",
+            "reduce": "FN",
+            "mechanism": "Giảm gamma của SVC (từ mặc định về 0.01) làm biên mượt hơn, có thể tăng dự đoán lớp dương ở các vùng khó → giảm FN nhưng có thể làm tăng FP. "
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.0034753333357300242,
+            "paired": [
+              -0.0036428125954094392,
+              -0.004152961994952187,
+              -0.0026302254168283357
+            ],
+            "fixed_cutoff": 0.5,
+            "before": {
+              "macro_f1": 0.8836252058451523,
+              "recall": 0.85,
+              "precision": 0.9029823684135637,
+              "accuracy": 0.8841666666666667
+            },
+            "after": {
+              "macro_f1": 0.8801498725094222,
+              "recall": 0.8388888888888889,
+              "precision": 0.9058847544527251,
+              "accuracy": 0.8808333333333334
+            },
+            "primary_delta": -0.0034753333357300242,
+            "tuned_delta": -0.0032614259049190686,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 87.66666666666667,
+                "FN": 144
+              },
+              "after": {
+                "FP": 83.66666666666667,
+                "FN": 154.66666666666666
+              },
+              "predicted": "FN",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 21,
+          "parent": "random_forest_step_16",
+          "family": "random_forest",
+          "parameter": "max_depth",
+          "old": 5,
+          "new": 10,
+          "plan": {
+            "move": "m6",
+            "basis": "leader",
+            "reduce": "FN",
+            "mechanism": "Tăng max_depth của random_forest từ 5 lên 10 để bắt được nhiều mẫu dương hơn, giảm FN. Tradeoff: mô hình có thể học quá sát, làm FP tăng và ổn định giảm."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.002094982243958876,
+            "paired": [
+              -0.004974419405976094,
+              -0.001914300705598171,
+              0.0006037733796973033
+            ],
+            "fixed_cutoff": 0.5,
+            "before": {
+              "macro_f1": 0.8812710727290144,
+              "recall": 0.8468749999999999,
+              "precision": 0.9010095179449319,
+              "accuracy": 0.8818333333333334
+            },
+            "after": {
+              "macro_f1": 0.8791760904850555,
+              "recall": 0.85,
+              "precision": 0.8940975330737914,
+              "accuracy": 0.8796666666666666
+            },
+            "primary_delta": -0.002094982243958876,
+            "tuned_delta": -0.002094982243958876,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 89.33333333333333,
+                "FN": 147
+              },
+              "after": {
+                "FP": 96.66666666666667,
+                "FN": 144
+              },
+              "predicted": "FN",
+              "status": "met"
+            }
+          },
+          "resting": "svc",
+          "source": "gpt"
+        },
+        {
+          "after": 22,
+          "parent": "random_forest_step_16",
+          "family": "random_forest",
+          "parameter": "max_depth",
+          "old": 5,
+          "new": 20,
+          "plan": {
+            "move": "m6",
+            "basis": "last_edit",
+            "reduce": "FN",
+            "mechanism": "Tăng max_depth của Random Forest (5→20) để mô hình bắt được các mẫu khó hơn, từ đó giảm FN. Đánh đổi: có thể tăng FP do overfitting dữ liệu nhiễu."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.00217564756776345,
+            "paired": [
+              -0.0028304683340043546,
+              -0.005813041072786351,
+              0.0021165667035001334
+            ],
+            "fixed_cutoff": 0.5,
+            "before": {
+              "macro_f1": 0.8812710727290144,
+              "recall": 0.8468749999999999,
+              "precision": 0.9010095179449319,
+              "accuracy": 0.8818333333333334
+            },
+            "after": {
+              "macro_f1": 0.8790954251612509,
+              "recall": 0.8559027777777777,
+              "precision": 0.8889397927283452,
+              "accuracy": 0.8795000000000001
+            },
+            "primary_delta": -0.00217564756776345,
+            "tuned_delta": -0.0010397838467649523,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 89.33333333333333,
+                "FN": 147
+              },
+              "after": {
+                "FP": 102.66666666666667,
+                "FN": 138.33333333333334
+              },
+              "predicted": "FN",
+              "status": "met"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 23,
+          "parent": "random_forest_step_16",
+          "family": "random_forest",
+          "parameter": "class_weight",
+          "old": "balanced",
+          "new": null,
+          "plan": {
+            "move": "m2",
+            "basis": "last_edit",
+            "reduce": "FN",
+            "mechanism": "Dựa trên evidence “last_edit” (dự đoán sai lệch thiên về FN), tăng class_weight=balanced cho random_forest để ưu tiên lớp hiếm, có thể giảm FN nhưng có nguy cơ tăng FP/giảm precision."
+          },
+          "outcome": {
+            "status": "met",
+            "signal": "macro_f1",
+            "delta": 0.0014374753559253106,
+            "paired": [
+              0.0004776998842722646,
+              0.004431891619668837,
+              -0.0005971654361653922
+            ],
+            "fixed_cutoff": 0.5,
+            "before": {
+              "macro_f1": 0.8812710727290144,
+              "recall": 0.8468749999999999,
+              "precision": 0.9010095179449319,
+              "accuracy": 0.8818333333333334
+            },
+            "after": {
+              "macro_f1": 0.8827085480849397,
+              "recall": 0.8440972222222222,
+              "precision": 0.9064263339665687,
+              "accuracy": 0.8833333333333333
+            },
+            "primary_delta": 0.0014374753559253106,
+            "tuned_delta": 0.0014374753559253106,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 89.33333333333333,
+                "FN": 147
+              },
+              "after": {
+                "FP": 83.66666666666667,
+                "FN": 149.66666666666666
+              },
+              "predicted": "FN",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        }
+      ],
+      "requests": [
+        {
+          "sha256": "6f4b8066ef8248a54652190386303bceb82ade8718fa539f63b9130847787c9c",
+          "cost": 0.00061955,
+          "finish": "stop",
+          "completion": 291,
+          "usage": 0.00061955
+        },
+        {
+          "sha256": "a9f7f1b2a2a63f7b11fd390b753818782b3bd3fbc9739654b243814d27dcd86e",
+          "cost": 0.0006874000000000001,
+          "finish": "stop",
+          "completion": 328,
+          "usage": 0.0006874000000000001
+        },
+        {
+          "sha256": "1e7c380e1ad3d59e6a74a21acb15ce26997b7179756002eb6521ecee3afa5870",
+          "cost": 0.0006693,
+          "finish": "stop",
+          "completion": 310,
+          "usage": 0.0006693
+        },
+        {
+          "sha256": "0593c45fc443e7320946859abdb40173998f84615f0a821de9e5c10fe36b8cd2",
+          "cost": 0.0010027999999999999,
+          "finish": "stop",
+          "completion": 576,
+          "usage": 0.0010027999999999999
+        },
+        {
+          "sha256": "b6ca997f39c165268208188efd3467d705aaa606b08166ff31d9fec9dffb9843",
+          "cost": 0.0008754000000000001,
+          "finish": "stop",
+          "completion": 472,
+          "usage": 0.0008754000000000001
+        },
+        {
+          "sha256": "3dd9e36fb8631877e90aaac4828bdc9fc45520326296fca55f825d8293129107",
+          "cost": 0.001007,
+          "finish": "length",
+          "completion": 600,
+          "usage": 0.001007
+        },
+        {
+          "sha256": "ac62a356a163105c21c2e1b50cdebd04f6824530a4ff7667bd78a51422374f1d",
+          "cost": 0.0006690499999999999,
+          "finish": "stop",
+          "completion": 305,
+          "usage": 0.0006690499999999999
+        },
+        {
+          "sha256": "9c5cf2ef2581fb3f41b0701e748084b4b4696179225a37b1f5426b2a03c31edc",
+          "cost": 0.0007966000000000001,
+          "finish": "stop",
+          "completion": 404,
+          "usage": 0.0007966000000000001
+        },
+        {
+          "sha256": "a5713bbfdffa8474e79462295b525b4901128387451a3d7a7428f60d554e2f8b",
+          "cost": 0.0009091,
+          "finish": "stop",
+          "completion": 530,
+          "usage": 0.0009091
+        },
+        {
+          "sha256": "1eab95d0adfaf1dcf54a595112b7a9d64e203b9f3e841b064ebc3a8542f797bf",
+          "cost": 0.00081005,
+          "finish": "stop",
+          "completion": 409,
+          "usage": 0.00081005
+        },
+        {
+          "sha256": "8888f328ba49d01a8a3653a171bff8fddb296ac3180faaf50872fece5c0eccec",
+          "cost": 0.0011468,
+          "finish": "stop",
+          "completion": 672,
+          "usage": 0.0011468
+        },
+        {
+          "sha256": "688c6659a595ea132db1e6371b85d017fd19c909973b2ea5db0daaceb1feec6a",
+          "cost": 0.00065875,
+          "finish": "stop",
+          "completion": 283,
+          "usage": 0.00065875
+        },
+        {
+          "sha256": "b38f2c5ad7b881f841839b1bb0972bbaf1697ae3b665afec3b0649bc49abeef4",
+          "cost": 0.0008034000000000001,
+          "finish": "stop",
+          "completion": 396,
+          "usage": 0.0008034000000000001
+        },
+        {
+          "sha256": "f7002f17e44b736f8f7b9282bb9753c9087b4bbe842b55e94273d8764dd03363",
+          "cost": 0.00100975,
+          "finish": "stop",
+          "completion": 575,
+          "usage": 0.00100975
+        },
+        {
+          "sha256": "83d615e319ca47d6dfb82e2f108afb5dce8f39c0ca7d89d0af3e604de743ccb4",
+          "cost": 0.0006177,
+          "finish": "stop",
+          "completion": 246,
+          "usage": 0.0006177
+        },
+        {
+          "sha256": "ef8a33b03ecc242209e6e425d5b0c4d4f7e479eddf8a35f99d703d4db5b386df",
+          "cost": 0.0008607,
+          "finish": "stop",
+          "completion": 438,
+          "usage": 0.0008607
+        }
+      ]
+    },
+    "pc4": {
+      "result": {
+        "trials_sha256": "ca5e0e7d5f24def836c7c017ed75e511de6e38b51a64d9b9f872a0de4e1b16c5",
+        "trial_count": 24,
+        "winning_trial": 17,
+        "config": {
+          "model_id": "hist_gradient_boosting",
+          "hyperparameters": {
+            "learning_rate": 0.3,
+            "max_iter": 100,
+            "max_leaf_nodes": 7,
+            "l2_regularization": 0.1
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "upload",
+          "seed": 42,
+          "experiment_id": "hist_gradient_boosting_step_17"
+        },
+        "cv": {
+          "macro_f1": 0.7765615363200102,
+          "recall": 0.7018779342723005,
+          "precision": 0.5477466321849157,
+          "accuracy": 0.8930817610062892
+        },
+        "cutoff": 0.13,
+        "test": {
+          "macro_f1": 0.7945295653160822,
+          "recall": 0.8055555555555556,
+          "precision": 0.5471698113207547,
+          "accuracy": 0.8938356164383562,
+          "TP": 29,
+          "FP": 24,
+          "FN": 7,
+          "TN": 232
+        },
+        "test_rows": 292,
+        "cv_trajectory": [
+          0.7543645511970913,
+          0.7041830976237801,
+          0.7526175841164132,
+          0.7651641019328644,
+          0.7660037676829731,
+          0.7375151555301267,
+          0.7012324649182453,
+          0.6768964560860985,
+          0.7691851935264794,
+          0.7579467154754985,
+          0.7638056522369422,
+          0.7696146201501928,
+          0.7694875818431001,
+          0.7657918902629651,
+          0.7746457947957599,
+          0.7610983842600388,
+          0.7765615363200102,
+          0.767990660859096,
+          0.7729138923964737,
+          0.7674022823247638,
+          0.771016545596666,
+          0.7400280574425153,
+          0.7738482257466962,
+          0.7693528380271303
+        ]
+      },
+      "strategy": "hypothesis-v2",
+      "usage": 0.01444405,
+      "charged": 0.01444405,
+      "cap": 0.066,
+      "decisions": [
+        {
+          "after": 8,
+          "parent": "hist_gradient_boosting_0",
+          "family": "hist_gradient_boosting",
+          "parameter": "max_leaf_nodes",
+          "old": 31,
+          "new": 7,
+          "plan": {
+            "move": "m6",
+            "basis": "leader",
+            "reduce": "FP",
+            "mechanism": "Giảm max_leaf_nodes để làm mô hình kém linh hoạt hơn, giảm số quy tắc phân tách quá chi tiết—thường hạ các dự đoán dương tính giả. Tradeoff: có thể làm tăng FN do giảm bao phủ lớp dương."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.03227263049598361,
+            "paired": [
+              -0.037356754958269955,
+              -0.013129379671572683,
+              -0.046331756858108086
+            ],
+            "fixed_cutoff": 0.05,
+            "before": {
+              "macro_f1": 0.7660037676829731,
+              "recall": 0.8145539906103286,
+              "precision": 0.4857020051390444,
+              "accuracy": 0.8722126929674099
+            },
+            "after": {
+              "macro_f1": 0.7337311371869895,
+              "recall": 0.9154929577464789,
+              "precision": 0.4153267419021938,
+              "accuracy": 0.832761578044597
+            },
+            "primary_delta": -0.03227263049598361,
+            "tuned_delta": 0.003181425843506336,
+            "feasible": true,
+            "new_leader": true,
+            "errors": {
+              "before": {
+                "FP": 122.66666666666667,
+                "FN": 26.333333333333332
+              },
+              "after": {
+                "FP": 183,
+                "FN": 12
+              },
+              "predicted": "FP",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 9,
+          "parent": "hist_gradient_boosting_step_9",
+          "family": "hist_gradient_boosting",
+          "parameter": "l2_regularization",
+          "old": 0,
+          "new": 10,
+          "plan": {
+            "move": "m10",
+            "basis": "last_edit",
+            "reduce": "FP",
+            "mechanism": "Tăng l2_regularization để giảm độ phức tạp mô hình, hạn chế các dự đoán dương tính giả do nhiễu. Tradeoff: có thể làm giảm recall nếu quá mạnh và khiến một số mẫu khó bị bỏ sót."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.011238478050980882,
+            "paired": [
+              -0.008683646896573749,
+              -0.004577430451776721,
+              -0.020454356804592067
+            ],
+            "fixed_cutoff": 0.2,
+            "before": {
+              "macro_f1": 0.7691851935264794,
+              "recall": 0.7347417840375586,
+              "precision": 0.5164212665278258,
+              "accuracy": 0.8839336763865067
+            },
+            "after": {
+              "macro_f1": 0.7579467154754985,
+              "recall": 0.7934272300469484,
+              "precision": 0.4755127640370831,
+              "accuracy": 0.8682104059462551
+            },
+            "primary_delta": -0.011238478050980882,
+            "tuned_delta": -0.011238478050980882,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 97.66666666666667,
+                "FN": 37.666666666666664
+              },
+              "after": {
+                "FP": 124.33333333333333,
+                "FN": 29.333333333333332
+              },
+              "predicted": "FP",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 10,
+          "parent": "hist_gradient_boosting_step_9",
+          "family": "hist_gradient_boosting",
+          "parameter": "class_weight",
+          "old": null,
+          "new": "balanced",
+          "plan": {
+            "move": "m1",
+            "basis": "leader",
+            "reduce": "FP",
+            "mechanism": "Python lấy thay đổi hợp lệ đầu tiên vì phản hồi bị cắt. Không có dự báo của GPT."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.013706235585825732,
+            "paired": [
+              -0.017904742721056466,
+              -0.011462437162527817,
+              -0.011751526873893026
+            ],
+            "fixed_cutoff": 0.2,
+            "before": {
+              "macro_f1": 0.7691851935264794,
+              "recall": 0.7347417840375586,
+              "precision": 0.5164212665278258,
+              "accuracy": 0.8839336763865067
+            },
+            "after": {
+              "macro_f1": 0.7554789579406537,
+              "recall": 0.8779342723004695,
+              "precision": 0.45379988030656965,
+              "accuracy": 0.8564894225271584
+            },
+            "primary_delta": -0.013706235585825732,
+            "tuned_delta": -0.005379541289537215,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 97.66666666666667,
+                "FN": 37.666666666666664
+              },
+              "after": {
+                "FP": 150,
+                "FN": 17.333333333333332
+              },
+              "predicted": "FP",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "rule"
+        },
+        {
+          "after": 11,
+          "parent": "hist_gradient_boosting_step_9",
+          "family": "hist_gradient_boosting",
+          "parameter": "l2_regularization",
+          "old": 0,
+          "new": 1,
+          "plan": {
+            "move": "m8",
+            "basis": "leader",
+            "reduce": "FP",
+            "mechanism": "Tăng l2_regularization trong HistGradientBoosting để làm mô hình bớt “fit” các mẫu nhiễu, giảm dự đoán dương tính quá tay (FP). Đánh đổi: có thể tăng FN nếu mô hình bị “underfit” nhẹ."
+          },
+          "outcome": {
+            "status": "met",
+            "signal": "macro_f1",
+            "delta": 0.00042942662371336926,
+            "paired": [
+              0.014878138439408883,
+              -0.008954271608571762,
+              -0.004635586959697013
+            ],
+            "fixed_cutoff": 0.2,
+            "before": {
+              "macro_f1": 0.7691851935264794,
+              "recall": 0.7347417840375586,
+              "precision": 0.5164212665278258,
+              "accuracy": 0.8839336763865067
+            },
+            "after": {
+              "macro_f1": 0.7696146201501928,
+              "recall": 0.7464788732394366,
+              "precision": 0.5131746031746033,
+              "accuracy": 0.8827901658090337
+            },
+            "primary_delta": 0.00042942662371336926,
+            "tuned_delta": 0.00042942662371336926,
+            "feasible": true,
+            "new_leader": true,
+            "errors": {
+              "before": {
+                "FP": 97.66666666666667,
+                "FN": 37.666666666666664
+              },
+              "after": {
+                "FP": 100.66666666666667,
+                "FN": 36
+              },
+              "predicted": "FP",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 12,
+          "parent": "hist_gradient_boosting_step_12",
+          "family": "hist_gradient_boosting",
+          "parameter": "max_leaf_nodes",
+          "old": 7,
+          "new": 15,
+          "plan": {
+            "move": "m6",
+            "basis": "leader",
+            "reduce": "FN",
+            "mechanism": "Tăng max_leaf_nodes để mô hình biểu diễn quan hệ phi tuyến tinh hơn, ưu tiên giảm FN cho các lớp khó. Đánh đổi: có thể làm tăng FP/độ nhạy nhiễu, giảm ổn định nếu quá khớp."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.00012703830709270836,
+            "paired": [
+              -0.007876763879977489,
+              -0.002724295023569745,
+              0.010219943982268997
+            ],
+            "fixed_cutoff": 0.2,
+            "before": {
+              "macro_f1": 0.7696146201501928,
+              "recall": 0.7464788732394366,
+              "precision": 0.5131746031746033,
+              "accuracy": 0.8827901658090337
+            },
+            "after": {
+              "macro_f1": 0.7694875818431001,
+              "recall": 0.6948356807511736,
+              "precision": 0.5337630995438872,
+              "accuracy": 0.8887935963407662
+            },
+            "primary_delta": -0.00012703830709270836,
+            "tuned_delta": -0.00012703830709270836,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 100.66666666666667,
+                "FN": 36
+              },
+              "after": {
+                "FP": 86.33333333333333,
+                "FN": 43.333333333333336
+              },
+              "predicted": "FN",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 13,
+          "parent": "hist_gradient_boosting_step_12",
+          "family": "hist_gradient_boosting",
+          "parameter": "max_leaf_nodes",
+          "old": 7,
+          "new": 63,
+          "plan": {
+            "move": "m7",
+            "basis": "last_edit",
+            "reduce": "FP",
+            "mechanism": "Tăng max_leaf_nodes từ mức hiện tại giúp mô hình khái quát hóa mượt hơn, giảm các quyết định quá nhạy gây báo dương giả; tradeoff có thể làm giảm khả năng bắt các mẫu hiếm, tăng FN."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.0038227298872276494,
+            "paired": [
+              -0.021019288927467628,
+              0.003005841605775883,
+              0.006545257660008463
+            ],
+            "fixed_cutoff": 0.2,
+            "before": {
+              "macro_f1": 0.7696146201501928,
+              "recall": 0.7464788732394366,
+              "precision": 0.5131746031746033,
+              "accuracy": 0.8827901658090337
+            },
+            "after": {
+              "macro_f1": 0.7657918902629651,
+              "recall": 0.687793427230047,
+              "precision": 0.5278048959263381,
+              "accuracy": 0.8870783304745569
+            },
+            "primary_delta": -0.0038227298872276494,
+            "tuned_delta": -0.0038227298872276494,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 100.66666666666667,
+                "FN": 36
+              },
+              "after": {
+                "FP": 87.33333333333333,
+                "FN": 44.333333333333336
+              },
+              "predicted": "FP",
+              "status": "met"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 14,
+          "parent": "hist_gradient_boosting_step_12",
+          "family": "hist_gradient_boosting",
+          "parameter": "l2_regularization",
+          "old": 1,
+          "new": 0.1,
+          "plan": {
+            "move": "m7",
+            "basis": "last_edit",
+            "reduce": "FN",
+            "mechanism": "Giảm l2_regularization từ mức mạnh sang nhẹ hơn để giảm underfitting, giúp mô hình bắt đúng lớp dương hơn nên giảm FN; đổi lại có thể tăng FP do mô hình linh hoạt hơn."
+          },
+          "outcome": {
+            "status": "met",
+            "signal": "macro_f1",
+            "delta": 0.005031174645567127,
+            "paired": [
+              -0.004336282848944939,
+              0.015725517044441695,
+              0.003704289741204514
+            ],
+            "fixed_cutoff": 0.2,
+            "before": {
+              "macro_f1": 0.7696146201501928,
+              "recall": 0.7464788732394366,
+              "precision": 0.5131746031746033,
+              "accuracy": 0.8827901658090337
+            },
+            "after": {
+              "macro_f1": 0.7746457947957599,
+              "recall": 0.7347417840375586,
+              "precision": 0.5290152959305231,
+              "accuracy": 0.8879359634076615
+            },
+            "primary_delta": 0.005031174645567127,
+            "tuned_delta": 0.005031174645567127,
+            "feasible": true,
+            "new_leader": true,
+            "errors": {
+              "before": {
+                "FP": 100.66666666666667,
+                "FN": 36
+              },
+              "after": {
+                "FP": 93,
+                "FN": 37.666666666666664
+              },
+              "predicted": "FN",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 15,
+          "parent": "hist_gradient_boosting_step_15",
+          "family": "hist_gradient_boosting",
+          "parameter": "learning_rate",
+          "old": 0.1,
+          "new": 0.01,
+          "plan": {
+            "move": "m2",
+            "basis": "leader",
+            "reduce": "FP",
+            "mechanism": "Giảm learning_rate làm boosting cập nhật chậm hơn, giảm hiện tượng overfit theo nhiễu nên hạn chế dự đoán dương tính sai (FP); đánh đổi là có thể làm tăng FN do mô hình học chậm/thiếu khớp."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.01354741053572106,
+            "paired": [
+              -0.028536668051779568,
+              -0.005378386535671353,
+              -0.0067271770197125935
+            ],
+            "fixed_cutoff": 0.2,
+            "before": {
+              "macro_f1": 0.7746457947957599,
+              "recall": 0.7347417840375586,
+              "precision": 0.5290152959305231,
+              "accuracy": 0.8879359634076615
+            },
+            "after": {
+              "macro_f1": 0.7610983842600388,
+              "recall": 0.8098591549295774,
+              "precision": 0.4775159849347464,
+              "accuracy": 0.8687821612349914
+            },
+            "primary_delta": -0.01354741053572106,
+            "tuned_delta": -0.01354741053572106,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 93,
+                "FN": 37.666666666666664
+              },
+              "after": {
+                "FP": 126,
+                "FN": 27
+              },
+              "predicted": "FP",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 16,
+          "parent": "hist_gradient_boosting_step_15",
+          "family": "hist_gradient_boosting",
+          "parameter": "learning_rate",
+          "old": 0.1,
+          "new": 0.3,
+          "plan": {
+            "move": "m2",
+            "basis": "leader",
+            "reduce": "FP",
+            "mechanism": "Giảm quá dự báo dương tính bằng cách tăng learning_rate (0.1→0.3) để củng cố phân tách ở giai đoạn đầu, giúp giảm FP quanh cutoff 0.2. Tradeoff: có thể tăng FN nếu mô hình quá mạnh tay."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.0043683860408978425,
+            "paired": [
+              -0.0037827279889177667,
+              -0.015079677106834444,
+              0.005757246973059016
+            ],
+            "fixed_cutoff": 0.2,
+            "before": {
+              "macro_f1": 0.7746457947957599,
+              "recall": 0.7347417840375586,
+              "precision": 0.5290152959305231,
+              "accuracy": 0.8879359634076615
+            },
+            "after": {
+              "macro_f1": 0.7702774087548621,
+              "recall": 0.6431924882629108,
+              "precision": 0.563512618803293,
+              "accuracy": 0.8959405374499715
+            },
+            "primary_delta": -0.0043683860408978425,
+            "tuned_delta": 0.0019157415242503362,
+            "feasible": true,
+            "new_leader": true,
+            "errors": {
+              "before": {
+                "FP": 93,
+                "FN": 37.666666666666664
+              },
+              "after": {
+                "FP": 70.66666666666667,
+                "FN": 50.666666666666664
+              },
+              "predicted": "FP",
+              "status": "met"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 17,
+          "parent": "hist_gradient_boosting_step_17",
+          "family": "hist_gradient_boosting",
+          "parameter": "l2_regularization",
+          "old": 0.1,
+          "new": 10,
+          "plan": {
+            "move": "m10",
+            "basis": "last_edit",
+            "reduce": "FP",
+            "mechanism": "Tăng l2_regularization (giảm overfit) trong hist gradient boosting giúp làm mô hình bớt “bắt” các trường hợp biên nhầm, giảm dự đoán dương tính giả (FP) khi giữ ngưỡng như hiện tại. Tradeoff: có thể tăng FN do giảm độ nhạy."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.015241980758336826,
+            "paired": [
+              -0.02254676754710261,
+              0.003935888813217936,
+              -0.02711506354112614
+            ],
+            "fixed_cutoff": 0.13,
+            "before": {
+              "macro_f1": 0.7765615363200102,
+              "recall": 0.7018779342723005,
+              "precision": 0.5477466321849157,
+              "accuracy": 0.8930817610062892
+            },
+            "after": {
+              "macro_f1": 0.7613195555616734,
+              "recall": 0.8145539906103286,
+              "precision": 0.4767146137992007,
+              "accuracy": 0.8684962835906233
+            },
+            "primary_delta": -0.015241980758336826,
+            "tuned_delta": -0.008570875460914285,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 82.33333333333333,
+                "FN": 42.333333333333336
+              },
+              "after": {
+                "FP": 127,
+                "FN": 26.333333333333332
+              },
+              "predicted": "FP",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 18,
+          "parent": "hist_gradient_boosting_step_17",
+          "family": "hist_gradient_boosting",
+          "parameter": "l2_regularization",
+          "old": 0.1,
+          "new": 1,
+          "plan": {
+            "move": "m9",
+            "basis": "leader",
+            "reduce": "FP",
+            "mechanism": "Tăng regularization từ mức quá cao xuống vừa phải để giảm độ phức tạp, qua đó hạn chế dự đoán dương tính giả (FP) và giữ ổn định nhánh phân loại, đổi lại có thể ảnh hưởng FN/recall đôi chút."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.005328023092415868,
+            "paired": [
+              -0.025005387336006324,
+              0.008072923108301211,
+              0.0009483949504576206
+            ],
+            "fixed_cutoff": 0.13,
+            "before": {
+              "macro_f1": 0.7765615363200102,
+              "recall": 0.7018779342723005,
+              "precision": 0.5477466321849157,
+              "accuracy": 0.8930817610062892
+            },
+            "after": {
+              "macro_f1": 0.7712335132275944,
+              "recall": 0.7417840375586855,
+              "precision": 0.5184784592873354,
+              "accuracy": 0.8847913093196111
+            },
+            "primary_delta": -0.005328023092415868,
+            "tuned_delta": -0.0036476439235365588,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 82.33333333333333,
+                "FN": 42.333333333333336
+              },
+              "after": {
+                "FP": 97.66666666666667,
+                "FN": 36.666666666666664
+              },
+              "predicted": "FP",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 19,
+          "parent": "hist_gradient_boosting_step_17",
+          "family": "hist_gradient_boosting",
+          "parameter": "learning_rate",
+          "old": 0.3,
+          "new": 0.03,
+          "plan": {
+            "move": "m2",
+            "basis": "leader",
+            "reduce": "FP",
+            "mechanism": "Giảm learning_rate giúp mô hình học chậm và ít “quá khớp”, qua đó giảm dự đoán dương tính giả. Tradeoff: có thể làm giảm recall nếu mô hình trở nên bảo thủ."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.03898795278696021,
+            "paired": [
+              -0.055130513668417036,
+              -0.016358228157551835,
+              -0.04547511653491165
+            ],
+            "fixed_cutoff": 0.13,
+            "before": {
+              "macro_f1": 0.7765615363200102,
+              "recall": 0.7018779342723005,
+              "precision": 0.5477466321849157,
+              "accuracy": 0.8930817610062892
+            },
+            "after": {
+              "macro_f1": 0.73757358353305,
+              "recall": 0.892018779342723,
+              "precision": 0.4235756909024236,
+              "accuracy": 0.8390508862206976
+            },
+            "primary_delta": -0.03898795278696021,
+            "tuned_delta": -0.00915925399524642,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 82.33333333333333,
+                "FN": 42.333333333333336
+              },
+              "after": {
+                "FP": 172.33333333333334,
+                "FN": 15.333333333333334
+              },
+              "predicted": "FP",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 20,
+          "parent": "extra_trees_0",
+          "family": "extra_trees",
+          "parameter": "min_samples_leaf",
+          "old": 1,
+          "new": 2,
+          "plan": {
+            "move": "m15",
+            "basis": "last_edit",
+            "reduce": "FP",
+            "mechanism": "Tăng min_samples_leaf (1→2) để làm cây ít phân tách nhỏ nhiễu, giảm dự đoán dương giả (FP) vốn tăng mạnh sau lần chỉnh cuối; tradeoff là có thể làm giảm recall, tăng FN."
+          },
+          "outcome": {
+            "status": "met",
+            "signal": "macro_f1",
+            "delta": 0.005852443663801554,
+            "paired": [
+              -0.0016771566842366248,
+              0.027377136728054197,
+              -0.00814264905241302
+            ],
+            "fixed_cutoff": 0.32,
+            "before": {
+              "macro_f1": 0.7651641019328644,
+              "recall": 0.65962441314554,
+              "precision": 0.5400049698478817,
+              "accuracy": 0.8902229845626072
+            },
+            "after": {
+              "macro_f1": 0.771016545596666,
+              "recall": 0.596244131455399,
+              "precision": 0.5993874204128883,
+              "accuracy": 0.902229845626072
+            },
+            "primary_delta": 0.005852443663801554,
+            "tuned_delta": 0.005852443663801554,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 79.66666666666667,
+                "FN": 48.333333333333336
+              },
+              "after": {
+                "FP": 56.666666666666664,
+                "FN": 57.333333333333336
+              },
+              "predicted": "FP",
+              "status": "met"
+            }
+          },
+          "resting": "hist_gradient_boosting",
+          "source": "gpt"
+        },
+        {
+          "after": 21,
+          "parent": "extra_trees_step_21",
+          "family": "extra_trees",
+          "parameter": "min_samples_leaf",
+          "old": 2,
+          "new": 5,
+          "plan": {
+            "move": "m15",
+            "basis": "last_edit",
+            "reduce": "FP",
+            "mechanism": "Tăng min_samples_leaf trong ExtraTrees để hạn chế các luật/cây phân tách quá chi tiết, giảm dự đoán dương tính giả (FP); đổi lại có thể làm giảm recall và tăng FN do mô hình bảo thủ hơn."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.0384363939450133,
+            "paired": [
+              -0.027442646049377517,
+              -0.052130852302770814,
+              -0.03573568348289147
+            ],
+            "fixed_cutoff": 0.32,
+            "before": {
+              "macro_f1": 0.771016545596666,
+              "recall": 0.596244131455399,
+              "precision": 0.5993874204128883,
+              "accuracy": 0.902229845626072
+            },
+            "after": {
+              "macro_f1": 0.7325801516516527,
+              "recall": 0.460093896713615,
+              "precision": 0.6048398469724249,
+              "accuracy": 0.8976558033161807
+            },
+            "primary_delta": -0.0384363939450133,
+            "tuned_delta": -0.030988488154150673,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 56.666666666666664,
+                "FN": 57.333333333333336
+              },
+              "after": {
+                "FP": 42.666666666666664,
+                "FN": 76.66666666666667
+              },
+              "predicted": "FP",
+              "status": "met"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 22,
+          "parent": "hist_gradient_boosting_step_17",
+          "family": "hist_gradient_boosting",
+          "parameter": "max_leaf_nodes",
+          "old": 7,
+          "new": 31,
+          "plan": {
+            "move": "m5",
+            "basis": "leader",
+            "reduce": "FN",
+            "mechanism": "Tăng max_leaf_nodes của hist_gradient_boosting giúp mô hình phân tách biên lớp tốt hơn, ưu tiên bắt thêm mẫu bị bỏ sót (giảm FN). Đổi lại có thể làm tăng FP do mô hình phức tạp hơn."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.0027330330378925183,
+            "paired": [
+              -0.016128881738672884,
+              0.014593710987125807,
+              -0.006663928362130367
+            ],
+            "fixed_cutoff": 0.13,
+            "before": {
+              "macro_f1": 0.7765615363200102,
+              "recall": 0.7018779342723005,
+              "precision": 0.5477466321849157,
+              "accuracy": 0.8930817610062892
+            },
+            "after": {
+              "macro_f1": 0.7738285032821177,
+              "recall": 0.6502347417840376,
+              "precision": 0.5688040390507735,
+              "accuracy": 0.8973699256718124
+            },
+            "primary_delta": -0.0027330330378925183,
+            "tuned_delta": -0.0027133105733140317,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 82.33333333333333,
+                "FN": 42.333333333333336
+              },
+              "after": {
+                "FP": 70,
+                "FN": 49.666666666666664
+              },
+              "predicted": "FN",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 23,
+          "parent": "hist_gradient_boosting_step_17",
+          "family": "hist_gradient_boosting",
+          "parameter": "l2_regularization",
+          "old": 0.1,
+          "new": 0,
+          "plan": {
+            "move": "m6",
+            "basis": "leader",
+            "reduce": "FN",
+            "mechanism": "Giảm l2_regularization của hist_gradient_boosting giúp mô hình học đặc trưng lớp hiếm mạnh hơn (tăng recall, giảm FN). Tradeoff: dễ tăng FP/giảm precision do quá khớp hơn so với hiện tại."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.018232669637326282,
+            "paired": [
+              -0.028260164216362238,
+              -0.006331452668796089,
+              -0.02010639202682052
+            ],
+            "fixed_cutoff": 0.13,
+            "before": {
+              "macro_f1": 0.7765615363200102,
+              "recall": 0.7018779342723005,
+              "precision": 0.5477466321849157,
+              "accuracy": 0.8930817610062892
+            },
+            "after": {
+              "macro_f1": 0.758328866682684,
+              "recall": 0.647887323943662,
+              "precision": 0.5286573709872954,
+              "accuracy": 0.8867924528301887
+            },
+            "primary_delta": -0.018232669637326282,
+            "tuned_delta": -0.007208698292879956,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 82.33333333333333,
+                "FN": 42.333333333333336
+              },
+              "after": {
+                "FP": 82,
+                "FN": 50
+              },
+              "predicted": "FN",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        }
+      ],
+      "requests": [
+        {
+          "sha256": "29849bb7a95c1205802fcaa2149e879a478565d17ce80c0772a6a722cf241780",
+          "cost": 0.0006614000000000001,
+          "finish": "stop",
+          "completion": 308,
+          "usage": 0.0006614000000000001
+        },
+        {
+          "sha256": "b8471b53812e7562354d4bec309f211d2d782c3e4c6057c4b97aa5b3d0796ed9",
+          "cost": 0.00067235,
+          "finish": "stop",
+          "completion": 299,
+          "usage": 0.00067235
+        },
+        {
+          "sha256": "6e7f24bc537463859905eff51dc532b4e8f37197516bb6de58eb3c956b9a6091",
+          "cost": 0.0010534000000000001,
+          "finish": "length",
+          "completion": 600,
+          "usage": 0.0010534000000000001
+        },
+        {
+          "sha256": "0dadc4879a980d34e26c37b7bb38398b24687c7f45d01756358e50e59ebfde58",
+          "cost": 0.00104795,
+          "finish": "stop",
+          "completion": 595,
+          "usage": 0.00104795
+        },
+        {
+          "sha256": "cc80ccef9d05a8007cc372ba551aeff1814c0e77300fbc63f3f4b51623019378",
+          "cost": 0.0009072,
+          "finish": "stop",
+          "completion": 476,
+          "usage": 0.0009072
+        },
+        {
+          "sha256": "c45c5c04e457bb4a5afcc155cd2180a449ce04ea07a511f2d16de6aee9c53352",
+          "cost": 0.00069125,
+          "finish": "stop",
+          "completion": 301,
+          "usage": 0.00069125
+        },
+        {
+          "sha256": "f8aa5ed8ec5729aa6a8562ea3ea286b6b6553014d7e44775ae064b41801bc60b",
+          "cost": 0.000747,
+          "finish": "stop",
+          "completion": 344,
+          "usage": 0.000747
+        },
+        {
+          "sha256": "7056b796f5f9979f692af92e56b2fe4e230399eb02bcbd315be30e669ce48517",
+          "cost": 0.00104275,
+          "finish": "stop",
+          "completion": 575,
+          "usage": 0.00104275
+        },
+        {
+          "sha256": "535c51f5f3047da0f098253622c655399c45db051baa2affec86fd372b689609",
+          "cost": 0.00060685,
+          "finish": "stop",
+          "completion": 225,
+          "usage": 0.00060685
+        },
+        {
+          "sha256": "67fdb506195febdcda61eab98220df2fa681bc7aa4cfdeab4d4b365c1d44fe4e",
+          "cost": 0.0009075,
+          "finish": "stop",
+          "completion": 450,
+          "usage": 0.0009075
+        },
+        {
+          "sha256": "76b4e7db400f7d70d164fee99749b9eac7854867e0ad411e7fd02ebe0123d7b8",
+          "cost": 0.0007688500000000001,
+          "finish": "stop",
+          "completion": 337,
+          "usage": 0.0007688500000000001
+        },
+        {
+          "sha256": "6ba4dea546ef0d420dead1ed17c4329e3e63f1f164f0302101e7a96729045000",
+          "cost": 0.00086225,
+          "finish": "stop",
+          "completion": 409,
+          "usage": 0.00086225
+        },
+        {
+          "sha256": "2dd917002900e524d7c260562debf0db04f17c296e7497c0240a4f0d896dc89a",
+          "cost": 0.00093485,
+          "finish": "stop",
+          "completion": 497,
+          "usage": 0.00093485
+        },
+        {
+          "sha256": "7f277238826d1ee0c1bad9b4df9e75d527d9c8f358af1b8b81c3a4a16c1de9b2",
+          "cost": 0.0013944,
+          "finish": "stop",
+          "completion": 832,
+          "usage": 0.0013944
+        },
+        {
+          "sha256": "038512974eae06dd8a86830f7851c364810fdc3f2728c0ef61695043d41a3bd3",
+          "cost": 0.00110305,
+          "finish": "stop",
+          "completion": 597,
+          "usage": 0.00110305
+        },
+        {
+          "sha256": "9cc81c832cba407e822688d4a5a29fa8bf6b592dfb72d70d4445ccc20fc9e408",
+          "cost": 0.001043,
+          "finish": "stop",
+          "completion": 548,
+          "usage": 0.001043
+        }
+      ]
+    },
+    "bankruptcy": {
+      "result": {
+        "trials_sha256": "ea0b0c000bf9f01c995735e654ae8fdda25b30f29d39de4bc1ad952e1cab3ad4",
+        "trial_count": 24,
+        "winning_trial": 10,
+        "config": {
+          "model_id": "hist_gradient_boosting",
+          "hyperparameters": {
+            "learning_rate": 0.1,
+            "max_iter": 100,
+            "max_leaf_nodes": 63,
+            "l2_regularization": 0.1
+          },
+          "preprocessing": {
+            "numeric_imputation": "median",
+            "numeric_scaling": "standard"
+          },
+          "class_weight": null,
+          "dataset": "upload",
+          "seed": 42,
+          "experiment_id": "hist_gradient_boosting_step_10"
+        },
+        "cv": {
+          "macro_f1": 0.7367635974328067,
+          "recall": 0.5700757575757576,
+          "precision": 0.4346011963891901,
+          "accuracy": 0.9621753742743661
+        },
+        "cutoff": 0.03,
+        "test": {
+          "macro_f1": 0.7605262886118829,
+          "recall": 0.6818181818181818,
+          "precision": 0.44776119402985076,
+          "accuracy": 0.9626099706744868,
+          "TP": 30,
+          "FP": 37,
+          "FN": 14,
+          "TN": 1283
+        },
+        "test_rows": 1364,
+        "cv_trajectory": [
+          0.6855907965030713,
+          0.6299121691777028,
+          0.706967465186612,
+          0.7150304134360459,
+          0.7284459790207762,
+          0.634862613454526,
+          0.6532278670163897,
+          0.25951517774389754,
+          0.7291473879000243,
+          0.7367635974328067,
+          0.7322120580084506,
+          0.7271351346268099,
+          0.7214574502997593,
+          0.6886116666051727,
+          0.6931342815378286,
+          0.7107324545745984,
+          0.7210024522886437,
+          0.7160712356984497,
+          0.7089613949410835,
+          0.6954139880662072,
+          0.7110749020256014,
+          0.695461945604095,
+          0.7140842594695925,
+          0.7274119466742066
+        ]
+      },
+      "strategy": "hypothesis-v2",
+      "usage": 0.0136195,
+      "charged": 0.0136195,
+      "cap": 0.066,
+      "decisions": [
+        {
+          "after": 8,
+          "parent": "hist_gradient_boosting_0",
+          "family": "hist_gradient_boosting",
+          "parameter": "max_leaf_nodes",
+          "old": 31,
+          "new": 63,
+          "plan": {
+            "move": "m8",
+            "basis": "leader",
+            "reduce": "FN",
+            "mechanism": "Giữ cutoff 0.05 và tăng max_leaf_nodes (tăng độ linh hoạt) để bắt được nhiều mẫu dương hơn như quan sát leader: FN cao. Tradeoff: có thể tăng FP do mô hình phân tách phức tạp hơn."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.0012509731270889946,
+            "paired": [
+              0.011489894309792748,
+              0.007916134589815105,
+              -0.023158948280874392
+            ],
+            "fixed_cutoff": 0.05,
+            "before": {
+              "macro_f1": 0.7284459790207762,
+              "recall": 0.4602272727272727,
+              "precision": 0.48928452893905133,
+              "accuracy": 0.9670027497708524
+            },
+            "after": {
+              "macro_f1": 0.7271950058936872,
+              "recall": 0.45265151515151514,
+              "precision": 0.49170685151697807,
+              "accuracy": 0.9672471738466238
+            },
+            "primary_delta": -0.0012509731270889946,
+            "tuned_delta": 0.0007014088792480777,
+            "feasible": true,
+            "new_leader": true,
+            "errors": {
+              "before": {
+                "FP": 85,
+                "FN": 95
+              },
+              "after": {
+                "FP": 82.33333333333333,
+                "FN": 96.33333333333333
+              },
+              "predicted": "FN",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 9,
+          "parent": "hist_gradient_boosting_step_9",
+          "family": "hist_gradient_boosting",
+          "parameter": "l2_regularization",
+          "old": 0,
+          "new": 0.1,
+          "plan": {
+            "move": "m8",
+            "basis": "leader",
+            "reduce": "FN",
+            "mechanism": "Tăng l2_regularization để giảm overfitting và làm mô hình ít bỏ sót lớp dương hơn, cải thiện recall. Tradeoff: có thể làm precision giảm nếu mô hình dự đoán dương rộng hơn."
+          },
+          "outcome": {
+            "status": "met",
+            "signal": "macro_f1",
+            "delta": 0.007616209532782414,
+            "paired": [
+              0.007864909683716004,
+              -0.015244651651218799,
+              0.03022837056585015
+            ],
+            "fixed_cutoff": 0.03,
+            "before": {
+              "macro_f1": 0.7291473879000243,
+              "recall": 0.4943181818181818,
+              "precision": 0.45994922185398374,
+              "accuracy": 0.9649862511457378
+            },
+            "after": {
+              "macro_f1": 0.7367635974328067,
+              "recall": 0.5700757575757576,
+              "precision": 0.4346011963891901,
+              "accuracy": 0.9621753742743661
+            },
+            "primary_delta": 0.007616209532782414,
+            "tuned_delta": 0.007616209532782414,
+            "feasible": true,
+            "new_leader": true,
+            "errors": {
+              "before": {
+                "FP": 102,
+                "FN": 89
+              },
+              "after": {
+                "FP": 130.66666666666666,
+                "FN": 75.66666666666667
+              },
+              "predicted": "FN",
+              "status": "met"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 10,
+          "parent": "hist_gradient_boosting_step_10",
+          "family": "hist_gradient_boosting",
+          "parameter": "l2_regularization",
+          "old": 0.1,
+          "new": 1,
+          "plan": {
+            "move": "m9",
+            "basis": "last_edit",
+            "reduce": "FN",
+            "mechanism": "Tăng l2_regularization lên mức cao hơn sẽ làm mô hình bớt overfit, ổn định biên quyết định; kỳ vọng giảm trường hợp bỏ sót (FN) và cải thiện macro_f1. Tradeoff: có thể tăng FP/giảm recall ở một số lớp."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.01601809431408363,
+            "paired": [
+              -0.023664192124349448,
+              -0.006596403903553094,
+              -0.017793686914348683
+            ],
+            "fixed_cutoff": 0.03,
+            "before": {
+              "macro_f1": 0.7367635974328067,
+              "recall": 0.5700757575757576,
+              "precision": 0.4346011963891901,
+              "accuracy": 0.9621753742743661
+            },
+            "after": {
+              "macro_f1": 0.7207455031187231,
+              "recall": 0.6382575757575757,
+              "precision": 0.36750818763013887,
+              "accuracy": 0.9528261533761077
+            },
+            "primary_delta": -0.01601809431408363,
+            "tuned_delta": -0.004551539424356155,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 130.66666666666666,
+                "FN": 75.66666666666667
+              },
+              "after": {
+                "FP": 193.66666666666666,
+                "FN": 63.666666666666664
+              },
+              "predicted": "FN",
+              "status": "met"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 11,
+          "parent": "hist_gradient_boosting_step_10",
+          "family": "hist_gradient_boosting",
+          "parameter": "max_leaf_nodes",
+          "old": 63,
+          "new": 15,
+          "plan": {
+            "move": "m7",
+            "basis": "last_edit",
+            "reduce": "FP",
+            "mechanism": "Giảm max_leaf_nodes để làm mô hình ít phân tách hơn, giảm nhiễu và dự đoán dương giả (FP). Tradeoff: có thể làm giảm recall nếu ranh giới quyết định bị đơn giản hóa."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.026929313151663248,
+            "paired": [
+              -0.023750195359032222,
+              -0.017183125448689607,
+              -0.03985461864726825
+            ],
+            "fixed_cutoff": 0.03,
+            "before": {
+              "macro_f1": 0.7367635974328067,
+              "recall": 0.5700757575757576,
+              "precision": 0.4346011963891901,
+              "accuracy": 0.9621753742743661
+            },
+            "after": {
+              "macro_f1": 0.7098342842811435,
+              "recall": 0.625,
+              "precision": 0.3466501990807546,
+              "accuracy": 0.94989306446685
+            },
+            "primary_delta": -0.026929313151663248,
+            "tuned_delta": -0.009628462805996829,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 130.66666666666666,
+                "FN": 75.66666666666667
+              },
+              "after": {
+                "FP": 207.33333333333334,
+                "FN": 66
+              },
+              "predicted": "FP",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 12,
+          "parent": "hist_gradient_boosting_step_10",
+          "family": "hist_gradient_boosting",
+          "parameter": "l2_regularization",
+          "old": 0.1,
+          "new": 10,
+          "plan": {
+            "move": "m8",
+            "basis": "last_edit",
+            "reduce": "FP",
+            "mechanism": "Tăng l2_regularization lên mức mạnh hơn để giảm overfitting của HistGradientBoosting, làm xác suất cho các lớp dễ bị nhầm giảm; dự kiến giảm FP nhưng có thể tăng FN/tổn precision."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.07120032443065738,
+            "paired": [
+              -0.08090815021597164,
+              -0.05589480447542927,
+              -0.07679801860057145
+            ],
+            "fixed_cutoff": 0.03,
+            "before": {
+              "macro_f1": 0.7367635974328067,
+              "recall": 0.5700757575757576,
+              "precision": 0.4346011963891901,
+              "accuracy": 0.9621753742743661
+            },
+            "after": {
+              "macro_f1": 0.6655632730021493,
+              "recall": 0.7310606060606061,
+              "precision": 0.2507904130142936,
+              "accuracy": 0.9208065994500458
+            },
+            "primary_delta": -0.07120032443065738,
+            "tuned_delta": -0.015306147133047454,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 130.66666666666666,
+                "FN": 75.66666666666667
+              },
+              "after": {
+                "FP": 384.6666666666667,
+                "FN": 47.333333333333336
+              },
+              "predicted": "FP",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 13,
+          "parent": "initial_lr",
+          "family": "logistic_regression",
+          "parameter": "C",
+          "old": 1.0,
+          "new": 0.1,
+          "plan": {
+            "move": "m35",
+            "basis": "leader",
+            "reduce": "FP",
+            "mechanism": "Giảm C (tăng regularization) làm mô hình logistic ít khớp dữ liệu nhiễu, dự đoán thận trọng hơn; kỳ vọng giảm FP (bớt dương tính giả) nhưng có thể tăng FN do giảm độ linh hoạt."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.0005505547721791348,
+            "paired": [
+              -0.0042591127553747166,
+              0.0025047636238283433,
+              0.00010268481500907978
+            ],
+            "fixed_cutoff": 0.16,
+            "before": {
+              "macro_f1": 0.6855907965030713,
+              "recall": 0.49621212121212127,
+              "precision": 0.3303365274508449,
+              "accuracy": 0.9512985029025359
+            },
+            "after": {
+              "macro_f1": 0.6850402417308922,
+              "recall": 0.4772727272727273,
+              "precision": 0.33645272912314533,
+              "accuracy": 0.9527650473571647
+            },
+            "primary_delta": -0.0005505547721791348,
+            "tuned_delta": 0.0030208701021013917,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 177,
+                "FN": 88.66666666666667
+              },
+              "after": {
+                "FP": 165.66666666666666,
+                "FN": 92
+              },
+              "predicted": "FP",
+              "status": "met"
+            }
+          },
+          "resting": "hist_gradient_boosting",
+          "source": "gpt"
+        },
+        {
+          "after": 14,
+          "parent": "logistic_regression_step_14",
+          "family": "logistic_regression",
+          "parameter": "C",
+          "old": 0.1,
+          "new": 0.01,
+          "plan": {
+            "move": "m35",
+            "basis": "last_edit",
+            "reduce": "FP",
+            "mechanism": "Giảm C (tăng regularization) làm mô hình ít phù hợp với nhiễu, giảm dự đoán dương tính sai. Tradeoff: ranh giới quyết định co lại, có thể làm bỏ sót nhiều mẫu dương (tăng FN)."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.01112023467099199,
+            "paired": [
+              -0.019054169070639726,
+              -0.009792153424133976,
+              -0.004514381518202271
+            ],
+            "fixed_cutoff": 0.2,
+            "before": {
+              "macro_f1": 0.6886116666051727,
+              "recall": 0.4261363636363637,
+              "precision": 0.3750970986747366,
+              "accuracy": 0.9585090131377941
+            },
+            "after": {
+              "macro_f1": 0.6774914319341807,
+              "recall": 0.34469696969696967,
+              "precision": 0.40916000122582824,
+              "accuracy": 0.9627864344637947
+            },
+            "primary_delta": -0.01112023467099199,
+            "tuned_delta": 0.004522614932655933,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 125.33333333333333,
+                "FN": 101
+              },
+              "after": {
+                "FP": 87.66666666666667,
+                "FN": 115.33333333333333
+              },
+              "predicted": "FP",
+              "status": "met"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 15,
+          "parent": "hist_gradient_boosting_step_10",
+          "family": "hist_gradient_boosting",
+          "parameter": "learning_rate",
+          "old": 0.1,
+          "new": 0.01,
+          "plan": {
+            "move": "m2",
+            "basis": "leader",
+            "reduce": "FP",
+            "mechanism": "Giảm learning_rate giúp mô hình học chậm hơn, làm biên quyết định “mềm” hơn và giảm dự báo dương tính thừa (FP). Tradeoff: có thể tăng FN nếu mô hình trở nên bảo thủ."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.12394825124025655,
+            "paired": [
+              -0.1309490542999333,
+              -0.11186505405560909,
+              -0.12903064536522768
+            ],
+            "fixed_cutoff": 0.03,
+            "before": {
+              "macro_f1": 0.7367635974328067,
+              "recall": 0.5700757575757576,
+              "precision": 0.4346011963891901,
+              "accuracy": 0.9621753742743661
+            },
+            "after": {
+              "macro_f1": 0.6128153461925502,
+              "recall": 0.8162878787878788,
+              "precision": 0.17989292632033985,
+              "accuracy": 0.8739993889398106
+            },
+            "primary_delta": -0.12394825124025655,
+            "tuned_delta": -0.02603114285820829,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 130.66666666666666,
+                "FN": 75.66666666666667
+              },
+              "after": {
+                "FP": 655,
+                "FN": 32.333333333333336
+              },
+              "predicted": "FP",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 16,
+          "parent": "hist_gradient_boosting_step_10",
+          "family": "hist_gradient_boosting",
+          "parameter": "class_weight",
+          "old": null,
+          "new": "balanced",
+          "plan": {
+            "move": "m1",
+            "basis": "last_edit",
+            "reduce": "FP",
+            "mechanism": "Dùng class_weight=balanced để phạt lớp thiểu số mạnh hơn, làm mô hình thận trọng hơn với dự đoán dương tính. Có thể giảm FP nhưng đổi lại recall/một phần FN có thể tăng."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.04205490184538263,
+            "paired": [
+              -0.05507455936675787,
+              -0.026456683229248656,
+              -0.044633462940141255
+            ],
+            "fixed_cutoff": 0.03,
+            "before": {
+              "macro_f1": 0.7367635974328067,
+              "recall": 0.5700757575757576,
+              "precision": 0.4346011963891901,
+              "accuracy": 0.9621753742743661
+            },
+            "after": {
+              "macro_f1": 0.6947086955874241,
+              "recall": 0.6571969696969697,
+              "precision": 0.308938807315543,
+              "accuracy": 0.9414604338527345
+            },
+            "primary_delta": -0.04205490184538263,
+            "tuned_delta": -0.015761145144163047,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 130.66666666666666,
+                "FN": 75.66666666666667
+              },
+              "after": {
+                "FP": 259,
+                "FN": 60.333333333333336
+              },
+              "predicted": "FP",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 17,
+          "parent": "hist_gradient_boosting_step_10",
+          "family": "hist_gradient_boosting",
+          "parameter": "max_leaf_nodes",
+          "old": 63,
+          "new": 7,
+          "plan": {
+            "move": "m4",
+            "basis": "last_edit",
+            "reduce": "FP",
+            "mechanism": "Giảm max_leaf_nodes để làm cây ít phân nhánh hơn, giảm overfitting theo lớp dương. Hướng này nhằm kìm chế dự đoán dương quá tay (FP) vốn tăng khi đổi class_weight vừa rồi. Tradeoff: có thể giảm khả năng bắt hết các mẫu khó (FN tăng)."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.08155548210727415,
+            "paired": [
+              -0.09075163367985195,
+              -0.06783816491329409,
+              -0.08607664772867685
+            ],
+            "fixed_cutoff": 0.03,
+            "before": {
+              "macro_f1": 0.7367635974328067,
+              "recall": 0.5700757575757576,
+              "precision": 0.4346011963891901,
+              "accuracy": 0.9621753742743661
+            },
+            "after": {
+              "macro_f1": 0.6552081153255326,
+              "recall": 0.7443181818181818,
+              "precision": 0.2347106137751304,
+              "accuracy": 0.913412771157959
+            },
+            "primary_delta": -0.08155548210727415,
+            "tuned_delta": -0.020692361734357068,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 130.66666666666666,
+                "FN": 75.66666666666667
+              },
+              "after": {
+                "FP": 427.3333333333333,
+                "FN": 45
+              },
+              "predicted": "FP",
+              "status": "missed"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 18,
+          "parent": "random_forest_0",
+          "family": "random_forest",
+          "parameter": "max_features",
+          "old": "sqrt",
+          "new": "log2",
+          "plan": {
+            "move": "m29",
+            "basis": "leader",
+            "reduce": "FP",
+            "mechanism": "Giảm số đặc trưng dùng mỗi split bằng max_features từ sqrt sang log2 có thể làm mô hình ít “tham chiếu” nhiễu hơn, giảm dự đoán dương giả (FP). Đổi lại có thể giảm recall nếu mất thông tin."
+          },
+          "outcome": {
+            "status": "met",
+            "signal": "macro_f1",
+            "delta": 0.0013483235294623475,
+            "paired": [
+              0.0036960897193235587,
+              0.007850194883687989,
+              -0.007501314014624505
+            ],
+            "fixed_cutoff": 0.28,
+            "before": {
+              "macro_f1": 0.706967465186612,
+              "recall": 0.4602272727272727,
+              "precision": 0.41068961475345783,
+              "accuracy": 0.9612587839902229
+            },
+            "after": {
+              "macro_f1": 0.7083157887160744,
+              "recall": 0.4488636363636364,
+              "precision": 0.42400863635226554,
+              "accuracy": 0.9625420103880232
+            },
+            "primary_delta": 0.0013483235294623475,
+            "tuned_delta": 0.001993929754471435,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 116.33333333333333,
+                "FN": 95
+              },
+              "after": {
+                "FP": 107.33333333333333,
+                "FN": 97
+              },
+              "predicted": "FP",
+              "status": "met"
+            }
+          },
+          "resting": "hist_gradient_boosting",
+          "source": "gpt"
+        },
+        {
+          "after": 19,
+          "parent": "random_forest_step_19",
+          "family": "random_forest",
+          "parameter": "class_weight",
+          "old": null,
+          "new": "balanced",
+          "plan": {
+            "move": "m18",
+            "basis": "last_edit",
+            "reduce": "FN",
+            "mechanism": "Dùng class_weight='balanced' cho random_forest để tăng phạt lớp thiểu số, bù cho FN cao hơn; đổi lại có thể làm FP tăng do tăng dự đoán thuộc lớp thiểu số."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.028427341991619337,
+            "paired": [
+              -0.02899384239356373,
+              -0.029964075873946117,
+              -0.026324107707348388
+            ],
+            "fixed_cutoff": 0.24,
+            "before": {
+              "macro_f1": 0.7089613949410835,
+              "recall": 0.5056818181818182,
+              "precision": 0.38874687715119594,
+              "accuracy": 0.9583868010999083
+            },
+            "after": {
+              "macro_f1": 0.6805340529494641,
+              "recall": 0.649621212121212,
+              "precision": 0.2838189915034039,
+              "accuracy": 0.935777574091048
+            },
+            "primary_delta": -0.028427341991619337,
+            "tuned_delta": -0.013547406874876211,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 140,
+                "FN": 87
+              },
+              "after": {
+                "FP": 288.6666666666667,
+                "FN": 61.666666666666664
+              },
+              "predicted": "FN",
+              "status": "met"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 20,
+          "parent": "random_forest_step_19",
+          "family": "random_forest",
+          "parameter": "min_samples_leaf",
+          "old": 1,
+          "new": 2,
+          "plan": {
+            "move": "m24",
+            "basis": "last_edit",
+            "reduce": "FP",
+            "mechanism": "Tăng min_samples_leaf của Random Forest để làm trơn cây, giảm các dự đoán dương quá nhạy (giảm FP), đổi lại có thể làm tăng FN và giảm recall."
+          },
+          "outcome": {
+            "status": "met",
+            "signal": "macro_f1",
+            "delta": 0.0018353299496401965,
+            "paired": [
+              -0.0051101593152164115,
+              -0.0009373683467336358,
+              0.011553517510870526
+            ],
+            "fixed_cutoff": 0.24,
+            "before": {
+              "macro_f1": 0.7089613949410835,
+              "recall": 0.5056818181818182,
+              "precision": 0.38874687715119594,
+              "accuracy": 0.9583868010999083
+            },
+            "after": {
+              "macro_f1": 0.7107967248907237,
+              "recall": 0.49621212121212127,
+              "precision": 0.39936722459711826,
+              "accuracy": 0.9596700274977085
+            },
+            "primary_delta": 0.0018353299496401965,
+            "tuned_delta": 0.0021135070845179627,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 140,
+                "FN": 87
+              },
+              "after": {
+                "FP": 131.33333333333334,
+                "FN": 88.66666666666667
+              },
+              "predicted": "FP",
+              "status": "met"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 21,
+          "parent": "extra_trees_0",
+          "family": "extra_trees",
+          "parameter": "max_features",
+          "old": "sqrt",
+          "new": 1.0,
+          "plan": {
+            "move": "m17",
+            "basis": "last_edit",
+            "reduce": "FP",
+            "mechanism": "Tăng max_features từ sqrt lên 1.0 để cây RF xem nhiều đặc trưng hơn mỗi lần tách, giảm các dự đoán quá lố (giảm FP), nhưng có thể làm FN tăng do biên quyết định thay đổi."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.019568467831950875,
+            "paired": [
+              -0.018693170541817405,
+              -0.01977014420552592,
+              -0.02024208874850897
+            ],
+            "fixed_cutoff": 0.24,
+            "before": {
+              "macro_f1": 0.7150304134360459,
+              "recall": 0.49621212121212127,
+              "precision": 0.41238734222867873,
+              "accuracy": 0.960892147876566
+            },
+            "after": {
+              "macro_f1": 0.695461945604095,
+              "recall": 0.5094696969696969,
+              "precision": 0.3502595438216538,
+              "accuracy": 0.9536816376413078
+            },
+            "primary_delta": -0.019568467831950875,
+            "tuned_delta": -0.019568467831950875,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 124.66666666666667,
+                "FN": 88.66666666666667
+              },
+              "after": {
+                "FP": 166.33333333333334,
+                "FN": 86.33333333333333
+              },
+              "predicted": "FP",
+              "status": "missed"
+            }
+          },
+          "resting": "random_forest",
+          "source": "gpt"
+        },
+        {
+          "after": 22,
+          "parent": "extra_trees_0",
+          "family": "extra_trees",
+          "parameter": "n_estimators",
+          "old": 100,
+          "new": 200,
+          "plan": {
+            "move": "m6",
+            "basis": "last_edit",
+            "reduce": "FP",
+            "mechanism": "Tăng số cây của Extra-Trees để ổn định biên phân lớp, giảm dự đoán dương tính sai (FP) tại ngưỡng hiện tại; đổi lại có thể tăng FN nhẹ do mô hình thận trọng hơn."
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.0009461539664533669,
+            "paired": [
+              0.0007831202498778111,
+              0.0021010475096403525,
+              -0.005722629658878153
+            ],
+            "fixed_cutoff": 0.24,
+            "before": {
+              "macro_f1": 0.7150304134360459,
+              "recall": 0.49621212121212127,
+              "precision": 0.41238734222867873,
+              "accuracy": 0.960892147876566
+            },
+            "after": {
+              "macro_f1": 0.7140842594695925,
+              "recall": 0.4886363636363637,
+              "precision": 0.41412598634710945,
+              "accuracy": 0.9611976779712802
+            },
+            "primary_delta": -0.0009461539664533669,
+            "tuned_delta": -0.0009461539664533669,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 124.66666666666667,
+                "FN": 88.66666666666667
+              },
+              "after": {
+                "FP": 121.66666666666667,
+                "FN": 90
+              },
+              "predicted": "FP",
+              "status": "met"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        },
+        {
+          "after": 23,
+          "parent": "hist_gradient_boosting_step_10",
+          "family": "hist_gradient_boosting",
+          "parameter": "learning_rate",
+          "old": 0.1,
+          "new": 0.3,
+          "plan": {
+            "move": "m1",
+            "basis": "leader",
+            "reduce": "FP",
+            "mechanism": "Thử tăng learning_rate của hist_gradient_boosting để điều chỉnh biên quyết định, giảm dự đoán dương tính dư (FP). Tradeoff: có thể làm giảm recall nếu mô hình trở nên nhạy hơn với nhiễu. "
+          },
+          "outcome": {
+            "status": "missed",
+            "signal": "macro_f1",
+            "delta": -0.009351650758600116,
+            "paired": [
+              -0.009226387457180185,
+              0.0009042664753339258,
+              -0.0197328312939542
+            ],
+            "fixed_cutoff": 0.03,
+            "before": {
+              "macro_f1": 0.7367635974328067,
+              "recall": 0.5700757575757576,
+              "precision": 0.4346011963891901,
+              "accuracy": 0.9621753742743661
+            },
+            "after": {
+              "macro_f1": 0.7274119466742066,
+              "recall": 0.46401515151515155,
+              "precision": 0.48065233170023586,
+              "accuracy": 0.9665139016193095
+            },
+            "primary_delta": -0.009351650758600116,
+            "tuned_delta": -0.009351650758600116,
+            "feasible": true,
+            "new_leader": false,
+            "errors": {
+              "before": {
+                "FP": 130.66666666666666,
+                "FN": 75.66666666666667
+              },
+              "after": {
+                "FP": 88.33333333333333,
+                "FN": 94.33333333333333
+              },
+              "predicted": "FP",
+              "status": "met"
+            }
+          },
+          "resting": null,
+          "source": "gpt"
+        }
+      ],
+      "requests": [
+        {
+          "sha256": "a3f8ce863ca8faffa0346ee1e1cf41d64e90d93c6e119ee79a88b671df41c0c1",
+          "cost": 0.0007639000000000001,
+          "finish": "stop",
+          "completion": 390,
+          "usage": 0.0007639000000000001
+        },
+        {
+          "sha256": "b34bc58aae75c4dab17f5377c301fb5db074bede635d187cd351fe894c9fa80b",
+          "cost": 0.00083735,
+          "finish": "stop",
+          "completion": 431,
+          "usage": 0.00083735
+        },
+        {
+          "sha256": "6d069c00434b4f43755d7e37c4afb0dccb838398935f52f34a480c5ac3876bc5",
+          "cost": 0.0007292,
+          "finish": "stop",
+          "completion": 340,
+          "usage": 0.0007292
+        },
+        {
+          "sha256": "f0d52d4394d797c64b73cd7857121da6ccf2136f185c3837765f626f27586cb2",
+          "cost": 0.0008831500000000001,
+          "finish": "stop",
+          "completion": 459,
+          "usage": 0.0008831500000000001
+        },
+        {
+          "sha256": "b3e9188b77d9052046b802313acee7ddcf71f2426c40d12acb7cb7ec2455047f",
+          "cost": 0.0008356,
+          "finish": "stop",
+          "completion": 420,
+          "usage": 0.0008356
+        },
+        {
+          "sha256": "5ec90c66f7f29e90286563d9bc14b3eecb2f9e2425e1ea0ab4f1cb2a7c215f04",
+          "cost": 0.0009662999999999999,
+          "finish": "stop",
+          "completion": 554,
+          "usage": 0.0009662999999999999
+        },
+        {
+          "sha256": "b1fba74b63c25d40bd11eb94c163284a0a9078474040cd20773bb94495f71cb3",
+          "cost": 0.00086545,
+          "finish": "stop",
+          "completion": 441,
+          "usage": 0.00086545
+        },
+        {
+          "sha256": "915c341f938af368b6aeb7484297ac486d20dfd0cdf8bcbf88cd63bdfbd0042c",
+          "cost": 0.00098475,
+          "finish": "stop",
+          "completion": 531,
+          "usage": 0.00098475
+        },
+        {
+          "sha256": "907513f7dc47d9f7cb51dd395bf72364b8a11afe48e613bb4f9c9f4330b6d6b8",
+          "cost": 0.0006861,
+          "finish": "stop",
+          "completion": 290,
+          "usage": 0.0006861
+        },
+        {
+          "sha256": "fb5c84c14606e011deb9a367d70497c1b5d53a4907439e2cce40f364dccfb118",
+          "cost": 0.0007731,
+          "finish": "stop",
+          "completion": 358,
+          "usage": 0.0007731
+        },
+        {
+          "sha256": "ae9574fb2724b0628ea00e99677b8240f4606646d5657ebdba7acfa203500029",
+          "cost": 0.0009402999999999999,
+          "finish": "stop",
+          "completion": 514,
+          "usage": 0.0009402999999999999
+        },
+        {
+          "sha256": "e0613007297cbc933f3f95d153c27f556a1e500d527d42e47b9b3138e7d96348",
+          "cost": 0.0009503,
+          "finish": "stop",
+          "completion": 498,
+          "usage": 0.0009503
+        },
+        {
+          "sha256": "737b1fa39c866ff5892e0564870afae2ca0fc19da85eb78db935dc9e8505b574",
+          "cost": 0.000865,
+          "finish": "stop",
+          "completion": 428,
+          "usage": 0.000865
+        },
+        {
+          "sha256": "e4c0f46309ae2ab10f3ec5f9365d46ca19c80fb979940bddd9ebc6145a755b3f",
+          "cost": 0.0006255,
+          "finish": "stop",
+          "completion": 274,
+          "usage": 0.0006255
+        },
+        {
+          "sha256": "e8c334159b3b0ccd9d1968d203f412211a246bdcd73e8737facbcc348493011c",
+          "cost": 0.0009203,
+          "finish": "stop",
+          "completion": 462,
+          "usage": 0.0009203
+        },
+        {
+          "sha256": "daa08f64fedb1faee55151d7983dfd0540a2e54f07e7dc1b362ec259bae646c2",
+          "cost": 0.0009932,
+          "finish": "stop",
+          "completion": 520,
+          "usage": 0.0009932
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "test_deltas": {
+      "pumpkin": 0.0,
+      "pc4": -0.021037434975434754,
+      "bankruptcy": -0.014123979762234784
+    },
+    "mean_delta": -0.01172047157922318,
+    "fixed_gains": 11,
+    "gpt_turns": 46,
+    "error_bets_met": 18,
+    "joint_gains": 6,
+    "new_leaders": 8,
+    "rested": 7,
+    "charged": 0.0412069,
+    "usage": 0.0412069,
+    "passed": false
+  }
+}

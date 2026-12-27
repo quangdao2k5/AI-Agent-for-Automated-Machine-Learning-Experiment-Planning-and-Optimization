@@ -1,0 +1,3806 @@
+{
+  "protocol": {
+    "date": "2026-12-15",
+    "primary": "paired difference in final test macro_f1 vs 079 and first_valid",
+    "weighting": "one vote per extra dataset, Phoneme excluded",
+    "branches": [
+      "hypothesis-v1",
+      "079",
+      "first_valid"
+    ],
+    "exploratory": "CV winner turn, direction of declared signal at fixed cutoff, costs, errors",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "trials": 24,
+    "api_attempts_per_branch": [
+      16,
+      3,
+      0
+    ],
+    "method_hashes": {
+      "studio_engine.py": "2778f847fe49249cd5abacc6fb9c78324577b3362b9c6e9598add9e4cfae3500",
+      "studio_hypothesis.py": "05a7a728224fd5a68c2080341fd9259512e050fdac3a6a359fff9e4b0ea15eaa",
+      "studio_feedback.py": "b3a395f28afe9dcc47a18b6c80b584a2f56d40ea190c097087d567c89daf5339",
+      "selected_llm_v4.json": "12227f094493838ab1f5b23f3882b51dc86b3cac13e3e96c38a90779beeaed0e",
+      "grounded_cost_policy_v4.json": "88ff48e6ec1c152262c5223eded18f382f5aaaa9821a65faf23da22c46123332",
+      "experiment_space.json": "ac17e845d8a7d5011f4cc5eeb1ceabd4a9f6e12ff7d03e0534eaccfc6cfb09d6"
+    },
+    "cases": {
+      "bankruptcy": {
+        "source": "https://archive.ics.uci.edu/static/public/572/taiwanese+bankruptcy+prediction.zip",
+        "sha256": "c346f5ad2618cb198e7ed8306cf2f31fe3bb2ec60acdbbe1736788d50f269aac",
+        "csv_sha256": "67bf2e7c75490f7ad3f76bbce57d49cdc25967cdab607527b94f944863fa14d8",
+        "rows": 6819,
+        "features": 95,
+        "positive_rows": 220,
+        "test_rows": 1364,
+        "positive_test": 44,
+        "options": {
+          "name": "bankruptcy.csv",
+          "metric": "macro_f1",
+          "mode": "maximize",
+          "label": "Bankrupt?",
+          "positive": "1",
+          "exclude": []
+        },
+        "cap": 0.066,
+        "seed": 42,
+        "partitions_sha256": "8389762154d3f448d8916fe9a74abe0775ff79e01e387764b51152cd9bab582d"
+      },
+      "pc4": {
+        "source": "https://openml.org/data/v1/download/53932/pc4.arff",
+        "sha256": "a257bbf9d05df9b6a12675e5a74da2b138c59591f24bc3866c68f8abc67624c1",
+        "csv_sha256": "080d4c5581f0564636f36b6ee4586c76349f5d09ceb800f31438711e0ae01a3c",
+        "rows": 1458,
+        "features": 37,
+        "positive_rows": 178,
+        "test_rows": 292,
+        "positive_test": 36,
+        "options": {
+          "name": "pc4.csv",
+          "metric": "macro_f1",
+          "mode": "maximize",
+          "label": "c",
+          "positive": "TRUE",
+          "exclude": []
+        },
+        "cap": 0.066,
+        "seed": 42,
+        "partitions_sha256": "a43e101cfd5a432387b407d856fad017162ffec983218ee994f5a20ad52b65f0"
+      },
+      "pumpkin": {
+        "source": "https://www.muratkoklu.com/datasets/vtdhnd05.php",
+        "sha256": "b72738d3645c2a5816c8d884502d2a7ba0bd4028a237d31c6cf3e9741059d38e",
+        "csv_sha256": "4c96b87cd07a66d5a083cf9e0626aadd5a7cde279a11a8ec38e0d35b54710f61",
+        "rows": 2500,
+        "features": 12,
+        "positive_rows": 1200,
+        "test_rows": 500,
+        "positive_test": 240,
+        "options": {
+          "name": "pumpkin.csv",
+          "metric": "macro_f1",
+          "mode": "maximize",
+          "label": "Class",
+          "positive": "URGUP_SIVRISI",
+          "exclude": []
+        },
+        "cap": 0.036,
+        "seed": 42,
+        "partitions_sha256": "6de791aab5cccad39cbff22550a4eeaf67cb878993a6c61733dd5bf214952956"
+      }
+    }
+  },
+  "warmup_sha256": {
+    "bankruptcy": "9dab911577661dbc537941160efddaadba4eadb310fd89bc790c9aa5ba4790ca",
+    "pc4": "0ec6b4d81cdac953ee5645aeb65a235e7b067a472e42549d26da82b7c1a84f50",
+    "pumpkin": "f66bdae9de6134c6046324b1a5d0ef157585dfee5641b36ea3c632f78ab70c52"
+  },
+  "runs": {
+    "bankruptcy": {
+      "hypothesis-v1": {
+        "id": "b654900df8a94378889a3dc0765c7e08",
+        "model": "gpt-5.4-nano-2026-03-17",
+        "group": "maximize__structured",
+        "calls": 16,
+        "usage": 0.0127734,
+        "charged": 0.0127734,
+        "result": {
+          "trials_sha256": "d1672c09b82d37036341b64313d8b7f0046ea508881a9f2fb5146f8fc8fc3c69",
+          "trial_count": 24,
+          "winning_trial": 19,
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 200,
+              "max_leaf_nodes": 63,
+              "l2_regularization": 0.1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_step_19"
+          },
+          "cv": {
+            "macro_f1": 0.7388245361524385,
+            "recall": 0.5075757575757576,
+            "precision": 0.48299368318141783,
+            "accuracy": 0.9665750076382524
+          },
+          "cutoff": 0.03,
+          "test": {
+            "macro_f1": 0.7746502683741177,
+            "recall": 0.6363636363636364,
+            "precision": 0.509090909090909,
+            "accuracy": 0.968475073313783,
+            "TP": 28,
+            "FP": 27,
+            "FN": 16,
+            "TN": 1293
+          },
+          "test_rows": 1364,
+          "cv_trajectory": [
+            0.6855907965030713,
+            0.6299121691777028,
+            0.706967465186612,
+            0.7150304134360459,
+            0.7284459790207762,
+            0.634862613454526,
+            0.6532278670163897,
+            0.25951517774389754,
+            0.7347404773787948,
+            0.7327717844116656,
+            0.7341031151499995,
+            0.7245797165606837,
+            0.7271351346268099,
+            0.7319647716191842,
+            0.709336654256996,
+            0.7201388531654572,
+            0.7160712356984497,
+            0.7367635974328067,
+            0.7388245361524385,
+            0.7367888417149923,
+            0.7315667851560734,
+            0.7320755476008403,
+            0.7273386013665807,
+            0.7118092191893545
+          ]
+        },
+        "request_sha256": [
+          "1dd080f58d477d426528e05362a0af537fd65e14ec854666a2116a7e882d03bd",
+          "c580d76339aeada3267281e489e59b0d0cc82cd110f3727bd229d747a1047853",
+          "e58c758991b5388f66a801773a45e8627c877b8942a112c4c0f04c5d5c9516e5",
+          "28bdb3b1993a6ae5e6025aa0e957b42df22c345ce2ef55172bd81671e5764df8",
+          "37e074cef9dd421d86b26179f91099a93d10049c7715619b4300604c21db5e44",
+          "e5e0c86b5ee48b74203de78dddf9ebdffb69b6c47b1084f634b5199f9c0907a2",
+          "2c94abc4a00d96c64a39aede7b3d31903ba13b8d616b37f1653d462eb52da066",
+          "55aa467275e9225e726c17ab05604f1b4cde5e1e2cdc7834314e29deec6d9a5f",
+          "e298b9103390b17c73fb04bf1e46b2e611dd3f6501244be5d3499c8f99031094",
+          "5b587cd612bd726f2da385186a6ea8886817a3bdcef2404cc3baec96b85c66e1",
+          "c8de40abd64ef52ac77936cc76adf213e4663a162ad24114880c0ae4fe0d83e3",
+          "7e7effef32e2b178c9a3a4cd87cfeab1427e0045891186fa8d4cc9a4a0cecfcf",
+          "c5d389b2fa2039f291b5b93c8b37e4be7cf5faebbd678ab80f1ef12d6caca860",
+          "6c0e163a37e788a834b8801316852bcad0bcdf824197075df1b846ba75a86f57",
+          "222ecb8e30b27175ff8d5e98b83127e7838fa0c76dc589719ece4fa5bd9eff95",
+          "9816f80f6c7a4708e3218cd44fc8e53c4fe2323d2fe87dadec5be460da207f41"
+        ],
+        "plans": [
+          {
+            "move": "m9",
+            "signal": "macro_f1",
+            "previous_result": "no_prior_plan",
+            "update": "Gợi ý thử tăng l2_regularization: có thể giảm dao động và cải thiện cân bằng precision/recall, từ đó nhắm tăng macro_f1 khi hiện đang thiên về bắt ít mẫu.",
+            "mechanism": "Thay l2_regularization giúp làm trơn mô hình, giảm lỗi do overfitting và giảm biến động theo fold. Rủi ro: nếu dướifit, macro_f1 có thể không tăng dù độ dao động giảm."
+          },
+          {
+            "move": "m9",
+            "signal": "macro_f1",
+            "previous_result": "met",
+            "update": "Giữ hướng điều chỉnh regularization nhưng tăng mạnh hơn; nếu thiên về giảm dao động, macro-F1 có thể cải thiện, đặc biệt khi precision đang giảm.",
+            "mechanism": "Tăng l2_regularization có thể giảm overfit và ổn định biên quyết định, từ đó giảm biến động giữa lớp khó. Rủi ro: tăng bias làm recall giảm, kéo macro-F1 xuống."
+          },
+          {
+            "move": "m4",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Kết quả gần nhất bị giảm macro_f1 dù recall tăng; nên thử tăng max_iter để bù FN/thiếu học, nhằm kéo lại cân bằng precision–recall theo hướng ít rủi ro hơn đổi cutoff.",
+            "mechanism": "Tăng số vòng huấn luyện giúp mô hình học đủ hơn, có thể giảm lỗi bỏ sót (FN) và cải thiện macro_f1. Rủi ro: dễ overfit làm precision tụt, dao động CV tăng; cần theo dõi độ dao động giữa folds."
+          },
+          {
+            "move": "m1",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Hướng cutoff trước có dấu hiệu làm giảm macro_f1; đổi sang tăng trọng số lớp (balanced) để kéo lại recall, kỳ vọng bù điểm bị mất.",
+            "mechanism": "class_weight balanced có thể giảm FN/hiểu nhầm lớp hiếm bằng cách nhấn loss cho chúng; rủi ro tăng FP gây dao động nếu ngưỡng nội bộ chọn lệch."
+          },
+          {
+            "move": "m5",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gợi ý bỏ hướng đổi class_weight vì làm tụt precision dù recall tăng. Thử giảm max_leaf_nodes để giảm nhiễu/FP, kỳ vọng cân bằng lại precision–recall giúp macro_f1 tăng.",
+            "mechanism": "Giảm số lá làm mô hình kém linh hoạt hơn, giảm overfitting và lỗi FP; có thể làm tăng FN. Rủi ro: recall giảm nếu biên phân tách quá đơn giản."
+          },
+          {
+            "move": "m3",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Lần gần nhất đổi max_leaf_nodes làm macro_f1 giảm mạnh; theo hướng khác, tăng max_iter để tăng năng lực mô hình, kỳ vọng cải thiện cả FN và độ ổn định. Nếu dao động lớn, cân nhắc giảm learning_rate sau.",
+            "mechanism": "max_iter cao hơn giúp mô hình học tiếp, giảm lỗi do chưa hội tụ (thường kéo theo FN). Rủi ro: overfit gây tăng FP/giảm macro_f1, cần kiểm chứng qua CV và theo dõi độ dao động."
+          },
+          {
+            "move": "m1",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gần đây tăng các tham số làm giảm macro_f1; nên bỏ hướng đó. Thử giảm learning_rate để giảm dao động và tìm lại cân bằng FP/FN.",
+            "mechanism": "Giảm learning_rate làm cập nhật mượt hơn, thường giảm lỗi do overfitting/dao động, có thể cải thiện macro_f1 bằng cách cân bằng FN. Rủi ro: hội tụ chậm, có thể giảm recall nếu cần thêm iter."
+          },
+          {
+            "move": "m4",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Lượt trước tăng cutoff làm recall tăng nhưng precision giảm mạnh, kéo macro_f1 xuống. Thử tăng l2_regularization để làm mô hình ít “quá nhạy”, giữ trade-off tốt hơn.",
+            "mechanism": "L2 mạnh hơn thường giảm overfitting và kiểm soát dự báo dương sai (FP), từ đó cải thiện precision và macro_f1. Rủi ro: nếu underfit, recall có thể giảm và macro_f1 vẫn không tăng."
+          },
+          {
+            "move": "m2",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Trước đó đổi ngưỡng khiến recall tăng nhưng precision giảm mạnh, làm macro_f1 giảm. Giảm max_leaf_nodes có thể giảm FP, tăng precision và kéo macro_f1 lên.",
+            "mechanism": "Giảm độ phức tạp cây làm mô hình ít bắt nhiễu, thường giảm dự báo quá mức (FP). Rủi ro: recall có thể giảm nếu làm mô hình quá “bảo thủ”."
+          },
+          {
+            "move": "m2",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gợi ý bỏ các tăng/giảm quá mạnh như learning_rate hoặc l2. Thử tăng max_leaf_nodes để nắm mẫu hiếm tốt hơn, vì trước đó giảm max_leaf_nodes làm giảm macro_f1.",
+            "mechanism": "max_leaf_nodes lớn hơn cho phép phân rẽ tinh hơn, giảm lỗi FN (bắt thêm lớp hiếm) nhưng có rủi ro tăng FP/dao động precision. Nếu loại lỗi chính là bỏ sót, cơ chế này có thể cải thiện macro_f1."
+          },
+          {
+            "move": "m4",
+            "signal": "macro_f1",
+            "previous_result": "met",
+            "update": "Giữ mục tiêu tăng macro_f1; lần trước tăng max_iter lên cao bị giảm, nên thử giảm nhẹ để giảm dao động và tránh overfit nhẹ, đồng thời giữ cutoff cố định.",
+            "mechanism": "Giảm max_iter có thể giảm lỗi do overfitting/dao động theo epoch; rủi ro là underfit, làm recall giảm. So với đổi learning_rate hay l2 (đã thất bại), bước này ít cực đoan hơn."
+          },
+          {
+            "move": "m8",
+            "signal": "macro_f1",
+            "previous_result": "met",
+            "update": "Gần nhất chỉ tăng nhẹ và giữ tốt khi tuning max_iter; hướng l2_regularization=1 mới có thể giúp thêm ổn định. Ưu tiên macro_f1, chấp nhận biến động recall/precision để giảm lỗi theo lớp.",
+            "mechanism": "Đổi l2_regularization (tăng nhẹ) có thể giảm overfitting/độ nhạy, qua đó hạn chế cả FP và FN cực đoan. Rủi ro: nếu còn underfit thì macro_f1 có thể không cải thiện; theo dõi dao động giữa fold."
+          },
+          {
+            "move": "m6",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Giữ hướng tối ưu trong cùng mô hình; thử tăng max_leaf_nodes vừa đủ để giảm FN và cân bằng lại precision/recall, vì thay đổi quá nhỏ (7) đã làm macro_f1 giảm.",
+            "mechanism": "Tăng max_leaf_nodes tăng độ phân giải quyết định, có thể giảm lỗi bỏ sót (FN) và cải thiện macro_f1. Rủi ro là tăng dao động, dễ làm precision giảm nếu quá khớp ngưỡng."
+          },
+          {
+            "move": "m4",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Lượt trước với cutoff cao hơn làm giảm macro_f1, dù recall tăng. Giữ hướng tối ưu cutoff về 0.03, tăng max_iter để học thêm, hy vọng phục hồi macro_f1 mà ít làm lệch precision quá mạnh.",
+            "mechanism": "Tăng max_iter giúp giảm lỗi thiếu (underfitting) bằng cách cho boosting hội tụ tốt hơn, có thể tăng recall và cân bằng precision. Rủi ro: overfitting làm dao động CV và tăng FN/FP tùy ngưỡng phân loại."
+          },
+          {
+            "move": "m1",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Lượt trước giảm macro_f1 và recall; gợi ý giữ cutoff nhưng đổi cân bằng lớp để giảm bỏ sót. Thử class_weight=balanced có thể kéo macro_f1 về lại quanh vùng tốt.",
+            "mechanism": "Đổi class_weight=balanced điều chỉnh trọng số sai phân lớp, thường giảm lỗi FN và tăng recall cho lớp hiếm; rủi ro tăng FP làm precision giảm. Dùng mục tiêu macro_f1 nên ưu tiên cân bằng lại."
+          },
+          {
+            "move": "m6",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gần đây đổi cutoff và class_weight cho mô hình hiện tại đều làm macro_f1 giảm. Thử đổi sang ExtraTrees với class_weight balanced để cân bằng lỗi FN/FP, kỳ vọng macro_f1 tăng trở lại.",
+            "mechanism": "Cân bằng trọng số trong ExtraTrees có thể giảm thiên lệch lớp hiếm (giảm FN) mà ít làm FP bùng mạnh hơn. Rủi ro: nếu nhiễu lớn, precision/độ dao động CV tăng, macro_f1 vẫn giảm."
+          }
+        ],
+        "usage_by_call": [
+          {
+            "prompt_tokens": 1715,
+            "completion_tokens": 272,
+            "cached_tokens": 0,
+            "cost_usd": 0.000683,
+            "upper_cost_usd": 0.000683
+          },
+          {
+            "prompt_tokens": 1935,
+            "completion_tokens": 261,
+            "cached_tokens": 0,
+            "cost_usd": 0.00071325,
+            "upper_cost_usd": 0.00071325
+          },
+          {
+            "prompt_tokens": 1958,
+            "completion_tokens": 360,
+            "cached_tokens": 0,
+            "cost_usd": 0.0008416000000000001,
+            "upper_cost_usd": 0.0008416000000000001
+          },
+          {
+            "prompt_tokens": 1974,
+            "completion_tokens": 340,
+            "cached_tokens": 0,
+            "cost_usd": 0.0008198,
+            "upper_cost_usd": 0.0008198
+          },
+          {
+            "prompt_tokens": 1992,
+            "completion_tokens": 353,
+            "cached_tokens": 0,
+            "cost_usd": 0.00083965,
+            "upper_cost_usd": 0.00083965
+          },
+          {
+            "prompt_tokens": 2002,
+            "completion_tokens": 283,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007541500000000001,
+            "upper_cost_usd": 0.0007541500000000001
+          },
+          {
+            "prompt_tokens": 1986,
+            "completion_tokens": 301,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007734500000000001,
+            "upper_cost_usd": 0.0007734500000000001
+          },
+          {
+            "prompt_tokens": 1965,
+            "completion_tokens": 325,
+            "cached_tokens": 0,
+            "cost_usd": 0.00079925,
+            "upper_cost_usd": 0.00079925
+          },
+          {
+            "prompt_tokens": 1944,
+            "completion_tokens": 287,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007475499999999999,
+            "upper_cost_usd": 0.0007475499999999999
+          },
+          {
+            "prompt_tokens": 1923,
+            "completion_tokens": 293,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007508500000000001,
+            "upper_cost_usd": 0.0007508500000000001
+          },
+          {
+            "prompt_tokens": 2043,
+            "completion_tokens": 207,
+            "cached_tokens": 0,
+            "cost_usd": 0.00066735,
+            "upper_cost_usd": 0.00066735
+          },
+          {
+            "prompt_tokens": 2066,
+            "completion_tokens": 457,
+            "cached_tokens": 0,
+            "cost_usd": 0.00098445,
+            "upper_cost_usd": 0.00098445
+          },
+          {
+            "prompt_tokens": 2049,
+            "completion_tokens": 382,
+            "cached_tokens": 0,
+            "cost_usd": 0.0008872999999999999,
+            "upper_cost_usd": 0.0008872999999999999
+          },
+          {
+            "prompt_tokens": 2025,
+            "completion_tokens": 344,
+            "cached_tokens": 0,
+            "cost_usd": 0.000835,
+            "upper_cost_usd": 0.000835
+          },
+          {
+            "prompt_tokens": 2005,
+            "completion_tokens": 353,
+            "cached_tokens": 0,
+            "cost_usd": 0.00084225,
+            "upper_cost_usd": 0.00084225
+          },
+          {
+            "prompt_tokens": 1985,
+            "completion_tokens": 350,
+            "cached_tokens": 0,
+            "cost_usd": 0.0008345,
+            "upper_cost_usd": 0.0008345
+          }
+        ],
+        "checks": [
+          {
+            "trial": 9,
+            "parent": "hist_gradient_boosting_0",
+            "parameter": "l2_regularization",
+            "old": 0,
+            "new": 0.1,
+            "plan": {
+              "move": "m9",
+              "signal": "macro_f1",
+              "previous_result": "no_prior_plan",
+              "update": "Gợi ý thử tăng l2_regularization: có thể giảm dao động và cải thiện cân bằng precision/recall, từ đó nhắm tăng macro_f1 khi hiện đang thiên về bắt ít mẫu.",
+              "mechanism": "Thay l2_regularization giúp làm trơn mô hình, giảm lỗi do overfitting và giảm biến động theo fold. Rủi ro: nếu dướifit, macro_f1 có thể không tăng dù độ dao động giảm."
+            },
+            "outcome": {
+              "status": "met",
+              "signal": "macro_f1",
+              "delta": 0.001816592371250092,
+              "paired": [
+                0.0035808946720029544,
+                0.006757243184663753,
+                -0.004888360742915987
+              ],
+              "fixed_cutoff": 0.05,
+              "before": {
+                "macro_f1": 0.7284459790207762,
+                "recall": 0.4602272727272727,
+                "precision": 0.48928452893905133,
+                "accuracy": 0.9670027497708524
+              },
+              "after": {
+                "macro_f1": 0.7302625713920263,
+                "recall": 0.5132575757575758,
+                "precision": 0.4494276388057028,
+                "accuracy": 0.964008554842652
+              },
+              "primary_delta": 0.001816592371250092,
+              "tuned_delta": 0.006294498358018541,
+              "feasible": true,
+              "new_leader": true
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 10,
+            "parent": "hist_gradient_boosting_step_9",
+            "parameter": "l2_regularization",
+            "old": 0.1,
+            "new": 1,
+            "plan": {
+              "move": "m9",
+              "signal": "macro_f1",
+              "previous_result": "met",
+              "update": "Giữ hướng điều chỉnh regularization nhưng tăng mạnh hơn; nếu thiên về giảm dao động, macro-F1 có thể cải thiện, đặc biệt khi precision đang giảm.",
+              "mechanism": "Tăng l2_regularization có thể giảm overfit và ổn định biên quyết định, từ đó giảm biến động giữa lớp khó. Rủi ro: tăng bias làm recall giảm, kéo macro-F1 xuống."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.0173089240775659,
+              "paired": [
+                -0.019376708855025293,
+                -0.019321577640813326,
+                -0.013228485736858864
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7347404773787948,
+                "recall": 0.5719696969696969,
+                "precision": 0.4278219918577328,
+                "accuracy": 0.9615032080659945
+              },
+              "after": {
+                "macro_f1": 0.7174315533012289,
+                "recall": 0.6363636363636364,
+                "precision": 0.360529006016971,
+                "accuracy": 0.9517873510540787
+              },
+              "primary_delta": -0.0173089240775659,
+              "tuned_delta": -0.001968692967129204,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 11,
+            "parent": "hist_gradient_boosting_step_9",
+            "parameter": "max_iter",
+            "old": 100,
+            "new": 200,
+            "plan": {
+              "move": "m4",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Kết quả gần nhất bị giảm macro_f1 dù recall tăng; nên thử tăng max_iter để bù FN/thiếu học, nhằm kéo lại cân bằng precision–recall theo hướng ít rủi ro hơn đổi cutoff.",
+              "mechanism": "Tăng số vòng huấn luyện giúp mô hình học đủ hơn, có thể giảm lỗi bỏ sót (FN) và cải thiện macro_f1. Rủi ro: dễ overfit làm precision tụt, dao động CV tăng; cần theo dõi độ dao động giữa folds."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.0016967108802456998,
+              "paired": [
+                0.0024677415847049744,
+                -0.000980907585065971,
+                -0.006576966640375992
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7347404773787948,
+                "recall": 0.5719696969696969,
+                "precision": 0.4278219918577328,
+                "accuracy": 0.9615032080659945
+              },
+              "after": {
+                "macro_f1": 0.7330437664985491,
+                "recall": 0.5,
+                "precision": 0.4688111018877881,
+                "accuracy": 0.9655973113351665
+              },
+              "primary_delta": -0.0016967108802456998,
+              "tuned_delta": -0.0006373622287952907,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 12,
+            "parent": "hist_gradient_boosting_step_9",
+            "parameter": "class_weight",
+            "old": null,
+            "new": "balanced",
+            "plan": {
+              "move": "m1",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Hướng cutoff trước có dấu hiệu làm giảm macro_f1; đổi sang tăng trọng số lớp (balanced) để kéo lại recall, kỳ vọng bù điểm bị mất.",
+              "mechanism": "class_weight balanced có thể giảm FN/hiểu nhầm lớp hiếm bằng cách nhấn loss cho chúng; rủi ro tăng FP gây dao động nếu ngưỡng nội bộ chọn lệch."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.03901298376802753,
+              "paired": [
+                -0.04949173232002835,
+                -0.02403788086473324,
+                -0.043509338119320895
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7347404773787948,
+                "recall": 0.5719696969696969,
+                "precision": 0.4278219918577328,
+                "accuracy": 0.9615032080659945
+              },
+              "after": {
+                "macro_f1": 0.6957274936107672,
+                "recall": 0.6761363636363636,
+                "precision": 0.30766278080590354,
+                "accuracy": 0.9404216315307058
+              },
+              "primary_delta": -0.03901298376802753,
+              "tuned_delta": -0.010160760818111125,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 13,
+            "parent": "hist_gradient_boosting_step_9",
+            "parameter": "max_leaf_nodes",
+            "old": 31,
+            "new": 15,
+            "plan": {
+              "move": "m5",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Gợi ý bỏ hướng đổi class_weight vì làm tụt precision dù recall tăng. Thử giảm max_leaf_nodes để giảm nhiễu/FP, kỳ vọng cân bằng lại precision–recall giúp macro_f1 tăng.",
+              "mechanism": "Giảm số lá làm mô hình kém linh hoạt hơn, giảm overfitting và lỗi FP; có thể làm tăng FN. Rủi ro: recall giảm nếu biên phân tách quá đơn giản."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.024906193097651297,
+              "paired": [
+                -0.02045114387021907,
+                -0.02287684846964,
+                -0.03139058695309482
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7347404773787948,
+                "recall": 0.5719696969696969,
+                "precision": 0.4278219918577328,
+                "accuracy": 0.9615032080659945
+              },
+              "after": {
+                "macro_f1": 0.7098342842811435,
+                "recall": 0.625,
+                "precision": 0.3466501990807546,
+                "accuracy": 0.94989306446685
+              },
+              "primary_delta": -0.024906193097651297,
+              "tuned_delta": -0.007605342751984878,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 14,
+            "parent": "hist_gradient_boosting_step_9",
+            "parameter": "max_iter",
+            "old": 100,
+            "new": 400,
+            "plan": {
+              "move": "m3",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Lần gần nhất đổi max_leaf_nodes làm macro_f1 giảm mạnh; theo hướng khác, tăng max_iter để tăng năng lực mô hình, kỳ vọng cải thiện cả FN và độ ổn định. Nếu dao động lớn, cân nhắc giảm learning_rate sau.",
+              "mechanism": "max_iter cao hơn giúp mô hình học tiếp, giảm lỗi do chưa hội tụ (thường kéo theo FN). Rủi ro: overfit gây tăng FP/giảm macro_f1, cần kiểm chứng qua CV và theo dõi độ dao động."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.002775705759610614,
+              "paired": [
+                0.00738378925357952,
+                -0.00813291483293932,
+                -0.007577991699472153
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7347404773787948,
+                "recall": 0.5719696969696969,
+                "precision": 0.4278219918577328,
+                "accuracy": 0.9615032080659945
+              },
+              "after": {
+                "macro_f1": 0.7319647716191842,
+                "recall": 0.46780303030303033,
+                "precision": 0.49462926121447043,
+                "accuracy": 0.9674304919034524
+              },
+              "primary_delta": -0.002775705759610614,
+              "tuned_delta": -0.002775705759610614,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 15,
+            "parent": "hist_gradient_boosting_step_9",
+            "parameter": "learning_rate",
+            "old": 0.1,
+            "new": 0.01,
+            "plan": {
+              "move": "m1",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Gần đây tăng các tham số làm giảm macro_f1; nên bỏ hướng đó. Thử giảm learning_rate để giảm dao động và tìm lại cân bằng FP/FN.",
+              "mechanism": "Giảm learning_rate làm cập nhật mượt hơn, thường giảm lỗi do overfitting/dao động, có thể cải thiện macro_f1 bằng cách cân bằng FN. Rủi ro: hội tụ chậm, có thể giảm recall nếu cần thêm iter."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.12213098759556384,
+              "paired": [
+                -0.12765000281112016,
+                -0.11776125736119658,
+                -0.12098170261437469
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7347404773787948,
+                "recall": 0.5719696969696969,
+                "precision": 0.4278219918577328,
+                "accuracy": 0.9615032080659945
+              },
+              "after": {
+                "macro_f1": 0.6126094897832309,
+                "recall": 0.8162878787878788,
+                "precision": 0.1796665472186306,
+                "accuracy": 0.8738160708829819
+              },
+              "primary_delta": -0.12213098759556384,
+              "tuned_delta": -0.025403823121798785,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 16,
+            "parent": "hist_gradient_boosting_step_9",
+            "parameter": "l2_regularization",
+            "old": 0.1,
+            "new": 10,
+            "plan": {
+              "move": "m4",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Lượt trước tăng cutoff làm recall tăng nhưng precision giảm mạnh, kéo macro_f1 xuống. Thử tăng l2_regularization để làm mô hình ít “quá nhạy”, giữ trade-off tốt hơn.",
+              "mechanism": "L2 mạnh hơn thường giảm overfitting và kiểm soát dự báo dương sai (FP), từ đó cải thiện precision và macro_f1. Rủi ro: nếu underfit, recall có thể giảm và macro_f1 vẫn không tăng."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.06600243840842657,
+              "paired": [
+                -0.07352261840524543,
+                -0.058049327035926135,
+                -0.06643536978410802
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7347404773787948,
+                "recall": 0.5719696969696969,
+                "precision": 0.4278219918577328,
+                "accuracy": 0.9615032080659945
+              },
+              "after": {
+                "macro_f1": 0.6687380389703682,
+                "recall": 0.7424242424242423,
+                "precision": 0.2547497285323723,
+                "accuracy": 0.9216009776963031
+              },
+              "primary_delta": -0.06600243840842657,
+              "tuned_delta": -0.01460162421333755,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 17,
+            "parent": "hist_gradient_boosting_step_9",
+            "parameter": "max_leaf_nodes",
+            "old": 31,
+            "new": 7,
+            "plan": {
+              "move": "m2",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Trước đó đổi ngưỡng khiến recall tăng nhưng precision giảm mạnh, làm macro_f1 giảm. Giảm max_leaf_nodes có thể giảm FP, tăng precision và kéo macro_f1 lên.",
+              "mechanism": "Giảm độ phức tạp cây làm mô hình ít bắt nhiễu, thường giảm dự báo quá mức (FP). Rủi ro: recall có thể giảm nếu làm mô hình quá “bảo thủ”."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.0795323620532622,
+              "paired": [
+                -0.0874525821910388,
+                -0.07353188793424448,
+                -0.07761261603450342
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7347404773787948,
+                "recall": 0.5719696969696969,
+                "precision": 0.4278219918577328,
+                "accuracy": 0.9615032080659945
+              },
+              "after": {
+                "macro_f1": 0.6552081153255326,
+                "recall": 0.7443181818181818,
+                "precision": 0.2347106137751304,
+                "accuracy": 0.913412771157959
+              },
+              "primary_delta": -0.0795323620532622,
+              "tuned_delta": -0.018669241680345117,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 18,
+            "parent": "hist_gradient_boosting_step_9",
+            "parameter": "max_leaf_nodes",
+            "old": 31,
+            "new": 63,
+            "plan": {
+              "move": "m2",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Gợi ý bỏ các tăng/giảm quá mạnh như learning_rate hoặc l2. Thử tăng max_leaf_nodes để nắm mẫu hiếm tốt hơn, vì trước đó giảm max_leaf_nodes làm giảm macro_f1.",
+              "mechanism": "max_leaf_nodes lớn hơn cho phép phân rẽ tinh hơn, giảm lỗi FN (bắt thêm lớp hiếm) nhưng có rủi ro tăng FP/dao động precision. Nếu loại lỗi chính là bỏ sót, cơ chế này có thể cải thiện macro_f1."
+            },
+            "outcome": {
+              "status": "met",
+              "signal": "macro_f1",
+              "delta": 0.002023120054011951,
+              "paired": [
+                0.003299051488813154,
+                -0.005693723020950392,
+                0.008464031694173424
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7347404773787948,
+                "recall": 0.5719696969696969,
+                "precision": 0.4278219918577328,
+                "accuracy": 0.9615032080659945
+              },
+              "after": {
+                "macro_f1": 0.7367635974328067,
+                "recall": 0.5700757575757576,
+                "precision": 0.4346011963891901,
+                "accuracy": 0.9621753742743661
+              },
+              "primary_delta": 0.002023120054011951,
+              "tuned_delta": 0.002023120054011951,
+              "feasible": true,
+              "new_leader": true
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 19,
+            "parent": "hist_gradient_boosting_step_18",
+            "parameter": "max_iter",
+            "old": 100,
+            "new": 200,
+            "plan": {
+              "move": "m4",
+              "signal": "macro_f1",
+              "previous_result": "met",
+              "update": "Giữ mục tiêu tăng macro_f1; lần trước tăng max_iter lên cao bị giảm, nên thử giảm nhẹ để giảm dao động và tránh overfit nhẹ, đồng thời giữ cutoff cố định.",
+              "mechanism": "Giảm max_iter có thể giảm lỗi do overfitting/dao động theo epoch; rủi ro là underfit, làm recall giảm. So với đổi learning_rate hay l2 (đã thất bại), bước này ít cực đoan hơn."
+            },
+            "outcome": {
+              "status": "met",
+              "signal": "macro_f1",
+              "delta": 0.0020609387196317552,
+              "paired": [
+                0.0049735708216223085,
+                0.006855756645055888,
+                -0.005646511307783042
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7367635974328067,
+                "recall": 0.5700757575757576,
+                "precision": 0.4346011963891901,
+                "accuracy": 0.9621753742743661
+              },
+              "after": {
+                "macro_f1": 0.7388245361524385,
+                "recall": 0.5075757575757576,
+                "precision": 0.48299368318141783,
+                "accuracy": 0.9665750076382524
+              },
+              "primary_delta": 0.0020609387196317552,
+              "tuned_delta": 0.0020609387196317552,
+              "feasible": true,
+              "new_leader": true
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 20,
+            "parent": "hist_gradient_boosting_step_19",
+            "parameter": "l2_regularization",
+            "old": 0.1,
+            "new": 1,
+            "plan": {
+              "move": "m8",
+              "signal": "macro_f1",
+              "previous_result": "met",
+              "update": "Gần nhất chỉ tăng nhẹ và giữ tốt khi tuning max_iter; hướng l2_regularization=1 mới có thể giúp thêm ổn định. Ưu tiên macro_f1, chấp nhận biến động recall/precision để giảm lỗi theo lớp.",
+              "mechanism": "Đổi l2_regularization (tăng nhẹ) có thể giảm overfitting/độ nhạy, qua đó hạn chế cả FP và FN cực đoan. Rủi ro: nếu còn underfit thì macro_f1 có thể không cải thiện; theo dõi dao động giữa fold."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.002452498859616181,
+              "paired": [
+                -0.014773565933928423,
+                -0.0011689202069464777,
+                0.008584989562026135
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7388245361524385,
+                "recall": 0.5075757575757576,
+                "precision": 0.48299368318141783,
+                "accuracy": 0.9665750076382524
+              },
+              "after": {
+                "macro_f1": 0.7363720372928223,
+                "recall": 0.5852272727272728,
+                "precision": 0.4262378682979541,
+                "accuracy": 0.9611365719523373
+              },
+              "primary_delta": -0.002452498859616181,
+              "tuned_delta": -0.0020356944374462227,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 21,
+            "parent": "hist_gradient_boosting_step_19",
+            "parameter": "max_leaf_nodes",
+            "old": 63,
+            "new": 15,
+            "plan": {
+              "move": "m6",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Giữ hướng tối ưu trong cùng mô hình; thử tăng max_leaf_nodes vừa đủ để giảm FN và cân bằng lại precision/recall, vì thay đổi quá nhỏ (7) đã làm macro_f1 giảm.",
+              "mechanism": "Tăng max_leaf_nodes tăng độ phân giải quyết định, có thể giảm lỗi bỏ sót (FN) và cải thiện macro_f1. Rủi ro là tăng dao động, dễ làm precision giảm nếu quá khớp ngưỡng."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.011051445031484475,
+              "paired": [
+                -0.007124696160318855,
+                -0.0174579862684493,
+                -0.008571652665685381
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7388245361524385,
+                "recall": 0.5075757575757576,
+                "precision": 0.48299368318141783,
+                "accuracy": 0.9665750076382524
+              },
+              "after": {
+                "macro_f1": 0.727773091120954,
+                "recall": 0.5303030303030303,
+                "precision": 0.43049536266672517,
+                "accuracy": 0.9621753742743661
+              },
+              "primary_delta": -0.011051445031484475,
+              "tuned_delta": -0.007257750996365053,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {
+              "update": "Đã ẩn nhận định có số liệu chưa xác minh. Xem số đo CV bên dưới."
+            }
+          },
+          {
+            "trial": 22,
+            "parent": "hist_gradient_boosting_step_19",
+            "parameter": "max_iter",
+            "old": 200,
+            "new": 400,
+            "plan": {
+              "move": "m4",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Lượt trước với cutoff cao hơn làm giảm macro_f1, dù recall tăng. Giữ hướng tối ưu cutoff về 0.03, tăng max_iter để học thêm, hy vọng phục hồi macro_f1 mà ít làm lệch precision quá mạnh.",
+              "mechanism": "Tăng max_iter giúp giảm lỗi thiếu (underfitting) bằng cách cho boosting hội tụ tốt hơn, có thể tăng recall và cân bằng precision. Rủi ro: overfitting làm dao động CV và tăng FN/FP tùy ngưỡng phân loại."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.006748988551598223,
+              "paired": [
+                -0.0060444117566587074,
+                -0.004607610433349785,
+                -0.009594943464786287
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7388245361524385,
+                "recall": 0.5075757575757576,
+                "precision": 0.48299368318141783,
+                "accuracy": 0.9665750076382524
+              },
+              "after": {
+                "macro_f1": 0.7320755476008403,
+                "recall": 0.4715909090909091,
+                "precision": 0.491064544210919,
+                "accuracy": 0.9671860678276811
+              },
+              "primary_delta": -0.006748988551598223,
+              "tuned_delta": -0.006748988551598223,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {
+              "update": "Đã ẩn nhận định có số liệu chưa xác minh. Xem số đo CV bên dưới."
+            }
+          },
+          {
+            "trial": 23,
+            "parent": "hist_gradient_boosting_step_19",
+            "parameter": "class_weight",
+            "old": null,
+            "new": "balanced",
+            "plan": {
+              "move": "m1",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Lượt trước giảm macro_f1 và recall; gợi ý giữ cutoff nhưng đổi cân bằng lớp để giảm bỏ sót. Thử class_weight=balanced có thể kéo macro_f1 về lại quanh vùng tốt.",
+              "mechanism": "Đổi class_weight=balanced điều chỉnh trọng số sai phân lớp, thường giảm lỗi FN và tăng recall cho lớp hiếm; rủi ro tăng FP làm precision giảm. Dùng mục tiêu macro_f1 nên ưu tiên cân bằng lại."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.01995575595271981,
+              "paired": [
+                -0.03476566365196365,
+                -0.008356868849857979,
+                -0.016744735356337692
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7388245361524385,
+                "recall": 0.5075757575757576,
+                "precision": 0.48299368318141783,
+                "accuracy": 0.9665750076382524
+              },
+              "after": {
+                "macro_f1": 0.7188687801997187,
+                "recall": 0.5549242424242423,
+                "precision": 0.3924961801028919,
+                "accuracy": 0.9578979529483654
+              },
+              "primary_delta": -0.01995575595271981,
+              "tuned_delta": -0.011485934785857799,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 24,
+            "parent": "extra_trees_0",
+            "parameter": "class_weight",
+            "old": null,
+            "new": "balanced",
+            "plan": {
+              "move": "m6",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Gần đây đổi cutoff và class_weight cho mô hình hiện tại đều làm macro_f1 giảm. Thử đổi sang ExtraTrees với class_weight balanced để cân bằng lỗi FN/FP, kỳ vọng macro_f1 tăng trở lại.",
+              "mechanism": "Cân bằng trọng số trong ExtraTrees có thể giảm thiên lệch lớp hiếm (giảm FN) mà ít làm FP bùng mạnh hơn. Rủi ro: nếu nhiễu lớn, precision/độ dao động CV tăng, macro_f1 vẫn giảm."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.003221194246691428,
+              "paired": [
+                -0.00811098387424225,
+                -0.00038507612383054113,
+                -0.0011675227420011591
+              ],
+              "fixed_cutoff": 0.24,
+              "before": {
+                "macro_f1": 0.7150304134360459,
+                "recall": 0.49621212121212127,
+                "precision": 0.41238734222867873,
+                "accuracy": 0.960892147876566
+              },
+              "after": {
+                "macro_f1": 0.7118092191893545,
+                "recall": 0.4583333333333333,
+                "precision": 0.42854557006029653,
+                "accuracy": 0.9627864344637947
+              },
+              "primary_delta": -0.003221194246691428,
+              "tuned_delta": -0.003221194246691428,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          }
+        ]
+      },
+      "079": {
+        "id": "69c032b325564e6b8cfc5e24b0a215ad",
+        "model": "gpt-5.4-nano-2026-03-17",
+        "group": "maximize__structured",
+        "calls": 3,
+        "usage": 0.0019696500000000003,
+        "charged": 0.0019696500000000003,
+        "result": {
+          "trials_sha256": "0d97c4ec5e4bd63c494f771de7f38597bcbb4de9933652650e93d21ba9ac7475",
+          "trial_count": 24,
+          "winning_trial": 21,
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.05,
+              "max_iter": 200,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_4"
+          },
+          "cv": {
+            "macro_f1": 0.734979831319384,
+            "recall": 0.5113636363636364,
+            "precision": 0.4665278890966842,
+            "accuracy": 0.965352887259395
+          },
+          "cutoff": 0.03,
+          "test": {
+            "macro_f1": 0.7569044727253524,
+            "recall": 0.7045454545454546,
+            "precision": 0.4305555555555556,
+            "accuracy": 0.9604105571847508,
+            "TP": 31,
+            "FP": 41,
+            "FN": 13,
+            "TN": 1279
+          },
+          "test_rows": 1364,
+          "cv_trajectory": [
+            0.6855907965030713,
+            0.6299121691777028,
+            0.706967465186612,
+            0.7150304134360459,
+            0.7284459790207762,
+            0.634862613454526,
+            0.6532278670163897,
+            0.25951517774389754,
+            0.7327717844116656,
+            0.7088298761298831,
+            0.7094224143662751,
+            0.6894006484241091,
+            0.7279169782655163,
+            0.6898558604790944,
+            0.6878860634171975,
+            0.6490167008623534,
+            0.7076823737283452,
+            0.695461945604095,
+            0.694621342650496,
+            0.6845544050405946,
+            0.734979831319384,
+            0.7017886078966097,
+            0.6990973365302174,
+            0.6565507184298339
+          ]
+        },
+        "request_sha256": [
+          "bd16d674e9dc9cc46839b2a1405086605f1fcf1108cf18c6fcce096cb2010a45",
+          "05bdebd9acdceb55c250127e77efb35a543db11b76cbc73460128387c2eb691e",
+          "5e058d5c589048a53287a73093579f87e81b2cd6376dc86bff0e0b7703c0311e"
+        ],
+        "plans": [
+          {
+            "choice": "hist_gradient_boosting_0",
+            "evidence": "hist_gradient_boosting_0",
+            "reason": "Đang là batch_best và cũng nằm trong leader_ids; macro_f1 cao nhất hiện có (0.7284) và accuracy 0.9670, đồng thời meets_secondary=true. Vì mục tiêu là tối đa macro_f1, mốc hợp lý nhất để thử biến thể cùng họ trong lượt tiếp theo là chính họ hist_gradient_boosting.",
+            "expectation": "Kỳ vọng ít nhất một biến thể mới trong cùng họ hist_gradient_boosting sẽ đạt macro_f1 >= 0.7284 (không hứa cải thiện cụ thể cho một giá trị tham số) và vẫn thỏa điều kiện phụ (meets_secondary) dựa trên việc hist_gradient_boosting hiện đang dẫn đầu trong các cấu hình đã đo.",
+            "previous_result": "no_prior_plan",
+            "choice_role": "leader",
+            "expected_min_score": 0.73
+          },
+          {
+            "choice": "hist_gradient_boosting_1",
+            "evidence": "hist_gradient_boosting_1",
+            "reason": "Trong các cấu hình đã đo, hist_gradient_boosting_1 hiện là batch_best/leader (macro_f1=0.7328, accuracy=0.9597) và nằm trong leader_ids. Biến thể cùng họ đã cho cải thiện so với hist_gradient_boosting_0 (0.7284), nên hợp lý tiếp tục bám vào họ hist_gradient_boosting và dùng hist_gradient_boosting_1 làm mốc để thử biến thể mới ở lượt kế tiếp.",
+            "expectation": "Kỳ vọng trong nhóm biến thể mới cùng họ hist_gradient_boosting sẽ đạt macro_f1 >= 0.735 và vẫn thỏa điều kiện phụ (meets_secondary=true), dựa trên việc hist_gradient_boosting_1 đang dẫn đầu trong lịch sử đo (so với hist_gradient_boosting_0 và hist_gradient_boosting_2) và xu hướng macro_f1 tăng khi chuyển từ hist_gradient_boosting_0 sang hist_gradient_boosting_1.",
+            "previous_result": "met",
+            "choice_role": "leader",
+            "expected_min_score": 0.735
+          },
+          {
+            "choice": "0.03",
+            "evidence": "0.03",
+            "reason": "Với ngưỡng 0.03, cấu hình hist_gradient_boosting_4 đạt macro_f1=0.7349798313 (leader/batch_best; meets_secondary=true). Lần kiểm tra trước theo cùng họ hist_gradient_boosting cho thấy status=missed khi kỳ vọng đạt >=0.735 ở anchor hist_gradient_boosting_1, nên không chọn ngưỡng khác dựa trên dữ liệu hiện có; ngưỡng 0.03 là phương án đã đo cho điểm macro_f1 cao nhất trong batch.",
+            "expectation": "Giữ ngưỡng 0.03 để khai thác kết quả hiện đo (macro_f1=0.73498, cao nhất trong dữ liệu được cung cấp) và tiếp tục theo dõi khi có thêm biến thể/điểm CV cho các ngưỡng khác.",
+            "previous_result": "missed"
+          }
+        ],
+        "usage_by_call": [
+          {
+            "prompt_tokens": 1274,
+            "completion_tokens": 205,
+            "cached_tokens": 0,
+            "cost_usd": 0.00051105,
+            "upper_cost_usd": 0.00051105
+          },
+          {
+            "prompt_tokens": 2292,
+            "completion_tokens": 382,
+            "cached_tokens": 0,
+            "cost_usd": 0.0009359000000000001,
+            "upper_cost_usd": 0.0009359000000000001
+          },
+          {
+            "prompt_tokens": 1051,
+            "completion_tokens": 250,
+            "cached_tokens": 0,
+            "cost_usd": 0.0005227000000000001,
+            "upper_cost_usd": 0.0005227000000000001
+          }
+        ]
+      },
+      "first_valid": {
+        "id": "c7f13185cd22407eaa9f6295e6373721",
+        "model": "first_valid",
+        "group": "maximize__structured",
+        "calls": 0,
+        "usage": 0.0,
+        "charged": 0.0,
+        "result": {
+          "trials_sha256": "406e89468b62b9c2c7efadc98f970a7a1c7ad2ca2bade12002651bb1368398c6",
+          "trial_count": 24,
+          "winning_trial": 22,
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 63,
+              "l2_regularization": 0.1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_step_22"
+          },
+          "cv": {
+            "macro_f1": 0.7367635974328067,
+            "recall": 0.5700757575757576,
+            "precision": 0.4346011963891901,
+            "accuracy": 0.9621753742743661
+          },
+          "cutoff": 0.03,
+          "test": {
+            "macro_f1": 0.7605262886118829,
+            "recall": 0.6818181818181818,
+            "precision": 0.44776119402985076,
+            "accuracy": 0.9626099706744868,
+            "TP": 30,
+            "FP": 37,
+            "FN": 14,
+            "TN": 1283
+          },
+          "test_rows": 1364,
+          "cv_trajectory": [
+            0.6855907965030713,
+            0.6299121691777028,
+            0.706967465186612,
+            0.7150304134360459,
+            0.7284459790207762,
+            0.634862613454526,
+            0.6532278670163897,
+            0.25951517774389754,
+            0.7262435359188347,
+            0.7148752562913505,
+            0.7202973486906816,
+            0.7223348996992774,
+            0.7251705015385052,
+            0.7170658217778249,
+            0.7279169782655163,
+            0.7291473879000243,
+            0.7198980600698682,
+            0.7152053265550915,
+            0.7227250115420368,
+            0.7249944748764469,
+            0.7270918137911075,
+            0.7367635974328067,
+            0.7210024522886437,
+            0.7107324545745984
+          ]
+        },
+        "request_sha256": []
+      }
+    },
+    "pc4": {
+      "hypothesis-v1": {
+        "id": "c9dcd16b03c64c9397c0bd77285c79ee",
+        "model": "gpt-5.4-nano-2026-03-17",
+        "group": "maximize__structured",
+        "calls": 16,
+        "usage": 0.0129359,
+        "charged": 0.0129359,
+        "result": {
+          "trials_sha256": "0bcf6382b46955236db8a94951c58a79a2a43f0267d510aee3cc0dbd2dfaebbb",
+          "trial_count": 24,
+          "winning_trial": 22,
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 400,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_step_22"
+          },
+          "cv": {
+            "macro_f1": 0.7776435438051892,
+            "recall": 0.7136150234741784,
+            "precision": 0.5447299228445718,
+            "accuracy": 0.8925100057175529
+          },
+          "cutoff": 0.24,
+          "test": {
+            "macro_f1": 0.815567000291517,
+            "recall": 0.7777777777777778,
+            "precision": 0.6086956521739131,
+            "accuracy": 0.910958904109589,
+            "TP": 28,
+            "FP": 18,
+            "FN": 8,
+            "TN": 238
+          },
+          "test_rows": 292,
+          "cv_trajectory": [
+            0.7543645511970913,
+            0.7041830976237801,
+            0.7526175841164132,
+            0.7651641019328644,
+            0.7660037676829731,
+            0.7375151555301267,
+            0.7012324649182453,
+            0.6768964560860985,
+            0.7657918902629651,
+            0.7651287429095351,
+            0.7663178720373199,
+            0.7641996096554688,
+            0.7620133430084256,
+            0.7732493487796562,
+            0.7732493487796562,
+            0.7724249192723852,
+            0.765450718466647,
+            0.7740349688676046,
+            0.7757421754204926,
+            0.7714814713556754,
+            0.7740349688676046,
+            0.7776435438051892,
+            0.7733892791355013,
+            0.7666882059783653
+          ]
+        },
+        "request_sha256": [
+          "c4b28e570576f8596deb90055ae93704aeecfc57dbb239b961b9956fc361fa90",
+          "d4d97039dbfd06d08a31d2839704bf1950e076458edabfa28fbd260704427e7d",
+          "19ea4278ef39b63be0a2f77097cdf29f998bb50a47761587ae0760da2c3a5867",
+          "1373fa192b89bcb97bafa332317fbb642f22de2a9d4495f44cb629137a2d7206",
+          "6489bb08aacb8f5ec4b029584be971213d9a51994bb2f4a5852e23e0c87eda18",
+          "f011a65e572f8dee98183763a7935fe2e2771472283c0abd663ec3a0b6e6952e",
+          "92074a632ac9f6ea0a69bcbfc1a016efab3739d5f265334448839325d813cb65",
+          "998c5dee224f19350e349a305db6a44473534d8bd4112f5890767145c5f20d8d",
+          "e02aad3c6edc37d4b63ad93f2c4e85ebc58660a4217922057eca56414929cd64",
+          "b41f0d7ef31d4a454f66ada26d1416baf34a34e7a38f0002a90d97d70edc33cf",
+          "7068b19a7ff5410c8919879a90559129de0b4fefa06c0c7f29e80e0001069a43",
+          "bbbf509eac650e03ae758f703e98f9018d5908d836bae610c65c80a2771f5f4e",
+          "0e7f7bc03ceee06d55210f25022ee5d92b711223339e7bafdce83579bcb65cd9",
+          "2ae9587d42c198b20563d1b055037a4572fde9f4e1bfa09f8e486aafd00126ae",
+          "18aec8bccfd8374023bc724764c77a49f4d8f0398d990eaeadd53a7c7c196f3f",
+          "da749317ef237c6d727ec5e8781e7fd3269de3f5307e266919f727556644864d"
+        ],
+        "plans": [
+          {
+            "move": "m10",
+            "signal": "macro_f1",
+            "previous_result": "no_prior_plan",
+            "update": "Ưu tiên tăng macro_f1 bằng cách giảm overfit: giảm FP thường xảy ra khi mô hình quá linh hoạt, trong khi recall có thể giảm nhẹ. Nếu thử thất bại, chuyển sang tăng max_leaf_nodes hoặc đổi class_weight.",
+            "mechanism": "Đổi l2_regularization giúp kiểm soát độ phức tạp, giảm nhiễu và điểm vượt ngưỡng sai; thường khắc phục lỗi thiên về FP. Rủi ro: underfit làm giảm recall và macro_f1 nếu quá mạnh."
+          },
+          {
+            "move": "m9",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Kết quả gần nhất cho thấy tăng L2 quá mạnh làm giảm macro-F1 chủ yếu do precision giảm. Nếu thử L2 mức nhẹ hơn, hy vọng giảm dao động mà không làm underfit nặng.",
+            "mechanism": "Đổi L2_regularization từ 0 sang mức nhỏ hơn để co trọng số lá, giảm overfitting/dao động lớp hiếm. Rủi ro: nếu bị underfit sẽ làm recall tụt. "
+          },
+          {
+            "move": "m4",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Giữ hướng tăng thời gian học thay vì đổi ngưỡng đã làm giảm macro-F1 và làm biến động FP/FN. Ưu tiên CV macro-F1 ổn định hơn.",
+            "mechanism": "Tăng max_iter giúp giảm lỗi bỏ sót theo cơ chế xấp xỉ tốt hơn biên quyết định; rủi ro quá khớp gây giảm precision, nên theo dõi cả FP/FN và độ dao động CV."
+          },
+          {
+            "move": "m4",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gợi ý tiếp tục hướng tăng năng lực mô hình: hiện macro_f1 gần như không cải thiện; recall giảm khi hiệu chỉnh. Thử tăng số vòng để bắt xu hướng bị bỏ lỡ, kỳ vọng macro_f1 tăng.",
+            "mechanism": "Tăng max_iter từ cơ chế tối ưu (gradient boosting) giúp giảm lỗi huấn luyện/giảm FN nếu mô hình đang học chưa đủ. Rủi ro: overfitting làm FP tăng, biến động CV; cần theo dõi cả recall và precision."
+          },
+          {
+            "move": "m2",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gần đây tăng cutoff làm macro_f1 giảm chủ yếu do recall giảm. Vì vậy thử giảm learning_rate để ổn định dự báo, kỳ vọng cân bằng lại recall/precision và tăng macro_f1.",
+            "mechanism": "Giảm learning_rate giảm dao động giữa lớp, hạn chế overfit theo ngưỡng cố định, có thể giảm FN mà không làm FP tăng quá mạnh. Rủi ro: quá chậm hội tụ, macro_f1 có thể không cải thiện."
+          },
+          {
+            "move": "m1",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gần nhất tối ưu cutoff không cải thiện macro_f1; thay vào đó thử cân bằng trọng số lớp để hạn chế giảm precision từng xảy ra khi đổi learning_rate.",
+            "mechanism": "Đổi class_weight sang balanced có thể giảm thiên lệch làm tăng FP/FN, cải thiện đồng đều các lớp cho macro_f1. Rủi ro: nếu dữ liệu gần cân bằng, precision có thể giảm và tăng dao động CV."
+          },
+          {
+            "move": "m7",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Giữ hướng chỉnh theo mục tiêu tăng macro-F1; thử tăng max_leaf_nodes để giảm bỏ sót lớp khó, kỳ vọng cải thiện recall mà không làm quá trầm trọng precision.",
+            "mechanism": "Tăng max_leaf_nodes tăng độ linh hoạt mô hình, có thể giảm FN do bắt được quan hệ phi tuyến. Rủi ro: FP tăng, gây dao động macro-F1; theo dõi cả recall/precision sau khi hệ thống chọn cutoff."
+          },
+          {
+            "move": "m7",
+            "signal": "macro_f1",
+            "previous_result": "tied",
+            "update": "Giữ cutoff hiện tại, thử tăng l2_regularization nhẹ để giảm dao động do quá khớp. Kỳ vọng macro_f1 tăng bằng cách cân bằng FP/FN cho từng lớp, không cần đổi tốc độ học.",
+            "mechanism": "L2_regularization cao hơn làm mô hình ít phụ thuộc đặc trưng nhiễu, giảm lỗi quá khớp (FP tăng quá mức hoặc FN do phân ranh quá sắc). Rủi ro: underfit, macro_f1 có thể không cải thiện nếu mô hình đã tổng quát tốt."
+          },
+          {
+            "move": "m8",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Vì lần gần nhất giảm macro_f1 khi thay đổi ngưỡng/điều chỉnh làm precision tụt, ta thử tăng l2_regularization để giảm nhiễu, hy vọng giữ recall và phục hồi precision.",
+            "mechanism": "Tăng l2_regularization làm mô hình “trơn” hơn, giảm overfit gây FP cao; có thể cải thiện precision và macro_f1. Rủi ro: giảm biểu diễn có thể kéo recall/FN tăng nếu quá mạnh."
+          },
+          {
+            "move": "m7",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Lần trước bỏ hướng l2 mạnh cho macro_f1 giảm dù recall tăng. Thử l2 nhỏ hơn để cân bằng lại precision, mục tiêu cải thiện macro_f1 trong khi giữ dao động ổn hơn.",
+            "mechanism": "Tăng regularization nhẹ có thể giảm overfitting gây FP cao, đồng thời tránh làm mô hình quá “bảo thủ” như l2 lớn. Rủi ro: recall có thể giảm, nên theo dõi trade-off FP/FN."
+          },
+          {
+            "move": "m7",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gần nhất đổi làm giảm macro_f1, nhưng recall tăng mạnh; có vẻ mô hình đang thiên về bắt đúng hơn là cân bằng. Thử giảm max_leaf_nodes để phục hồi precision, kỳ vọng macro_f1 nhích lên.",
+            "mechanism": "Đổi max_leaf_nodes giảm độ chi tiết cây, giảm overfitting/dao động theo lớp hiếm. Có thể hạn chế loại lỗi FN giảm nhưng FP tăng (hay ngược lại). Rủi ro: underfit làm cả recall và precision cùng tụt."
+          },
+          {
+            "move": "m8",
+            "signal": "macro_f1",
+            "previous_result": "met",
+            "update": "Hiện tại tăng nhỏ và ổn định theo macro_f1; các lần thử l2 khác đều hụt. Giả thuyết l2=0 sẽ nới học, cải thiện nhóm lớp bị FN. Nếu vẫn dao động, quay lại hướng cutoff tối ưu hơn.",
+            "mechanism": "Giảm l2 làm mô hình ít bị co trọng số hơn, thường giảm lỗi do underfitting và nâng recall/macro_f1 cho lớp khó. Rủi ro: tăng FP, làm precision giảm và dao động theo cutoff/seed."
+          },
+          {
+            "move": "m7",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Giữ hướng cải thiện macro-F1 bằng tăng độ linh hoạt cây, vì l2_regularization gần đây đều làm macro-F1 giảm. Thử max_leaf_nodes cao hơn để bù recall bị tụt trong lượt trước.",
+            "mechanism": "max_leaf_nodes tăng có thể giảm lỗi do underfitting, tăng bắt được mẫu thuộc lớp khó (giảm FN, cải thiện macro-F1). Rủi ro: tăng biến động và FP nếu vượt quá dữ liệu; cần theo dõi độ dao động CV."
+          },
+          {
+            "move": "m5",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gợi ý bỏ hướng tăng cut-off trước đó vì làm giảm recall và macro-F1; thử hướng khác bằng cách tăng max_iter để bù suy giảm ngưỡng/fit, tránh phụ thuộc cut-off.",
+            "mechanism": "Tăng max_iter giúp học tiếp những mẫu bị bỏ (FN), có thể nâng recall/macro-F1. Rủi ro: overfitting làm tăng FP, dao động tăng; theo dõi cả độ dao động và FP/FN."
+          },
+          {
+            "move": "m9",
+            "signal": "macro_f1",
+            "previous_result": "met",
+            "update": "Giữ mô hình hiện tại, nhưng thử tăng l2_regularization để giảm dao động. L2=0 và L2=1 từng giảm điểm, nên chọn mức trung gian kỳ vọng ổn định hơn macro_f1.",
+            "mechanism": "Cơ chế: tăng l2 phạt trọng số lớn, giảm overfitting và sai lệch phân lớp. Rủi ro: có thể làm recall giảm nếu mô hình bị “underfit”, nên theo dõi đồng thời dao động recall/precision."
+          },
+          {
+            "move": "m2",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Đợt trước giảm macro_f1 khi hạ ngưỡng mạnh; hướng tối ưu có thể cần giảm dao động mô hình hơn là chỉ đổi cutoff. Thử hạ learning_rate để ổn định và bù bằng tăng học dần.",
+            "mechanism": "Giảm learning_rate thường giảm lỗi do dao động/overfit, giúp cân bằng FN/FP và cải thiện macro-F1. Rủi ro: có thể tăng bias, làm recall giảm nếu cần cập nhật sâu hơn."
+          }
+        ],
+        "usage_by_call": [
+          {
+            "prompt_tokens": 1714,
+            "completion_tokens": 304,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007228,
+            "upper_cost_usd": 0.0007228
+          },
+          {
+            "prompt_tokens": 1930,
+            "completion_tokens": 346,
+            "cached_tokens": 0,
+            "cost_usd": 0.0008185,
+            "upper_cost_usd": 0.0008185
+          },
+          {
+            "prompt_tokens": 1947,
+            "completion_tokens": 284,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007444000000000001,
+            "upper_cost_usd": 0.0007444000000000001
+          },
+          {
+            "prompt_tokens": 2022,
+            "completion_tokens": 274,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007469000000000001,
+            "upper_cost_usd": 0.0007469000000000001
+          },
+          {
+            "prompt_tokens": 2038,
+            "completion_tokens": 358,
+            "cached_tokens": 0,
+            "cost_usd": 0.0008551,
+            "upper_cost_usd": 0.0008551
+          },
+          {
+            "prompt_tokens": 2055,
+            "completion_tokens": 290,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007735,
+            "upper_cost_usd": 0.0007735
+          },
+          {
+            "prompt_tokens": 2095,
+            "completion_tokens": 315,
+            "cached_tokens": 0,
+            "cost_usd": 0.00081275,
+            "upper_cost_usd": 0.00081275
+          },
+          {
+            "prompt_tokens": 2035,
+            "completion_tokens": 253,
+            "cached_tokens": 0,
+            "cost_usd": 0.00072325,
+            "upper_cost_usd": 0.00072325
+          },
+          {
+            "prompt_tokens": 2054,
+            "completion_tokens": 441,
+            "cached_tokens": 0,
+            "cost_usd": 0.00096205,
+            "upper_cost_usd": 0.00096205
+          },
+          {
+            "prompt_tokens": 2029,
+            "completion_tokens": 287,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007645499999999999,
+            "upper_cost_usd": 0.0007645499999999999
+          },
+          {
+            "prompt_tokens": 2048,
+            "completion_tokens": 259,
+            "cached_tokens": 0,
+            "cost_usd": 0.00073335,
+            "upper_cost_usd": 0.00073335
+          },
+          {
+            "prompt_tokens": 2091,
+            "completion_tokens": 272,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007582,
+            "upper_cost_usd": 0.0007582
+          },
+          {
+            "prompt_tokens": 2074,
+            "completion_tokens": 478,
+            "cached_tokens": 0,
+            "cost_usd": 0.0010123,
+            "upper_cost_usd": 0.0010123
+          },
+          {
+            "prompt_tokens": 2052,
+            "completion_tokens": 365,
+            "cached_tokens": 0,
+            "cost_usd": 0.0008666500000000001,
+            "upper_cost_usd": 0.0008666500000000001
+          },
+          {
+            "prompt_tokens": 2088,
+            "completion_tokens": 249,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007288500000000001,
+            "upper_cost_usd": 0.0007288500000000001
+          },
+          {
+            "prompt_tokens": 2070,
+            "completion_tokens": 399,
+            "cached_tokens": 0,
+            "cost_usd": 0.00091275,
+            "upper_cost_usd": 0.00091275
+          }
+        ],
+        "checks": [
+          {
+            "trial": 9,
+            "parent": "hist_gradient_boosting_0",
+            "parameter": "l2_regularization",
+            "old": 0,
+            "new": 1,
+            "plan": {
+              "move": "m10",
+              "signal": "macro_f1",
+              "previous_result": "no_prior_plan",
+              "update": "Ưu tiên tăng macro_f1 bằng cách giảm overfit: giảm FP thường xảy ra khi mô hình quá linh hoạt, trong khi recall có thể giảm nhẹ. Nếu thử thất bại, chuyển sang tăng max_leaf_nodes hoặc đổi class_weight.",
+              "mechanism": "Đổi l2_regularization giúp kiểm soát độ phức tạp, giảm nhiễu và điểm vượt ngưỡng sai; thường khắc phục lỗi thiên về FP. Rủi ro: underfit làm giảm recall và macro_f1 nếu quá mạnh."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.020896535395626414,
+              "paired": [
+                -0.01726347602936218,
+                -0.01653629394180889,
+                -0.028889836215707954
+              ],
+              "fixed_cutoff": 0.05,
+              "before": {
+                "macro_f1": 0.7660037676829731,
+                "recall": 0.8145539906103286,
+                "precision": 0.4857020051390444,
+                "accuracy": 0.8722126929674099
+              },
+              "after": {
+                "macro_f1": 0.7451072322873467,
+                "recall": 0.8826291079812206,
+                "precision": 0.43675233631828386,
+                "accuracy": 0.8467695826186392
+              },
+              "primary_delta": -0.020896535395626414,
+              "tuned_delta": -0.0002118774200079443,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 10,
+            "parent": "hist_gradient_boosting_0",
+            "parameter": "l2_regularization",
+            "old": 0,
+            "new": 0.1,
+            "plan": {
+              "move": "m9",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Kết quả gần nhất cho thấy tăng L2 quá mạnh làm giảm macro-F1 chủ yếu do precision giảm. Nếu thử L2 mức nhẹ hơn, hy vọng giảm dao động mà không làm underfit nặng.",
+              "mechanism": "Đổi L2_regularization từ 0 sang mức nhỏ hơn để co trọng số lá, giảm overfitting/dao động lớp hiếm. Rủi ro: nếu bị underfit sẽ làm recall tụt. "
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.008001294636682976,
+              "paired": [
+                -0.010757797629454502,
+                -0.004047663964296455,
+                -0.009198422316298194
+              ],
+              "fixed_cutoff": 0.05,
+              "before": {
+                "macro_f1": 0.7660037676829731,
+                "recall": 0.8145539906103286,
+                "precision": 0.4857020051390444,
+                "accuracy": 0.8722126929674099
+              },
+              "after": {
+                "macro_f1": 0.7580024730462901,
+                "recall": 0.8380281690140845,
+                "precision": 0.4660821447605634,
+                "accuracy": 0.8630646083476271
+              },
+              "primary_delta": -0.008001294636682976,
+              "tuned_delta": -0.0008750247734379268,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {
+              "mechanism": "Đã ẩn nhận định có số liệu chưa xác minh. Xem số đo CV bên dưới."
+            }
+          },
+          {
+            "trial": 11,
+            "parent": "hist_gradient_boosting_0",
+            "parameter": "max_iter",
+            "old": 100,
+            "new": 200,
+            "plan": {
+              "move": "m4",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Giữ hướng tăng thời gian học thay vì đổi ngưỡng đã làm giảm macro-F1 và làm biến động FP/FN. Ưu tiên CV macro-F1 ổn định hơn.",
+              "mechanism": "Tăng max_iter giúp giảm lỗi bỏ sót theo cơ chế xấp xỉ tốt hơn biên quyết định; rủi ro quá khớp gây giảm precision, nên theo dõi cả FP/FN và độ dao động CV."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.0007201537343969333,
+              "paired": [
+                0.00025014718594285057,
+                0.0076112491264132,
+                -0.01002185751554685
+              ],
+              "fixed_cutoff": 0.05,
+              "before": {
+                "macro_f1": 0.7660037676829731,
+                "recall": 0.8145539906103286,
+                "precision": 0.4857020051390444,
+                "accuracy": 0.8722126929674099
+              },
+              "after": {
+                "macro_f1": 0.7652836139485761,
+                "recall": 0.6737089201877935,
+                "precision": 0.5339004254061709,
+                "accuracy": 0.888507718696398
+              },
+              "primary_delta": -0.0007201537343969333,
+              "tuned_delta": 0.0003141043543468669,
+              "feasible": true,
+              "new_leader": true
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 12,
+            "parent": "hist_gradient_boosting_step_11",
+            "parameter": "max_iter",
+            "old": 200,
+            "new": 400,
+            "plan": {
+              "move": "m4",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Gợi ý tiếp tục hướng tăng năng lực mô hình: hiện macro_f1 gần như không cải thiện; recall giảm khi hiệu chỉnh. Thử tăng số vòng để bắt xu hướng bị bỏ lỡ, kỳ vọng macro_f1 tăng.",
+              "mechanism": "Tăng max_iter từ cơ chế tối ưu (gradient boosting) giúp giảm lỗi huấn luyện/giảm FN nếu mô hình đang học chưa đủ. Rủi ro: overfitting làm FP tăng, biến động CV; cần theo dõi cả recall và precision."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.00499314100894388,
+              "paired": [
+                -0.01723800685002108,
+                -0.009704176806969667,
+                0.011962760630158997
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7663178720373199,
+                "recall": 0.7183098591549296,
+                "precision": 0.5166052299119118,
+                "accuracy": 0.8836477987421384
+              },
+              "after": {
+                "macro_f1": 0.7613247310283761,
+                "recall": 0.6502347417840376,
+                "precision": 0.5353880419097811,
+                "accuracy": 0.8887935963407662
+              },
+              "primary_delta": -0.00499314100894388,
+              "tuned_delta": -0.002118262381851088,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 13,
+            "parent": "hist_gradient_boosting_step_11",
+            "parameter": "learning_rate",
+            "old": 0.1,
+            "new": 0.01,
+            "plan": {
+              "move": "m2",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Gần đây tăng cutoff làm macro_f1 giảm chủ yếu do recall giảm. Vì vậy thử giảm learning_rate để ổn định dự báo, kỳ vọng cân bằng lại recall/precision và tăng macro_f1.",
+              "mechanism": "Giảm learning_rate giảm dao động giữa lớp, hạn chế overfit theo ngưỡng cố định, có thể giảm FN mà không làm FP tăng quá mạnh. Rủi ro: quá chậm hội tụ, macro_f1 có thể không cải thiện."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.1588582137609318,
+              "paired": [
+                -0.1545930740032484,
+                -0.1562784515924749,
+                -0.16570311568707197
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7663178720373199,
+                "recall": 0.7183098591549296,
+                "precision": 0.5166052299119118,
+                "accuracy": 0.8836477987421384
+              },
+              "after": {
+                "macro_f1": 0.6074596582763881,
+                "recall": 0.9765258215962441,
+                "precision": 0.2769977945617026,
+                "accuracy": 0.6863922241280732
+              },
+              "primary_delta": -0.1588582137609318,
+              "tuned_delta": -0.004304529028894333,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 14,
+            "parent": "hist_gradient_boosting_step_11",
+            "parameter": "class_weight",
+            "old": null,
+            "new": "balanced",
+            "plan": {
+              "move": "m1",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Gần nhất tối ưu cutoff không cải thiện macro_f1; thay vào đó thử cân bằng trọng số lớp để hạn chế giảm precision từng xảy ra khi đổi learning_rate.",
+              "mechanism": "Đổi class_weight sang balanced có thể giảm thiên lệch làm tăng FP/FN, cải thiện đồng đều các lớp cho macro_f1. Rủi ro: nếu dữ liệu gần cân bằng, precision có thể giảm và tăng dao động CV."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.00038029218421531397,
+              "paired": [
+                -0.005308288307279474,
+                -0.005134800293313702,
+                0.009302212047947678
+              ],
+              "fixed_cutoff": 0.03,
+              "before": {
+                "macro_f1": 0.7663178720373199,
+                "recall": 0.7183098591549296,
+                "precision": 0.5166052299119118,
+                "accuracy": 0.8836477987421384
+              },
+              "after": {
+                "macro_f1": 0.7659375798531046,
+                "recall": 0.784037558685446,
+                "precision": 0.4934953644927833,
+                "accuracy": 0.8756432246998284
+              },
+              "primary_delta": -0.00038029218421531397,
+              "tuned_delta": 0.0069314767423362955,
+              "feasible": true,
+              "new_leader": true
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 15,
+            "parent": "hist_gradient_boosting_step_14",
+            "parameter": "max_leaf_nodes",
+            "old": 31,
+            "new": 63,
+            "plan": {
+              "move": "m7",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Giữ hướng chỉnh theo mục tiêu tăng macro-F1; thử tăng max_leaf_nodes để giảm bỏ sót lớp khó, kỳ vọng cải thiện recall mà không làm quá trầm trọng precision.",
+              "mechanism": "Tăng max_leaf_nodes tăng độ linh hoạt mô hình, có thể giảm FN do bắt được quan hệ phi tuyến. Rủi ro: FP tăng, gây dao động macro-F1; theo dõi cả recall/precision sau khi hệ thống chọn cutoff."
+            },
+            "outcome": {
+              "status": "tied",
+              "signal": "macro_f1",
+              "delta": 0.0,
+              "paired": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "fixed_cutoff": 0.08,
+              "before": {
+                "macro_f1": 0.7732493487796562,
+                "recall": 0.7183098591549295,
+                "precision": 0.5322234724495362,
+                "accuracy": 0.8887935963407662
+              },
+              "after": {
+                "macro_f1": 0.7732493487796562,
+                "recall": 0.7183098591549295,
+                "precision": 0.5322234724495362,
+                "accuracy": 0.8887935963407662
+              },
+              "primary_delta": 0.0,
+              "tuned_delta": 0.0,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 16,
+            "parent": "hist_gradient_boosting_step_14",
+            "parameter": "l2_regularization",
+            "old": 0,
+            "new": 0.1,
+            "plan": {
+              "move": "m7",
+              "signal": "macro_f1",
+              "previous_result": "tied",
+              "update": "Giữ cutoff hiện tại, thử tăng l2_regularization nhẹ để giảm dao động do quá khớp. Kỳ vọng macro_f1 tăng bằng cách cân bằng FP/FN cho từng lớp, không cần đổi tốc độ học.",
+              "mechanism": "L2_regularization cao hơn làm mô hình ít phụ thuộc đặc trưng nhiễu, giảm lỗi quá khớp (FP tăng quá mức hoặc FN do phân ranh quá sắc). Rủi ro: underfit, macro_f1 có thể không cải thiện nếu mô hình đã tổng quát tốt."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.0036728203978110274,
+              "paired": [
+                -0.0037845640442381034,
+                -0.0016590882391539497,
+                -0.005574808910041251
+              ],
+              "fixed_cutoff": 0.08,
+              "before": {
+                "macro_f1": 0.7732493487796562,
+                "recall": 0.7183098591549295,
+                "precision": 0.5322234724495362,
+                "accuracy": 0.8887935963407662
+              },
+              "after": {
+                "macro_f1": 0.7695765283818452,
+                "recall": 0.7910798122065729,
+                "precision": 0.49879965487891614,
+                "accuracy": 0.8776443682104059
+              },
+              "primary_delta": -0.0036728203978110274,
+              "tuned_delta": -0.0008244295072710184,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 17,
+            "parent": "hist_gradient_boosting_step_14",
+            "parameter": "l2_regularization",
+            "old": 0,
+            "new": 10,
+            "plan": {
+              "move": "m8",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Vì lần gần nhất giảm macro_f1 khi thay đổi ngưỡng/điều chỉnh làm precision tụt, ta thử tăng l2_regularization để giảm nhiễu, hy vọng giữ recall và phục hồi precision.",
+              "mechanism": "Tăng l2_regularization làm mô hình “trơn” hơn, giảm overfit gây FP cao; có thể cải thiện precision và macro_f1. Rủi ro: giảm biểu diễn có thể kéo recall/FN tăng nếu quá mạnh."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.06883256310170638,
+              "paired": [
+                -0.07813853003337456,
+                -0.05406253308807063,
+                -0.07429662618367416
+              ],
+              "fixed_cutoff": 0.08,
+              "before": {
+                "macro_f1": 0.7732493487796562,
+                "recall": 0.7183098591549295,
+                "precision": 0.5322234724495362,
+                "accuracy": 0.8887935963407662
+              },
+              "after": {
+                "macro_f1": 0.7044167856779499,
+                "recall": 0.9530516431924884,
+                "precision": 0.3735065369922226,
+                "accuracy": 0.7995997712978845
+              },
+              "primary_delta": -0.06883256310170638,
+              "tuned_delta": -0.007798630313009203,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 18,
+            "parent": "hist_gradient_boosting_step_14",
+            "parameter": "l2_regularization",
+            "old": 0,
+            "new": 1,
+            "plan": {
+              "move": "m7",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Lần trước bỏ hướng l2 mạnh cho macro_f1 giảm dù recall tăng. Thử l2 nhỏ hơn để cân bằng lại precision, mục tiêu cải thiện macro_f1 trong khi giữ dao động ổn hơn.",
+              "mechanism": "Tăng regularization nhẹ có thể giảm overfitting gây FP cao, đồng thời tránh làm mô hình quá “bảo thủ” như l2 lớn. Rủi ro: recall có thể giảm, nên theo dõi trade-off FP/FN."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.017236047618553352,
+              "paired": [
+                -0.02041294587382425,
+                -0.014802264462653314,
+                -0.01649293251918249
+              ],
+              "fixed_cutoff": 0.08,
+              "before": {
+                "macro_f1": 0.7732493487796562,
+                "recall": 0.7183098591549295,
+                "precision": 0.5322234724495362,
+                "accuracy": 0.8887935963407662
+              },
+              "after": {
+                "macro_f1": 0.7560133011611029,
+                "recall": 0.8474178403755869,
+                "precision": 0.4605669466403162,
+                "accuracy": 0.8602058319039451
+              },
+              "primary_delta": -0.017236047618553352,
+              "tuned_delta": 0.0007856200879483577,
+              "feasible": true,
+              "new_leader": true
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 19,
+            "parent": "hist_gradient_boosting_step_18",
+            "parameter": "max_leaf_nodes",
+            "old": 31,
+            "new": 15,
+            "plan": {
+              "move": "m7",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Gần nhất đổi làm giảm macro_f1, nhưng recall tăng mạnh; có vẻ mô hình đang thiên về bắt đúng hơn là cân bằng. Thử giảm max_leaf_nodes để phục hồi precision, kỳ vọng macro_f1 nhích lên.",
+              "mechanism": "Đổi max_leaf_nodes giảm độ chi tiết cây, giảm overfitting/dao động theo lớp hiếm. Có thể hạn chế loại lỗi FN giảm nhưng FP tăng (hay ngược lại). Rủi ro: underfit làm cả recall và precision cùng tụt."
+            },
+            "outcome": {
+              "status": "met",
+              "signal": "macro_f1",
+              "delta": 0.0003740837992931567,
+              "paired": [
+                -0.00015300533577700115,
+                0.010678377836479291,
+                -0.009403121102822598
+              ],
+              "fixed_cutoff": 0.28,
+              "before": {
+                "macro_f1": 0.7740349688676046,
+                "recall": 0.7089201877934271,
+                "precision": 0.5381444271496627,
+                "accuracy": 0.8905088622069753
+              },
+              "after": {
+                "macro_f1": 0.7744090526668977,
+                "recall": 0.7206572769953051,
+                "precision": 0.533895776252611,
+                "accuracy": 0.8893653516295026
+              },
+              "primary_delta": 0.0003740837992931567,
+              "tuned_delta": 0.0017072065528880298,
+              "feasible": true,
+              "new_leader": true
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 20,
+            "parent": "hist_gradient_boosting_step_19",
+            "parameter": "l2_regularization",
+            "old": 1,
+            "new": 0,
+            "plan": {
+              "move": "m8",
+              "signal": "macro_f1",
+              "previous_result": "met",
+              "update": "Hiện tại tăng nhỏ và ổn định theo macro_f1; các lần thử l2 khác đều hụt. Giả thuyết l2=0 sẽ nới học, cải thiện nhóm lớp bị FN. Nếu vẫn dao động, quay lại hướng cutoff tối ưu hơn.",
+              "mechanism": "Giảm l2 làm mô hình ít bị co trọng số hơn, thường giảm lỗi do underfitting và nâng recall/macro_f1 cho lớp khó. Rủi ro: tăng FP, làm precision giảm và dao động theo cutoff/seed."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.008954933302587453,
+              "paired": [
+                -0.0025122968142247126,
+                -0.00937070093247494,
+                -0.014981802161062818
+              ],
+              "fixed_cutoff": 0.24,
+              "before": {
+                "macro_f1": 0.7757421754204926,
+                "recall": 0.7464788732394366,
+                "precision": 0.5266258221711734,
+                "accuracy": 0.887364208118925
+              },
+              "after": {
+                "macro_f1": 0.7667872421179052,
+                "recall": 0.6478873239436619,
+                "precision": 0.550931741514637,
+                "accuracy": 0.8927958833619211
+              },
+              "primary_delta": -0.008954933302587453,
+              "tuned_delta": -0.004260704064817267,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {
+              "update": "Đã ẩn nhận định có số liệu chưa xác minh. Xem số đo CV bên dưới."
+            }
+          },
+          {
+            "trial": 21,
+            "parent": "hist_gradient_boosting_step_19",
+            "parameter": "max_leaf_nodes",
+            "old": 15,
+            "new": 63,
+            "plan": {
+              "move": "m7",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Giữ hướng cải thiện macro-F1 bằng tăng độ linh hoạt cây, vì l2_regularization gần đây đều làm macro-F1 giảm. Thử max_leaf_nodes cao hơn để bù recall bị tụt trong lượt trước.",
+              "mechanism": "max_leaf_nodes tăng có thể giảm lỗi do underfitting, tăng bắt được mẫu thuộc lớp khó (giảm FN, cải thiện macro-F1). Rủi ro: tăng biến động và FP nếu vượt quá dữ liệu; cần theo dõi độ dao động CV."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.005327233805812126,
+              "paired": [
+                -0.007999944953414273,
+                -0.011500373907131878,
+                0.0035186174431095507
+              ],
+              "fixed_cutoff": 0.24,
+              "before": {
+                "macro_f1": 0.7757421754204926,
+                "recall": 0.7464788732394366,
+                "precision": 0.5266258221711734,
+                "accuracy": 0.887364208118925
+              },
+              "after": {
+                "macro_f1": 0.7704149416146805,
+                "recall": 0.7276995305164319,
+                "precision": 0.5218162425379594,
+                "accuracy": 0.8856489422527157
+              },
+              "primary_delta": -0.005327233805812126,
+              "tuned_delta": -0.0017072065528880298,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 22,
+            "parent": "hist_gradient_boosting_step_19",
+            "parameter": "max_iter",
+            "old": 200,
+            "new": 400,
+            "plan": {
+              "move": "m5",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Gợi ý bỏ hướng tăng cut-off trước đó vì làm giảm recall và macro-F1; thử hướng khác bằng cách tăng max_iter để bù suy giảm ngưỡng/fit, tránh phụ thuộc cut-off.",
+              "mechanism": "Tăng max_iter giúp học tiếp những mẫu bị bỏ (FN), có thể nâng recall/macro-F1. Rủi ro: overfitting làm tăng FP, dao động tăng; theo dõi cả độ dao động và FP/FN."
+            },
+            "outcome": {
+              "status": "met",
+              "signal": "macro_f1",
+              "delta": 0.0019013683846965668,
+              "paired": [
+                -0.008931775526411001,
+                0.0011360009141700989,
+                0.013499879766330602
+              ],
+              "fixed_cutoff": 0.24,
+              "before": {
+                "macro_f1": 0.7757421754204926,
+                "recall": 0.7464788732394366,
+                "precision": 0.5266258221711734,
+                "accuracy": 0.887364208118925
+              },
+              "after": {
+                "macro_f1": 0.7776435438051892,
+                "recall": 0.7136150234741784,
+                "precision": 0.5447299228445718,
+                "accuracy": 0.8925100057175529
+              },
+              "primary_delta": 0.0019013683846965668,
+              "tuned_delta": 0.0019013683846965668,
+              "feasible": true,
+              "new_leader": true
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 23,
+            "parent": "hist_gradient_boosting_step_22",
+            "parameter": "l2_regularization",
+            "old": 1,
+            "new": 0.1,
+            "plan": {
+              "move": "m9",
+              "signal": "macro_f1",
+              "previous_result": "met",
+              "update": "Giữ mô hình hiện tại, nhưng thử tăng l2_regularization để giảm dao động. L2=0 và L2=1 từng giảm điểm, nên chọn mức trung gian kỳ vọng ổn định hơn macro_f1.",
+              "mechanism": "Cơ chế: tăng l2 phạt trọng số lớn, giảm overfitting và sai lệch phân lớp. Rủi ro: có thể làm recall giảm nếu mô hình bị “underfit”, nên theo dõi đồng thời dao động recall/precision."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.006717192116070803,
+              "paired": [
+                -0.0035748305406720915,
+                -0.0003657165998574019,
+                -0.01621102920768336
+              ],
+              "fixed_cutoff": 0.24,
+              "before": {
+                "macro_f1": 0.7776435438051892,
+                "recall": 0.7136150234741784,
+                "precision": 0.5447299228445718,
+                "accuracy": 0.8925100057175529
+              },
+              "after": {
+                "macro_f1": 0.7709263516891184,
+                "recall": 0.647887323943662,
+                "precision": 0.5621452443567828,
+                "accuracy": 0.8956546598056033
+              },
+              "primary_delta": -0.006717192116070803,
+              "tuned_delta": -0.004254264669687924,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {
+              "update": "Đã ẩn nhận định có số liệu chưa xác minh. Xem số đo CV bên dưới."
+            }
+          },
+          {
+            "trial": 24,
+            "parent": "hist_gradient_boosting_step_22",
+            "parameter": "learning_rate",
+            "old": 0.1,
+            "new": 0.01,
+            "plan": {
+              "move": "m2",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Đợt trước giảm macro_f1 khi hạ ngưỡng mạnh; hướng tối ưu có thể cần giảm dao động mô hình hơn là chỉ đổi cutoff. Thử hạ learning_rate để ổn định và bù bằng tăng học dần.",
+              "mechanism": "Giảm learning_rate thường giảm lỗi do dao động/overfit, giúp cân bằng FN/FP và cải thiện macro-F1. Rủi ro: có thể tăng bias, làm recall giảm nếu cần cập nhật sâu hơn."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.04908110697652612,
+              "paired": [
+                -0.0579563938165647,
+                -0.03671102723386532,
+                -0.05257589987914868
+              ],
+              "fixed_cutoff": 0.24,
+              "before": {
+                "macro_f1": 0.7776435438051892,
+                "recall": 0.7136150234741784,
+                "precision": 0.5447299228445718,
+                "accuracy": 0.8925100057175529
+              },
+              "after": {
+                "macro_f1": 0.7285624368286631,
+                "recall": 0.9131455399061031,
+                "precision": 0.4081532058473593,
+                "accuracy": 0.8281875357347056
+              },
+              "primary_delta": -0.04908110697652612,
+              "tuned_delta": -0.010955337826823897,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          }
+        ]
+      },
+      "079": {
+        "id": "4349fe6cd4c642e088bf9b6c00050b9d",
+        "model": "gpt-5.4-nano-2026-03-17",
+        "group": "maximize__structured",
+        "calls": 3,
+        "usage": 0.0019822999999999998,
+        "charged": 0.0019822999999999998,
+        "result": {
+          "trials_sha256": "ca27aec6dc64e077dff104c4f35d8e476592ce034dbd356c533ab14407e18aa1",
+          "trial_count": 24,
+          "winning_trial": 19,
+          "config": {
+            "model_id": "extra_trees",
+            "hyperparameters": {
+              "n_estimators": 100,
+              "max_depth": null,
+              "min_samples_leaf": 1,
+              "max_features": 1.0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "extra_trees_3"
+          },
+          "cv": {
+            "macro_f1": 0.7692514421752602,
+            "recall": 0.7276995305164319,
+            "precision": 0.5196247380575904,
+            "accuracy": 0.8847913093196113
+          },
+          "cutoff": 0.32,
+          "test": {
+            "macro_f1": 0.8041582830315224,
+            "recall": 0.8055555555555556,
+            "precision": 0.5686274509803921,
+            "accuracy": 0.9006849315068494,
+            "TP": 29,
+            "FP": 22,
+            "FN": 7,
+            "TN": 234
+          },
+          "test_rows": 292,
+          "cv_trajectory": [
+            0.7543645511970913,
+            0.7041830976237801,
+            0.7526175841164132,
+            0.7651641019328644,
+            0.7660037676829731,
+            0.7375151555301267,
+            0.7012324649182453,
+            0.6768964560860985,
+            0.7657918902629651,
+            0.7400280574425153,
+            0.7484857693587571,
+            0.7515250469510559,
+            0.7635269127537728,
+            0.7414995205412467,
+            0.7469043348795266,
+            0.7673498431544564,
+            0.7641201478156856,
+            0.7687633641819458,
+            0.7692514421752602,
+            0.7644799490551225,
+            0.7414134574411578,
+            0.767099107092362,
+            0.7228796519135662,
+            0.7387084349372771
+          ]
+        },
+        "request_sha256": [
+          "c0f4eb602da6558d51e7bb23b7757b98de4389ff3b9e532c331541f7ffd768ab",
+          "f89d00285b1b1b3c01f4aeeb66aea04b89d3d83acd39f6da99c76bfaf629d25b",
+          "8974b75f5fee4e012c4468c9ac93df1aa751d76af2581ff2e8b5d5b295869731"
+        ],
+        "plans": [
+          {
+            "choice": "hist_gradient_boosting_0",
+            "evidence": "hist_gradient_boosting_0",
+            "reason": "Đây là cấu hình đồng hạng dẫn đầu (leader_ids) và cũng là batch_best, đạt macro_f1 cao nhất trong các cấu hình đã đo (0.7660), đồng thời meets_secondary=true. Các họ khác như extra_trees_0 thấp hơn macro_f1 (0.7652) và random_forest_0 (0.7526) cũng kém hơn, nên ưu tiên biến thể cùng họ để cải thiện tiếp.",
+            "expectation": "Trong nhóm kế tiếp, tôi sẽ thử biến thể của cùng họ hist_gradient_boosting_0 (đổi/điều chỉnh các siêu tham số liên quan). Kỳ vọng một biến thể mới đạt macro_f1 ≥ 0.7660 (tương đương hoặc nhỉnh hơn mốc hiện tại) và vẫn giữ được điều kiện phụ, vì họ này đang cho hiệu quả tốt nhất và có khoảng cách nhỏ so với extra_trees_0.",
+            "previous_result": "no_prior_plan",
+            "choice_role": "leader",
+            "expected_min_score": 0.766
+          },
+          {
+            "choice": "random_forest_2",
+            "evidence": "random_forest_2",
+            "reason": "Trong các cấu hình đã đo, random_forest_2 đang là leader/batch_best với macro_f1=0.7673498431544564 (cao nhất), đồng thời meets_secondary=true. Vì vậy đây là mốc hợp lý để thử biến thể tiếp trong cùng họ random_forest nhằm tối đa hóa macro_f1 trong vòng batch kế tiếp.",
+            "expectation": "Trong nhóm kế tiếp, tôi sẽ thử biến thể cùng họ với mốc random_forest_2 (điều chỉnh các siêu tham số của random_forest). Kỳ vọng ít nhất một biến thể mới đạt macro_f1 ≥ 0.767 (không thấp hơn leader hiện tại) và vẫn meets_secondary=true, vì leader này đang chiếm ưu thế rõ rệt so với các mức macro_f1 khác đã đo được (ví dụ extra_trees_0=0.765164, hist_gradient_boosting_0=0.766004, hist_gradient_boosting_1=0.765792).",
+            "previous_result": "missed",
+            "choice_role": "leader",
+            "expected_min_score": 0.767
+          },
+          {
+            "choice": "0.32",
+            "evidence": "0.32",
+            "reason": "Trong các đo CV hiện có, ngưỡng 0.32 đạt macro_f1=0.769251 cao hơn ngưỡng 0.36 (macro_f1=0.767717). Các chỉ số khác nhìn chung không vượt trội rõ rệt khi tăng ngưỡng lên 0.36, nên chọn 0.32 để tối đa hóa macro_f1 theo dữ liệu đã cung cấp.",
+            "expectation": "Giữ ngưỡng 0.32 để khai thác mức macro_f1 tốt nhất quan sát được trong batch này.",
+            "previous_result": "missed"
+          }
+        ],
+        "usage_by_call": [
+          {
+            "prompt_tokens": 1277,
+            "completion_tokens": 246,
+            "cached_tokens": 0,
+            "cost_usd": 0.0005629,
+            "upper_cost_usd": 0.0005629
+          },
+          {
+            "prompt_tokens": 2320,
+            "completion_tokens": 381,
+            "cached_tokens": 0,
+            "cost_usd": 0.00094025,
+            "upper_cost_usd": 0.00094025
+          },
+          {
+            "prompt_tokens": 1102,
+            "completion_tokens": 207,
+            "cached_tokens": 0,
+            "cost_usd": 0.00047914999999999996,
+            "upper_cost_usd": 0.00047914999999999996
+          }
+        ]
+      },
+      "first_valid": {
+        "id": "9d14ed40eb784eaf889aa3cd9c2af950",
+        "model": "first_valid",
+        "group": "maximize__structured",
+        "calls": 0,
+        "usage": 0.0,
+        "charged": 0.0,
+        "result": {
+          "trials_sha256": "5b0298d44f8b5e8539b0e73cd640fdb1dfb43b28f29d464174e6a628953a344d",
+          "trial_count": 24,
+          "winning_trial": 9,
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_step_9"
+          },
+          "cv": {
+            "macro_f1": 0.7761552811972524,
+            "recall": 0.7511737089201879,
+            "precision": 0.5259045226130654,
+            "accuracy": 0.8870783304745569
+          },
+          "cutoff": 0.2,
+          "test": {
+            "macro_f1": 0.8029689608636976,
+            "recall": 0.8333333333333334,
+            "precision": 0.5555555555555556,
+            "accuracy": 0.8972602739726028,
+            "TP": 30,
+            "FP": 24,
+            "FN": 6,
+            "TN": 232
+          },
+          "test_rows": 292,
+          "cv_trajectory": [
+            0.7543645511970913,
+            0.7041830976237801,
+            0.7526175841164132,
+            0.7651641019328644,
+            0.7660037676829731,
+            0.7375151555301267,
+            0.7012324649182453,
+            0.6768964560860985,
+            0.7761552811972524,
+            0.7643050385900015,
+            0.7739625583223848,
+            0.7732493487796562,
+            0.775565185459913,
+            0.7638056522369422,
+            0.7687633641819458,
+            0.7761552811972524,
+            0.767425705352584,
+            0.7681094411749401,
+            0.7708741367127,
+            0.7660037676829731,
+            0.7643050385900015,
+            0.7739625583223848,
+            0.7732493487796562,
+            0.7751619500699228
+          ]
+        },
+        "request_sha256": []
+      }
+    },
+    "pumpkin": {
+      "hypothesis-v1": {
+        "id": "e5374d71bcdf4c45a5f2b6e5e9e7e8a2",
+        "model": "gpt-5.4-nano-2026-03-17",
+        "group": "maximize__numeric",
+        "calls": 16,
+        "usage": 0.0115171,
+        "charged": 0.0115171,
+        "result": {
+          "trials_sha256": "60f7b0afb132c8297bc1671f6d85fb905e994802784057e63d4bc3a3c857ccef",
+          "trial_count": 24,
+          "winning_trial": 18,
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "svc_step_18"
+          },
+          "cv": {
+            "macro_f1": 0.8836252058451523,
+            "recall": 0.85,
+            "precision": 0.9029823684135637,
+            "accuracy": 0.8841666666666667
+          },
+          "cutoff": 0.5,
+          "test": {
+            "macro_f1": 0.8917505933671178,
+            "recall": 0.8791666666666667,
+            "precision": 0.8940677966101694,
+            "accuracy": 0.892,
+            "TP": 211,
+            "FP": 25,
+            "FN": 29,
+            "TN": 235
+          },
+          "test_rows": 500,
+          "cv_trajectory": [
+            0.8754519475372513,
+            0.8388067058710164,
+            0.8801552339616575,
+            0.8746191580880005,
+            0.8753346985173063,
+            0.8814600375636014,
+            0.8719957826337129,
+            0.8631812424120349,
+            0.8810236168517406,
+            0.8814600375636014,
+            0.8670694409468357,
+            0.8814638055106442,
+            0.8817179474870608,
+            0.8823840921698812,
+            0.8764059088611288,
+            0.8805149050822946,
+            0.8823840921698812,
+            0.8836252058451523,
+            0.8815603608089919,
+            0.8832965989596596,
+            0.8743989737596648,
+            0.8756147369020564,
+            0.8486744017525049,
+            0.8803637799402332
+          ]
+        },
+        "request_sha256": [
+          "425cb714b19d2d31378254293e81bc094a30e2d80ec38961593b46b0ce0de0c8",
+          "1ad7fdf581c3c9f24577921b173e6df1951f8ffe3ec417f7292edcc4d23f68a3",
+          "9e217438fd991f115da36b517771505f8f86411c976d2ffe335164b5536d5263",
+          "a71b95b823047bab3ed47f60bf274902fef88dad1898a0dee4d5147cc0adac32",
+          "0692192e342199b4d70b268ed2f540448f9a051a281423b79671304c14d6e885",
+          "a4aee91d43b2c0fa6841abe63325591c8341cea0b565aa4dc921d633f7a25c93",
+          "5ba2b0d7948e2fd9125eb0553cfdf59b447de7c689d1d67d6ecf372e3932cd97",
+          "60b2305c0e7373de2180b33c7da66387fbe65bb1910c1958b45551ca988426a2",
+          "02fd24979836b860a8add13748dd5b585b9105fe5e64e4242f1db6d9b76fcefa",
+          "6f18be9a94efe031b8a65230d0a2bd24a9f5b027ce2354cd10b8b0a490d839e2",
+          "bd1d5b2819855194cef0dd4dd5587c77860e9eb2ab4c3bf99ef9d6396f920328",
+          "fda7882fe75b6d3ef8b81bc71bfdde3dd5c1c6c3d03b56d66f3534c6a2560727",
+          "eaca776068c20d5b4c794dd3d7f019d6b2e42a207814120af912a6e293c1290f",
+          "134c54b098d176d34cacb99eea343b026917ff0611b712da9bc1e4ce9a07dc04",
+          "ee62a612771141f01980565f9815694892173c7f8829fa81a43874f599f1d61b",
+          "145a629a2c333daf88b62cb5fb2c67e4056652a17a850e92635b977c7ff1cae3"
+        ],
+        "plans": [
+          {
+            "move": "m6",
+            "signal": "macro_f1",
+            "previous_result": "no_prior_plan",
+            "update": "Giữ mục tiêu macro_f1; thử đổi gamma để giảm độ nhạy biên quyết định, kỳ vọng giảm dao động và cân bằng lại FP/FN qua các lớp.",
+            "mechanism": "Giảm gamma làm biên SVM “mềm” hơn, có thể hạn chế lỗi kiểu overfitting/dao động cao. Rủi ro: nếu quá trơn sẽ tăng FN do bỏ sót ranh giới tinh."
+          },
+          {
+            "move": "m4",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Hướng gamma 0.01 làm macro_f1 giảm nhẹ, nên nghi quá khớp/giảm khả năng cân bằng lớp. Thử gamma tự động để khôi phục biên quyết định phù hợp, giảm dao động.",
+            "mechanism": "Đổi gamma điều chỉnh độ cong ranh giới trong SVC; có thể giảm lỗi do biên quá nhạy (tăng FN hoặc FP) bằng cách tự chọn độ dốc. Rủi ro: nếu gamma auto lệch, macro_f1 tiếp tục giảm."
+          },
+          {
+            "move": "m4",
+            "signal": "macro_f1",
+            "previous_result": "tied",
+            "update": "Gợi ý giữ hướng SVC nhưng bỏ gamma quá nhỏ đã gây giảm. Thử gamma cực nhỏ hơn để xem có giảm dao động do FN tăng hay không, vì auto hiện chỉ hòa.",
+            "mechanism": "Đổi gamma làm kiểm soát độ cong quyết định: gamma quá nhỏ dễ underfit, quá lớn dễ overfit. Cơ chế này có thể giảm lỗi FN hoặc FP tùy dữ liệu. Rủi ro: nếu phân lớp phức tạp, macro_f1 có thể không cải thiện."
+          },
+          {
+            "move": "m4",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Vì thay đổi gamma rất nhỏ đã làm giảm macro-F1 (kèm recall giảm, FN tăng), thử gamma lớn hơn để giảm lỗi bỏ sót; mong CV dao động ít hơn so với tiếp tục thu hẹp quá mức.",
+            "mechanism": "Đổi gamma RBF làm thay đổi độ cong biên quyết định: gamma cao hơn có thể giảm FN do mô hình bắt được biên phức tạp hơn. Rủi ro: tăng FP nếu quá nhạy, làm precision giảm."
+          },
+          {
+            "move": "m1",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gợi ý thử đổi sang class_weight=balanced: hiện tại macro_f1 hơi giảm và recall cũng giảm; nếu lệch do lớp hiếm, tái cân bằng có thể giảm FN và tăng macro_f1.",
+            "mechanism": "class_weight=balanced tăng trọng số lớp ít mẫu, thường hạn chế bỏ sót (FN) do ngưỡng mặc định thiên về lớp phổ biến. Rủi ro: có thể tăng FP, làm precision giảm; theo dõi dao động theo lớp."
+          },
+          {
+            "move": "m3",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gần nhất tăng độ ổn định không đạt; đổi gamma gần đây chưa giúp. Thử gamma theo “scale” để điều chỉnh độ phức tạp biên, kỳ vọng giảm FN mà không làm FP tăng quá mạnh.",
+            "mechanism": "gamma “scale” chuẩn hoá độ rộng kernel theo dữ liệu, có thể khắc phục lỗi phân loại do ngưỡng biên quá cứng/mềm. Rủi ro: dao động theo phân bố đặc trưng, có thể đổi hướng giữa FP và FN."
+          },
+          {
+            "move": "m1",
+            "signal": "macro_f1",
+            "previous_result": "met",
+            "update": "Giữ hướng SVC nhưng thử giảm độ phức tạp bằng hạ C để giảm dao động và bù FN; kỳ vọng tăng macro_f1 khi ngưỡng tự chọn lại phù hợp hơn.",
+            "mechanism": "Thay C thay đổi độ phạt sai lệch và biên quyết định, có thể giảm lỗi kiểu FN do mô hình quá chặt. Rủi ro: tăng FP nếu C quá nhỏ làm mô hình kém phân tách."
+          },
+          {
+            "move": "m4",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Mục tiêu tăng macro_f1 sau lần chỉnh C thất bại; các gamma quá nhỏ/khác scale gây giảm. Giả thuyết gamma trung gian sẽ cân bằng lại FN/FP và tăng ổn định khi chọn ngưỡng mới.",
+            "mechanism": "Đổi gamma ảnh hưởng độ cong ranh giới trong SVM: cơ chế là điều chỉnh độ khớp không tuyến tính để giảm một trong hai lỗi (thường FN khi underfit hoặc FP khi overfit). Rủi ro: dao động theo lớp hiếm vẫn tăng, có thể làm recall giảm nếu lệch."
+          },
+          {
+            "move": "m2",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Giữ hướng SVC nhưng chuyển gamma sang giá trị khác (auto) để giảm dao động khi cutoff cố định; kỳ vọng cải thiện cân bằng lớp và tăng macro-F1 so với lần vừa giảm.",
+            "mechanism": "Đổi gamma thay độ cong ranh giới (kernel scale), có thể giảm lỗi FN nếu mô hình bớt quá đều; rủi ro tăng FP và làm recall giảm do quá khớp/không khớp. "
+          },
+          {
+            "move": "m1",
+            "signal": "macro_f1",
+            "previous_result": "tied",
+            "update": "Gần nhất chưa cải thiện; đổi C sang cao hơn để giảm thiên lệch, kỳ vọng macro-F1 nhích do cải thiện cân bằng lỗi FN/FP theo từng lớp.",
+            "mechanism": "Tăng C làm SVC ít chính quy hơn, tăng độ khớp dữ liệu; có thể giảm FN nếu mô hình đang underfit, nhưng rủi ro overfit và dao động macro-F1 giữa fold."
+          },
+          {
+            "move": "m2",
+            "signal": "macro_f1",
+            "previous_result": "met",
+            "update": "Đường hiện tại đã tốt khi tăng C lên mức cao; thử thêm C lớn hơn có thể cải thiện biên phân lớp, đặc biệt nhóm khó. Nếu dao động tăng, cân nhắc quay lại C nhỏ hơn.",
+            "mechanism": "Tăng C có thể giảm lỗi phân loại do dưới-điều chuẩn (FN tăng khi mô hình quá mềm). Rủi ro: overfit gây dao động CV và tăng FP, làm macro-F1 không cải thiện."
+          },
+          {
+            "move": "m5",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gần nhất đổi ngưỡng/siết tiêu chí làm macro-F1 giảm và không lên hạng; nên giữ phần còn tốt, chỉ thử gamma lớn hơn để cân bằng lỗi FN/FP theo lớp.",
+            "mechanism": "Đổi gamma ảnh hưởng độ linh hoạt biên quyết định: gamma lớn hơn có thể giảm FN (tăng recall) nhưng rủi ro FP tăng làm precision giảm; kiểm chứng bằng theo dõi dao động CV."
+          },
+          {
+            "move": "m18",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Giữ hướng SVC có vẻ bão hòa; lần đổi gamma làm macro_f1 giảm nhẹ và không đổi recall. Thử đổi sang initial_lr với class_weight balanced để giảm lệch theo lớp.",
+            "mechanism": "class_weight balanced có thể giảm lỗi FN/FN do lớp hiếm bị dự đoán kém (tăng recall từng lớp). Rủi ro: precision có thể giảm và dao động tăng nếu ngưỡng tự chọn lệch."
+          },
+          {
+            "move": "m20",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gợi ý ưu tiên hướng từ SVC sang mô hình khác ít nhạy tham số như histGB, để giảm dao động lỗi theo lớp. Vì logistic_regression bị giảm macro_f1, nên đổi chiến lược mất cân bằng lớp hơn là chỉ chỉnh cutoff.",
+            "mechanism": "Đặt class_weight=balanced nhằm tăng phạt cho lớp hiếm, giảm thiên lệch khiến FN tăng hoặc recall suy giảm. Rủi ro: có thể làm FP tăng, làm macro_f1 dao động; cần kiểm tra đồng thời recall/precision theo lớp."
+          },
+          {
+            "move": "m5",
+            "signal": "macro_f1",
+            "previous_result": "met",
+            "update": "Giữ hướng SVC nhưng tinh chỉnh gamma để tăng khả năng phân tách phi tuyến; giảm kỳ vọng lỗi FN nhẹ và tăng macro_f1 nếu ngưỡng tự chọn bù được FP/FN.",
+            "mechanism": "gamma cao hơn có thể giảm FN bằng cách làm ranh giới linh hoạt hơn (ít underfitting). Rủi ro: tăng dao động, dễ làm FP tăng nếu quá khớp; theo dõi cả FN/FP sau thử."
+          },
+          {
+            "move": "m4",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gần nhất điều chỉnh gamma làm giảm macro_f1; thử gamma nhỏ hơn để giảm phương sai. Nếu vẫn giảm, bỏ hướng SVC tuning gamma, chuyển sang RF/LGBM. ",
+            "mechanism": "Đổi gamma sang nhỏ hơn để làm biên SVC “mượt” hơn, giảm overfitting và FN/FP lệch theo ngưỡng. Rủi ro: underfitting, recall có thể giảm."
+          }
+        ],
+        "usage_by_call": [
+          {
+            "prompt_tokens": 1566,
+            "completion_tokens": 289,
+            "cached_tokens": 0,
+            "cost_usd": 0.00067445,
+            "upper_cost_usd": 0.00067445
+          },
+          {
+            "prompt_tokens": 1784,
+            "completion_tokens": 278,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007042999999999999,
+            "upper_cost_usd": 0.0007042999999999999
+          },
+          {
+            "prompt_tokens": 1759,
+            "completion_tokens": 210,
+            "cached_tokens": 0,
+            "cost_usd": 0.0006142999999999999,
+            "upper_cost_usd": 0.0006142999999999999
+          },
+          {
+            "prompt_tokens": 1805,
+            "completion_tokens": 308,
+            "cached_tokens": 0,
+            "cost_usd": 0.000746,
+            "upper_cost_usd": 0.000746
+          },
+          {
+            "prompt_tokens": 1836,
+            "completion_tokens": 274,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007097000000000001,
+            "upper_cost_usd": 0.0007097000000000001
+          },
+          {
+            "prompt_tokens": 1920,
+            "completion_tokens": 290,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007465,
+            "upper_cost_usd": 0.0007465
+          },
+          {
+            "prompt_tokens": 1889,
+            "completion_tokens": 241,
+            "cached_tokens": 0,
+            "cost_usd": 0.0006790499999999999,
+            "upper_cost_usd": 0.0006790499999999999
+          },
+          {
+            "prompt_tokens": 1877,
+            "completion_tokens": 337,
+            "cached_tokens": 0,
+            "cost_usd": 0.0007966500000000001,
+            "upper_cost_usd": 0.0007966500000000001
+          },
+          {
+            "prompt_tokens": 1866,
+            "completion_tokens": 255,
+            "cached_tokens": 0,
+            "cost_usd": 0.0006919500000000001,
+            "upper_cost_usd": 0.0006919500000000001
+          },
+          {
+            "prompt_tokens": 1801,
+            "completion_tokens": 250,
+            "cached_tokens": 0,
+            "cost_usd": 0.0006727,
+            "upper_cost_usd": 0.0006727
+          },
+          {
+            "prompt_tokens": 1899,
+            "completion_tokens": 251,
+            "cached_tokens": 0,
+            "cost_usd": 0.0006935499999999999,
+            "upper_cost_usd": 0.0006935499999999999
+          },
+          {
+            "prompt_tokens": 1893,
+            "completion_tokens": 375,
+            "cached_tokens": 0,
+            "cost_usd": 0.00084735,
+            "upper_cost_usd": 0.00084735
+          },
+          {
+            "prompt_tokens": 1873,
+            "completion_tokens": 349,
+            "cached_tokens": 0,
+            "cost_usd": 0.00081085,
+            "upper_cost_usd": 0.00081085
+          },
+          {
+            "prompt_tokens": 1873,
+            "completion_tokens": 275,
+            "cached_tokens": 0,
+            "cost_usd": 0.00071835,
+            "upper_cost_usd": 0.00071835
+          },
+          {
+            "prompt_tokens": 1866,
+            "completion_tokens": 239,
+            "cached_tokens": 0,
+            "cost_usd": 0.00067195,
+            "upper_cost_usd": 0.00067195
+          },
+          {
+            "prompt_tokens": 1841,
+            "completion_tokens": 297,
+            "cached_tokens": 0,
+            "cost_usd": 0.00073945,
+            "upper_cost_usd": 0.00073945
+          }
+        ],
+        "checks": [
+          {
+            "trial": 9,
+            "parent": "svc_0",
+            "parameter": "gamma",
+            "old": "scale",
+            "new": 0.01,
+            "plan": {
+              "move": "m6",
+              "signal": "macro_f1",
+              "previous_result": "no_prior_plan",
+              "update": "Giữ mục tiêu macro_f1; thử đổi gamma để giảm độ nhạy biên quyết định, kỳ vọng giảm dao động và cân bằng lại FP/FN qua các lớp.",
+              "mechanism": "Giảm gamma làm biên SVM “mềm” hơn, có thể hạn chế lỗi kiểu overfitting/dao động cao. Rủi ro: nếu quá trơn sẽ tăng FN do bỏ sót ranh giới tinh."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.0027329691458299887,
+              "paired": [
+                -0.0041369030929916395,
+                -0.0030751164232445394,
+                -0.0009868879212543424
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8814600375636014,
+                "recall": 0.8385416666666666,
+                "precision": 0.9089157577757904,
+                "accuracy": 0.8821666666666667
+              },
+              "after": {
+                "macro_f1": 0.8787270684177714,
+                "recall": 0.8329861111111111,
+                "precision": 0.9083762393172816,
+                "accuracy": 0.8795000000000001
+              },
+              "primary_delta": -0.0027329691458299887,
+              "tuned_delta": -0.00043642071186078546,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 10,
+            "parent": "svc_0",
+            "parameter": "gamma",
+            "old": "scale",
+            "new": "auto",
+            "plan": {
+              "move": "m4",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Hướng gamma 0.01 làm macro_f1 giảm nhẹ, nên nghi quá khớp/giảm khả năng cân bằng lớp. Thử gamma tự động để khôi phục biên quyết định phù hợp, giảm dao động.",
+              "mechanism": "Đổi gamma điều chỉnh độ cong ranh giới trong SVC; có thể giảm lỗi do biên quá nhạy (tăng FN hoặc FP) bằng cách tự chọn độ dốc. Rủi ro: nếu gamma auto lệch, macro_f1 tiếp tục giảm."
+            },
+            "outcome": {
+              "status": "tied",
+              "signal": "macro_f1",
+              "delta": 0.0,
+              "paired": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8814600375636014,
+                "recall": 0.8385416666666666,
+                "precision": 0.9089157577757904,
+                "accuracy": 0.8821666666666667
+              },
+              "after": {
+                "macro_f1": 0.8814600375636014,
+                "recall": 0.8385416666666666,
+                "precision": 0.9089157577757904,
+                "accuracy": 0.8821666666666667
+              },
+              "primary_delta": 0.0,
+              "tuned_delta": 0.0,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {
+              "update": "Đã ẩn nhận định có số liệu chưa xác minh. Xem số đo CV bên dưới."
+            }
+          },
+          {
+            "trial": 11,
+            "parent": "svc_0",
+            "parameter": "gamma",
+            "old": "scale",
+            "new": 0.001,
+            "plan": {
+              "move": "m4",
+              "signal": "macro_f1",
+              "previous_result": "tied",
+              "update": "Gợi ý giữ hướng SVC nhưng bỏ gamma quá nhỏ đã gây giảm. Thử gamma cực nhỏ hơn để xem có giảm dao động do FN tăng hay không, vì auto hiện chỉ hòa.",
+              "mechanism": "Đổi gamma làm kiểm soát độ cong quyết định: gamma quá nhỏ dễ underfit, quá lớn dễ overfit. Cơ chế này có thể giảm lỗi FN hoặc FP tùy dữ liệu. Rủi ro: nếu phân lớp phức tạp, macro_f1 có thể không cải thiện."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.014390596616765672,
+              "paired": [
+                -0.016775857288382934,
+                -0.015217825517207295,
+                -0.011178107044707453
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8814600375636014,
+                "recall": 0.8385416666666666,
+                "precision": 0.9089157577757904,
+                "accuracy": 0.8821666666666667
+              },
+              "after": {
+                "macro_f1": 0.8670694409468357,
+                "recall": 0.8170138888888889,
+                "precision": 0.8987781579997062,
+                "accuracy": 0.868
+              },
+              "primary_delta": -0.014390596616765672,
+              "tuned_delta": -0.014390596616765672,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 12,
+            "parent": "svc_0",
+            "parameter": "gamma",
+            "old": "scale",
+            "new": 0.1,
+            "plan": {
+              "move": "m4",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Vì thay đổi gamma rất nhỏ đã làm giảm macro-F1 (kèm recall giảm, FN tăng), thử gamma lớn hơn để giảm lỗi bỏ sót; mong CV dao động ít hơn so với tiếp tục thu hẹp quá mức.",
+              "mechanism": "Đổi gamma RBF làm thay đổi độ cong biên quyết định: gamma cao hơn có thể giảm FN do mô hình bắt được biên phức tạp hơn. Rủi ro: tăng FP nếu quá nhạy, làm precision giảm."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.0005060703038963776,
+              "paired": [
+                -0.0030538880339179286,
+                0.0015356771222283516,
+                0.0
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8814600375636014,
+                "recall": 0.8385416666666666,
+                "precision": 0.9089157577757904,
+                "accuracy": 0.8821666666666667
+              },
+              "after": {
+                "macro_f1": 0.880953967259705,
+                "recall": 0.8378472222222223,
+                "precision": 0.9085051011077206,
+                "accuracy": 0.8816666666666667
+              },
+              "primary_delta": -0.0005060703038963776,
+              "tuned_delta": 3.767947042820907e-06,
+              "feasible": true,
+              "new_leader": true
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 13,
+            "parent": "svc_step_12",
+            "parameter": "class_weight",
+            "old": null,
+            "new": "balanced",
+            "plan": {
+              "move": "m1",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Gợi ý thử đổi sang class_weight=balanced: hiện tại macro_f1 hơi giảm và recall cũng giảm; nếu lệch do lớp hiếm, tái cân bằng có thể giảm FN và tăng macro_f1.",
+              "mechanism": "class_weight=balanced tăng trọng số lớp ít mẫu, thường hạn chế bỏ sót (FN) do ngưỡng mặc định thiên về lớp phổ biến. Rủi ro: có thể tăng FP, làm precision giảm; theo dõi dao động theo lớp."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.0012426892875527784,
+              "paired": [
+                -0.00037676835316247104,
+                -0.0024265499133594437,
+                -0.0009247495961365315
+              ],
+              "fixed_cutoff": 0.45,
+              "before": {
+                "macro_f1": 0.8814638055106442,
+                "recall": 0.8604166666666667,
+                "precision": 0.8897702724989388,
+                "accuracy": 0.8818333333333334
+              },
+              "after": {
+                "macro_f1": 0.8802211162230914,
+                "recall": 0.8670138888888889,
+                "precision": 0.8820368702167837,
+                "accuracy": 0.8805
+              },
+              "primary_delta": -0.0012426892875527784,
+              "tuned_delta": 0.00025414197641659975,
+              "feasible": true,
+              "new_leader": true
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 14,
+            "parent": "svc_step_13",
+            "parameter": "gamma",
+            "old": 0.1,
+            "new": "scale",
+            "plan": {
+              "move": "m3",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Gần nhất tăng độ ổn định không đạt; đổi gamma gần đây chưa giúp. Thử gamma theo “scale” để điều chỉnh độ phức tạp biên, kỳ vọng giảm FN mà không làm FP tăng quá mạnh.",
+              "mechanism": "gamma “scale” chuẩn hoá độ rộng kernel theo dữ liệu, có thể khắc phục lỗi phân loại do ngưỡng biên quá cứng/mềm. Rủi ro: dao động theo phân bố đặc trưng, có thể đổi hướng giữa FP và FN."
+            },
+            "outcome": {
+              "status": "met",
+              "signal": "macro_f1",
+              "delta": 0.0006661446828204465,
+              "paired": [
+                -0.0005273303066921642,
+                0.00047773672610751383,
+                0.002048027629046101
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8817179474870608,
+                "recall": 0.8440972222222222,
+                "precision": 0.9043855407644129,
+                "accuracy": 0.8823333333333333
+              },
+              "after": {
+                "macro_f1": 0.8823840921698812,
+                "recall": 0.8444444444444444,
+                "precision": 0.9054329089853507,
+                "accuracy": 0.883
+              },
+              "primary_delta": 0.0006661446828204465,
+              "tuned_delta": 0.0006661446828204465,
+              "feasible": true,
+              "new_leader": true
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 15,
+            "parent": "svc_step_14",
+            "parameter": "C",
+            "old": 1.0,
+            "new": 0.1,
+            "plan": {
+              "move": "m1",
+              "signal": "macro_f1",
+              "previous_result": "met",
+              "update": "Giữ hướng SVC nhưng thử giảm độ phức tạp bằng hạ C để giảm dao động và bù FN; kỳ vọng tăng macro_f1 khi ngưỡng tự chọn lại phù hợp hơn.",
+              "mechanism": "Thay C thay đổi độ phạt sai lệch và biên quyết định, có thể giảm lỗi kiểu FN do mô hình quá chặt. Rủi ro: tăng FP nếu C quá nhỏ làm mô hình kém phân tách."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.005978183308752438,
+              "paired": [
+                -0.007495310985327741,
+                -0.005502005198898097,
+                -0.004937233742031144
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8823840921698812,
+                "recall": 0.8444444444444444,
+                "precision": 0.9054329089853507,
+                "accuracy": 0.883
+              },
+              "after": {
+                "macro_f1": 0.8764059088611288,
+                "recall": 0.8413194444444444,
+                "precision": 0.8960808102682986,
+                "accuracy": 0.8769999999999999
+              },
+              "primary_delta": -0.005978183308752438,
+              "tuned_delta": -0.005978183308752438,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 16,
+            "parent": "svc_step_14",
+            "parameter": "gamma",
+            "old": "scale",
+            "new": 0.01,
+            "plan": {
+              "move": "m4",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Mục tiêu tăng macro_f1 sau lần chỉnh C thất bại; các gamma quá nhỏ/khác scale gây giảm. Giả thuyết gamma trung gian sẽ cân bằng lại FN/FP và tăng ổn định khi chọn ngưỡng mới.",
+              "mechanism": "Đổi gamma ảnh hưởng độ cong ranh giới trong SVM: cơ chế là điều chỉnh độ khớp không tuyến tính để giảm một trong hai lỗi (thường FN khi underfit hoặc FP khi overfit). Rủi ro: dao động theo lớp hiếm vẫn tăng, có thể làm recall giảm nếu lệch."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.0018691870875866545,
+              "paired": [
+                -0.003050459300978803,
+                -0.002609855312540099,
+                5.275335075916043e-05
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8823840921698812,
+                "recall": 0.8444444444444444,
+                "precision": 0.9054329089853507,
+                "accuracy": 0.883
+              },
+              "after": {
+                "macro_f1": 0.8805149050822946,
+                "recall": 0.8409722222222222,
+                "precision": 0.9047580054353143,
+                "accuracy": 0.8811666666666667
+              },
+              "primary_delta": -0.0018691870875866545,
+              "tuned_delta": -0.0018691870875866545,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 17,
+            "parent": "svc_step_14",
+            "parameter": "gamma",
+            "old": "scale",
+            "new": "auto",
+            "plan": {
+              "move": "m2",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Giữ hướng SVC nhưng chuyển gamma sang giá trị khác (auto) để giảm dao động khi cutoff cố định; kỳ vọng cải thiện cân bằng lớp và tăng macro-F1 so với lần vừa giảm.",
+              "mechanism": "Đổi gamma thay độ cong ranh giới (kernel scale), có thể giảm lỗi FN nếu mô hình bớt quá đều; rủi ro tăng FP và làm recall giảm do quá khớp/không khớp. "
+            },
+            "outcome": {
+              "status": "tied",
+              "signal": "macro_f1",
+              "delta": 0.0,
+              "paired": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8823840921698812,
+                "recall": 0.8444444444444444,
+                "precision": 0.9054329089853507,
+                "accuracy": 0.883
+              },
+              "after": {
+                "macro_f1": 0.8823840921698812,
+                "recall": 0.8444444444444444,
+                "precision": 0.9054329089853507,
+                "accuracy": 0.883
+              },
+              "primary_delta": 0.0,
+              "tuned_delta": 0.0,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 18,
+            "parent": "svc_step_14",
+            "parameter": "C",
+            "old": 1.0,
+            "new": 10.0,
+            "plan": {
+              "move": "m1",
+              "signal": "macro_f1",
+              "previous_result": "tied",
+              "update": "Gần nhất chưa cải thiện; đổi C sang cao hơn để giảm thiên lệch, kỳ vọng macro-F1 nhích do cải thiện cân bằng lỗi FN/FP theo từng lớp.",
+              "mechanism": "Tăng C làm SVC ít chính quy hơn, tăng độ khớp dữ liệu; có thể giảm FN nếu mô hình đang underfit, nhưng rủi ro overfit và dao động macro-F1 giữa fold."
+            },
+            "outcome": {
+              "status": "met",
+              "signal": "macro_f1",
+              "delta": 0.0012411136752710217,
+              "paired": [
+                8.070376950697344e-05,
+                0.0035727944413080914,
+                6.984281499811118e-05
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8823840921698812,
+                "recall": 0.8444444444444444,
+                "precision": 0.9054329089853507,
+                "accuracy": 0.883
+              },
+              "after": {
+                "macro_f1": 0.8836252058451523,
+                "recall": 0.85,
+                "precision": 0.9029823684135637,
+                "accuracy": 0.8841666666666667
+              },
+              "primary_delta": 0.0012411136752710217,
+              "tuned_delta": 0.0012411136752710217,
+              "feasible": true,
+              "new_leader": true
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 19,
+            "parent": "svc_step_18",
+            "parameter": "C",
+            "old": 10.0,
+            "new": 100,
+            "plan": {
+              "move": "m2",
+              "signal": "macro_f1",
+              "previous_result": "met",
+              "update": "Đường hiện tại đã tốt khi tăng C lên mức cao; thử thêm C lớn hơn có thể cải thiện biên phân lớp, đặc biệt nhóm khó. Nếu dao động tăng, cân nhắc quay lại C nhỏ hơn.",
+              "mechanism": "Tăng C có thể giảm lỗi phân loại do dưới-điều chuẩn (FN tăng khi mô hình quá mềm). Rủi ro: overfit gây dao động CV và tăng FP, làm macro-F1 không cải thiện."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.005457680346492966,
+              "paired": [
+                6.030901916798115e-05,
+                -0.008020323877417579,
+                -0.008413026181229188
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8836252058451523,
+                "recall": 0.85,
+                "precision": 0.9029823684135637,
+                "accuracy": 0.8841666666666667
+              },
+              "after": {
+                "macro_f1": 0.8781675254986593,
+                "recall": 0.8486111111111111,
+                "precision": 0.8932860606917603,
+                "accuracy": 0.8786666666666667
+              },
+              "primary_delta": -0.005457680346492966,
+              "tuned_delta": -0.0020648450361603343,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 20,
+            "parent": "svc_step_18",
+            "parameter": "gamma",
+            "old": "scale",
+            "new": 0.1,
+            "plan": {
+              "move": "m5",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Gần nhất đổi ngưỡng/siết tiêu chí làm macro-F1 giảm và không lên hạng; nên giữ phần còn tốt, chỉ thử gamma lớn hơn để cân bằng lỗi FN/FP theo lớp.",
+              "mechanism": "Đổi gamma ảnh hưởng độ linh hoạt biên quyết định: gamma lớn hơn có thể giảm FN (tăng recall) nhưng rủi ro FP tăng làm precision giảm; kiểm chứng bằng theo dõi dao động CV."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.00032860688549263273,
+              "paired": [
+                -0.0009889438706442988,
+                0.0014683460152643546,
+                -0.001465222801098065
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8836252058451523,
+                "recall": 0.85,
+                "precision": 0.9029823684135637,
+                "accuracy": 0.8841666666666667
+              },
+              "after": {
+                "macro_f1": 0.8832965989596596,
+                "recall": 0.85,
+                "precision": 0.9023378846512684,
+                "accuracy": 0.8838333333333334
+              },
+              "primary_delta": -0.00032860688549263273,
+              "tuned_delta": -0.00032860688549263273,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 21,
+            "parent": "initial_lr",
+            "parameter": "class_weight",
+            "old": null,
+            "new": "balanced",
+            "plan": {
+              "move": "m18",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Giữ hướng SVC có vẻ bão hòa; lần đổi gamma làm macro_f1 giảm nhẹ và không đổi recall. Thử đổi sang initial_lr với class_weight balanced để giảm lệch theo lớp.",
+              "mechanism": "class_weight balanced có thể giảm lỗi FN/FN do lớp hiếm bị dự đoán kém (tăng recall từng lớp). Rủi ro: precision có thể giảm và dao động tăng nếu ngưỡng tự chọn lệch."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.0024016107639766027,
+              "paired": [
+                -0.002437894413020558,
+                -0.0008789594451555915,
+                -0.003887978433753436
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8754519475372513,
+                "recall": 0.8434027777777778,
+                "precision": 0.8923597051688784,
+                "accuracy": 0.8759999999999999
+              },
+              "after": {
+                "macro_f1": 0.8730503367732747,
+                "recall": 0.8479166666666668,
+                "precision": 0.8838224762347183,
+                "accuracy": 0.8734999999999999
+              },
+              "primary_delta": -0.0024016107639766027,
+              "tuned_delta": -0.0010529737775865078,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 22,
+            "parent": "hist_gradient_boosting_0",
+            "parameter": "class_weight",
+            "old": null,
+            "new": "balanced",
+            "plan": {
+              "move": "m20",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Gợi ý ưu tiên hướng từ SVC sang mô hình khác ít nhạy tham số như histGB, để giảm dao động lỗi theo lớp. Vì logistic_regression bị giảm macro_f1, nên đổi chiến lược mất cân bằng lớp hơn là chỉ chỉnh cutoff.",
+              "mechanism": "Đặt class_weight=balanced nhằm tăng phạt cho lớp hiếm, giảm thiên lệch khiến FN tăng hoặc recall suy giảm. Rủi ro: có thể làm FP tăng, làm macro_f1 dao động; cần kiểm tra đồng thời recall/precision theo lớp."
+            },
+            "outcome": {
+              "status": "met",
+              "signal": "macro_f1",
+              "delta": 1.7722333075509411e-06,
+              "paired": [
+                0.000526938247237374,
+                0.0004343340357233494,
+                -0.0009559555830385147
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8753346985173063,
+                "recall": 0.8465277777777778,
+                "precision": 0.8894760140014917,
+                "accuracy": 0.8758333333333334
+              },
+              "after": {
+                "macro_f1": 0.8753364707506138,
+                "recall": 0.8465277777777778,
+                "precision": 0.8895056878813717,
+                "accuracy": 0.8758333333333334
+              },
+              "primary_delta": 1.7722333075509411e-06,
+              "tuned_delta": 0.0002800383847501031,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 23,
+            "parent": "svc_step_18",
+            "parameter": "gamma",
+            "old": "scale",
+            "new": 1,
+            "plan": {
+              "move": "m5",
+              "signal": "macro_f1",
+              "previous_result": "met",
+              "update": "Giữ hướng SVC nhưng tinh chỉnh gamma để tăng khả năng phân tách phi tuyến; giảm kỳ vọng lỗi FN nhẹ và tăng macro_f1 nếu ngưỡng tự chọn bù được FP/FN.",
+              "mechanism": "gamma cao hơn có thể giảm FN bằng cách làm ranh giới linh hoạt hơn (ít underfitting). Rủi ro: tăng dao động, dễ làm FP tăng nếu quá khớp; theo dõi cả FN/FP sau thử."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.0382649471184946,
+              "paired": [
+                -0.03477240047642105,
+                -0.040737267784374365,
+                -0.03928517309468882
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8836252058451523,
+                "recall": 0.85,
+                "precision": 0.9029823684135637,
+                "accuracy": 0.8841666666666667
+              },
+              "after": {
+                "macro_f1": 0.8453602587266577,
+                "recall": 0.8347222222222221,
+                "precision": 0.8423234044258227,
+                "accuracy": 0.8456666666666667
+              },
+              "primary_delta": -0.0382649471184946,
+              "tuned_delta": -0.03495080409264739,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          },
+          {
+            "trial": 24,
+            "parent": "svc_step_18",
+            "parameter": "gamma",
+            "old": "scale",
+            "new": 0.01,
+            "plan": {
+              "move": "m4",
+              "signal": "macro_f1",
+              "previous_result": "missed",
+              "update": "Gần nhất điều chỉnh gamma làm giảm macro_f1; thử gamma nhỏ hơn để giảm phương sai. Nếu vẫn giảm, bỏ hướng SVC tuning gamma, chuyển sang RF/LGBM. ",
+              "mechanism": "Đổi gamma sang nhỏ hơn để làm biên SVC “mượt” hơn, giảm overfitting và FN/FP lệch theo ngưỡng. Rủi ro: underfitting, recall có thể giảm."
+            },
+            "outcome": {
+              "status": "missed",
+              "signal": "macro_f1",
+              "delta": -0.0034753333357300242,
+              "paired": [
+                -0.0036428125954094392,
+                -0.004152961994952187,
+                -0.0026302254168283357
+              ],
+              "fixed_cutoff": 0.5,
+              "before": {
+                "macro_f1": 0.8836252058451523,
+                "recall": 0.85,
+                "precision": 0.9029823684135637,
+                "accuracy": 0.8841666666666667
+              },
+              "after": {
+                "macro_f1": 0.8801498725094222,
+                "recall": 0.8388888888888889,
+                "precision": 0.9058847544527251,
+                "accuracy": 0.8808333333333334
+              },
+              "primary_delta": -0.0034753333357300242,
+              "tuned_delta": -0.0032614259049190686,
+              "feasible": true,
+              "new_leader": false
+            },
+            "warnings": {}
+          }
+        ]
+      },
+      "079": {
+        "id": "9eadbd6f12b4479ba3cf21757ac504b8",
+        "model": "gpt-5.4-nano-2026-03-17",
+        "group": "maximize__numeric",
+        "calls": 3,
+        "usage": 0.0019276,
+        "charged": 0.0019276,
+        "result": {
+          "trials_sha256": "15814a375609b3757fa589689690c115eed9adc83fe03dd2e7b9d9990729b2c2",
+          "trial_count": 24,
+          "winning_trial": 17,
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "svc_3"
+          },
+          "cv": {
+            "macro_f1": 0.8836252058451523,
+            "recall": 0.85,
+            "precision": 0.9029823684135637,
+            "accuracy": 0.8841666666666667
+          },
+          "cutoff": 0.5,
+          "test": {
+            "macro_f1": 0.8917505933671178,
+            "recall": 0.8791666666666667,
+            "precision": 0.8940677966101694,
+            "accuracy": 0.892,
+            "TP": 211,
+            "FP": 25,
+            "FN": 29,
+            "TN": 235
+          },
+          "test_rows": 500,
+          "cv_trajectory": [
+            0.8754519475372513,
+            0.8388067058710164,
+            0.8801552339616575,
+            0.8746191580880005,
+            0.8753346985173063,
+            0.8814600375636014,
+            0.8719957826337129,
+            0.8631812424120349,
+            0.8830258784078713,
+            0.8801071474436996,
+            0.8715323730914019,
+            0.8757071279571352,
+            0.878467402320672,
+            0.8791760904850555,
+            0.8739763981653823,
+            0.8771152504640115,
+            0.8836252058451523,
+            0.8783025582280573,
+            0.8770350915849322,
+            0.8783811696693036,
+            0.8805149050822946,
+            0.8785880021935366,
+            0.8752753020490961,
+            0.8693815496080637
+          ]
+        },
+        "request_sha256": [
+          "b998846cceaabb78e86cacad957129ba4f4ee2ba8cebf7cf14e55df901bf4c9f",
+          "a041e0d923aebed8e1d3ac6458527f9a0b1d96bb5a6f1b4adb6f7d9fecca2eda",
+          "ed8461812c97a81007d144940e5545dfe9879c8165c95a17d247690b9b7e7353"
+        ],
+        "plans": [
+          {
+            "choice": "svc_0",
+            "evidence": "svc_0",
+            "reason": "Trong các cấu hình đã đo, svc_0 đạt macro_f1 cao nhất: 0.88146 (cao hơn random_forest_0: 0.88016; hist_gradient_boosting_0: 0.87533; initial_lr: 0.87545; extra_trees_0: 0.87462; knn_0: 0.87199; gaussian_nb_0: 0.86318; decision_tree_0: 0.83881). Ngoài ra svc_0 cũng đạt secondary (meets_secondary=true). Vì vậy chọn svc_0 làm mốc để thử biến thể cùng họ SVC.",
+            "expectation": "Kỳ vọng một biến thể mới cùng họ SVC trong batch tiếp theo đạt macro_f1 ≥ 0.878 (xấp xỉ sát điểm hiện tại 0.88146, cho phép dao động nhỏ) và vẫn thỏa điều kiện phụ như leader hiện tại. Cơ sở: svc_0 đang dẫn đầu toàn lịch sử (leader_ids) và là tốt nhất trong nhóm vừa đo (batch_best).",
+            "previous_result": "no_prior_plan",
+            "choice_role": "leader",
+            "expected_min_score": 0.878
+          },
+          {
+            "choice": "svc_1",
+            "evidence": "svc_1",
+            "reason": "Trong các cấu hình SVC/so sánh đã đo, svc_1 đang đứng đầu: macro_f1=0.8830 (cao hơn svc_0=0.88146, svc_2=0.87847). Ngoài ra meets_secondary=true nên hợp để làm mốc cho các biến thể SVC ở lượt tới.",
+            "expectation": "Kỳ vọng ít nhất một biến thể mới cùng họ SVC trong nhóm kế tiếp đạt macro_f1 ≥ 0.882 và vẫn thỏa điều kiện phụ (meets_secondary). Cơ sở: svc_1 là leader_ids hiện tại (0.8830) và cũng là batch_best trong nhóm vừa đo, cho thấy điểm hiện tại có biên dao động thấp khi thử các biến thể SVC (svc_2 thấp hơn đáng kể).",
+            "previous_result": "met",
+            "choice_role": "leader",
+            "expected_min_score": 0.882
+          },
+          {
+            "choice": "0.5",
+            "evidence": "0.5",
+            "reason": "So với các ngưỡng: macro_f1 CV lần lượt 0.45→0.88173, 0.5→0.88363, 0.55→0.88179. Ngưỡng 0.5 cho macro_f1 cao nhất (0.88363), nên tối ưu theo mục tiêu maximize macro_f1.",
+            "expectation": "Giữ hướng đang dẫn đầu với svc_3: ngưỡng 0.5 kỳ vọng duy trì mức macro_f1 cao nhất trong ba lựa chọn ngưỡng và tránh giảm như khi chuyển sang 0.45 hoặc 0.55.",
+            "previous_result": "met"
+          }
+        ],
+        "usage_by_call": [
+          {
+            "prompt_tokens": 1248,
+            "completion_tokens": 272,
+            "cached_tokens": 0,
+            "cost_usd": 0.0005896,
+            "upper_cost_usd": 0.0005896
+          },
+          {
+            "prompt_tokens": 2291,
+            "completion_tokens": 321,
+            "cached_tokens": 0,
+            "cost_usd": 0.00085945,
+            "upper_cost_usd": 0.00085945
+          },
+          {
+            "prompt_tokens": 1074,
+            "completion_tokens": 211,
+            "cached_tokens": 0,
+            "cost_usd": 0.00047855,
+            "upper_cost_usd": 0.00047855
+          }
+        ]
+      },
+      "first_valid": {
+        "id": "185e1e8ad92c422b820cc1f5da7a5860",
+        "model": "first_valid",
+        "group": "maximize__numeric",
+        "calls": 0,
+        "usage": 0.0,
+        "charged": 0.0,
+        "result": {
+          "trials_sha256": "cc43da16650a3da340a81d441a311800b7c00985270f70feb4bb87f6820e709f",
+          "trial_count": 24,
+          "winning_trial": 11,
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "svc_step_11"
+          },
+          "cv": {
+            "macro_f1": 0.8836252058451523,
+            "recall": 0.85,
+            "precision": 0.9029823684135637,
+            "accuracy": 0.8841666666666667
+          },
+          "cutoff": 0.5,
+          "test": {
+            "macro_f1": 0.8917505933671178,
+            "recall": 0.8791666666666667,
+            "precision": 0.8940677966101694,
+            "accuracy": 0.892,
+            "TP": 211,
+            "FP": 25,
+            "FN": 29,
+            "TN": 235
+          },
+          "test_rows": 500,
+          "cv_trajectory": [
+            0.8754519475372513,
+            0.8388067058710164,
+            0.8801552339616575,
+            0.8746191580880005,
+            0.8753346985173063,
+            0.8814600375636014,
+            0.8719957826337129,
+            0.8631812424120349,
+            0.8823840921698812,
+            0.8764059088611288,
+            0.8836252058451523,
+            0.8830258784078713,
+            0.8815603608089919,
+            0.8836252058451523,
+            0.878289732231265,
+            0.8803637799402332,
+            0.8832965989596596,
+            0.8486744017525049,
+            0.8830258784078713,
+            0.8823840921698812,
+            0.8815603608089919,
+            0.8825315012754863,
+            0.8817179474870608,
+            0.8778280819387924
+          ]
+        },
+        "request_sha256": []
+      }
+    }
+  },
+  "comparison": {
+    "all_three": {
+      "test_means": {
+        "hypothesis-v1": 0.8273226206775841,
+        "079": 0.8176044497079975,
+        "first_valid": 0.8184152809475661
+      },
+      "comparison_vs": {
+        "079": {
+          "mean_delta": 0.009718170969586604,
+          "wins": 2,
+          "ties": 1,
+          "losses": 0
+        },
+        "first_valid": {
+          "mean_delta": 0.008907339730018041,
+          "wins": 2,
+          "ties": 1,
+          "losses": 0
+        }
+      }
+    },
+    "excluding_previously_used": {
+      "test_means": {
+        "hypothesis-v1": 0.8536587968293174,
+        "079": 0.84795443819932,
+        "first_valid": 0.8473597771154078
+      },
+      "comparison_vs": {
+        "079": {
+          "mean_delta": 0.005704358629997297,
+          "wins": 1,
+          "ties": 1,
+          "losses": 0
+        },
+        "first_valid": {
+          "mean_delta": 0.00629901971390967,
+          "wins": 1,
+          "ties": 1,
+          "losses": 0
+        }
+      }
+    },
+    "usage": {
+      "hypothesis-v1": 0.0372264,
+      "079": 0.00587955,
+      "first_valid": 0.0
+    },
+    "charged": {
+      "hypothesis-v1": 0.0372264,
+      "079": 0.00587955,
+      "first_valid": 0.0
+    },
+    "cases": {
+      "bankruptcy": {
+        "signals_met": [
+          9,
+          18,
+          19
+        ],
+        "new_leaders": [
+          9,
+          18,
+          19
+        ],
+        "test_delta_vs_079": 0.017745795648765217,
+        "test_delta_vs_rule": 0.014123979762234784
+      },
+      "pc4": {
+        "signals_met": [
+          19,
+          22
+        ],
+        "new_leaders": [
+          11,
+          14,
+          18,
+          19,
+          22
+        ],
+        "test_delta_vs_079": 0.011408717259994594,
+        "test_delta_vs_rule": 0.01259803942781934
+      },
+      "pumpkin": {
+        "signals_met": [
+          14,
+          18,
+          22
+        ],
+        "new_leaders": [
+          12,
+          13,
+          14,
+          18
+        ],
+        "test_delta_vs_079": 0.0,
+        "test_delta_vs_rule": 0.0
+      }
+    }
+  }
+}

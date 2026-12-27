@@ -1,0 +1,634 @@
+{
+  "reference": "093-three-datasets.json",
+  "reference_digest": "74290b74689823dbc757ea2763c880025da3148c5685a821e0d855429de0fae3",
+  "versions": {
+    "optuna": "4.9.0",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6"
+  },
+  "seed": 42,
+  "trials": 24,
+  "locked": {
+    "bankruptcy": {
+      "partitions_sha256": "8389762154d3f448d8916fe9a74abe0775ff79e01e387764b51152cd9bab582d",
+      "warmup_sha256": "9dab911577661dbc537941160efddaadba4eadb310fd89bc790c9aa5ba4790ca",
+      "catalogue_sha256": "8f24c2fdb002b2fc9f65236e88ad835ccbbbb9f9ab77035c9e7114ea0caa7706",
+      "selections": {
+        "random": {
+          "trials": [
+            "initial_lr",
+            "decision_tree_0",
+            "random_forest_0",
+            "extra_trees_0",
+            "hist_gradient_boosting_0",
+            "svc_0",
+            "knn_0",
+            "gaussian_nb_0",
+            "svc_4",
+            "gaussian_nb_2",
+            "logistic_regression_4",
+            "decision_tree_3",
+            "logistic_regression_2",
+            "decision_tree_2",
+            "knn_4",
+            "decision_tree_4",
+            "hist_gradient_boosting_2",
+            "logistic_regression_1",
+            "hist_gradient_boosting_1",
+            "logistic_regression_3",
+            "svc_1",
+            "svc_2",
+            "extra_trees_2",
+            "gaussian_nb_3"
+          ],
+          "cv": [
+            0.6855907965030713,
+            0.6299121691777028,
+            0.706967465186612,
+            0.7150304134360459,
+            0.7284459790207762,
+            0.634862613454526,
+            0.6532278670163897,
+            0.25951517774389754,
+            0.6494837172512669,
+            0.22421527194482072,
+            0.6565507184298339,
+            0.6322608431690322,
+            0.6490167008623534,
+            0.6499449322527632,
+            0.6771336558644641,
+            0.6045245029474945,
+            0.7279169782655163,
+            0.6894006484241091,
+            0.7327717844116656,
+            0.6845544050405946,
+            0.6418353213086533,
+            0.5309272222910485,
+            0.6898558604790944,
+            0.27954493454375284
+          ],
+          "winning_trial": 19,
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_1"
+          },
+          "cutoff": 0.05
+        },
+        "tpe": {
+          "trials": [
+            "initial_lr",
+            "decision_tree_0",
+            "random_forest_0",
+            "extra_trees_0",
+            "hist_gradient_boosting_0",
+            "svc_0",
+            "knn_0",
+            "gaussian_nb_0",
+            "random_forest_1",
+            "logistic_regression_4",
+            "hist_gradient_boosting_3",
+            "extra_trees_2",
+            "extra_trees_3",
+            "hist_gradient_boosting_2",
+            "hist_gradient_boosting_4",
+            "hist_gradient_boosting_1",
+            "decision_tree_1",
+            "gaussian_nb_4",
+            "svc_1",
+            "knn_4",
+            "logistic_regression_1",
+            "random_forest_4",
+            "gaussian_nb_1",
+            "svc_4"
+          ],
+          "cv": [
+            0.6855907965030713,
+            0.6299121691777028,
+            0.706967465186612,
+            0.7150304134360459,
+            0.7284459790207762,
+            0.634862613454526,
+            0.6532278670163897,
+            0.25951517774389754,
+            0.7094224143662751,
+            0.6565507184298339,
+            0.7076823737283452,
+            0.6898558604790944,
+            0.695461945604095,
+            0.7279169782655163,
+            0.734979831319384,
+            0.7327717844116656,
+            0.6560732338549831,
+            0.3356306117124512,
+            0.6418353213086533,
+            0.6771336558644641,
+            0.6894006484241091,
+            0.6990973365302174,
+            0.30481649552518175,
+            0.6494837172512669
+          ],
+          "winning_trial": 15,
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.05,
+              "max_iter": 200,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_4"
+          },
+          "cutoff": 0.03
+        }
+      }
+    },
+    "pc4": {
+      "partitions_sha256": "a43e101cfd5a432387b407d856fad017162ffec983218ee994f5a20ad52b65f0",
+      "warmup_sha256": "0ec6b4d81cdac953ee5645aeb65a235e7b067a472e42549d26da82b7c1a84f50",
+      "catalogue_sha256": "8f24c2fdb002b2fc9f65236e88ad835ccbbbb9f9ab77035c9e7114ea0caa7706",
+      "selections": {
+        "random": {
+          "trials": [
+            "initial_lr",
+            "decision_tree_0",
+            "random_forest_0",
+            "extra_trees_0",
+            "hist_gradient_boosting_0",
+            "svc_0",
+            "knn_0",
+            "gaussian_nb_0",
+            "svc_4",
+            "gaussian_nb_2",
+            "logistic_regression_4",
+            "decision_tree_3",
+            "logistic_regression_2",
+            "decision_tree_2",
+            "knn_4",
+            "decision_tree_4",
+            "hist_gradient_boosting_2",
+            "logistic_regression_1",
+            "hist_gradient_boosting_1",
+            "logistic_regression_3",
+            "svc_1",
+            "svc_2",
+            "extra_trees_2",
+            "gaussian_nb_3"
+          ],
+          "cv": [
+            0.7543645511970913,
+            0.7041830976237801,
+            0.7526175841164132,
+            0.7651641019328644,
+            0.7660037676829731,
+            0.7375151555301267,
+            0.7012324649182453,
+            0.6768964560860985,
+            0.7305925931547788,
+            0.6768964560860985,
+            0.7387084349372771,
+            0.7396909145281225,
+            0.7469043348795266,
+            0.7250077417371626,
+            0.7049756983331642,
+            0.678390120753343,
+            0.7635269127537728,
+            0.7484857693587571,
+            0.7657918902629651,
+            0.7644799490551225,
+            0.7568438661656313,
+            0.7283971432564642,
+            0.7414995205412467,
+            0.6768964560860985
+          ],
+          "winning_trial": 5,
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_0"
+          },
+          "cutoff": 0.05
+        },
+        "tpe": {
+          "trials": [
+            "initial_lr",
+            "decision_tree_0",
+            "random_forest_0",
+            "extra_trees_0",
+            "hist_gradient_boosting_0",
+            "svc_0",
+            "knn_0",
+            "gaussian_nb_0",
+            "random_forest_1",
+            "logistic_regression_4",
+            "hist_gradient_boosting_3",
+            "hist_gradient_boosting_2",
+            "hist_gradient_boosting_1",
+            "svc_3",
+            "hist_gradient_boosting_4",
+            "knn_4",
+            "decision_tree_3",
+            "extra_trees_4",
+            "gaussian_nb_3",
+            "random_forest_3",
+            "decision_tree_4",
+            "knn_3",
+            "gaussian_nb_4",
+            "svc_2"
+          ],
+          "cv": [
+            0.7543645511970913,
+            0.7041830976237801,
+            0.7526175841164132,
+            0.7651641019328644,
+            0.7660037676829731,
+            0.7375151555301267,
+            0.7012324649182453,
+            0.6768964560860985,
+            0.7515250469510559,
+            0.7387084349372771,
+            0.7687633641819458,
+            0.7635269127537728,
+            0.7657918902629651,
+            0.753831502170692,
+            0.767099107092362,
+            0.7049756983331642,
+            0.7396909145281225,
+            0.7228796519135662,
+            0.6768964560860985,
+            0.7641201478156856,
+            0.678390120753343,
+            0.7031450105335165,
+            0.6768964560860985,
+            0.7283971432564642
+          ],
+          "winning_trial": 11,
+          "config": {
+            "model_id": "hist_gradient_boosting",
+            "hyperparameters": {
+              "learning_rate": 0.1,
+              "max_iter": 100,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 0
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "hist_gradient_boosting_3"
+          },
+          "cutoff": 0.16
+        }
+      }
+    },
+    "pumpkin": {
+      "partitions_sha256": "6de791aab5cccad39cbff22550a4eeaf67cb878993a6c61733dd5bf214952956",
+      "warmup_sha256": "f66bdae9de6134c6046324b1a5d0ef157585dfee5641b36ea3c632f78ab70c52",
+      "catalogue_sha256": "8f24c2fdb002b2fc9f65236e88ad835ccbbbb9f9ab77035c9e7114ea0caa7706",
+      "selections": {
+        "random": {
+          "trials": [
+            "initial_lr",
+            "decision_tree_0",
+            "random_forest_0",
+            "extra_trees_0",
+            "hist_gradient_boosting_0",
+            "svc_0",
+            "knn_0",
+            "gaussian_nb_0",
+            "svc_4",
+            "gaussian_nb_2",
+            "logistic_regression_4",
+            "decision_tree_3",
+            "logistic_regression_2",
+            "decision_tree_2",
+            "knn_4",
+            "decision_tree_4",
+            "hist_gradient_boosting_2",
+            "logistic_regression_1",
+            "hist_gradient_boosting_1",
+            "logistic_regression_3",
+            "svc_1",
+            "svc_2",
+            "extra_trees_2",
+            "gaussian_nb_3"
+          ],
+          "cv": [
+            0.8754519475372513,
+            0.8388067058710164,
+            0.8801552339616575,
+            0.8746191580880005,
+            0.8753346985173063,
+            0.8814600375636014,
+            0.8719957826337129,
+            0.8631812424120349,
+            0.8805149050822946,
+            0.8631812424120349,
+            0.8693815496080637,
+            0.8554010657859822,
+            0.8739763981653823,
+            0.8630379325896959,
+            0.8759702806162478,
+            0.8627212242840626,
+            0.8771152504640115,
+            0.8715323730914019,
+            0.8757071279571352,
+            0.8783811696693036,
+            0.8830258784078713,
+            0.878467402320672,
+            0.8791021120553865,
+            0.8631812424120349
+          ],
+          "winning_trial": 21,
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": null,
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "svc_1"
+          },
+          "cutoff": 0.5
+        },
+        "tpe": {
+          "trials": [
+            "initial_lr",
+            "decision_tree_0",
+            "random_forest_0",
+            "extra_trees_0",
+            "hist_gradient_boosting_0",
+            "svc_0",
+            "knn_0",
+            "gaussian_nb_0",
+            "random_forest_1",
+            "logistic_regression_4",
+            "svc_3",
+            "svc_2",
+            "svc_1",
+            "hist_gradient_boosting_3",
+            "svc_4",
+            "knn_3",
+            "decision_tree_1",
+            "extra_trees_3",
+            "gaussian_nb_1",
+            "extra_trees_1",
+            "logistic_regression_3",
+            "decision_tree_3",
+            "knn_1",
+            "gaussian_nb_2"
+          ],
+          "cv": [
+            0.8754519475372513,
+            0.8388067058710164,
+            0.8801552339616575,
+            0.8746191580880005,
+            0.8753346985173063,
+            0.8814600375636014,
+            0.8719957826337129,
+            0.8631812424120349,
+            0.8801071474436996,
+            0.8693815496080637,
+            0.8836252058451523,
+            0.878467402320672,
+            0.8830258784078713,
+            0.8770350915849322,
+            0.8805149050822946,
+            0.8730797727372114,
+            0.869733247280644,
+            0.8761748554950953,
+            0.8631812424120349,
+            0.8773992830724792,
+            0.8783811696693036,
+            0.8554010657859822,
+            0.8749625056454423,
+            0.8631812424120349
+          ],
+          "winning_trial": 11,
+          "config": {
+            "model_id": "svc",
+            "hyperparameters": {
+              "C": 10.0,
+              "gamma": "scale"
+            },
+            "preprocessing": {
+              "numeric_imputation": "median",
+              "numeric_scaling": "standard"
+            },
+            "class_weight": "balanced",
+            "dataset": "upload",
+            "seed": 42,
+            "experiment_id": "svc_3"
+          },
+          "cutoff": 0.5
+        }
+      }
+    }
+  },
+  "selection_digest": "82240154e498d817965d741642a865b591582120c1cfbb6242df8c16b365c7bb",
+  "tests": {
+    "bankruptcy": {
+      "random": {
+        "macro_f1": 0.7403242669662781,
+        "recall": 0.7045454545454546,
+        "precision": 0.3924050632911392,
+        "accuracy": 0.9552785923753666,
+        "TP": 31,
+        "FP": 48,
+        "FN": 13,
+        "TN": 1272
+      },
+      "tpe": {
+        "macro_f1": 0.7569044727253524,
+        "recall": 0.7045454545454546,
+        "precision": 0.4305555555555556,
+        "accuracy": 0.9604105571847508,
+        "TP": 31,
+        "FP": 41,
+        "FN": 13,
+        "TN": 1279
+      },
+      "hypothesis-v1": {
+        "macro_f1": 0.7746502683741177,
+        "recall": 0.6363636363636364,
+        "precision": 0.509090909090909,
+        "accuracy": 0.968475073313783,
+        "TP": 28,
+        "FP": 27,
+        "FN": 16,
+        "TN": 1293
+      },
+      "079": {
+        "macro_f1": 0.7569044727253524,
+        "recall": 0.7045454545454546,
+        "precision": 0.4305555555555556,
+        "accuracy": 0.9604105571847508,
+        "TP": 31,
+        "FP": 41,
+        "FN": 13,
+        "TN": 1279
+      },
+      "first_valid": {
+        "macro_f1": 0.7605262886118829,
+        "recall": 0.6818181818181818,
+        "precision": 0.44776119402985076,
+        "accuracy": 0.9626099706744868,
+        "TP": 30,
+        "FP": 37,
+        "FN": 14,
+        "TN": 1283
+      }
+    },
+    "pc4": {
+      "random": {
+        "macro_f1": 0.7889757571775836,
+        "recall": 0.8333333333333334,
+        "precision": 0.5263157894736842,
+        "accuracy": 0.886986301369863,
+        "TP": 30,
+        "FP": 27,
+        "FN": 6,
+        "TN": 229
+      },
+      "tpe": {
+        "macro_f1": 0.770139071109945,
+        "recall": 0.8888888888888888,
+        "precision": 0.47761194029850745,
+        "accuracy": 0.8664383561643836,
+        "TP": 32,
+        "FP": 35,
+        "FN": 4,
+        "TN": 221
+      },
+      "hypothesis-v1": {
+        "macro_f1": 0.815567000291517,
+        "recall": 0.7777777777777778,
+        "precision": 0.6086956521739131,
+        "accuracy": 0.910958904109589,
+        "TP": 28,
+        "FP": 18,
+        "FN": 8,
+        "TN": 238
+      },
+      "079": {
+        "macro_f1": 0.8041582830315224,
+        "recall": 0.8055555555555556,
+        "precision": 0.5686274509803921,
+        "accuracy": 0.9006849315068494,
+        "TP": 29,
+        "FP": 22,
+        "FN": 7,
+        "TN": 234
+      },
+      "first_valid": {
+        "macro_f1": 0.8029689608636976,
+        "recall": 0.8333333333333334,
+        "precision": 0.5555555555555556,
+        "accuracy": 0.8972602739726028,
+        "TP": 30,
+        "FP": 24,
+        "FN": 6,
+        "TN": 232
+      }
+    },
+    "pumpkin": {
+      "random": {
+        "macro_f1": 0.8977016981518107,
+        "recall": 0.8791666666666667,
+        "precision": 0.9055793991416309,
+        "accuracy": 0.898,
+        "TP": 211,
+        "FP": 22,
+        "FN": 29,
+        "TN": 238
+      },
+      "tpe": {
+        "macro_f1": 0.8917505933671178,
+        "recall": 0.8791666666666667,
+        "precision": 0.8940677966101694,
+        "accuracy": 0.892,
+        "TP": 211,
+        "FP": 25,
+        "FN": 29,
+        "TN": 235
+      },
+      "hypothesis-v1": {
+        "macro_f1": 0.8917505933671178,
+        "recall": 0.8791666666666667,
+        "precision": 0.8940677966101694,
+        "accuracy": 0.892,
+        "TP": 211,
+        "FP": 25,
+        "FN": 29,
+        "TN": 235
+      },
+      "079": {
+        "macro_f1": 0.8917505933671178,
+        "recall": 0.8791666666666667,
+        "precision": 0.8940677966101694,
+        "accuracy": 0.892,
+        "TP": 211,
+        "FP": 25,
+        "FN": 29,
+        "TN": 235
+      },
+      "first_valid": {
+        "macro_f1": 0.8917505933671178,
+        "recall": 0.8791666666666667,
+        "precision": 0.8940677966101694,
+        "accuracy": 0.892,
+        "TP": 211,
+        "FP": 25,
+        "FN": 29,
+        "TN": 235
+      }
+    }
+  },
+  "mean_test_macro_f1": {
+    "random": 0.8090005740985574,
+    "tpe": 0.8062647124008051,
+    "hypothesis-v1": 0.8273226206775841,
+    "079": 0.8176044497079975,
+    "first_valid": 0.8184152809475661
+  }
+}

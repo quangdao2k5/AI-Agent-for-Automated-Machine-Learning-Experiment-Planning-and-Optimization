@@ -1,0 +1,1436 @@
+{
+  "date": "2026-12-24",
+  "python": "3.11.15",
+  "sklearn": "1.9.1",
+  "note": "Screening uses the web CSV loader and full 3x3 CV. Trial 1 uses its chosen cutoff. Single edits start independently from the same first eight. Recorded times are seconds from clicking Run. CLI checks reuse training features, not holdout metrics.",
+  "candidates": [
+    {
+      "dataset": "sonar",
+      "source": "artifacts/week7/grounded_extension_v1/sources/data_40.arff",
+      "source_sha256": "bfd26fdabb55f092db0ad81642bd171b511b1cd48e3179a1c2262fb5dc87b944",
+      "sha256": "f6f1b4fb6426191fa8719ec7bc6df9abfda72269343e691c3ffc3927a29ee2c6",
+      "rows": 208,
+      "features": 60,
+      "positive_count": 111,
+      "unique_features": 208,
+      "options": {
+        "metric": "macro_f1",
+        "mode": "maximize",
+        "label": "Class",
+        "positive": "Mine",
+        "exclude": []
+      },
+      "seconds": 1.43,
+      "macro": {
+        "goal": {
+          "metric": "macro_f1",
+          "secondary": null,
+          "minimum": null,
+          "mode": "maximize",
+          "target": null
+        },
+        "trial_1": 0.7861837773502359,
+        "best_at_8": 0.8553509290772258,
+        "leader": "extra_trees_0",
+        "step_9_independent": {
+          "tested": 45,
+          "higher_rank": 8,
+          "higher_primary": 8,
+          "improving": [
+            {
+              "parent": "extra_trees_0",
+              "param": "class_weight",
+              "setting": "balanced",
+              "values": {
+                "macro_f1": 0.8617016864114512,
+                "recall": 0.8588588588588588,
+                "precision": 0.8808851698759955,
+                "accuracy": 0.8621794871794872
+              }
+            },
+            {
+              "parent": "extra_trees_0",
+              "param": "n_estimators",
+              "setting": 200,
+              "values": {
+                "macro_f1": 0.8602630561791336,
+                "recall": 0.8408408408408409,
+                "precision": 0.8936644856854525,
+                "accuracy": 0.860576923076923
+              }
+            },
+            {
+              "parent": "extra_trees_0",
+              "param": "n_estimators",
+              "setting": 400,
+              "values": {
+                "macro_f1": 0.8668312511178263,
+                "recall": 0.8408408408408409,
+                "precision": 0.9039235607160135,
+                "accuracy": 0.8669871794871794
+              }
+            },
+            {
+              "parent": "extra_trees_0",
+              "param": "min_samples_leaf",
+              "setting": 2,
+              "values": {
+                "macro_f1": 0.8586040367687078,
+                "recall": 0.8438438438438438,
+                "precision": 0.8881023881023881,
+                "accuracy": 0.8589743589743589
+              }
+            },
+            {
+              "parent": "extra_trees_0",
+              "param": "max_features",
+              "setting": "log2",
+              "values": {
+                "macro_f1": 0.8568130640797981,
+                "recall": 0.9159159159159159,
+                "precision": 0.8365584435811518,
+                "accuracy": 0.858974358974359
+              }
+            },
+            {
+              "parent": "extra_trees_0",
+              "param": "max_features",
+              "setting": 1.0,
+              "values": {
+                "macro_f1": 0.8570587829629717,
+                "recall": 0.9099099099099099,
+                "precision": 0.840105473789365,
+                "accuracy": 0.8589743589743589
+              }
+            },
+            {
+              "parent": "hist_gradient_boosting_0",
+              "param": "learning_rate",
+              "setting": 0.3,
+              "values": {
+                "macro_f1": 0.8730882995365664,
+                "recall": 0.8618618618618618,
+                "precision": 0.8973047223047224,
+                "accuracy": 0.8733974358974358
+              }
+            },
+            {
+              "parent": "svc_0",
+              "param": "C",
+              "setting": 10.0,
+              "values": {
+                "macro_f1": 0.8637779154204918,
+                "recall": 0.9099099099099099,
+                "precision": 0.8493711821775062,
+                "accuracy": 0.8653846153846154
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dataset": "iono",
+      "source": "artifacts/budget_repair_v4/sources/data_59.arff",
+      "source_sha256": "bcbf8c656fe9a44a87df76003b9b2b6b36bfc52c01f0e316014cebbce9ccb701",
+      "sha256": "69df8b1d2712c32aebdde2f47d5b4095deec3c88c278a5f3beca7a0bf223d8da",
+      "rows": 351,
+      "features": 34,
+      "positive_count": 126,
+      "unique_features": 350,
+      "options": {
+        "metric": "macro_f1",
+        "mode": "maximize",
+        "label": "class",
+        "positive": "b",
+        "exclude": []
+      },
+      "seconds": 1.49,
+      "macro": {
+        "goal": {
+          "metric": "macro_f1",
+          "secondary": null,
+          "minimum": null,
+          "mode": "maximize",
+          "target": null
+        },
+        "trial_1": 0.8558226653272935,
+        "best_at_8": 0.9415422549655511,
+        "leader": "svc_0",
+        "step_9_independent": {
+          "tested": 43,
+          "higher_rank": 1,
+          "higher_primary": 1,
+          "improving": [
+            {
+              "parent": "svc_0",
+              "param": "gamma",
+              "setting": 0.1,
+              "values": {
+                "macro_f1": 0.9435586064568264,
+                "recall": 0.9391534391534391,
+                "precision": 0.9174095607235143,
+                "accuracy": 0.9477682811016145
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dataset": "churn",
+      "source": "artifacts/feedback_adaptive_confirmation/sources/churn.zip",
+      "source_sha256": "696c3a1812267980751f30d19193a1b430ac4ad76172bb089e664c96813ead66",
+      "sha256": "b37b48e92a2cc7a0a9ba7c18bacb32548e3123935f053cb4a5d723a56f4a77d0",
+      "rows": 3150,
+      "features": 11,
+      "positive_count": 495,
+      "unique_features": 2826,
+      "options": {
+        "metric": "macro_f1",
+        "mode": "maximize",
+        "label": "Churn",
+        "positive": "1",
+        "exclude": []
+      },
+      "seconds": 3.33,
+      "macro": {
+        "goal": {
+          "metric": "macro_f1",
+          "secondary": null,
+          "minimum": null,
+          "mode": "maximize",
+          "target": null
+        },
+        "trial_1": 0.7941464882557424,
+        "best_at_8": 0.9227676313144914,
+        "leader": "extra_trees_0"
+      },
+      "recall_with_floor": {
+        "goal": {
+          "metric": "recall",
+          "secondary": "precision",
+          "minimum": 0.85,
+          "mode": "maximize",
+          "target": null
+        },
+        "trial_1": 0.42962962962962964,
+        "best_at_8": 0.8828282828282829,
+        "leader": "extra_trees_0",
+        "step_9_independent": {
+          "tested": 41,
+          "higher_rank": 2,
+          "higher_primary": 1,
+          "improving": [
+            {
+              "parent": "extra_trees_0",
+              "param": "n_estimators",
+              "setting": 400,
+              "values": {
+                "macro_f1": 0.9231567143745835,
+                "recall": 0.8828282828282829,
+                "precision": 0.8591431838219283,
+                "accuracy": 0.9588359788359789
+              }
+            },
+            {
+              "parent": "extra_trees_0",
+              "param": "max_features",
+              "setting": 1.0,
+              "values": {
+                "macro_f1": 0.9272720049346278,
+                "recall": 0.8956228956228957,
+                "precision": 0.8608814761611229,
+                "accuracy": 0.9608465608465608
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dataset": "qsar",
+      "source": "artifacts/week7/grounded_suite_v1/sources/data_1494.arff",
+      "source_sha256": "959bdf9d436405525d63b01c85d8d5f6f9d5f8ff90f9b1d163ef8b5d7255722c",
+      "sha256": "0425d6a0dc16947cd23aa3c3c64e18435e642300bb7fab5387b9b65609f2337b",
+      "rows": 1055,
+      "features": 41,
+      "positive_count": 699,
+      "unique_features": 1052,
+      "options": {
+        "metric": "macro_f1",
+        "mode": "maximize",
+        "label": "Class",
+        "positive": "1",
+        "exclude": []
+      },
+      "seconds": 2.77,
+      "macro": {
+        "goal": {
+          "metric": "macro_f1",
+          "secondary": null,
+          "minimum": null,
+          "mode": "maximize",
+          "target": null
+        },
+        "trial_1": 0.8546722328564194,
+        "best_at_8": 0.8618848002479368,
+        "leader": "svc_0"
+      }
+    },
+    {
+      "dataset": "banknote",
+      "source": "artifacts/week7/grounded_suite_v1/sources/data_1462.arff",
+      "source_sha256": "ba23e986caffafbdce29c651278bb0455cdae5c2274e86afe4716c47a4fb278d",
+      "sha256": "ef25eed5515f369311c031236ab993afa3c12600eae2c881f42be6f08077eef5",
+      "rows": 1372,
+      "features": 4,
+      "positive_count": 610,
+      "unique_features": 1348,
+      "options": {
+        "metric": "macro_f1",
+        "mode": "maximize",
+        "label": "Class",
+        "positive": "2",
+        "exclude": []
+      },
+      "seconds": 1.79,
+      "macro": {
+        "goal": {
+          "metric": "macro_f1",
+          "secondary": null,
+          "minimum": null,
+          "mode": "maximize",
+          "target": null
+        },
+        "trial_1": 0.9881843268609235,
+        "best_at_8": 1.0,
+        "leader": "svc_0"
+      }
+    },
+    {
+      "dataset": "pc4",
+      "source": "results/studio/assessment093/sources/pc4.arff",
+      "source_sha256": "a257bbf9d05df9b6a12675e5a74da2b138c59591f24bc3866c68f8abc67624c1",
+      "sha256": "080d4c5581f0564636f36b6ee4586c76349f5d09ceb800f31438711e0ae01a3c",
+      "rows": 1458,
+      "features": 37,
+      "positive_count": 178,
+      "unique_features": 1343,
+      "options": {
+        "metric": "macro_f1",
+        "mode": "maximize",
+        "label": "c",
+        "positive": "TRUE",
+        "exclude": []
+      },
+      "seconds": 2.99,
+      "macro": {
+        "goal": {
+          "metric": "macro_f1",
+          "secondary": null,
+          "minimum": null,
+          "mode": "maximize",
+          "target": null
+        },
+        "trial_1": 0.7628485050049787,
+        "best_at_8": 0.7869966431785306,
+        "leader": "hist_gradient_boosting_0"
+      }
+    },
+    {
+      "dataset": "phoneme",
+      "source": "artifacts/week7/grounded_suite_v1/sources/data_1489.arff",
+      "source_sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+      "sha256": "b2992270f8816e0120d58afea5aa05ee0abc843c77e6b10327bee5e70d7809ca",
+      "rows": 5404,
+      "features": 5,
+      "positive_count": 1586,
+      "unique_features": 5395,
+      "options": {
+        "metric": "macro_f1",
+        "mode": "maximize",
+        "label": "Class",
+        "positive": "2",
+        "exclude": []
+      },
+      "seconds": 6.3,
+      "macro": {
+        "goal": {
+          "metric": "macro_f1",
+          "secondary": null,
+          "minimum": null,
+          "mode": "maximize",
+          "target": null
+        },
+        "trial_1": 0.7267624728411576,
+        "best_at_8": 0.887874286602135,
+        "leader": "extra_trees_0"
+      }
+    },
+    {
+      "dataset": "spam",
+      "source": "data/prepared/spambase.csv",
+      "source_sha256": "913198dc260892a152e5444fc060527eaaca48bfeed3483f01c06f8d42d72eb5",
+      "sha256": "294f6669272928152a8f5cf9aec31bfd902eb06a05b8bc87baf0110a95e8ee83",
+      "rows": 4601,
+      "features": 57,
+      "positive_count": 1813,
+      "unique_features": 4207,
+      "options": {
+        "metric": "macro_f1",
+        "mode": "maximize",
+        "label": "spam",
+        "positive": "1",
+        "exclude": []
+      },
+      "seconds": 9.18,
+      "macro": {
+        "goal": {
+          "metric": "macro_f1",
+          "secondary": null,
+          "minimum": null,
+          "mode": "maximize",
+          "target": null
+        },
+        "trial_1": 0.9174599002720866,
+        "best_at_8": 0.9482916105619065,
+        "leader": "hist_gradient_boosting_0"
+      }
+    }
+  ],
+  "runs": [
+    {
+      "name": "01-Sonar.csv",
+      "agent_model": "gpt-5.4-nano-2026-03-17",
+      "goal": {
+        "metric": "macro_f1",
+        "secondary": null,
+        "minimum": null,
+        "mode": "maximize",
+        "target": null
+      },
+      "strategy": "hypothesis-v1",
+      "evaluation": "full_cv",
+      "rows": 208,
+      "label": "Class",
+      "positive": "Mine",
+      "features": 60,
+      "cv_repeats": 3,
+      "cv_folds": 3,
+      "train_rows": 208,
+      "baseline": {
+        "macro_f1": 0.7861837773502359,
+        "recall": 0.7897897897897898,
+        "precision": 0.8065751858204688,
+        "accuracy": 0.7868589743589743
+      },
+      "cap": 0.066,
+      "charged": 0.012363,
+      "usage": 0.012363,
+      "calls": 16,
+      "stop_code": "search_complete",
+      "winner": "extra_trees_step_14",
+      "feasible": true,
+      "ui": {
+        "name": "01-Sonar",
+        "started": "2026-12-24T13:42:53.808Z",
+        "rows": 208,
+        "url": "http://127.0.0.1:8765/#run/c569fa3382634e26a8eae5a319e37977",
+        "id": "c569fa3382634e26a8eae5a319e37977",
+        "warmup": 2,
+        "agent": 11.5,
+        "finished": 67.1,
+        "export": "ready",
+        "status": "done",
+        "shown": 67.3,
+        "downloaded": true,
+        "dots": 24,
+        "errors": []
+      },
+      "sha256": "f6f1b4fb6426191fa8719ec7bc6df9abfda72269343e691c3ffc3927a29ee2c6",
+      "positive_count": 111,
+      "warmup_best": "extra_trees_0",
+      "steps": [
+        {
+          "id": "initial_lr",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.7861837773502359,
+            "recall": 0.7897897897897898,
+            "precision": 0.8065751858204688,
+            "accuracy": 0.7868589743589743
+          }
+        },
+        {
+          "id": "decision_tree_0",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.7124031181555059,
+            "recall": 0.7117117117117117,
+            "precision": 0.7405980681358089,
+            "accuracy": 0.7131410256410255
+          }
+        },
+        {
+          "id": "random_forest_0",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8296512513890987,
+            "recall": 0.8258258258258259,
+            "precision": 0.8515610961365678,
+            "accuracy": 0.8301282051282052
+          }
+        },
+        {
+          "id": "extra_trees_0",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8553509290772258,
+            "recall": 0.8468468468468467,
+            "precision": 0.8795457279424942,
+            "accuracy": 0.8557692307692308
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_0",
+          "cutoff": 0.45,
+          "values": {
+            "macro_f1": 0.8431412443693728,
+            "recall": 0.8798798798798799,
+            "precision": 0.8371941669155292,
+            "accuracy": 0.844551282051282
+          }
+        },
+        {
+          "id": "svc_0",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8252150390317964,
+            "recall": 0.7807807807807808,
+            "precision": 0.880345596432553,
+            "accuracy": 0.8253205128205128
+          }
+        },
+        {
+          "id": "knn_0",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.7805833907364427,
+            "recall": 0.8708708708708709,
+            "precision": 0.7616305117946153,
+            "accuracy": 0.7852564102564102
+          }
+        },
+        {
+          "id": "gaussian_nb_0",
+          "cutoff": 0.1,
+          "values": {
+            "macro_f1": 0.6953796372054232,
+            "recall": 0.6576576576576576,
+            "precision": 0.7423348293879112,
+            "accuracy": 0.6955128205128206
+          }
+        },
+        {
+          "id": "extra_trees_step_9",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8586040367687078,
+            "recall": 0.8438438438438438,
+            "precision": 0.8881023881023881,
+            "accuracy": 0.8589743589743589
+          },
+          "parent": "extra_trees_0",
+          "parameter": "min_samples_leaf",
+          "old": 1,
+          "new": 2,
+          "plan": {
+            "move": "m8",
+            "signal": "macro_f1",
+            "previous_result": "no_prior_plan",
+            "update": "Giữ hướng với ExtraTrees nhưng tăng min_samples_leaf để giảm lỗi phân lớp hiếm; kỳ vọng giảm dao động giữa lớp và cải thiện macro_f1, đặc biệt nếu FN đang chiếm nhiều hơn.",
+            "mechanism": "Tăng min_samples_leaf làm cây bớt tách sâu, giảm overfitting và FN do nhiễu nhỏ. Rủi ro: giảm độ linh hoạt, có thể tăng FP nếu làm mô hình quá “bảo thủ”."
+          },
+          "fixed_delta": 0.0032531076914820156,
+          "fixed_cutoff": 0.55
+        },
+        {
+          "id": "extra_trees_step_10",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.842677812458314,
+            "recall": 0.8258258258258259,
+            "precision": 0.8732904059636732,
+            "accuracy": 0.8429487179487181
+          },
+          "parent": "extra_trees_step_9",
+          "parameter": "max_features",
+          "old": "sqrt",
+          "new": "log2",
+          "plan": {
+            "move": "m11",
+            "signal": "macro_f1",
+            "previous_result": "met",
+            "update": "Gợi ý giữ hướng ExtraTrees nhưng tinh chỉnh max_features để giảm dao động; nếu trước tăng chủ yếu nhờ giảm FN, thay này có thể cải thiện cân bằng lớp khác.",
+            "mechanism": "Đổi max_features sang log2 có thể giảm lỗi do nhiễu/overfitting và làm mô hình phân tách lớp ổn định hơn, giảm dao động giữa CV. Rủi ro: quá bảo thủ làm giảm recall một số lớp."
+          },
+          "fixed_delta": -0.01592622431039381,
+          "fixed_cutoff": 0.55
+        },
+        {
+          "id": "extra_trees_step_11",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8667658808606838,
+            "recall": 0.846846846846847,
+            "precision": 0.8985088985088985,
+            "accuracy": 0.8669871794871794
+          },
+          "parent": "extra_trees_step_9",
+          "parameter": "max_features",
+          "old": "sqrt",
+          "new": 1.0,
+          "plan": {
+            "move": "m11",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gợi ý bỏ hướng max_features log2; nó làm macro_f1 và recall giảm đồng loạt. Thử đổi sang max_features 1.0 để lấy lại cân bằng giữa precision–recall, giảm thiên lệch do chọn thuộc tính quá hẹp.",
+            "mechanism": "Đổi cơ chế trộn thuộc tính: max_features 1.0 giảm lỗi do thiếu thông tin (FN tăng) và có thể điều chỉnh precision. Rủi ro: tăng phương sai/overfit, khiến dao động CV lớn hơn nếu dữ liệu nhiễu."
+          },
+          "fixed_delta": 0.008161844091976067,
+          "fixed_cutoff": 0.55
+        },
+        {
+          "id": "extra_trees_step_12",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8471878830993363,
+            "recall": 0.8438438438438438,
+            "precision": 0.8688797156289416,
+            "accuracy": 0.8477564102564102
+          },
+          "parent": "extra_trees_step_11",
+          "parameter": "min_samples_leaf",
+          "old": 2,
+          "new": 5,
+          "plan": {
+            "move": "m9",
+            "signal": "macro_f1",
+            "previous_result": "met",
+            "update": "Nếu đang ở vùng tốt, tăng min_samples_leaf có thể giảm dao động, giảm lỗi phân loại hiếm lớp, nhắm giữ FN lẫn FP ổn định hơn nên CV macro_f1 tăng/không giảm.",
+            "mechanism": "Đổi min_samples_leaf từ nhỏ lên lớn làm mô hình bớt tách theo nhiễu; có thể giảm overfitting gây dao động giữa fold (giảm FN hoặc FP tuỳ lớp), nhưng rủi ro underfitting làm macro_f1 giảm nếu quá mạnh."
+          },
+          "fixed_delta": -0.0195779977613475,
+          "fixed_cutoff": 0.55
+        },
+        {
+          "id": "extra_trees_step_13",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.8620617942202333,
+            "recall": 0.9129129129129128,
+            "precision": 0.844679460241864,
+            "accuracy": 0.8637820512820512
+          },
+          "parent": "extra_trees_step_11",
+          "parameter": "n_estimators",
+          "old": 100,
+          "new": 400,
+          "plan": {
+            "move": "m3",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Bỏ hướng max_features=log2 vì làm giảm macro_f1 rõ rệt; ưu tiên giữ cấu hình tốt và thử tăng n_estimators để giảm dao động, có thể cải thiện macro_f1.",
+            "mechanism": "Tăng số cây làm mô hình trung bình hóa tốt hơn, giảm phương sai và lỗi dao động giữa CV; rủi ro là tăng thời gian và có thể không cải thiện nếu lỗi chủ yếu do phân bố ngưỡng/lớp hiếm."
+          },
+          "fixed_delta": -0.006449796684420472,
+          "fixed_cutoff": 0.55
+        },
+        {
+          "id": "extra_trees_step_14",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8683639615620278,
+            "recall": 0.8498498498498499,
+            "precision": 0.8987445887445887,
+            "accuracy": 0.8685897435897436
+          },
+          "parent": "extra_trees_step_11",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 10,
+          "plan": {
+            "move": "m5",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Giữ hướng tăng macro_f1 bằng kiểm soát độ phức tạp; đổi max_depth để giảm dao động, vì thử n_estimators và max_features trước đó làm giảm.",
+            "mechanism": "max_depth giới hạn cây, giảm overfit nên kỳ vọng giảm cả FN/FP theo từng lớp; rủi ro là underfit nếu cắt quá mạnh, gây macro_f1 giảm."
+          },
+          "fixed_delta": 0.001598080701343929,
+          "fixed_cutoff": 0.55
+        },
+        {
+          "id": "extra_trees_step_15",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8666769455776261,
+            "recall": 0.8558558558558559,
+            "precision": 0.8909324622690016,
+            "accuracy": 0.8669871794871794
+          },
+          "parent": "extra_trees_step_14",
+          "parameter": "class_weight",
+          "old": null,
+          "new": "balanced",
+          "plan": {
+            "move": "m1",
+            "signal": "macro_f1",
+            "previous_result": "met",
+            "update": "Vì các thử điều chỉnh max_depth, n_estimators và min_samples_leaf gần đây cho kết quả giảm/dao động, nên thử đổi class_weight balanced để bù lệch lớp. Kỳ vọng macro_f1 tăng nhờ giảm FN hoặc FP theo lớp khó.",
+            "mechanism": "class_weight cân bằng trọng số theo tần suất lớp, có thể giảm lỗi thiên về lớp đa số (FN cao hoặc FP cao) bằng cách điều chỉnh ngưỡng ra quyết định qua học. Rủi ro: làm tăng dao động và có thể làm giảm precision ở vài lớp."
+          },
+          "fixed_delta": -0.0016870159844016852,
+          "fixed_cutoff": 0.55
+        },
+        {
+          "id": "extra_trees_step_16",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8667658808606838,
+            "recall": 0.846846846846847,
+            "precision": 0.8985088985088985,
+            "accuracy": 0.8669871794871794
+          },
+          "parent": "extra_trees_step_14",
+          "parameter": "max_depth",
+          "old": 10,
+          "new": 20,
+          "plan": {
+            "move": "m5",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Giả thuyết tăng độ phức tạp (depth cao hơn) sẽ bù suy giảm macro-F1: kỳ vọng cải thiện FN/recall; nếu precision giảm mạnh thì hướng này sẽ bị loại nhanh.",
+            "mechanism": "Đổi max_depth tăng khả năng mô hình học quan hệ phi tuyến, có thể giảm lỗi bỏ sót (FN) nhưng rủi ro tăng nhiễu gây FP cao hơn. Cần kiểm chứng vì lần trước điều chỉnh leaf/n_estimators đã làm giảm macro-F1."
+          },
+          "fixed_delta": -0.001598080701343929,
+          "fixed_cutoff": 0.55
+        },
+        {
+          "id": "extra_trees_step_17",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.8385335948111278,
+            "recall": 0.903903903903904,
+            "precision": 0.819845135099306,
+            "accuracy": 0.8413461538461539
+          },
+          "parent": "extra_trees_step_14",
+          "parameter": "max_features",
+          "old": 1.0,
+          "new": "log2",
+          "plan": {
+            "move": "m10",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Giữ cutoff hiện tại, đổi max_features sang log2 để tăng đa dạng cây. Kỳ vọng macro_f1 nhích lên, giảm dao động từ cấu trúc phân nhánh quá giống.",
+            "mechanism": "max_features nhỏ hơn làm mỗi cây xem ít đặc trưng hơn, giảm overfitting và hạn chế thiên lệch theo vài biến nổi bật. Rủi ro: tăng bias có thể kéo recall giảm, nhất là nếu tín hiệu phân tán."
+          },
+          "fixed_delta": -0.033727164417584166,
+          "fixed_cutoff": 0.55
+        },
+        {
+          "id": "extra_trees_step_18",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8471878830993363,
+            "recall": 0.8438438438438438,
+            "precision": 0.8688797156289416,
+            "accuracy": 0.8477564102564102
+          },
+          "parent": "extra_trees_step_14",
+          "parameter": "min_samples_leaf",
+          "old": 2,
+          "new": 5,
+          "plan": {
+            "move": "m6",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gần nhất giảm macro-F1 khi đổi tham số/giảm ổn định ngưỡng; nên quay lại ExtraTrees nhưng tăng min_samples_leaf để giảm dao động, mục tiêu tăng macro-F1 tại ngưỡng mới.",
+            "mechanism": "Tăng min_samples_leaf làm cây bớt tách nhỏ, giảm overfit nên thường giảm cả FP lẫn FN mất cân bằng. Rủi ro: làm mô hình quá đơn giản, recall có thể giảm nếu biên lớp khó tách."
+          },
+          "fixed_delta": -0.021176078462691428,
+          "fixed_cutoff": 0.55
+        },
+        {
+          "id": "extra_trees_step_19",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8554113162222688,
+            "recall": 0.8438438438438438,
+            "precision": 0.8817448411507818,
+            "accuracy": 0.8557692307692308
+          },
+          "parent": "extra_trees_step_14",
+          "parameter": "max_features",
+          "old": 1.0,
+          "new": "sqrt",
+          "plan": {
+            "move": "m8",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Vì lần trước đổi min_samples_leaf làm macro_f1 giảm, ta quay về cấu trúc mạnh hơn và chỉ đổi max_features sang sqrt để giảm dao động, kỳ vọng cải thiện cả recall lẫn precision.",
+            "mechanism": "max_features giảm làm mô hình học ít đặc trưng hơn mỗi cây/nhánh, có thể giảm overfitting và giảm lỗi FP/FN mất cân bằng. Rủi ro: underfitting nếu thông tin bị cắt quá mạnh, làm recall tụt."
+          },
+          "fixed_delta": -0.012952645339758928,
+          "fixed_cutoff": 0.55
+        },
+        {
+          "id": "hist_gradient_boosting_step_20",
+          "cutoff": 0.6,
+          "values": {
+            "macro_f1": 0.8426277041567561,
+            "recall": 0.831831831831832,
+            "precision": 0.8683874796024328,
+            "accuracy": 0.842948717948718
+          },
+          "parent": "hist_gradient_boosting_0",
+          "parameter": "class_weight",
+          "old": null,
+          "new": "balanced",
+          "plan": {
+            "move": "m8",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gợi ý bỏ các chỉnh tham số ở extra_trees vì đều làm giảm macro_f1; thử đổi sang hist gradient boosting để đổi cơ chế cân bằng FP/FN và giảm dao động.",
+            "mechanism": "class_weight=balanced có thể tăng phạt lớp hiếm, kéo recall lên hoặc giảm FN, cải thiện macro_f1; rủi ro là precision giảm, làm tăng FP nếu ngưỡng không đổi."
+          },
+          "fixed_delta": -0.0012350181282066997,
+          "fixed_cutoff": 0.45
+        },
+        {
+          "id": "svc_step_21",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.8227260807274641,
+            "recall": 0.8378378378378377,
+            "precision": 0.833849347022083,
+            "accuracy": 0.8237179487179488
+          },
+          "parent": "svc_0",
+          "parameter": "class_weight",
+          "old": null,
+          "new": "balanced",
+          "plan": {
+            "move": "m31",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Hướng hiện tại (giữ cutoff, tối ưu mẫu hiếm) vừa làm macro_f1 giảm nhẹ. Với SVC, đổi class_weight có thể bù FN khác cách tính nên đáng thử lại ở mô hình khác.",
+            "mechanism": "class_weight=balanced đổi trọng số theo tần suất lớp, mục tiêu giảm lỗi FN (bỏ sót) và tăng recall; rủi ro tăng FP/giảm precision, nên macro_f1 có thể dao động."
+          },
+          "fixed_delta": -0.004802405605794702,
+          "fixed_cutoff": 0.55
+        },
+        {
+          "id": "extra_trees_step_22",
+          "cutoff": 0.6,
+          "values": {
+            "macro_f1": 0.7963406077489347,
+            "recall": 0.7387387387387387,
+            "precision": 0.861988131802871,
+            "accuracy": 0.7964743589743589
+          },
+          "parent": "extra_trees_step_14",
+          "parameter": "max_depth",
+          "old": 10,
+          "new": 3,
+          "plan": {
+            "move": "m3",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gợi ý bỏ hướng tăng max_features/min_samples_leaf vì đều làm macro_f1 giảm; chuyển sang giảm max_depth để giảm overfit, tăng ổn định CV.",
+            "mechanism": "Giảm max_depth làm mô hình bớt phức tạp, giảm dao động và giảm FN do tổng quát hóa tốt hơn; rủi ro là recall/precision có thể lệch nếu underfit."
+          },
+          "fixed_delta": -0.0907881647014962,
+          "fixed_cutoff": 0.55
+        },
+        {
+          "id": "extra_trees_step_23",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.8620617942202333,
+            "recall": 0.9129129129129128,
+            "precision": 0.844679460241864,
+            "accuracy": 0.8637820512820512
+          },
+          "parent": "extra_trees_step_14",
+          "parameter": "n_estimators",
+          "old": 100,
+          "new": 400,
+          "plan": {
+            "move": "m2",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gợi ý tiếp tục hướng ExtraTrees nhưng đổi lượng học để giảm dao động; thử n_estimators cao hơn, giữ cutoff gốc để đánh giá ổn định macro_f1 và hạn chế rủi ro suy giảm giống max_depth.",
+            "mechanism": "Tăng n_estimators thường làm trung bình hoá lỗi ngẫu nhiên, giảm cả FP/FN theo từng lớp. Rủi ro: nếu hiện tại bị lệch bias, tăng cây có thể không cải thiện và chỉ làm quá khớp nhẹ."
+          },
+          "fixed_delta": -0.008047877385764401,
+          "fixed_cutoff": 0.55
+        },
+        {
+          "id": "extra_trees_step_24",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.8522589430100173,
+            "recall": 0.8408408408408409,
+            "precision": 0.8777004335348355,
+            "accuracy": 0.8525641025641025
+          },
+          "parent": "extra_trees_step_14",
+          "parameter": "max_depth",
+          "old": 10,
+          "new": 5,
+          "plan": {
+            "move": "m2",
+            "signal": "macro_f1",
+            "previous_result": "missed",
+            "update": "Gần đây đổi n_estimators và max_depth quá thấp đều giảm; nên thử max_depth trung bình hơn để giảm FN nhưng hạn chế tăng FP.",
+            "mechanism": "Tăng/điều chỉnh max_depth kiểm soát độ biểu diễn: có thể giảm lỗi bỏ sót bằng cách học tương tác phức tạp hơn. Rủi ro: overfit làm FP tăng, dao động CV."
+          },
+          "fixed_delta": -0.01610501855201052,
+          "fixed_cutoff": 0.55
+        }
+      ],
+      "download_check": {
+        "sha256": "6df772639023ebae6443b8c8be509a7c41de085fe3253227309cf49c3064fa0c",
+        "cli_rows": 25
+      }
+    },
+    {
+      "name": "02-Churn.csv",
+      "agent_model": "gpt-5.4-nano-2026-03-17",
+      "goal": {
+        "metric": "recall",
+        "secondary": "precision",
+        "minimum": 0.85,
+        "mode": "maximize",
+        "target": null
+      },
+      "strategy": "hypothesis-v1",
+      "evaluation": "full_cv",
+      "rows": 3150,
+      "label": "Churn",
+      "positive": "1",
+      "features": 11,
+      "cv_repeats": 3,
+      "cv_folds": 3,
+      "train_rows": 3150,
+      "baseline": {
+        "macro_f1": 0.7581233238031153,
+        "recall": 0.42962962962962964,
+        "precision": 0.8609995611147685,
+        "accuracy": 0.8994708994708995
+      },
+      "cap": 0.066,
+      "charged": 0.01341635,
+      "usage": 0.01341635,
+      "calls": 16,
+      "stop_code": "search_complete",
+      "winner": "extra_trees_step_20",
+      "feasible": true,
+      "ui": {
+        "name": "02-Churn",
+        "started": "2026-12-24T13:44:01.416Z",
+        "rows": 3150,
+        "url": "http://127.0.0.1:8765/#run/b110e59180de49c38555b2ef3b20b5d3",
+        "id": "b110e59180de49c38555b2ef3b20b5d3",
+        "warmup": 3.9,
+        "agent": 7.5,
+        "finished": 105.4,
+        "export": "ready",
+        "status": "done",
+        "shown": 105.4,
+        "downloaded": true,
+        "dots": 24,
+        "errors": []
+      },
+      "sha256": "b37b48e92a2cc7a0a9ba7c18bacb32548e3123935f053cb4a5d723a56f4a77d0",
+      "positive_count": 495,
+      "warmup_best": "extra_trees_0",
+      "steps": [
+        {
+          "id": "initial_lr",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.7581233238031153,
+            "recall": 0.42962962962962964,
+            "precision": 0.8609995611147685,
+            "accuracy": 0.8994708994708995
+          }
+        },
+        {
+          "id": "decision_tree_0",
+          "cutoff": 0.7,
+          "values": {
+            "macro_f1": 0.8636917459102063,
+            "recall": 0.7353535353535353,
+            "precision": 0.8048266561824655,
+            "accuracy": 0.9303703703703704
+          }
+        },
+        {
+          "id": "random_forest_0",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9129461504322144,
+            "recall": 0.8538720538720539,
+            "precision": 0.8526974811310682,
+            "accuracy": 0.9538624338624339
+          }
+        },
+        {
+          "id": "extra_trees_0",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9219306687984256,
+            "recall": 0.8828282828282829,
+            "precision": 0.8553375430236589,
+            "accuracy": 0.958095238095238
+          }
+        },
+        {
+          "id": "hist_gradient_boosting_0",
+          "cutoff": 0.36,
+          "values": {
+            "macro_f1": 0.917526142797621,
+            "recall": 0.8666666666666666,
+            "precision": 0.8557222360153759,
+            "accuracy": 0.9560846560846561
+          }
+        },
+        {
+          "id": "svc_0",
+          "cutoff": 0.36,
+          "values": {
+            "macro_f1": 0.8313512593783582,
+            "recall": 0.5865319865319866,
+            "precision": 0.8887843223880368,
+            "accuracy": 0.9234920634920636
+          }
+        },
+        {
+          "id": "knn_0",
+          "cutoff": 0.65,
+          "values": {
+            "macro_f1": 0.850924428472204,
+            "recall": 0.6242424242424242,
+            "precision": 0.9127134289708128,
+            "accuracy": 0.9315343915343915
+          }
+        },
+        {
+          "id": "gaussian_nb_0",
+          "cutoff": 0.7,
+          "values": {
+            "macro_f1": 0.684923397511502,
+            "recall": 0.907070707070707,
+            "precision": 0.3814927171909754,
+            "accuracy": 0.7542857142857141
+          }
+        },
+        {
+          "id": "extra_trees_step_9",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9208368156370765,
+            "recall": 0.8740740740740742,
+            "precision": 0.8596617338354716,
+            "accuracy": 0.9577777777777778
+          },
+          "parent": "extra_trees_0",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 20,
+          "plan": {
+            "move": "m7",
+            "signal": "recall",
+            "previous_result": "no_prior_plan",
+            "update": "Giả thuyết tăng max_depth sẽ bắt thêm mẫu dương khó, nâng recall tại ngưỡng tối ưu; chấp nhận có thể tăng dao động và giảm precision nếu quá khớp.",
+            "mechanism": "Đổi max_depth tăng độ linh hoạt cây, khắc phục lỗi FN bằng cách tạo nhiều nhánh cho lớp hiếm; rủi ro FP/độ dao động tăng do overfitting."
+          },
+          "fixed_delta": -0.008754208754208626,
+          "fixed_cutoff": 0.4
+        },
+        {
+          "id": "extra_trees_step_10",
+          "cutoff": 0.45,
+          "values": {
+            "macro_f1": 0.9202332466120696,
+            "recall": 0.8673400673400673,
+            "precision": 0.8638429335824126,
+            "accuracy": 0.9576719576719577
+          },
+          "parent": "extra_trees_0",
+          "parameter": "class_weight",
+          "old": null,
+          "new": "balanced",
+          "plan": {
+            "move": "m1",
+            "signal": "recall",
+            "previous_result": "missed",
+            "update": "Lần trước đổi max_depth làm recall giảm, nên né hướng sâu hơn. Thử đổi class_weight sang balanced để ưu tiên lớp dương, kỳ vọng recall tăng dù precision có thể giảm nhẹ.",
+            "mechanism": "Class_weight balanced tăng trọng số lỗi FN, giảm xu hướng bỏ sót dương tính. Rủi ro: tăng FP/giảm precision; cần theo dõi độ dao động để tránh dao động do tái cân bằng mẫu."
+          },
+          "fixed_delta": 0.008754208754208737,
+          "fixed_cutoff": 0.4
+        },
+        {
+          "id": "extra_trees_step_11",
+          "cutoff": 0.45,
+          "values": {
+            "macro_f1": 0.9014335237029648,
+            "recall": 0.8114478114478114,
+            "precision": 0.8559508873242395,
+            "accuracy": 0.9488888888888889
+          },
+          "parent": "extra_trees_0",
+          "parameter": "min_samples_leaf",
+          "old": 1,
+          "new": 2,
+          "plan": {
+            "move": "m6",
+            "signal": "recall",
+            "previous_result": "met",
+            "update": "Giữ mô hình nhưng nới nhẹ min_samples_leaf để giảm dao động và hạn chế bỏ sót, vì hướng max_depth đã làm recall giảm.",
+            "mechanism": "Tăng min_samples_leaf làm mô hình bớt overfit, thường giảm FN (tăng recall) nhờ quy tắc phân tách ổn định hơn; rủi ro: precision có thể giảm nếu biên quyết định bị làm mờ."
+          },
+          "fixed_delta": -0.015488215488215551,
+          "fixed_cutoff": 0.4
+        },
+        {
+          "id": "extra_trees_step_12",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9231567143745835,
+            "recall": 0.8828282828282829,
+            "precision": 0.8591431838219283,
+            "accuracy": 0.9588359788359789
+          },
+          "parent": "extra_trees_0",
+          "parameter": "n_estimators",
+          "old": 100,
+          "new": 400,
+          "plan": {
+            "move": "m2",
+            "signal": "recall",
+            "previous_result": "missed",
+            "update": "Giữ hướng ExtraTrees nhưng tăng độ ổn định bằng nhiều cây; kỳ vọng giảm dao động và phục hồi recall về mức đạt điều kiện phụ.",
+            "mechanism": "Tăng n_estimators có thể giảm lỗi do mô hình rời rạc, nhờ trung bình hoá quyết định; rủi ro là thời gian tăng và có thể làm precision giảm nhẹ nếu ranh giới phân lớp bị làm mịn."
+          },
+          "fixed_delta": 0.0,
+          "fixed_cutoff": 0.4
+        },
+        {
+          "id": "extra_trees_step_13",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.802026998434704,
+            "recall": 0.5191919191919192,
+            "precision": 0.8834353373923477,
+            "accuracy": 0.9135449735449735
+          },
+          "parent": "extra_trees_step_12",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 10,
+          "plan": {
+            "move": "m5",
+            "signal": "recall",
+            "previous_result": "tied",
+            "update": "Giữ hướng tăng độ sâu vừa phải: đổi max_depth để giảm bỏ sót (FN), mục tiêu tăng recall. Nếu dao động lớn, ưu tiên rollback trước khi thử rộng hơn.",
+            "mechanism": "max_depth cao hơn cho phép mô hình bắt quan hệ phi tuyến, giảm lỗi bỏ sót (FN) nên có thể tăng recall. Rủi ro: tăng overfit làm precision giảm; theo dõi đồng thời precision/độ ổn định CV."
+          },
+          "fixed_delta": -0.19124579124579133,
+          "fixed_cutoff": 0.4
+        },
+        {
+          "id": "extra_trees_step_14",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.927928343815101,
+            "recall": 0.8976430976430976,
+            "precision": 0.861172154552767,
+            "accuracy": 0.9611640211640212
+          },
+          "parent": "extra_trees_step_12",
+          "parameter": "max_features",
+          "old": "sqrt",
+          "new": 1.0,
+          "plan": {
+            "move": "m10",
+            "signal": "recall",
+            "previous_result": "missed",
+            "update": "Lần trước tăng cutoff/điều chỉnh làm recall tụt mạnh; các thay đổi max_depth khác đều kém. Do đó thử đổi max_features để tăng bao phủ mẫu dương, kỳ vọng kéo recall về ngưỡng.",
+            "mechanism": "max_features từ mức con xuống toàn bộ làm mô hình xét nhiều thuộc tính hơn khi tách cây, có thể giảm FN (tăng recall). Rủi ro: giảm ngưỡng chọn lọc, precision có thể giảm; cần theo dõi dao động CV."
+          },
+          "fixed_delta": 0.014814814814814725,
+          "fixed_cutoff": 0.4
+        },
+        {
+          "id": "extra_trees_step_15",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.8907985494742192,
+            "recall": 0.7676767676767676,
+            "precision": 0.8662883476530266,
+            "accuracy": 0.9448677248677249
+          },
+          "parent": "extra_trees_step_14",
+          "parameter": "min_samples_leaf",
+          "old": 1,
+          "new": 5,
+          "plan": {
+            "move": "m9",
+            "signal": "recall",
+            "previous_result": "met",
+            "update": "Gần nhất tăng tốt với max_features; thay đổi min_samples_leaf=2 làm recall giảm. Vì vậy giả thuyết chọn min_samples_leaf=5 để giảm lỗi FN nhẹ hơn, ít “siết” quá mức.",
+            "mechanism": "Tăng min_samples_leaf làm cây ít phân tách nhỏ, giảm overfitting và có thể tăng bao phủ lớp dương (giảm FN). Rủi ro: quá trơn có thể giảm precision, làm recall không cải thiện hoặc dao động hơn."
+          },
+          "fixed_delta": -0.026936026936026813,
+          "fixed_cutoff": 0.4
+        },
+        {
+          "id": "extra_trees_step_16",
+          "cutoff": 0.5,
+          "values": {
+            "macro_f1": 0.7685164052006845,
+            "recall": 0.4457912457912458,
+            "precision": 0.8811242128226929,
+            "accuracy": 0.9033862433862433
+          },
+          "parent": "extra_trees_step_14",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 5,
+          "plan": {
+            "move": "m5",
+            "signal": "recall",
+            "previous_result": "missed",
+            "update": "Giữ hướng ExtraTrees nhưng đổi max_depth sang mức trung gian để giảm lỗi do mô hình quá phức tạp; giả thuyết recall tăng và biến động giảm so với lần max_depth lớn vừa hại.",
+            "mechanism": "max_depth chi phối độ khớp/độ phân tách. Giảm nó có thể giảm bỏ sót (FN) bằng cách học ranh giới ít nhiễu hơn. Rủi ro: nếu underfit sẽ tăng FN hoặc giảm precision."
+          },
+          "fixed_delta": -0.3171717171717171,
+          "fixed_cutoff": 0.4
+        },
+        {
+          "id": "extra_trees_step_17",
+          "cutoff": 0.45,
+          "values": {
+            "macro_f1": 0.8885267535303697,
+            "recall": 0.7717171717171717,
+            "precision": 0.8532799861316901,
+            "accuracy": 0.9432804232804233
+          },
+          "parent": "extra_trees_step_14",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 10,
+          "plan": {
+            "move": "m5",
+            "signal": "recall",
+            "previous_result": "missed",
+            "update": "Gợi ý giữ hướng của leader nhưng tăng nới giới hạn cây: last bị giảm recall mạnh khi max_depth thấp, nên thử max_depth cao hơn để giảm FN, dù precision có thể giảm.",
+            "mechanism": "Đổi max_depth từ nhỏ sang cao hơn để giảm underfitting (FN), bằng cách học tương tác phi tuyến sâu hơn. Rủi ro: overfitting/giảm precision do tăng FP; theo dõi độ dao động recall giữa CV."
+          },
+          "fixed_delta": -0.0828282828282828,
+          "fixed_cutoff": 0.4
+        },
+        {
+          "id": "hist_gradient_boosting_step_18",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9132632232401878,
+            "recall": 0.8531986531986533,
+            "precision": 0.8543388345372059,
+            "accuracy": 0.954074074074074
+          },
+          "parent": "hist_gradient_boosting_0",
+          "parameter": "l2_regularization",
+          "old": 0,
+          "new": 0.1,
+          "plan": {
+            "move": "m17",
+            "signal": "recall",
+            "previous_result": "missed",
+            "update": "Hướng hiện tại làm recall giảm đáng kể; nên tránh tăng độ phức tạp. Thử tăng l2 cho hist Gradient Boosting để giảm FN và ổn định CV.",
+            "mechanism": "Tăng l2_regularization có thể giảm overfit, làm biên phân loại “mềm” hơn nên tăng bắt dương (giảm FN, tăng recall). Rủi ro: có thể giảm precision nếu mô hình kém phân biệt."
+          },
+          "fixed_delta": 0.0013468013468014295,
+          "fixed_cutoff": 0.36
+        },
+        {
+          "id": "extra_trees_step_19",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9277100040506241,
+            "recall": 0.903030303030303,
+            "precision": 0.855775353138787,
+            "accuracy": 0.9608465608465608
+          },
+          "parent": "extra_trees_step_14",
+          "parameter": "class_weight",
+          "old": null,
+          "new": "balanced",
+          "plan": {
+            "move": "m1",
+            "signal": "recall",
+            "previous_result": "met",
+            "update": "Chọn đổi class_weight sang balanced để giảm FN. Hướng trước về cấu trúc cây đã gây giảm recall, nên lần này ưu tiên cân bằng lỗi thay vì thay đổi độ phức tạp mô hình.",
+            "mechanism": "class_weight balanced tăng trọng số lớp thiểu số, buộc mô hình phân tách tốt hơn các mẫu bị bỏ sót (giảm FN) và có thể tăng recall. Rủi ro: tăng FP, giảm precision; cần theo dõi điều kiện phụ precision."
+          },
+          "fixed_delta": 0.005387205387205385,
+          "fixed_cutoff": 0.4
+        },
+        {
+          "id": "extra_trees_step_20",
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9283147414144031,
+            "recall": 0.9043771043771045,
+            "precision": 0.8565078081043666,
+            "accuracy": 0.9611640211640212
+          },
+          "parent": "extra_trees_step_19",
+          "parameter": "max_depth",
+          "old": null,
+          "new": 20,
+          "plan": {
+            "move": "m6",
+            "signal": "recall",
+            "previous_result": "met",
+            "update": "Gợi ý giữ hướng nâng khả năng bắt mẫu hiếm: tăng max_depth có thể tăng recall, dù có rủi ro precision giảm. Ưu tiên vì các thử max_depth nông hơn đã làm recall giảm.",
+            "mechanism": "Đổi max_depth điều chỉnh độ chi tiết rẽ nhánh: thường giúp giảm FN (bắt thêm dương). Rủi ro: overfitting làm FP tăng, dao động cao theo ngưỡng chọn cutoff riêng sau thử nghiệm."
+          },
+          "fixed_delta": 0.0013468013468015405,
+          "fixed_cutoff": 0.4
+        },
+        {
+          "id": "extra_trees_step_21",
+          "cutoff": 0.55,
+          "values": {
+            "macro_f1": 0.9216732551623137,
+            "recall": 0.8787878787878788,
+            "precision": 0.8579920776929734,
+            "accuracy": 0.958095238095238
+          },
+          "parent": "extra_trees_step_20",
+          "parameter": "min_samples_leaf",
+          "old": 1,
+          "new": 2,
+          "plan": {
+            "move": "m7",
+            "signal": "recall",
+            "previous_result": "met",
+            "update": "Giữ hướng tăng recall bằng giảm min_samples_leaf; giả thuyết giảm bỏ sót (FN) ở lớp hiếm, ít làm cutoff phải đổi nhiều nên precision có thể không tụt mạnh.",
+            "mechanism": "min_samples_leaf nhỏ cho phép cây tách chi tiết hơn, giảm lỗi FN do mô hình ít bị “làm trơn” quyết định. Rủi ro: tăng overfitting và FP, làm độ dao động CV lớn hơn khi dữ liệu nhiễu."
+          },
+          "fixed_delta": 0.037710437710437694,
+          "fixed_cutoff": 0.4
+        },
+        {
+          "id": "extra_trees_step_22",
+          "cutoff": 0.7,
+          "values": {
+            "macro_f1": 0.8968190755164062,
+            "recall": 0.8107744107744108,
+            "precision": 0.8407699017346314,
+            "accuracy": 0.946137566137566
+          },
+          "parent": "extra_trees_step_20",
+          "parameter": "min_samples_leaf",
+          "old": 1,
+          "new": 5,
+          "plan": {
+            "move": "m7",
+            "signal": "recall",
+            "previous_result": "met",
+            "update": "Sau khi giảm độ sâu (max_depth 10) làm recall giảm mạnh, tăng min_samples_leaf có thể giảm lỗi FN và giữ recall vượt ngưỡng phụ, đồng thời giảm dao động so với cutoff cao.",
+            "mechanism": "Đổi min_samples_leaf giúp cây bớt tách theo nhiễu, cải thiện tổng quát hóa để giảm FN (tăng recall). Rủi ro: chia tách ít có thể làm precision giảm; cần theo dõi FP và độ ổn định CV."
+          },
+          "fixed_delta": 0.05858585858585841,
+          "fixed_cutoff": 0.4
+        },
+        {
+          "id": "extra_trees_step_23",
+          "cutoff": 0.7,
+          "values": {
+            "macro_f1": 0.8815901909522571,
+            "recall": 0.7851851851851852,
+            "precision": 0.814860331829358,
+            "accuracy": 0.9382010582010581
+          },
+          "parent": "extra_trees_step_20",
+          "parameter": "min_samples_leaf",
+          "old": 1,
+          "new": 10,
+          "plan": {
+            "move": "m7",
+            "signal": "recall",
+            "previous_result": "met",
+            "update": "Hướng gần nhất làm giảm recall dưới ngưỡng. Ta quay lại extra_trees và tăng min_samples_leaf để giảm lỗi FN, kỳ vọng recall tăng khi vẫn giữ cutoff tối ưu.",
+            "mechanism": "min_samples_leaf lớn hơn làm mô hình “trơn” hơn, giảm overfitting nên có thể tăng bắt đúng lớp dương (giảm FN). Rủi ro: tăng FN thấp có thể kéo theo giảm precision nếu điều biên quá rộng."
+          },
+          "fixed_delta": 0.06599326599326583,
+          "fixed_cutoff": 0.4
+        },
+        {
+          "id": "extra_trees_step_24",
+          "cutoff": 0.7,
+          "values": {
+            "macro_f1": 0.8820857628716894,
+            "recall": 0.7542087542087542,
+            "precision": 0.8498277430449396,
+            "accuracy": 0.9404232804232805
+          },
+          "parent": "extra_trees_step_20",
+          "parameter": "max_depth",
+          "old": 20,
+          "new": 10,
+          "plan": {
+            "move": "m6",
+            "signal": "recall",
+            "previous_result": "met",
+            "update": "Giữ mục tiêu recall; giảm max_depth để hạn chế overfit làm tăng độ dao động. Kỳ vọng recall không tụt mạnh và precision phục hồi để vượt ngưỡng phụ.",
+            "mechanism": "Cơ chế: giảm max_depth làm cây bớt đặc trưng hóa, giảm lỗi FP do biên quyết định gọn hơn. Rủi ro: underfit có thể làm tăng FN, kéo recall xuống; theo dõi đồng thời dao động CV."
+          },
+          "fixed_delta": 0.05858585858585841,
+          "fixed_cutoff": 0.4
+        }
+      ],
+      "trial4_cutoff_check": [
+        {
+          "cutoff": 0.36,
+          "values": {
+            "macro_f1": 0.9227676313144914,
+            "recall": 0.9023569023569024,
+            "precision": 0.8413145200441178,
+            "accuracy": 0.9578835978835979
+          }
+        },
+        {
+          "cutoff": 0.4,
+          "values": {
+            "macro_f1": 0.9219306687984256,
+            "recall": 0.8828282828282829,
+            "precision": 0.8553375430236589,
+            "accuracy": 0.958095238095238
+          }
+        }
+      ],
+      "download_check": {
+        "sha256": "6e0b54f1123edb51a0afcc036e1d9fbc200f571624625327c19fb6087935e834",
+        "cli_rows": 25
+      }
+    }
+  ]
+}

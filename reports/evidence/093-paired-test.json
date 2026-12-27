@@ -1,0 +1,74 @@
+{
+  "seed": 20261215,
+  "resamples": 10000,
+  "statistic": "test Macro-F1 of hypothesis-v1 minus reference",
+  "scope": "paired test groups, conditional on frozen choices, same split, no retuning",
+  "cases": {
+    "bankruptcy": {
+      "test_rows": 1364,
+      "feature_groups": 1364,
+      "compared_with": {
+        "079": {
+          "corrected": 16,
+          "introduced": 5,
+          "delta_95pct": [
+            -0.016854883991924568,
+            0.049477692787257575
+          ]
+        },
+        "first_valid": {
+          "corrected": 10,
+          "introduced": 2,
+          "delta_95pct": [
+            -0.014276659815610392,
+            0.03955415498182331
+          ]
+        }
+      }
+    },
+    "pc4": {
+      "test_rows": 292,
+      "feature_groups": 271,
+      "compared_with": {
+        "079": {
+          "corrected": 12,
+          "introduced": 9,
+          "delta_95pct": [
+            -0.05028564215828182,
+            0.07243321745667156
+          ]
+        },
+        "first_valid": {
+          "corrected": 7,
+          "introduced": 3,
+          "delta_95pct": [
+            -0.025420255365311856,
+            0.048139022996377415
+          ]
+        }
+      }
+    },
+    "pumpkin": {
+      "test_rows": 500,
+      "feature_groups": 500,
+      "compared_with": {
+        "079": {
+          "corrected": 0,
+          "introduced": 0,
+          "delta_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "first_valid": {
+          "corrected": 0,
+          "introduced": 0,
+          "delta_95pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

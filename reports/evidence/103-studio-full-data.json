@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-17",
+  "scope": "offline export, cross-validation and compatibility checks",
+  "studio_unit_tests": 43,
+  "check_studio_full_data": {
+    "frozen_093_matches": true,
+    "frozen_079_cases": 9,
+    "cases": [
+      {
+        "dataset": "pc4",
+        "rows": 1458,
+        "historical_test_rows": 292,
+        "validation_rows": [
+          [
+            486,
+            486,
+            486
+          ],
+          [
+            486,
+            486,
+            486
+          ],
+          [
+            486,
+            486,
+            486
+          ]
+        ],
+        "planner": "first_valid (offline)",
+        "trials": 24,
+        "winner": "hist_gradient_boosting_step_9",
+        "cv_macro_f1": 0.7934470732651855,
+        "train_rows": 1458,
+        "matched_prediction_scores": 25
+      },
+      {
+        "dataset": "pumpkin",
+        "rows": 2500,
+        "historical_test_rows": 500,
+        "validation_rows": [
+          [
+            834,
+            833,
+            833
+          ],
+          [
+            834,
+            833,
+            833
+          ],
+          [
+            833,
+            833,
+            834
+          ]
+        ]
+      },
+      {
+        "dataset": "bankruptcy",
+        "rows": 6819,
+        "historical_test_rows": 1364,
+        "validation_rows": [
+          [
+            2273,
+            2273,
+            2273
+          ],
+          [
+            2273,
+            2273,
+            2273
+          ],
+          [
+            2273,
+            2273,
+            2273
+          ]
+        ]
+      }
+    ],
+    "api_calls": 0
+  },
+  "check_studio_http": [
+    {
+      "strategy": "hypothesis-v1",
+      "stop_code": "target_met",
+      "status": "done",
+      "history": "done",
+      "trials": 1,
+      "cv": 0.9566666666666667,
+      "cv_rows": 100,
+      "train_rows": 100,
+      "api_usd": 0.0,
+      "fixture_decision_choices": []
+    },
+    {
+      "strategy": "hypothesis-v1",
+      "stop_code": "proposal_error",
+      "status": "error",
+      "history": "error",
+      "trials": 8,
+      "cv": 0.9566666666666667,
+      "cv_rows": 100,
+      "train_rows": null,
+      "api_usd": 0.0,
+      "fixture_decision_choices": []
+    },
+    {
+      "strategy": "hypothesis-v1",
+      "stop_code": "budget_exhausted",
+      "status": "budget_exhausted",
+      "history": "budget_exhausted",
+      "trials": 8,
+      "cv": 0.9566666666666667,
+      "cv_rows": 100,
+      "train_rows": 100,
+      "api_usd": 0.0,
+      "fixture_decision_choices": []
+    },
+    {
+      "strategy": "hypothesis-v1",
+      "stop_code": "search_complete",
+      "status": "done",
+      "history": "done",
+      "trials": 24,
+      "cv": 0.96,
+      "cv_rows": 100,
+      "train_rows": 100,
+      "api_usd": 0.0,
+      "fixture_decision_choices": [
+        19,
+        18,
+        17,
+        18,
+        17,
+        17,
+        17,
+        17,
+        16,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+      ]
+    },
+    {
+      "strategy": "079",
+      "stop_code": "target_met",
+      "status": "done",
+      "history": "done",
+      "trials": 1,
+      "cv": 0.9566666666666667,
+      "cv_rows": 100,
+      "train_rows": 100,
+      "api_usd": 0.0,
+      "fixture_decision_choices": []
+    },
+    {
+      "strategy": "079",
+      "stop_code": "proposal_error",
+      "status": "error",
+      "history": "error",
+      "trials": 8,
+      "cv": 0.9566666666666667,
+      "cv_rows": 100,
+      "train_rows": null,
+      "api_usd": 0.0,
+      "fixture_decision_choices": []
+    },
+    {
+      "strategy": "079",
+      "stop_code": "budget_exhausted",
+      "status": "budget_exhausted",
+      "history": "budget_exhausted",
+      "trials": 8,
+      "cv": 0.9566666666666667,
+      "cv_rows": 100,
+      "train_rows": 100,
+      "api_usd": 0.0,
+      "fixture_decision_choices": []
+    },
+    {
+      "strategy": "079",
+      "stop_code": "search_complete",
+      "status": "done",
+      "history": "done",
+      "trials": 24,
+      "cv": 0.96,
+      "cv_rows": 100,
+      "train_rows": 100,
+      "api_usd": 0.0,
+      "fixture_decision_choices": [
+        8,
+        16,
+        3
+      ]
+    }
+  ],
+  "check_studio_browser": {
+    "browser": "151.0.7922.34",
+    "widths": [
+      1280,
+      375
+    ],
+    "target_trials": 1,
+    "maximize_trials": 24,
+    "verified_decisions": 3,
+    "hypothesis_decisions": 16,
+    "history_rows": 4,
+    "budget_stop_zip": true,
+    "export_matches_session": true,
+    "model_zip": true,
+    "page_errors": [],
+    "simulated_gpt_calls": 19,
+    "api_usd": 0
+  },
+  "check_studio_baseline": {
+    "dataset": "breast_cancer",
+    "method": "rule",
+    "seed": 42,
+    "api_calls": 0,
+    "winner": "svc_1",
+    "cutoff": 0.5,
+    "test": {
+      "macro_f1": 0.9619111259605746,
+      "recall": 0.9285714285714286,
+      "precision": 0.975,
+      "accuracy": 0.9649122807017544,
+      "TP": 39,
+      "FP": 1,
+      "FN": 3,
+      "TN": 71
+    },
+    "demo_test": {
+      "macro_f1": 0.9619111259605746,
+      "recall": 0.9285714285714286,
+      "precision": 0.975,
+      "accuracy": 0.9649122807017544,
+      "TP": 39,
+      "FP": 1,
+      "FN": 3,
+      "TN": 71
+    },
+    "trial_ids": [
+      "initial_lr",
+      "decision_tree_0",
+      "random_forest_0",
+      "extra_trees_0",
+      "hist_gradient_boosting_0",
+      "svc_0",
+      "knn_0",
+      "gaussian_nb_0",
+      "logistic_regression_1",
+      "svc_1",
+      "extra_trees_1",
+      "knn_1",
+      "logistic_regression_2",
+      "svc_2",
+      "extra_trees_2",
+      "knn_2",
+      "svc_3",
+      "logistic_regression_3",
+      "extra_trees_3",
+      "knn_3",
+      "svc_4",
+      "logistic_regression_4",
+      "extra_trees_4",
+      "knn_4"
+    ],
+    "same_order": true,
+    "same_selection": true
+  },
+  "review_studio_079": {
+    "sessions": 36,
+    "model": "gpt-5.4-nano-2026-03-17",
+    "verified_calls": 108,
+    "met_by_stage": [
+      21,
+      29
+    ],
+    "leader": 71,
+    "forced_threshold": 15,
+    "same_as_rule": 36,
+    "transitions": {
+      "met_kept": 16,
+      "met_changed": 5,
+      "missed_kept": 11,
+      "missed_changed": 4
+    },
+    "F_counts": {
+      "2": 25,
+      "0": 3,
+      "1": 8
+    },
+    "means": {
+      "E": 1.6666666666666667,
+      "H": 1.4166666666666667,
+      "A": 1.9166666666666667,
+      "F": 1.6111111111111112,
+      "S": 1.1388888888888888
+    }
+  },
+  "unchanged_archived_session_states": 11
+}
