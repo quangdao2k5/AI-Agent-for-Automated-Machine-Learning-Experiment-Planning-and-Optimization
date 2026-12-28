@@ -54,7 +54,7 @@
 \newcommand{\scap}[1]{\captionof{table}{#1}}
 \newcommand{\fcap}[1]{\captionof{figure}{#1}}
 \newcommand{\ct}[1]{\par\smallskip\begingroup\centering\small #1\par\endgroup\smallskip}
-\newcommand{\fig}[3]{\ct{\includegraphics[width=#1\linewidth]{#2}\fcap{#3}}}
+\newcommand{\fig}[4]{\ct{\includegraphics[width=#1\linewidth]{#2}\fcap{#3}\label{fig:#4}}}
 \newcommand{\key}[1]{\textbf{\color{Teal}#1}}
 \newcommand{\m}[1]{\mathrm{#1}}
 \newcommand{\vc}[1]{\texttt{#1}}
@@ -91,11 +91,11 @@
 \section*{Tóm tắt nội dung}
 Khi một mô hình cho điểm cao ở lần thử đầu, người thực nghiệm nên tiếp tục chỉnh mô hình đó hay dành lượt cho hướng khác? Đề tài xây dựng \textbf{ML Studio} để lựa chọn cấu hình phân loại nhị phân trên dữ liệu bảng và giúp người dùng kiểm tra căn cứ của từng quyết định.
 
-Người dùng tải tệp CSV, chọn chỉ số chính và yêu cầu tìm điểm cao nhất hoặc đạt một mức cụ thể. Với CSV mới, Python chọn cấu hình và ngưỡng bằng kiểm định chéo, rồi huấn luyện lại trên 100\% dữ liệu. Phiên có tối đa 24 cấu hình. Trong một phiên đầy đủ, tám lượt đầu khảo sát tám họ mô hình. Từ lượt 9 trong chế độ kiểm chứng từng lượt, Python xếp hạng các cấu hình và tạo danh sách thay đổi hợp lệ từ tối đa bốn họ. GPT-5.4 nano chọn một thay đổi, giải thích lý do và dự báo một chỉ số sẽ tăng. Kết quả đo của lượt vừa thử trở thành dữ liệu cho quyết định tiếp theo.
+Người dùng tải tệp CSV, chọn chỉ số chính và yêu cầu tìm điểm cao nhất hoặc đạt một mức cụ thể. Với CSV mới, Python chọn cấu hình và ngưỡng bằng kiểm định chéo, rồi huấn luyện lại trên 100\% dữ liệu. Phiên có tối đa 24 cấu hình. Trong một phiên đầy đủ, tám lượt đầu khảo sát tám họ mô hình. Từ lượt 9 trong chế độ kiểm chứng từng lượt, Python xếp hạng các cấu hình và tạo danh sách thay đổi hợp lệ từ tối đa bốn họ. Tác tử dùng GPT-5.4 nano để chọn một thay đổi, giải thích lý do và dự báo một chỉ số sẽ tăng. Kết quả đo của lượt vừa thử trở thành dữ liệu cho quyết định tiếp theo.
 
-ML Studio kiểm tra dự báo tại ngưỡng phân loại của cấu hình gốc, sau đó chọn ngưỡng phù hợp cho từng cấu hình để xếp hạng. Ví dụ trên bộ Taiwanese Bankruptcy, tăng số lá tối đa từ 31 lên 63 giúp Macro-F1 tăng 0,00202 trên kiểm định chéo. Tuy vậy, số ca bỏ sót tăng nhẹ, trái với kỳ vọng của tác tử. Trên cả ba bộ đánh giá, 8 trong 48 đề xuất làm tăng Macro-F1 tại ngưỡng gốc. Người dùng có thể xem cả hai kết quả và truy lại các lần thử trước.
+ML Studio dùng ngưỡng của cấu hình gốc để kiểm tra dự báo và dùng ngưỡng riêng của từng cấu hình để xếp hạng. Ví dụ trên bộ Taiwanese Bankruptcy, tăng số lá tối đa từ 31 lên 63 giúp Macro-F1 tăng 0,00202 trên kiểm định chéo. Tuy vậy, số ca bỏ sót tăng nhẹ, trái với kỳ vọng của tác tử. Trên cả ba bộ đánh giá, 8 trong 48 đề xuất làm tăng Macro-F1 tại ngưỡng gốc. Người dùng có thể xem cả hai kết quả và truy lại các lần thử trước.
 
-Trong đợt đánh giá trên Pumpkin Seeds, PC4 và Taiwanese Bankruptcy, ML Studio đạt Macro-F1 trung bình \textbf{0,82732} trên tập kiểm tra. Với cách chia dùng hạt giống 42, ML Studio đứng đầu trong năm phương pháp về điểm trung bình và dẫn đầu trên hai bộ. Random Search đạt điểm cao nhất trên Pumpkin Seeds. ML Studio cao hơn phương pháp theo luật trung bình 0,00891 điểm. Mỗi bộ mới được đánh giá với một cách chia nên chưa thể khẳng định ưu thế trên dữ liệu khác. Cả ba phiên của ML Studio đều hoàn thành 24 lượt trong trần ngân sách. Tổng chi phí API tính vào ngân sách là 0,03722640 USD.
+Trong đợt đánh giá trên Pumpkin Seeds, PC4 và Taiwanese Bankruptcy, ML Studio đạt Macro-F1 trung bình \textbf{0,82732} trên tập kiểm tra. Với cách chia dùng hạt giống 42, ML Studio đứng đầu trong năm phương pháp về điểm trung bình và dẫn đầu trên hai bộ. Random Search đạt điểm cao nhất trên Pumpkin Seeds. ML Studio cao hơn phương pháp theo luật trung bình 0,00891 điểm. Mỗi bộ chỉ có một cách tách tập kiểm tra nên kết quả chưa đủ để khẳng định ưu thế trên dữ liệu khác. Cả ba phiên của ML Studio đều hoàn thành 24 lượt trong trần ngân sách. Tổng chi phí API tính vào ngân sách là 0,03722640 USD.
 
 \lead{Từ khóa} Tác tử AI, học máy tự động, lập kế hoạch thực nghiệm, phản hồi, phân loại nhị phân, kiểm định chéo.
 \vfill
@@ -108,19 +108,23 @@ Trong đợt đánh giá trên Pumpkin Seeds, PC4 và Taiwanese Bankruptcy, ML S
 \pdfbookmark[1]{Mục lục}{toc}\tableofcontents
 \clearpage
 \pdfbookmark[1]{Danh mục bảng và hình}{lists}
-\renewcommand{\baselinestretch}{1.06}\small\listoftables
-\bigskip\listoffigures
-\bigskip
+\renewcommand{\baselinestretch}{1.02}\small\listoftables
+\medskip\listoffigures
+\medskip
 \subsection*{Chữ viết tắt}
-\begin{tabularx}{\textwidth}{@{}lY@{}}
-AI, ML & Trí tuệ nhân tạo, học máy.\\
-LLM & Mô hình ngôn ngữ lớn, dùng để lập kế hoạch.\\
+\renewcommand{\arraystretch}{1.10}\begin{tabularx}{\textwidth}{@{}lY@{}}
+AI, ML & Trí tuệ nhân tạo và học máy.\\
+LLM, GPT & Mô hình ngôn ngữ lớn và mô hình Transformer tạo sinh được huấn luyện trước.\\
 CV, OOF & Kiểm định chéo (cross-validation) và dự đoán ngoài mẫu (out-of-fold).\\
 LR, SVC & Hồi quy logistic và bộ phân loại dùng máy véc-tơ hỗ trợ.\\
 KNN, ET & K láng giềng gần nhất và tập hợp cây ngẫu nhiên Extra Trees.\\
 TPE & Tree-structured Parzen Estimator, phương pháp tìm siêu tham số.\\
 HGB & Histogram Gradient Boosting, mô hình tăng cường dựa trên cây quyết định.\\
 API & Giao diện lập trình ứng dụng.\\
+TP, TN & Số mẫu dương, số mẫu âm được dự đoán đúng.\\
+FP, FN & Số trường hợp báo nhầm, số trường hợp bỏ sót.\\
+CSV & Tệp văn bản có các trường phân tách bằng dấu phẩy (Comma-Separated Values).\\
+JSON & Định dạng trao đổi dữ liệu (JavaScript Object Notation).\\
 \end{tabularx}
 \endgroup
 \clearpage\pagenumbering{arabic}\pagestyle{fancy}

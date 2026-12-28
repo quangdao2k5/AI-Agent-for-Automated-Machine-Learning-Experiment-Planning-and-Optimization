@@ -1,5 +1,7 @@
 # Roadmap 10 tuần
 
+**28/12/2026** · [Kiểm tra chéo báo cáo tổng Project III](reports/108-project-iii-cross-check.md). Đã kiểm tra tám góp ý về phương pháp, dựng lại các phần chia của ba bộ dữ liệu, bổ sung ví dụ PC4 và đồng bộ [PDF](output/pdf/Project3_DKTQuang_20235202_DoiChung.pdf) với [LaTeX](output/pdf/Project3_DKTQuang_20235202_DoiChung_LaTeX.zip). Giữ nguyên số liệu thực nghiệm.
+
 **27/12/2026** · [Bàn giao mã ML Studio và báo cáo Project III](reports/107-studio-release.md). Đã xác nhận phiên bản `d19febd7` trên GitHub và kiểm tra 44 bài kiểm thử Studio cùng 8 tình huống HTTP từ bản sao sạch. Phụ lục B.1 có liên kết tải đúng phiên bản.
 
 **27/12/2026** · [Rà soát báo cáo tổng Project III](reports/106-project-iii-final-review.md). Đã phát lại 216 lượt từ chín phiên, chạy lại hai đối chứng CPU trên ba bộ dữ liệu, đối chiếu 15 kết quả và kiểm tra bản PDF biên dịch từ gói LaTeX. [Báo cáo 27 trang](output/pdf/Project3_DKTQuang_20235202_DoiChung.pdf) · [Nguồn và số liệu](output/pdf/Project3_DKTQuang_20235202_DoiChung_LaTeX.zip).

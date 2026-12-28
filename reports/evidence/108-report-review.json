@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-28",
+  "previous_report_commit": "a10fc4249f661ea74e2294a2831f6574a12f3b9a",
+  "application_commit": "d19febd749d0c5b8f604b39602e7a5325b8a1ac6",
+  "checks": {
+    "outer_seed": 42,
+    "cv_seeds": [
+      42,
+      731,
+      991
+    ],
+    "partitions": {
+      "bankruptcy": "8389762154d3f448d8916fe9a74abe0775ff79e01e387764b51152cd9bab582d",
+      "pc4": "a43e101cfd5a432387b407d856fad017162ffec983218ee994f5a20ad52b65f0",
+      "pumpkin": "6de791aab5cccad39cbff22550a4eeaf67cb878993a6c61733dd5bf214952956"
+    },
+    "new_leaders": [
+      [
+        "bankruptcy",
+        9
+      ],
+      [
+        "bankruptcy",
+        18
+      ],
+      [
+        "bankruptcy",
+        19
+      ],
+      [
+        "pc4",
+        11
+      ],
+      [
+        "pc4",
+        14
+      ],
+      [
+        "pc4",
+        18
+      ],
+      [
+        "pc4",
+        19
+      ],
+      [
+        "pc4",
+        22
+      ],
+      [
+        "pumpkin",
+        12
+      ],
+      [
+        "pumpkin",
+        13
+      ],
+      [
+        "pumpkin",
+        14
+      ],
+      [
+        "pumpkin",
+        18
+      ]
+    ],
+    "leaders_only_after_tuning": [
+      [
+        "pc4",
+        11
+      ],
+      [
+        "pc4",
+        14
+      ],
+      [
+        "pc4",
+        18
+      ],
+      [
+        "pumpkin",
+        12
+      ],
+      [
+        "pumpkin",
+        13
+      ]
+    ],
+    "bankruptcy_17": {
+      "dataset": "bankruptcy",
+      "strategy": "hypothesis-v1",
+      "trial": "17",
+      "family": "hist_gradient_boosting",
+      "reference_trial": "9",
+      "parameter": "max_leaf_nodes",
+      "old": "31",
+      "new": "7",
+      "fixed_cutoff": "0.03",
+      "reference_macro_f1": "0.7347404773787948",
+      "new_macro_f1_at_fixed_cutoff": "0.6552081153255326",
+      "delta": "-0.0795323620532622",
+      "chosen_cutoff": "0.13",
+      "new_macro_f1_after_tuning": "0.7160712356984497",
+      "became_leader": "0",
+      "previous_best": 0.7347404773787948
+    },
+    "pc4_14": {
+      "dataset": "pc4",
+      "strategy": "hypothesis-v1",
+      "trial": "14",
+      "family": "hist_gradient_boosting",
+      "reference_trial": "11",
+      "parameter": "class_weight",
+      "old": "null",
+      "new": "balanced",
+      "fixed_cutoff": "0.03",
+      "reference_macro_f1": "0.7663178720373199",
+      "new_macro_f1_at_fixed_cutoff": "0.7659375798531046",
+      "delta": "-0.00038029218421531397",
+      "chosen_cutoff": "0.08",
+      "new_macro_f1_after_tuning": "0.7732493487796562",
+      "became_leader": "1",
+      "previous_best": 0.7663178720373199
+    },
+    "breast_w_42_extra_trees": {
+      "run": "10592483",
+      "p3": 0.22953845519988353,
+      "p9": 0.30245684241469734,
+      "boundary": 0.24869281414083166
+    },
+    "rule_examples": {
+      "cutoff_if_tied": 0.4,
+      "config_if_tied": "first",
+      "research_079_candidates": [
+        0.3,
+        0.4,
+        0.5
+      ],
+      "maximize_invariant_to_LR": true
+    },
+    "raisin": {
+      "nano": 0.860733695652174,
+      "mini": 0.8607806335232836,
+      "difference": 4.693787110965353e-05
+    }
+  },
+  "report_pdf": {
+    "pages": 27,
+    "figures": 6,
+    "tables": 19,
+    "links_resolved": 112,
+    "external_urls": 30,
+    "historical_files": 6,
+    "zip_local_text_matches": true,
+    "exhibits_referenced_in_body": 25,
+    "unchanged_csv": 11,
+    "unchanged_figures_png": 4
+  },
+  "latex_zip_files": 24,
+  "defense_zip_files": 14,
+  "output_sha256": {
+    "output/pdf/Project3_DKTQuang_20235202_DoiChung.pdf": "972c584f131d546ec1f2fa009c631a6823eea3f84ef9aa23a5f12f48d549b231",
+    "output/pdf/Project3_DKTQuang_20235202_DoiChung_LaTeX.zip": "ebbc9cd36aae926ad33a769549e96ef5f190b70567cac2ae26f6882ae49b8760",
+    "output/ML-Studio-Bao-ve-18-slide.zip": "46a3b86e2e4535c303d88bae3e4301a19782d344f58f1c0f73e738e362039313"
+  }
+}

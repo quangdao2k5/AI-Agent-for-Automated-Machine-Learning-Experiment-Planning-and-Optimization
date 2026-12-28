@@ -1,35 +1,35 @@
 \section{Sản phẩm và kiểm thử}\label{sec:web}
 \subsection{Tạo phiên và chọn mục tiêu}
-Phiên minh họa thuộc đợt so sánh năm phương pháp. Tệp CSV gồm 95 đặc trưng tài chính và cột nhãn \vc{Bankrupt?}. Người dùng chọn giá trị 1 cho lớp cần phát hiện. Trong 6.819 doanh nghiệp có 220 ca phá sản. Dự đoán tất cả đều an toàn vẫn đạt Accuracy khoảng 96,8\% nhưng bỏ sót cả 220 ca. Phiên này dùng Macro-F1 để hai lớp đóng góp như nhau vào điểm số. Chế độ tìm điểm cao nhất dùng toàn bộ số lượt còn khả dụng. Ở chế độ đạt ngưỡng, phiên có thể dừng khi điểm CV đạt mục tiêu và thỏa điều kiện phụ nếu có.
-\fig{.91}{tao-phien.png}{Thiết lập của phiên đánh giá Taiwanese Bankruptcy đã lưu tháng 12/2026.}
-\lead{Dữ liệu.} Trong phiên đã lưu, dự án dành 1.364 mẫu để kiểm tra và dùng 5.455 mẫu để tìm mô hình. Với CSV mới, ML Studio chọn cấu hình bằng CV trên toàn bộ tệp rồi huấn luyện lại trên 100\% số mẫu. Dữ liệu thuộc nhóm B do có hơn 30 đặc trưng và tỷ lệ lớp thiểu số dưới 20\%. Trần chi phí API cho cả phiên tối đa hóa nhóm B là 0,066 USD.
+Hình~\ref{fig:create} ghi lại phiên Taiwanese Bankruptcy trong đợt so sánh năm phương pháp. Tệp CSV gồm 95 đặc trưng tài chính và cột nhãn \vc{Bankrupt?}. Người dùng chọn giá trị 1 cho lớp cần phát hiện. Trong 6.819 doanh nghiệp có 220 ca phá sản. Dự đoán tất cả đều an toàn vẫn đạt Accuracy khoảng 96,8\% nhưng bỏ sót cả 220 ca. Phiên này dùng Macro-F1 để hai lớp đóng góp như nhau vào điểm số. Chế độ tìm điểm cao nhất dùng toàn bộ số lượt còn khả dụng. Ở chế độ đạt ngưỡng, phiên có thể dừng khi điểm CV đạt mục tiêu và thỏa điều kiện phụ nếu có.
+\fig{.91}{tao-phien.png}{Phiên nghiên cứu có tập kiểm tra riêng. Với CSV mới, ML Studio dùng toàn bộ tệp để kiểm định chéo và huấn luyện lại.}{create}
+\lead{Dữ liệu.} Trong phiên đã lưu, dự án dành 1.364 mẫu để kiểm tra và dùng 5.455 mẫu để tìm mô hình. Dữ liệu thuộc nhóm B do có hơn 30 đặc trưng và tỷ lệ lớp thiểu số dưới 20\%. Trần chi phí API cho cả phiên tối đa hóa nhóm B là 0,066 USD.
 
-\lead{Điểm ban đầu.} Hồi quy logistic ở ngưỡng 0,50 đạt Macro-F1 bằng 0,64645. Khi xét các ngưỡng, cùng mô hình này đạt 0,68559 ở 0,16. Vì vậy giao diện có hai con số cho cùng lượt đầu. Điểm ở 0,50 dùng để xác định ngân sách khi có điểm đích. Điểm ở 0,16 dùng để xếp hạng lượt đầu.
+\lead{Điểm ban đầu.} Hồi quy logistic ở ngưỡng 0,50 đạt Macro-F1 bằng 0,64645. Khi xét các ngưỡng, cùng mô hình này đạt 0,68559 ở 0,16. Vì vậy giao diện có hai con số cho cùng lượt đầu. Phiên này tối đa hóa Macro-F1 nên điểm ở 0,50 chỉ là mốc tham khảo. Hệ thống dùng điểm ở 0,16 để xếp hạng lượt đầu.
 \clearpage
 \subsection{Đọc một quyết định trên biểu đồ}
-Chọn lượt 18 trên đồ thị để xem cấu hình gốc, phản hồi và giả thuyết đã lưu. Ở lượt 17, giảm số lá xuống 7 khiến điểm giảm. GPT đề xuất thử chiều ngược lại vì cây có nhiều lá hơn có thể nhận ra các nhóm doanh nghiệp phá sản nhỏ hơn.
-\fig{.89}{phan-hoi.png}{Lượt 18 trong chế độ kiểm chứng từng lượt. Người dùng có thể đối chiếu lời giải thích của GPT với kết quả do Python đo.}
+Chọn lượt 18 trên đồ thị (Hình~\ref{fig:feedback}) để xem cấu hình gốc, phản hồi và giả thuyết đã lưu. Ở lượt 17, giảm số lá xuống 7 khiến điểm giảm. GPT đề xuất thử chiều ngược lại vì cây có nhiều lá hơn có thể nhận ra các nhóm doanh nghiệp phá sản nhỏ hơn.
+\fig{.89}{phan-hoi.png}{Lượt 18 trong chế độ kiểm chứng từng lượt. Người dùng có thể đối chiếu lời giải thích của GPT với kết quả do Python đo.}{feedback}
 \ct{\begin{tabularx}{\linewidth}{@{}rYrrr@{}}\toprule
 \textbf{Lượt} & \textbf{Số lá tối đa} & \textbf{Macro-F1 ở 0,03} & \textbf{So với lượt 9} & \textbf{Macro-F1 sau chọn ngưỡng}\\\midrule
 9 & 31 (gốc) & 0,73474 & --- & 0,73474\\
 13 & 15 & 0,70983 & $-0{,}02491$ & 0,72714\\
 17 & 7 & 0,65521 & $-0{,}07953$ & 0,71607\\
 18 & 63 & \key{0,73676} & \key{$+0{,}00202$} & 0,73676\\\bottomrule
-\end{tabularx}\scap{Macro-F1 trên CV. Ba biến thể đều xuất phát từ lượt 9 ở ngưỡng 0,03.}}
-\lead{Giả thuyết đúng đến đâu?} Tăng số lá giúp Macro-F1 tăng ở hai trong ba lần lặp. Trung bình số ca báo nhầm giảm từ 134,67 xuống 130,67, còn số ca bỏ sót tăng từ 75,33 lên 75,67. Như vậy dự báo về điểm đúng chiều, nhưng kỳ vọng giảm bỏ sót chưa được xác nhận. Cảnh báo trên web cho biết loại lỗi nào tăng.
+\end{tabularx}\scap{Macro-F1 trên CV. Ba biến thể đều xuất phát từ lượt 9 ở ngưỡng 0,03.}\label{tab:leaves}}
+\lead{Giả thuyết đúng đến đâu?} Khi tăng số lá từ 31 lên 63 (Bảng~\ref{tab:leaves}), Macro-F1 tăng ở hai trong ba lần lặp. Trung bình số ca báo nhầm giảm từ 134,67 xuống 130,67, còn số ca bỏ sót tăng từ 75,33 lên 75,67. Như vậy dự báo về điểm đúng chiều, nhưng kỳ vọng giảm bỏ sót chưa được xác nhận. Cảnh báo trên web cho biết loại lỗi nào tăng.
 \clearpage
 \subsection{Khóa mô hình và đánh giá trên dữ liệu để riêng}
-Tại lượt 19, GPT giữ cấu hình 63 lá của lượt 18 và tăng số vòng lặp tối đa từ 100 lên 200. Macro-F1 trên CV tăng thêm 0,00206. Các lượt còn lại chưa vượt mốc này. Hệ thống chọn HGB ở lượt 19 với ngưỡng 0,03 và điểm CV 0,73882.
-\fig{.97}{ket-qua.png}{Kết quả phiên so sánh sau khi chốt mô hình và ngưỡng.}
+Tại lượt 19, GPT giữ giới hạn tối đa 63 lá của lượt 18 và tăng số vòng lặp tối đa từ 100 lên 200. Macro-F1 trên CV tăng thêm 0,00206. Các lượt còn lại chưa vượt mốc này. Hình~\ref{fig:result} ghi nhận lựa chọn cuối cùng là HGB ở lượt 19 với ngưỡng 0,03 và điểm CV 0,73882.
+\fig{.97}{ket-qua.png}{Kết quả phiên so sánh sau khi chốt mô hình và ngưỡng.}{result}
 \ct{\begin{tabularx}{.94\linewidth}{@{}Yrrr@{}}\toprule
 \textbf{Nhãn thực tế} & \textbf{Báo phá sản} & \textbf{Báo không phá sản} & \textbf{Tổng}\\\midrule
 Phá sản & 28 & 16 & 44\\
 Không phá sản & 27 & 1.293 & 1.320\\\midrule
 Tổng & 55 & 1.309 & 1.364\\\bottomrule
-\end{tabularx}\scap{Ma trận nhầm lẫn trên tập kiểm tra của Taiwanese Bankruptcy.}}
-Mô hình nhận ra 28 trong 44 trường hợp phá sản (Recall 0,63636). Trong 55 cảnh báo có 28 trường hợp đúng (Precision 0,50909). Macro-F1 đạt 0,77465 và Accuracy đạt 0,96848. Mô hình bỏ sót 16 trường hợp phá sản và phát 27 cảnh báo nhầm. Accuracy chỉ cao hơn khoảng 0,07 điểm phần trăm so với dự đoán tất cả đều an toàn, nhưng mô hình đã phát hiện được 28 ca. Nếu chi phí bỏ sót cao, người dùng có thể đặt Recall tối thiểu khi tạo phiên.
+\end{tabularx}\scap{Ma trận nhầm lẫn trên tập kiểm tra của Taiwanese Bankruptcy.}\label{tab:matrix}}
+Theo Bảng~\ref{tab:matrix}, mô hình nhận ra 28 trong 44 trường hợp phá sản (Recall 0,63636). Trong 55 cảnh báo có 28 trường hợp đúng (Precision 0,50909). Macro-F1 đạt 0,77465 và Accuracy đạt 0,96848. Mô hình bỏ sót 16 trường hợp phá sản và phát 27 cảnh báo nhầm. Accuracy chỉ cao hơn khoảng 0,07 điểm phần trăm so với dự đoán tất cả đều an toàn, nhưng mô hình đã phát hiện được 28 ca. Nếu chi phí bỏ sót cao, người dùng có thể đặt Recall tối thiểu khi tạo phiên.
 
-\lead{Chi phí và đầu ra.} Phiên thử 24 cấu hình, gọi GPT 16 lần. Chi phí theo usage và chi phí tính vào ngân sách cùng bằng 0,01277340 USD. Phiên mẫu cho phép tải bản ghi JSON và xem lại mà không phát sinh chi phí. Với CSV mới, người dùng tải mô hình đã học trên 100\% số mẫu để dự đoán trên tệp khác. Ba ảnh trong mục này minh họa giao diện tại thời điểm thực nghiệm.
+\lead{Chi phí và đầu ra.} Phiên thử 24 cấu hình, gọi GPT 16 lần. Chi phí theo usage và chi phí tính vào ngân sách cùng bằng 0,01277340 USD. Phiên mẫu cho phép tải bản ghi JSON và xem lại mà không phát sinh chi phí. Với CSV mới, người dùng tải mô hình đã học trên 100\% số mẫu để dự đoán trên tệp khác.
 \clearpage
 \subsection{Từ tệp người dùng đến mô hình triển khai}
 \lead{Đầu vào.} Người dùng tải tệp CSV mã hóa UTF-8, chọn cột nhãn gồm hai lớp, chỉ ra lớp dương và loại các cột không dùng để học. Web nhận tệp tối đa 12 MiB. Python kiểm tra các đặc trưng còn lại là số và có thể chia dữ liệu để kiểm định chéo. Nếu một cột chỉ chứa giá trị thiếu, người dùng cần loại cột đó hoặc sửa dữ liệu.
@@ -44,19 +44,21 @@ Ngày 26/12, dự án kiểm tra quy trình tải tệp và xuất mô hình tr�
 \textbf{Dữ liệu} & \textbf{Yêu cầu} & \textbf{Sau 8 lượt} & \textbf{Cuối phiên} & \textbf{Lượt chọn}\\\midrule
 Sonar & Tối đa Macro-F1 & 0,85535 & \key{0,86836} & 13\\
 Churn & Tối đa Recall với Precision $\ge 0{,}85$ & 0,88283 & \key{0,90505} & 22\\\bottomrule
-\end{tabularx}\scap{Điểm CV cao nhất thỏa điều kiện ở từng thời điểm. Cả hai phiên chọn Extra Trees.}}
-Trên Churn, lượt 8 đạt Recall 0,90707 nhưng Precision chỉ đạt 0,38149 nên xếp sau các phương án đạt điều kiện. Ở ngưỡng 0,40, lượt 22 đạt Precision trung bình 0,85607 và phát hiện thêm trung bình 11 trong 495 khách hàng rời mạng so với lượt 4. Các số đo này minh họa cách chọn mô hình trên tệp tải lên. Hai bộ đã qua sàng lọc và không tham gia bảng so sánh năm phương pháp.
+\end{tabularx}\scap{Điểm CV cao nhất thỏa điều kiện ở từng thời điểm. Cả hai phiên chọn Extra Trees.}\label{tab:uploads}}
+Ở hàng Churn trong Bảng~\ref{tab:uploads}, điểm sau tám lượt lấy từ lượt 4. Lượt 8 đạt Recall 0,90707 nhưng Precision chỉ đạt 0,38149 nên xếp sau các phương án đạt điều kiện. Ở ngưỡng 0,40, lượt 22 đạt Precision trung bình 0,85607 và phát hiện thêm trung bình 11 trong 495 khách hàng rời mạng so với lượt 4. Các số đo này minh họa cách chọn mô hình trên tệp tải lên. Hai bộ đã qua sàng lọc và không tham gia bảng so sánh năm phương pháp.
 
 \clearpage
-\subsection{Kiểm thử và phạm vi sử dụng}
-\lead{Từ bản ghi đến giao diện.} Dự án đối chiếu điểm tại ngưỡng của cấu hình gốc với dự đoán trên từng phần dữ liệu nằm ngoài phần huấn luyện. Cách kiểm tra này phát hiện trường hợp chọn lại ngưỡng làm điểm cuối tốt hơn dù thay đổi tham số chưa cải thiện chỉ số ở ngưỡng gốc. Tại lượt 17, điểm trên biểu đồ là 0,71607 sau khi chọn ngưỡng 0,13. Khi kiểm tra dự báo ở ngưỡng 0,03, điểm chỉ đạt 0,65521.
+\subsection{Kiểm thử và phạm vi sử dụng}\label{sec:example}
+\lead{Lượt 14 trên PC4.} Trước lượt 14, cấu hình ở lượt 11 dẫn đầu với Macro-F1 bằng 0,76632 ở ngưỡng 0,03. Tác tử giữ cấu hình HGB của lượt 11 và đổi trọng số lớp từ mặc định sang cân bằng. Ở cùng ngưỡng 0,03, điểm giảm xuống 0,76594. Kết quả này trái với dự báo tăng điểm. Khi Python chọn ngưỡng 0,08 cho cấu hình mới, điểm đạt 0,77325 và lượt 14 vươn lên dẫn đầu.
 
-\lead{Kiểm tra kỹ thuật.} Ngày 27/12, cả 44 kiểm thử tự động của Studio và tám ca HTTP đều đạt. Các ca tạo phiên qua HTTP dùng phản hồi GPT mô phỏng. Khi kiểm tra hai mô hình xuất từ Sonar và Churn ngày 26/12, dự án đối chiếu 3.358 dự đoán với mô hình được huấn luyện độc lập theo cùng cấu hình trên toàn bộ tệp. Nhãn trùng khớp và điểm nằm trong sai số cho phép cả khi đảo thứ tự cột. Gói dự đoán từ chối tệp thiếu cột bắt buộc. Phép thử xác nhận tính nhất quán của phần mềm. Để đo khả năng dự đoán trên mẫu mới cần dữ liệu độc lập.
+\lead{Đối chiếu với lượt 17 trên Taiwanese Bankruptcy.} Khi đổi ngưỡng từ 0,03 sang 0,13, điểm của lượt 17 tăng từ 0,65521 lên 0,71607. Điểm này vẫn thấp hơn 0,73474 của lượt 9 (Bảng~\ref{tab:leaves}). Như vậy, đổi ngưỡng giúp lượt 17 cải thiện điểm nhưng chưa đủ để đứng đầu.
+
+\lead{Kiểm tra kỹ thuật.} Ngày 27/12, cả 44 bài kiểm thử tự động của Studio và tám ca HTTP đều đạt. Các ca tạo phiên qua HTTP dùng phản hồi GPT mô phỏng. Khi kiểm tra hai mô hình xuất từ Sonar và Churn ngày 26/12, dự án đối chiếu 3.358 dự đoán với mô hình được huấn luyện độc lập theo cùng cấu hình trên toàn bộ tệp. Nhãn trùng khớp và điểm nằm trong sai số cho phép cả khi đảo thứ tự cột. Gói dự đoán từ chối tệp thiếu cột bắt buộc. Phép thử xác nhận tính nhất quán của phần mềm. Để đo khả năng dự đoán trên mẫu mới cần dữ liệu độc lập.
 
 \lead{Phạm vi.} Ứng dụng phục vụ một người trên máy cục bộ. GPT nhận thông tin tổng hợp. Tệp tải lên, lịch sử và gói mô hình có thể chứa thông tin của mẫu huấn luyện. Người dùng cần bảo quản các tệp này như dữ liệu gốc.
 
 \section{Kết luận và hướng phát triển}
-\lead{Giải pháp được chọn.} ML Studio kết hợp tác tử GPT-5.4 nano với bộ điều phối Python để kiểm chứng từng lượt. Người dùng nhận được mô hình đã huấn luyện và có thể truy lại phản hồi, lý do chọn cấu hình, dự báo và kết quả của mỗi thay đổi.
+\lead{Giải pháp được chọn.} ML Studio kết hợp mô hình ngôn ngữ GPT-5.4 nano với bộ điều phối Python để kiểm chứng từng lượt. Người dùng nhận được mô hình đã huấn luyện và có thể truy lại phản hồi, lý do chọn cấu hình, dự báo và kết quả của mỗi thay đổi.
 
 \lead{Kết quả.} Trên ba bộ dữ liệu với hạt giống 42, giải pháp đạt Macro-F1 trung bình \key{0,82732} trên tập kiểm tra, dẫn đầu trong năm phương pháp và cao hơn phương pháp theo luật 0,00891 điểm. Cả ba phiên đều hoàn thành trong trần chi phí.
 

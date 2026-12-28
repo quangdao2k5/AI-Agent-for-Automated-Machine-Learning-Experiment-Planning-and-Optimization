@@ -11,11 +11,22 @@
 \bibitem{mlagent} Q. Huang, J. Vora, P. Liang và J. Leskovec (2024). \href{https://arxiv.org/abs/2310.03302}{MLAgentBench: Evaluating Language Agents on Machine Learning Experimentation}. arXiv:2310.03302.
 \bibitem{sklearn} F. Pedregosa và cộng sự (2011). \href{https://jmlr.org/papers/v12/pedregosa11a.html}{Scikit-learn: Machine Learning in Python}. \textit{Journal of Machine Learning Research}, 12, 2825--2830. Xem thêm \href{https://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html}{cách tính F1 theo lớp}.
 \bibitem{coco} N. Hansen và cộng sự (2016). \href{https://arxiv.org/abs/1603.08785}{COCO: A Platform for Comparing Continuous Optimizers in a Black-Box Setting}. arXiv:1603.08785. \href{https://numbbo.github.io/coco-doc/perf-assessment/}{Phương pháp đánh giá theo chi phí tới mục tiêu}.
-\bibitem{bank} UCI Machine Learning Repository. \href{https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction}{Taiwanese Bankruptcy Prediction}. Dữ liệu cho phiên minh họa.
+\bibitem{bank} \href{https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction}{Taiwanese Bankruptcy Prediction} (2020). Bộ dữ liệu phân loại doanh nghiệp phá sản. UCI Machine Learning Repository. DOI \href{https://doi.org/10.24432/C5004D}{10.24432/C5004D}.
 \bibitem{extra} M. Koklu và cộng sự (2021). \href{https://doi.org/10.1007/s10722-021-01226-0}{The use of machine learning methods in classification of pumpkin seeds (Cucurbita pepo L.)}. \textit{Genetic Resources and Crop Evolution}, 68, 2713--2726.
-\bibitem{pcfour} OpenML. \href{https://www.openml.org/d/1049}{PC4, bộ dữ liệu số 1049}. Kho dữ liệu về lỗi mô-đun phần mềm.
-\bibitem{uploads} UCI Machine Learning Repository. \href{https://archive.ics.uci.edu/dataset/151/connectionist}{Connectionist Bench (Sonar, Mines vs. Rocks)} và \href{https://doi.org/10.24432/C5JW3Z}{Iranian Churn}. Dữ liệu kiểm thử quy trình tải tệp và xuất mô hình.
+\bibitem{pcfour} M. Chapman (2004). \href{https://www.openml.org/d/1049}{PC4}. OpenML, bộ dữ liệu 1049, phiên bản 1, đăng ngày 06/10/2014. Truy cập ngày 28/12/2026.
+\bibitem{uploads} T. Sejnowski và R. Gorman (1988). \href{https://archive.ics.uci.edu/dataset/151/connectionist}{Connectionist Bench (Sonar, Mines vs. Rocks)}. DOI \href{https://doi.org/10.24432/C5T01Q}{10.24432/C5T01Q}. \href{https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset}{Iranian Churn} (2020). DOI \href{https://doi.org/10.24432/C5JW3Z}{10.24432/C5JW3Z}. Cả hai bộ do UCI Machine Learning Repository lưu trữ.
 \end{thebibliography}
 \endgroup
-\noindent\small Phụ lục~\ref{app:run} hướng dẫn tìm bản ghi thực nghiệm và kiểm tra các chỉ số của hệ thống. Các liên kết đến tài liệu về ngân sách và mô hình ngôn ngữ dùng bản mã nguồn lưu ngày 12/12/2026. \normalsize
+\subsection*{Tra cứu minh chứng trên bản in}
+\noindent Mở kho mã nguồn ở trang~i. Để tra cứu Mục~4, chọn phiên bản \vc{d6326663} ngày 12/12/2026. Các tệp sau thuộc thư mục \vc{reports/}.
+
+\begingroup\small
+\noindent\begin{tabularx}{\linewidth}{@{}L{4.6cm}Y@{}}
+Hiệu chỉnh trần & \vc{058-six-group-cap-validation-results.md}\\
+Bảng điểm & \vc{060-matched-llm-selection-v4.md}\\
+Kiểm chứng trên Raisin & \vc{061-llm-selection-holdout-raisin.md}\\
+Chuyển mô hình & \vc{085-feedback-and-stacking.md}\\
+\end{tabularx}
+\par\endgroup
+\noindent Các mốc và trần nằm trong thư mục \vc{configs/}, tại hai tệp \vc{grounded\_partition\_v1.json} và \vc{grounded\_cost\_policy\_v4.json}. Phụ lục~\ref{app:run} hướng dẫn lấy các bảng số liệu và kiểm tra kết quả.
 \clearpage

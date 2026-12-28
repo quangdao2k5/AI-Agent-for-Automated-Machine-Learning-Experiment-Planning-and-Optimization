@@ -1,5 +1,5 @@
 BÁO CÁO PROJECT III - ĐÀO KIỀU THỊNH QUANG - 20235202
-Bản nộp ngày 27/12/2026, 27 trang kể cả bìa và các danh mục.
+Bản rà soát ngày 28/12/2026, 27 trang kể cả bìa và các danh mục.
 
 Tệp chính là main.tex. Chọn trình biên dịch XeLaTeX.
 

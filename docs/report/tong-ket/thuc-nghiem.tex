@@ -1,46 +1,46 @@
 \section{Ngân sách và lựa chọn mô hình ngôn ngữ}
-\subsection{Phân loại yêu cầu trước khi tối ưu}
+\subsection{Phân loại yêu cầu trước khi tối ưu}\label{sec:group}
 Dự án phân nhóm theo dữ liệu và mục tiêu trước khi gọi GPT. Có ba phép đo riêng. Đợt đầu xác định mốc phân nhóm. Đợt tiếp theo hiệu chỉnh trần chi phí. Đợt sàng lọc dùng các trần đã chốt để so sánh ba mô hình ngôn ngữ.
 
 \lead{Đặc điểm dữ liệu.} Nhóm A gồm các bảng có tối đa 30 đặc trưng số, không có ô thiếu và lớp nhỏ chiếm ít nhất 20\% số mẫu dùng để tìm mô hình. Với CSV mới, hệ thống xét toàn bộ tệp. Các bảng số hợp lệ còn lại thuộc nhóm B. Hai ký hiệu này mô tả dữ liệu, không hàm ý rằng mọi bài toán B đều khó hơn A.
 
-\lead{Mục tiêu.} Với yêu cầu tối đa hóa, hệ thống chọn thẳng nhóm tương ứng. Với yêu cầu đạt ngưỡng, gọi $b$ là điểm CV của LR ở ngưỡng phân loại 0,5 và $t$ là điểm người dùng mong muốn. Tỷ lệ khoảng cách cần cải thiện được định nghĩa bởi
+\lead{Mục tiêu.} Với yêu cầu tối đa hóa, hệ thống chọn thẳng nhóm tương ứng. Với yêu cầu đạt ngưỡng, gọi $b$ là điểm CV của LR ở ngưỡng phân loại 0,5 và $t$ là điểm người dùng mong muốn. Tỷ lệ $p$ cho biết phần khoảng cách từ $b$ đến 1 cần bù để đạt $t$.
 \[
  p=\begin{cases}
  \displaystyle\frac{\max(0,t-b)}{1-b}, & b<1,\\[5pt]
  0, & b=1.
  \end{cases}
 \]
-\lead{Nguồn của hai mốc.} Đợt phân nhóm dùng một lần CV ba phần và thu được 18 mục tiêu cao hơn LR trên bốn bộ dữ liệu. Mỗi cấu hình tham chiếu vượt LR trên một cách chia đóng góp một giá trị $p$. Trên Breast-w, KNN và Extra Trees với hạt giống 42 lần lượt cho 16,7236\% và 22,9538\%. Với hạt giống 137, chỉ KNN vượt LR, cho 0,5797\%. Trung vị của ba giá trị là 16,7236\%. Các yêu cầu tối đa hóa không có điểm đích nên không tham gia phép tính.
+\lead{Nguồn của hai mốc.} Ở đợt phân nhóm, dự án tính trung bình ba điểm của một lần CV cho mỗi cách chia. Trên bốn bộ dữ liệu, 18 mục tiêu vượt LR cho 18 giá trị $p$. Trên Breast-w với hạt giống 42, LR đạt 0,96417 và Extra Trees đạt 0,97240. Tính trước khi làm tròn, Extra Trees cho $p=22{,}9538\%$ và KNN cho $p=16{,}7236\%$. Với hạt giống 137, chỉ KNN vượt LR, cho 0,5797\%. Trung vị của ba giá trị là 16,7236\%. Các yêu cầu tối đa hóa không có điểm đích nên không tham gia phép tính.
 
-Mỗi bộ đóng góp một trung vị, dù có ba hay sáu mục tiêu. Mốc của nhóm là trung vị của hai giá trị đại diện, tức trung bình cộng của chúng.
+Trong Bảng~\ref{tab:groups}, mỗi bộ đóng góp một trung vị, dù có ba hay sáu mục tiêu. Mốc của nhóm là trung vị của hai giá trị đại diện, tức trung bình cộng của chúng.
 \ct{\begin{tabularx}{\linewidth}{@{}lYr@{}}\toprule
 \textbf{Nhóm} & \textbf{Trung vị của từng bộ dùng xác lập điểm chia} & \textbf{Mốc chia}\\\midrule
 A & MAGIC (6) 28,9047\% và Phoneme (6) 53,0230\% & \key{40,96\%}\\
 B & Breast-w (3) 16,7236\% và Madelon (3) 33,0150\% & \key{24,87\%}\\\bottomrule
-\end{tabularx}\scap{Mốc phân nhóm ngân sách. Số trong ngoặc là số mục tiêu.}}
-Dự án quy ước mức tăng nhỏ khi $p$ không vượt mốc của nhóm, mức tăng lớn khi $p$ vượt mốc. Đây là cách chia tương đối để cấp ngân sách. Hai mục tiêu nằm hai phía sát mốc có thể khó tương đương nhau. Hệ thống so sánh bằng \src{configs/grounded_partition_v1.json}{giá trị chưa làm tròn} và dùng một trần riêng cho tối đa hóa ở mỗi nhóm.
+\end{tabularx}\scap{Mốc phân nhóm ngân sách. Số trong ngoặc là số mục tiêu.}\label{tab:groups}}
+Dự án quy ước mức tăng nhỏ khi $p$ không vượt mốc của nhóm, mức tăng lớn khi $p$ vượt mốc. Đây là cách chia tương đối để cấp ngân sách. Hai mục tiêu nằm hai phía sát mốc có thể khó tương đương nhau. Hệ thống so sánh với \src{configs/grounded_partition_v1.json}{giá trị chưa làm tròn} và dùng một trần riêng cho tối đa hóa ở mỗi nhóm.
 \clearpage
 \subsection{Xác lập sáu trần chi phí}
-\lead{Thống nhất cách đọc điểm CV.} Dự án sử dụng ba quy trình ở các thời điểm khác nhau. Khi kiểm tra một mục tiêu, điểm LR và điểm tham chiếu luôn được đo theo cùng quy trình.
+\lead{Thống nhất cách đọc điểm CV.} Bảng~\ref{tab:cv} phân biệt ba cách tổng hợp điểm. Khi kiểm tra một mục tiêu, điểm LR và điểm tham chiếu luôn được đo theo cùng quy trình.
 \ct{\begin{tabularx}{\linewidth}{@{}L{5.0cm}Y@{}}\toprule
 \textbf{Mục đích} & \textbf{Cách tính Macro-F1}\\\midrule
 Xác lập hai mốc phân nhóm & Trung bình ba điểm của một lần CV ba phần.\\
 Hiệu chỉnh trần và chấm GPT & Trung bình chín điểm từ ba lần CV ba phần.\\
 So sánh năm phương pháp & Mỗi lần CV ghép các dự đoán ngoài mẫu để tính một điểm, rồi lấy trung bình ba điểm.\\\bottomrule
-\end{tabularx}\scap{Các cách tổng hợp điểm theo từng giai đoạn của dự án.}}
+\end{tabularx}\scap{Các cách tổng hợp điểm theo từng giai đoạn của dự án.}\label{tab:cv}}
 
-\lead{Bước 1. Xây dựng mục tiêu có thể đạt.} Dự án kiểm tra toàn bộ quy trình đã công bố trên OpenML, gồm tiền xử lý, mô hình và siêu tham số. Chỉ giữ cấu hình hệ thống có thể thực hiện đúng rồi đo lại Macro-F1 trên cùng dữ liệu và cùng các phần chia CV với LR. Bộ đánh giá giữ kín cấu hình tham chiếu và điểm đích. Trên Banknote với hạt giống 2026 trong đợt xác nhận trần, LR đạt 0,9797665 và cây quyết định theo \href{https://www.openml.org/search?type=run\&id=10592153}{OpenML run 10592153} đạt 0,9809276. Tỷ lệ $p$ xấp xỉ 0,0574, thuộc khoảng nhỏ của A.
+\lead{Bước 1. Xây dựng mục tiêu có thể đạt.} Dự án kiểm tra toàn bộ quy trình đã công bố trên OpenML, gồm tiền xử lý, mô hình và siêu tham số. Chỉ giữ cấu hình hệ thống có thể thực hiện đúng rồi đo lại Macro-F1 trên cùng dữ liệu và cùng các phần chia CV với LR. Bộ đánh giá giữ kín cấu hình tham chiếu và điểm đích. Trên Banknote với hạt giống 2026 trong đợt xác nhận trần, LR đạt 0,9797665 và Decision Tree theo \href{https://www.openml.org/search?type=run\&id=10592153}{OpenML run 10592153} đạt 0,9809276. Tỷ lệ $p$ xấp xỉ 0,0574, thuộc khoảng nhỏ của A.
 
-\lead{Bước 2. Xác định khi nào đã đạt.} Với yêu cầu có mục tiêu, lấy thời điểm đầu tiên điểm tốt nhất đạt $t$. Với tối đa hóa, sau khi có đủ lịch sử 24 lượt, gọi $s^*$ là điểm tốt nhất quan sát được, dùng mốc
+\lead{Bước 2. Xác định khi nào đã đạt.} Với yêu cầu đạt ngưỡng, ghi nhận lần đầu điểm tốt nhất đạt $t$. Với tối đa hóa, gọi $s^*$ là điểm cao nhất sau 24 lượt. Dự án dùng mốc sau để tính chi phí.
 \[
  b+0{,}95\,(s^*-b).
 \]
 Mốc này dùng để kiểm tra chi phí cần thiết nhằm giữ 95\% phần cải thiện đã quan sát. Khi vận hành, tác tử chưa biết $s^*$ ở đầu phiên.
 
-\lead{Bước 3. Tính chi phí đến thời điểm đạt.} Gọi $c_{j-1}$ là tổng đã tính vào ngân sách trước yêu cầu API thứ $j$ và $r_j$ là mức cần giữ để có thể gửi yêu cầu đó, tính theo đầu vào thực và giới hạn đầu ra. Nếu đạt sau yêu cầu $k$, trần tối thiểu cho phép thực hiện chuỗi là
+\lead{Bước 3. Chi phí đến thời điểm đạt.} Gọi $c_{j-1}$ là tổng đã tính vào ngân sách trước yêu cầu API thứ $j$ và $r_j$ là mức cần giữ để có thể gửi yêu cầu đó, tính theo đầu vào thực và giới hạn đầu ra. Khi đạt mục tiêu sau yêu cầu thứ $n$, trần tối thiểu phải đủ cho mọi lần gọi đến thời điểm đó.
 \[
- B_{\min}=\max_{1\leq j\leq k}(c_{j-1}+r_j).
+ B_{\min}=\max_{1\leq j\leq n}(c_{j-1}+r_j).
 \]
 Nếu LR đã đạt mà chưa cần API thì $B_{\min}=0$. Các yêu cầu bị từ chối sau khi đã gọi vẫn được tính. Cách này xét từng yêu cầu thực tế trong chuỗi và tránh cộng cố định chi phí của một lần gọi giả định vào mọi phiên.
 
@@ -48,18 +48,18 @@ Nếu LR đã đạt mà chưa cần API thì $B_{\min}=0$. Các yêu cầu bị
 
 \clearpage
 \subsection{Sáu mức trần áp dụng cho người dùng}
-Đợt hiệu chỉnh dùng GPT-5 mini với Agent v7, phiên bản nghiên cứu cho phép sửa đề xuất sai sau khi kiểm tra. Dự án chạy 24 phiên trên tám bộ để chọn trần, 21 phiên trên bảy bộ khác để kiểm tra và chín phiên bổ sung để xác nhận ba mức đã chỉnh. Tổng cộng có 54 phiên, 1.296 lượt đánh giá cấu hình, kể cả LR, và 1.461 lần gọi API. Mỗi lượt đánh giá gồm chín lần huấn luyện CV.
+Đợt hiệu chỉnh dùng GPT-5 mini với tác tử phiên bản 7 (Agent v7). Phiên bản này cho phép sửa đề xuất sai sau khi kiểm tra. Dự án chạy 24 phiên trên tám bộ để chọn trần, 21 phiên trên bảy bộ khác để kiểm tra và chín phiên bổ sung để xác nhận ba mức đã chỉnh. Tổng cộng có 54 phiên, 1.296 lượt đánh giá cấu hình, kể cả LR, và 1.461 lần gọi API. Mỗi lượt đánh giá gồm chín lần huấn luyện CV.
 
 \ct{\begin{tabularx}{\linewidth}{@{}Yrr@{}}\toprule
 \textbf{Yêu cầu} & \textbf{Nhóm A (USD)} & \textbf{Nhóm B (USD)}\\\midrule
 Đạt ngưỡng, khoảng cải thiện nhỏ & 0,011 & 0,012\\
 Đạt ngưỡng, khoảng cải thiện lớn & 0,051 & 0,027\\
 Tối đa hóa điểm & 0,036 & 0,066\\\bottomrule
-\end{tabularx}\scap{Trần chi phí API cho toàn bộ một phiên tìm kiếm.}}
+\end{tabularx}\scap{Trần chi phí API cho toàn bộ một phiên tìm kiếm.}\label{tab:caps}}
 
 \lead{Điều chỉnh sau lần kiểm tra đầu.} Ba mức chưa đạt 80\% gồm khoảng nhỏ của A (50\%), tối đa hóa A (66,67\%) và tối đa hóa B (77,78\%). Dự án tăng các trần tương ứng từ 0,009 lên 0,011, từ 0,034 lên 0,036 và từ 0,038 lên 0,066 USD. Dữ liệu dùng để chỉnh trần được loại khỏi phép xác nhận cuối của ba mức đó.
 
-\lead{Cách áp dụng.} Ví dụ, một bảng số có 95 đặc trưng thuộc nhóm B. Nếu người dùng chọn tối đa hóa Macro-F1, trần của cả phiên là 0,066 USD. Trên web, chế độ từng lượt xét mức tối đa 1.200 token đầu ra cho mỗi lần gọi. Nếu ngân sách còn lại không đủ, hệ thống xét mức 600 token. Nếu vẫn thiếu, phiên dừng trước khi gọi GPT. Chi phí cuối phiên phụ thuộc vào số lần gọi và lượng token của các yêu cầu thực tế.
+\lead{Cách áp dụng.} Ví dụ, một bảng số có 95 đặc trưng thuộc nhóm B. Nếu người dùng chọn tối đa hóa Macro-F1, trần của cả phiên là 0,066 USD (Bảng~\ref{tab:caps}). Trên web, chế độ từng lượt xét mức tối đa 1.200 token đầu ra cho mỗi lần gọi. Nếu ngân sách còn lại không đủ, hệ thống xét mức 600 token. Nếu vẫn thiếu, phiên dừng trước khi gọi GPT. Chi phí cuối phiên phụ thuộc vào số lần gọi và lượng token của các yêu cầu thực tế.
 
 \lead{Kết quả xác nhận.} Cả sáu nhóm đạt tiêu chí 80\% khi tính đều theo bộ dữ liệu. Trong nhóm tối đa hóa, mức của A đáp ứng 5/6 yêu cầu kiểm tra và mức của B đáp ứng 3/3. Với yêu cầu đạt ngưỡng ở khoảng nhỏ và lớn, kết quả lần lượt là 1/1 và 6/6 ở A, 3/3 và 3/3 ở B. Những số đếm này cho biết quy mô kiểm tra của từng nhóm. Chúng chưa đủ để suy ra xác suất thành công cho mọi yêu cầu mới.
 
@@ -68,16 +68,16 @@ Tối đa hóa điểm & 0,036 & 0,066\\\bottomrule
 
 \clearpage
 \subsection{Mô hình ngôn ngữ dùng để lập kế hoạch}
-Đợt sàng lọc giữ nguyên Agent v7 trên tám bộ đã hiệu chỉnh trần, mỗi bộ có ba lần chia (42, 137, 2026). Mỗi mô hình có 24 phiên để chấm 39 yêu cầu đạt ngưỡng và 24 yêu cầu tối đa hóa.
+Đợt sàng lọc dùng tác tử phiên bản 7 trên tám bộ đã hiệu chỉnh trần, mỗi bộ có ba cách chia (42, 137, 2026). Mỗi mô hình có 24 phiên để chấm 39 yêu cầu đạt ngưỡng và 24 yêu cầu tối đa hóa.
 
-\lead{Nguồn của 39 mục tiêu.} Trên mỗi cách chia, dự án giữ các điểm Macro-F1 trung bình khác nhau cao hơn LR sau khi chạy lại các cấu hình công khai. Các mục tiêu này dùng để chấm Agent, khác với 18 mục tiêu dùng để chia nhóm. Bộ chấm giữ kín điểm đích và cấu hình tham chiếu. Yêu cầu đạt ngay khi điểm CV bằng hoặc vượt mục tiêu trong trần. Một phiên có thể phục vụ nhiều yêu cầu, mỗi yêu cầu có điểm dừng riêng. QSAR chỉ đóng góp yêu cầu tối đa hóa vì các cấu hình tham chiếu đã xét chưa vượt LR.
+\lead{Nguồn của 39 mục tiêu.} Trên từng cách chia, bộ chấm giữ các điểm Macro-F1 khác nhau cao hơn LR của những cấu hình công khai đã chạy lại. Tác tử không thấy điểm đích hay cấu hình tham chiếu. Một phiên có thể có nhiều mục tiêu, mỗi mục tiêu được tính là đạt nếu điểm CV bằng hoặc vượt mức đó trong trần riêng. Trên QSAR, không cấu hình tham chiếu nào vượt LR nên chỉ có yêu cầu tối đa hóa.
 
-\lead{Ví dụ trên Breast-w, lần chia 42.} Hồi quy logistic đạt 0,96145. \href{https://www.openml.org/search?type=run\&id=10592523}{KNN} và \href{https://www.openml.org/search?type=run\&id=10592483}{Extra Trees} cho hai mục tiêu. Với GPT-5.4 nano, Agent đạt 0,97179, vượt mốc 0,96688 trong trần 0,012 USD. Với trần 0,027 USD, điểm tốt nhất là 0,97266, chưa đạt mốc 0,97311.
+\lead{Breast-w, hạt giống 42.} Khi lấy trung bình chín điểm thay cho ba (Bảng~\ref{tab:cv}), LR đạt 0,96145 và \href{https://www.openml.org/search?type=run\&id=10592483}{Extra Trees} đạt 0,97311. Với cùng cấu hình ở Mục~\ref{sec:group}, $p$ chuyển từ 22,9538\% lên 30,2457\%, vượt mốc 24,87\% của nhóm B. Với GPT-5.4 nano, tác tử đạt 0,97266 trong trần 0,027 USD, thấp hơn mục tiêu này. Với \href{https://www.openml.org/search?type=run\&id=10592523}{KNN}, tác tử đạt 0,97179 trong trần 0,012 USD, vượt mục tiêu 0,96688.
 
 \lead{Thang điểm.} $S=50T+30G+20V$, trong đó $T,G,V\in[0,1]$. Chi phí không tính điểm.
-\lead{Đạt ngưỡng ($T$).} Tính tỷ lệ đạt trong từng lần chia, lấy trung bình theo lần chia, bộ dữ liệu rồi theo bốn nhóm với trọng số bằng nhau. Với nano, bốn tỷ lệ 100\%, 77,78\%, 100\% và 66,67\% cho trung bình 86,11\%, tương ứng 43,06 điểm.
+\lead{Đạt ngưỡng ($T$).} Tính tỷ lệ đạt từng lần chia, lấy trung bình theo lần chia, theo bộ rồi theo bốn nhóm với trọng số bằng nhau. Với nano, bốn tỷ lệ 100\%, 77,78\%, 100\% và 66,67\% cho trung bình 86,11\%, tương ứng 43,06 điểm.
 
-\lead{Cải thiện khi tối đa hóa ($G$).} Với điểm khởi tạo $b<1$ và điểm CV tốt nhất trong trần $s$, tính $(s-b)/(1-b)$, giới hạn trong $[0,1]$. Lấy trung bình theo lần chia, bộ dữ liệu rồi theo nhóm A và B.
+\lead{Cải thiện khi tối đa hóa ($G$).} Với điểm khởi tạo $b<1$ và điểm CV tốt nhất trong trần $s^*$, tính $(s^*-b)/(1-b)$, giới hạn trong $[0,1]$. Lấy trung bình theo lần chia, theo bộ rồi theo nhóm A và B.
 
 \lead{Đề xuất được thực thi ($V$).} Chia số đề xuất đã đưa vào huấn luyện cho số lần gọi API trong trần. Mỗi lần gọi chỉ tính một lần, kể cả khi gặp lỗi. Với nano, $20\times518/533=19{,}44$ điểm.
 
@@ -86,37 +86,37 @@ Tối đa hóa điểm & 0,036 & 0,066\\\bottomrule
 GPT-5.4 nano & 33/39 & 518/533 & 43,06 & 11,83 & 19,44 & \key{74,33}\\
 GPT-5 mini & 34/39 & 376/425 & 44,44 & 11,59 & 17,69 & 73,73\\
 GPT-4.1 mini & 32/39 & 421/484 & 43,75 & 11,38 & 17,40 & 72,53\\\bottomrule
-\end{tabularx}\scap{Điểm đánh giá khả năng lập kế hoạch của mô hình ngôn ngữ.}}
-Tổng điểm tính trước khi làm tròn. Nano dẫn 0,60 điểm nhờ G và V dù đạt ít hơn mini một yêu cầu. Điểm V đo khả năng thực thi đề xuất. Độ đúng của dự báo được kiểm tra riêng ở Mục~\ref{sec:checks}.
+\end{tabularx}\scap{Điểm đánh giá khả năng lập kế hoạch của mô hình ngôn ngữ.}\label{tab:llm}}
+Bảng~\ref{tab:llm} ghi tổng điểm tính trước khi làm tròn. Nano hơn mini 0,60 điểm nhờ $G$ và $V$ dù đạt ít hơn một yêu cầu. $V$ đo khả năng thực thi. Mục~\ref{sec:checks} đánh giá độ đúng của dự báo.
 
-\lead{Kiểm chứng trên Raisin.} GPT-5 mini dẫn đầu ở hạt giống 42, GPT-5.4 nano ở hạt giống 137. Dự án chọn GPT-5 mini vì Macro-F1 kiểm tra trung bình đạt 0,860781 so với 0,860734 của nano. Khi API của mini trả lỗi 404, ML Studio chuyển sang GPT-5.4 nano và giữ nguyên sáu trần.
+\lead{Lựa chọn triển khai.} Trên Raisin, mỗi mô hình dẫn đầu một lần chia và điểm trung bình gần như bằng nhau. Theo quy tắc đã định trước, dự án chọn GPT-5 mini vì Macro-F1 kiểm tra trung bình cao hơn 0,000047 điểm (0,860781 so với 0,860734). Khi API của mini trả lỗi 404, dự án dùng GPT-5.4 nano, mô hình dẫn đầu vòng sàng lọc, và giữ nguyên sáu trần.
 \source{\src{reports/060-matched-llm-selection-v4.md}{Bảng điểm} \quad\src{reports/061-llm-selection-holdout-raisin.md}{Kiểm chứng trên Raisin} \quad\src{reports/085-feedback-and-stacking.md}{Quyết định chuyển mô hình}}
 \clearpage
 \section{Kết quả thực nghiệm của ML Studio}\label{sec:paired}
-\subsection{Thiết kế đánh giá}
-Năm phương pháp tối đa hóa Macro-F1 trên ba bộ dữ liệu \cite{bank,extra,pcfour} với cùng hạt giống 42, tám cấu hình đầu và 24 lượt mỗi phiên. Cấu hình và ngưỡng được chốt trước khi chấm trên tập kiểm tra. Ba bộ có trọng số bằng nhau.
+\subsection{Thiết kế đánh giá}\label{sec:design}
+Năm phương pháp tối đa hóa Macro-F1 trên ba bộ dữ liệu ở Bảng~\ref{tab:datasets} \cite{bank,extra,pcfour}. Mỗi phiên dùng chung cách chia với hạt giống 42, tám cấu hình đầu và tổng cộng 24 lượt. Mỗi phương pháp chốt cấu hình và ngưỡng trước khi chấm trên tập kiểm tra. Ba bộ có trọng số bằng nhau.
 \ct{\begin{tabularx}{\linewidth}{@{}Ylrrr@{}}\toprule
 \textbf{Bộ dữ liệu} & \textbf{Lớp dương} & \textbf{Đặc trưng} & \textbf{Toàn bộ} & \textbf{Kiểm tra}\\\midrule
 Pumpkin Seeds & Hạt Ürgüp Sivrisi & 12 & 2.500 (1.200) & 500 (240)\\
 PC4 & Mô-đun có lỗi & 37 & 1.458 (178) & 292 (36)\\
 Taiwanese Bankruptcy & Doanh nghiệp phá sản & 95 & 6.819 (220) & 1.364 (44)\\\bottomrule
-\end{tabularx}\scap{Số mẫu toàn bộ và số mẫu kiểm tra. Số trong ngoặc là số mẫu dương.}}
+\end{tabularx}\scap{Số mẫu toàn bộ và số mẫu kiểm tra. Số trong ngoặc là số mẫu dương.}\label{tab:datasets}}
 
-\lead{Danh sách cố định.} Ba phương pháp dùng chung danh sách 40 cấu hình, gồm tám cấu hình đầu. Random Search lấy mẫu không lặp bằng ParameterSampler của scikit-learn. Optuna TPE thử ngẫu nhiên hai lượt sau khởi tạo rồi dùng TPE đa biến để xếp hạng các cặp họ và biến thể còn lại. Agent theo nhóm hỏi GPT sau lượt 8 và 16, sau đó nhờ GPT chọn ngưỡng trong số các ngưỡng có điểm CV cao.
+\lead{Danh sách cố định.} Ba phương pháp dùng chung 40 cấu hình, gồm tám cấu hình đầu. Random Search lấy mẫu không lặp bằng ParameterSampler. Optuna TPE thử ngẫu nhiên hai lượt sau khởi tạo rồi dùng TPE đa biến để xếp hạng các lựa chọn còn lại. Tác tử theo nhóm (079) hỏi GPT sau lượt 8 và 16. Ở bước cuối, GPT chọn trong các ngưỡng có Macro-F1 trên CV chênh tối đa 0,002 điểm so với điểm cao nhất của cấu hình dẫn đầu.
 
-\lead{Danh sách cập nhật sau từng lượt.} Python tạo các lựa chọn cho tối đa bốn họ. Luật lấy thay đổi hợp lệ đầu tiên của họ dẫn đầu còn lựa chọn. ML Studio dùng GPT-5.4 nano để chọn dựa trên kết quả vừa đo. Cả hai chọn ngưỡng theo CV. Kết quả theo nhóm giữ quy tắc cũ. Bản web mới chỉ cho GPT chọn giữa các ngưỡng đồng hạng tốt nhất.
+\lead{Danh sách cập nhật từng lượt.} Python tạo các lựa chọn cho tối đa bốn họ. Phương pháp theo luật lấy thay đổi hợp lệ đầu tiên của họ có thứ hạng cao nhất còn lựa chọn. ML Studio dùng GPT-5.4 nano để chọn dựa trên phản hồi. Ở cả hai phương pháp, Python chọn ngưỡng tốt nhất theo CV.
 
 \subsection{So sánh năm phương pháp trên tập kiểm tra}
 \ct{\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}\toprule
 \textbf{Phương pháp} & \textbf{Pumpkin Seeds} & \textbf{PC4} & \textbf{Bankruptcy} & \textbf{Trung bình}\\\midrule
 ML Studio từng lượt & 0,89175 & \key{0,81557} & \key{0,77465} & \key{0,82732}\\
 Theo luật & 0,89175 & 0,80297 & 0,76053 & 0,81842\\
-Agent theo nhóm & 0,89175 & 0,80416 & 0,75690 & 0,81760\\
+Tác tử theo nhóm & 0,89175 & 0,80416 & 0,75690 & 0,81760\\
 Random Search & \key{0,89770} & 0,78898 & 0,74032 & 0,80900\\
 Optuna TPE & 0,89175 & 0,77014 & 0,75690 & 0,80626\\\bottomrule
 \end{tabularx}\scap{Macro-F1 trên tập kiểm tra. Mỗi cột tô đậm điểm cao nhất.}\label{tab:five}}
 
-\lead{Kết quả.} ML Studio dẫn đầu trên PC4 và Taiwanese Bankruptcy. Trung bình, ML Studio hơn phương pháp theo luật 0,00891 điểm, tính trước khi làm tròn. Random Search dẫn đầu trên Pumpkin Seeds. Trên Taiwanese Bankruptcy, so với luật, ML Studio giảm số báo nhầm từ 37 xuống 27 nhưng tăng số bỏ sót từ 14 lên 16.
+\lead{Kết quả.} Theo Bảng~\ref{tab:five}, ML Studio dẫn đầu trên PC4 và Taiwanese Bankruptcy. Trung bình, ML Studio hơn phương pháp theo luật 0,00891 điểm, tính trước khi làm tròn. Random Search dẫn đầu trên Pumpkin Seeds. Trên Taiwanese Bankruptcy, so với luật, ML Studio giảm số báo nhầm từ 37 xuống 27 nhưng tăng số bỏ sót từ 14 lên 16.
 
 \clearpage
 \subsection{Kết quả sau mỗi đề xuất}\label{sec:checks}
@@ -125,10 +125,12 @@ Optuna TPE & 0,89175 & 0,77014 & 0,75690 & 0,80626\\\bottomrule
 Pumpkin Seeds & 0,88146 & 18 (SVC) & 0,50 & 0,88363\\
 PC4 & 0,76600 & 22 (HGB) & 0,24 & 0,77764\\
 Taiwanese Bankruptcy & 0,72845 & 19 (HGB) & 0,03 & 0,73882\\\bottomrule
-\end{tabularx}\scap{Macro-F1 tốt nhất trên CV sau khởi tạo và sau 24 lượt của ML Studio.}}
-\lead{Kiểm chứng dự báo.} Trong cả 48 đề xuất, GPT đều dự báo Macro-F1 tăng. Khi giữ ngưỡng của cấu hình gốc, Macro-F1 tăng 8 lần, giữ nguyên 3 lần và giảm 37 lần. Con số này đo tác động của từng phép thử tại ngưỡng đã cố định. Một thay đổi không thành công vẫn cung cấp thông tin cho lần chọn tiếp theo. Hệ thống tiếp tục giữ cấu hình tốt nhất đã tìm được.
+\end{tabularx}\scap{Macro-F1 tốt nhất trên CV sau khởi tạo và sau 24 lượt của ML Studio.}\label{tab:progress}}
+\lead{Kiểm chứng dự báo.} Sau tám lượt đầu, ML Studio cải thiện điểm CV trên cả ba bộ (Bảng~\ref{tab:progress}). Tuy nhiên, kết quả từng đề xuất rất khác nhau. GPT dự báo Macro-F1 tăng trong cả 48 lượt. Khi giữ ngưỡng của cấu hình gốc, Macro-F1 tăng 8 lần, giữ nguyên 3 lần và giảm 37 lần. Hệ thống tiếp tục giữ cấu hình tốt nhất đã tìm được ngay cả khi lần thử sau cho điểm thấp hơn.
 
-\lead{Chọn cấu hình.} Khi chọn ngưỡng riêng, có 12 lượt tạo ra cấu hình dẫn đầu mới. Trong số đó, 5 lượt chỉ vươn lên sau khi đổi ngưỡng. Vì vậy, đứng đầu bảng xếp hạng sau khi chọn ngưỡng chưa đủ để xác nhận dự báo ban đầu. Mục~\ref{sec:web} minh họa sự khác biệt này trên một phiên thực tế.
+\lead{Chọn cấu hình.} Khi chọn ngưỡng riêng, có 12 lượt tạo ra cấu hình dẫn đầu mới. Trong số đó, 5 lượt chỉ vươn lên sau khi đổi ngưỡng. Vì vậy, đứng đầu bảng xếp hạng sau khi chọn ngưỡng chưa đủ để xác nhận dự báo ban đầu. Mục~\ref{sec:example} minh họa một trong năm lượt này trên PC4.
+
+\lead{Cách đối chiếu.} Để kiểm tra dự báo, so điểm mới với điểm của cấu hình mà tác tử chọn làm mốc, tại cùng ngưỡng. Để xác định một lượt có dẫn đầu hay không, so điểm sau chọn ngưỡng với điểm cao nhất của tất cả các lượt trước. Cấu hình gốc có thể khác cấu hình đang dẫn đầu.
 
 \subsection{Chi phí thực tế}
 \ct{\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
@@ -137,26 +139,28 @@ Pumpkin Seeds & 16 & 0,01151710 & 0,036\\
 PC4 & 16 & 0,01293590 & 0,066\\
 Taiwanese Bankruptcy & 16 & 0,01277340 & 0,066\\\midrule
 Tổng & 48 & \key{0,03722640} & ---\\\bottomrule
-\end{tabularx}\scap{Chi phí API tính vào ngân sách của từng phiên thực nghiệm.}}
-Cả ba phiên đều hoàn thành trong trần. Trong ba phiên này, chi phí theo usage bằng chi phí tính vào ngân sách. Agent theo nhóm gọi GPT 9 lần, tổng cộng 0,00587955 USD. Chi phí API của ML Studio gấp khoảng 6,33 lần. Ba phương pháp còn lại không gọi GPT. Các mức này chưa tính CPU.
+\end{tabularx}\scap{Chi phí API tính vào ngân sách của từng phiên thực nghiệm.}\label{tab:costs}}
+Bảng~\ref{tab:costs} cho thấy cả ba phiên đều hoàn thành trong trần. Ở cả ba phiên, chi phí theo usage bằng chi phí tính vào ngân sách. Tác tử theo nhóm gọi GPT 9 lần, tổng cộng 0,00587955 USD. Chi phí API của ML Studio gấp khoảng 6,33 lần. Ba phương pháp còn lại không gọi GPT. Các mức này chưa tính CPU.
 
-\lead{Giới hạn.} Hai đối chứng Random Search và TPE được chạy bổ sung sau ba phương pháp còn lại. Mỗi bộ chỉ dùng một cách chia. Đề tài từng dùng 4.000 dòng của Taiwanese Bankruptcy để nghiên cứu ngưỡng. Hai Agent dùng cùng GPT-5.4 nano nhưng khác cách sinh cấu hình và chọn ngưỡng. Kết quả so sánh toàn bộ quy trình, chưa tách riêng tác dụng của phản hồi.
+
 \clearpage
 
-\subsection{Độ ổn định của kết quả và các thử nghiệm bổ sung}
+\subsection{Độ ổn định, thử nghiệm bổ sung và giới hạn}
 \lead{So với phương pháp theo luật.} Hai phương pháp cùng dùng cơ chế tạo danh sách và chọn ngưỡng. Khi hai bên chọn khác nhau, phản hồi và danh sách của các lượt sau cũng có thể khác. Để xem mức chênh lệch phụ thuộc ra sao vào mẫu kiểm tra, dự án giữ nguyên các mô hình đã chọn và dùng bootstrap ghép cặp.
 
-Trong mỗi lần lấy mẫu, các dòng có cùng đặc trưng được giữ thành một nhóm. Dự án lấy mẫu có hoàn lại các nhóm kiểm tra và dùng cùng mẫu cho hai phương pháp. Với 10.000 lần lặp, phân vị 2,5\% và 97,5\% của chênh lệch Macro-F1 cho khoảng ước lượng dưới đây.
+Trong mỗi lần lấy mẫu, các dòng có cùng đặc trưng được giữ thành một nhóm. Dự án lấy mẫu có hoàn lại các nhóm kiểm tra và dùng cùng mẫu cho hai phương pháp. Với 10.000 lần lặp, phân vị 2,5\% và 97,5\% của chênh lệch Macro-F1 cho khoảng ước lượng ở Bảng~\ref{tab:bootstrap}.
 
 \ct{\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
 \textbf{Bộ dữ liệu} & \textbf{Số nhóm} & \textbf{Chênh lệch} & \textbf{Khoảng bootstrap 95\%}\\\midrule
 Pumpkin Seeds & 500 & 0,00000 & $[0{,}00000\,;\,0{,}00000]$\\
 PC4 & 271 & $+0{,}01260$ & $[-0{,}02542\,;\,0{,}04814]$\\
 Taiwanese Bankruptcy & 1.364 & $+0{,}01412$ & $[-0{,}01428\,;\,0{,}03955]$\\\bottomrule
-\end{tabularx}\scap{Macro-F1 của ML Studio trừ Macro-F1 của phương pháp theo luật.}}
+\end{tabularx}\scap{Macro-F1 của ML Studio trừ Macro-F1 của phương pháp theo luật.}\label{tab:bootstrap}}
 Trên Pumpkin Seeds, hai phương pháp dự đoán giống nhau trên toàn bộ tập kiểm tra. Trên hai bộ còn lại, khoảng ước lượng chứa cả giá trị âm và dương. Kết quả hiện tại chưa đủ để kết luận ML Studio luôn tốt hơn phương pháp theo luật. Phép lấy mẫu này cũng chưa phản ánh biến động do chia lại dữ liệu, huấn luyện lại hay gọi lại GPT.
 
 \lead{Ảnh hưởng của việc dùng lại dữ liệu.} Khi loại Taiwanese Bankruptcy khỏi phép tính, ML Studio đạt trung bình 0,85366 trên hai bộ còn lại. Phương pháp theo luật đạt 0,84736. Hai điểm này chỉ mô tả độ nhạy của kết quả khi thay đổi tập dữ liệu dùng để tổng hợp.
 
 \lead{Thử thay đổi chiến lược.} Sau khởi tạo, GPT dành 14/16 lượt cho SVC trên Pumpkin Seeds, 16/16 lượt cho HGB trên PC4 và 15/16 lượt cho HGB trên Taiwanese Bankruptcy. Dự án thử một phiên bản tạm chuyển họ sau ba lượt liên tiếp không cải thiện, đồng thời mở rộng lịch sử phản hồi và yêu cầu dự báo loại lỗi sẽ giảm. Phiên bản này đạt Macro-F1 trung bình 0,81560 trên cùng ba tập kiểm tra, thấp hơn 0,01172 điểm. Vì cả ba thay đổi được thử cùng lúc và các tập kiểm tra đã được xem trước đó, đây là kết quả thăm dò. Dự án giữ phiên bản kiểm chứng từng lượt làm mặc định.
+
+\lead{Giới hạn.} Hai đối chứng Random Search và TPE được chạy bổ sung sau ba phương pháp còn lại. Mỗi bộ chỉ có một cách tách tập kiểm tra. Đề tài từng dùng 4.000 dòng của Taiwanese Bankruptcy để nghiên cứu ngưỡng. Hai tác tử cùng dùng GPT-5.4 nano nhưng khác cách sinh cấu hình và chọn ngưỡng. Kết quả so sánh toàn bộ quy trình, chưa tách riêng tác dụng của phản hồi.
 \clearpage
